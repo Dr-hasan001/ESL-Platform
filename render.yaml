@@ -32,8 +32,4 @@ services:
       - key: ANTHROPIC_API_KEY
         sync: false
 
-databases:
-  - name: esl-db
-    plan: free             # free tier — upgrade to 'basic' ($7/mo) for no expiry
-    databaseName: esl
-    user: esl_user
+# Database: Neon free tier (moved 2026-12-04). No Render database is managed here.
