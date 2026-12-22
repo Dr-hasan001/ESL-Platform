@@ -11,6 +11,7 @@ from app.database import get_db
 from app.models.book import Book, Unit, Word, UnitProgress, UnitStory
 from app.models.user import User
 from app.routers.deps import current_user
+from app.sentences import split_story
 
 
 def _assert_level(book: Book, user: User):
@@ -177,7 +178,7 @@ async def story_page(unit_id: int, request: Request, db: Session = Depends(get_d
     return templates.TemplateResponse("student/story.html", {
         "request": request, "unit": unit, "words": words,
         "words_json": _serialize_words(words), "story_score": story_score, "user": user,
-        "story_html": unit_story.story_html if unit_story else None,
+        "story_html": split_story(unit_story.story_html)[0] if unit_story and unit_story.story_html else None,
         "story_title": unit_story.story_title if unit_story else None,
         "story_questions": unit_story.story_questions if unit_story else [],
     })

@@ -97,7 +97,51 @@
   .q-feedback.ok  { color: var(--cd); }
   .q-feedback.bad { color: var(--ca); }
 
+  /* ── Read-aloud ─────────────────────────────────────────── */
+  .reader-bar {
+    position: sticky; top: .75rem; z-index: 6;
+    display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .9rem;
+    background: #fff; border-radius: 16px; padding: .75rem 1rem;
+    box-shadow: 0 4px 18px var(--shadow), 0 0 0 1px rgba(26,18,9,.06);
+    margin: -1rem 0 .7rem;
+  }
+  .reader-opts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem; margin: 0 .2rem 1.7rem; }
+  .rb-play {
+    font-family: 'Nunito', sans-serif; font-size: 1.05rem; font-weight: 800;
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .6em 1.15em; border: none; border-radius: 999px; cursor: pointer;
+    background: var(--cb); color: #fff; min-height: 44px;
+  }
+  .rb-play:hover { filter: brightness(1.08); }
+  .rb-play.playing { background: var(--ca); }
+  .rb-icon { width: 1.05em; height: 1.05em; fill: currentColor; }
+  .rb-speed { display: inline-flex; background: var(--bg); border-radius: 999px; padding: 3px; border: 1px solid rgba(26,18,9,.08); }
+  .rb-speed button {
+    font-family: 'Nunito', sans-serif; font-size: .9rem; font-weight: 700;
+    border: none; background: transparent; color: var(--muted);
+    padding: .45em .85em; border-radius: 999px; cursor: pointer; min-height: 36px;
+  }
+  .rb-speed button[aria-pressed="true"] { background: #fff; color: var(--text); box-shadow: 0 1px 4px rgba(26,18,9,.15); }
+  .rb-echo { display: inline-flex; align-items: center; gap: .45rem; font-size: .95rem; font-weight: 700; color: var(--text); cursor: pointer; user-select: none; }
+  .rb-echo input { width: 1.15rem; height: 1.15rem; accent-color: var(--cb); cursor: pointer; }
+  .rb-hint { font-size: .88rem; color: var(--muted); font-weight: 600; }
+  .rb-turn { display: none; font-weight: 800; color: var(--cd); font-size: .95rem; }
+  .rb-turn.show { display: inline-flex; align-items: center; gap: .35rem; animation: rbPulse 1s ease-in-out infinite; }
+  @keyframes rbPulse { 50% { opacity: .45; } }
+
+  .story-body .sent { cursor: pointer; border-radius: 6px; transition: background .2s ease, box-shadow .2s ease; -webkit-tap-highlight-color: transparent; }
+  .story-body .sent:hover { background: rgba(30,92,114,.06); }
+  .story-body .sent:focus-visible { outline: 2px solid var(--cb); outline-offset: 2px; }
+  .story-body .sent.reading { background: #FFE7A3; box-shadow: 0 0 0 3px #FFE7A3; }
+  .story-body .sent.reading .vocab { background: rgba(200,72,48,.14); }
+  .story-body .sent.loading { background: rgba(255,231,163,.5); }
+
   @media (max-width: 700px) {
+    .reader-bar { top: .4rem; margin: -.4rem -.4rem .6rem; padding: .5rem .6rem; gap: .5rem; flex-wrap: nowrap; }
+    .reader-bar:has(.rb-turn.show) { flex-wrap: wrap; }
+    .rb-play { padding: .55em .9em; font-size: .95rem; flex-shrink: 0; }
+    .rb-speed button { padding: .45em .6em; font-size: .85rem; }
+    .reader-opts { margin-bottom: 1.3rem; }
     .story-card { padding: 2rem 1.5rem; }
     .story-body p { font-size: 1.3rem; }
     .q-options { grid-template-columns: 1fr; }
@@ -107,6 +151,8 @@
     .score-bar { padding: 1rem 1.25rem; }
   }
   @media (max-width: 480px) {
+    #rbPlayLabel { display: none; }
+    .rb-play { width: 44px; height: 44px; padding: 0; justify-content: center; }
     .story-card { padding: 1.5rem 1.1rem; }
     .story-title { font-size: 1.6rem; margin-bottom: 1.2rem; }
     .story-body p { font-size: 1.1rem; line-height: 1.75; }
@@ -137,6 +183,26 @@
 
   <div class="story-card">
     <div class="story-title">{{ story_title or unit.title or 'Story' }}</div>
+    {% if story_html %}
+    <div class="reader-bar" id="readerBar">
+      <button type="button" class="rb-play" id="rbPlay" aria-label="Read the whole story aloud">
+        <svg class="rb-icon" viewBox="0 0 24 24" aria-hidden="true"><path id="rbIconPath" d="M8 5v14l11-7z"/></svg>
+        <span id="rbPlayLabel">Read all</span>
+      </button>
+      <div class="rb-speed" role="group" aria-label="Reading speed">
+        <button type="button" data-speed="0">Very slow</button>
+        <button type="button" data-speed="1">Slow</button>
+        <button type="button" data-speed="2">Normal</button>
+      </div>
+      <span class="rb-turn" id="rbTurn" aria-live="polite">🎤 Your turn: say it</span>
+    </div>
+    <div class="reader-opts">
+      <label class="rb-echo" title="After each sentence, a pause for you to say it aloud">
+        <input type="checkbox" id="rbEcho"> 🎤 Repeat after me
+      </label>
+      <span class="rb-hint">Tap any sentence to hear it. Tap again to hear it again.</span>
+    </div>
+    {% endif %}
     <div class="story-body">
       {% if story_html %}
         {{ story_html | safe }}
@@ -234,5 +300,137 @@ function buildQuestion(q, idx) {
 const container = document.getElementById('questions');
 questions.forEach((q, i) => container.appendChild(buildQuestion(q, i)));
 if (questions.length) updateScore();
+</script>
+
+<script>
+// ── Read-aloud ────────────────────────────────────────────────
+// Each sentence has a recording made with a neural voice at a slow pace ("Slow").
+// "Very slow" and "Normal" change the playback speed of that recording (pitch kept).
+// If a recording is missing, the browser's own English voice reads the sentence.
+(function () {
+  const sents = Array.from(document.querySelectorAll('.story-body .sent'));
+  if (!sents.length) return;
+  const RATES  = [0.8, 1.0, 1.33];   // playback rate of the slow recording
+  const TTS    = [0.6, 0.75, 1.0];   // browser voice fallback
+  const playBtn = document.getElementById('rbPlay');
+  const playLabel = document.getElementById('rbPlayLabel');
+  const iconPath = document.getElementById('rbIconPath');
+  const echoBox = document.getElementById('rbEcho');
+  const turn = document.getElementById('rbTurn');
+  const speedBtns = document.querySelectorAll('.rb-speed button');
+  const PLAY = 'M8 5v14l11-7z', PAUSE = 'M6 5h4v14H6zM14 5h4v14h-4z';
+
+  let speed = parseInt(localStorage.getItem('read-speed') ?? '1', 10);
+  if (!(speed in RATES)) speed = 1;
+  echoBox.checked = localStorage.getItem('read-echo') === '1';
+  const audio = new Audio();
+  audio.preload = 'auto';
+  if ('preservesPitch' in audio) audio.preservesPitch = true;
+  let current = -1, playingAll = false, timer = null, runId = 0;
+
+  function setSpeed(i) {
+    speed = i;
+    localStorage.setItem('read-speed', i);
+    speedBtns.forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.speed === i)));
+    audio.playbackRate = RATES[i];
+  }
+  speedBtns.forEach(b => b.addEventListener('click', () => setSpeed(+b.dataset.speed)));
+  setSpeed(speed);
+  echoBox.addEventListener('change', () => localStorage.setItem('read-echo', echoBox.checked ? '1' : '0'));
+
+  function setPlayingUI(on) {
+    playBtn.classList.toggle('playing', on);
+    iconPath.setAttribute('d', on ? PAUSE : PLAY);
+    playLabel.textContent = on ? 'Stop' : (current > 0 && current < sents.length - 1 ? 'Continue' : 'Read all');
+  }
+  function mark(i) {
+    sents.forEach(s => s.classList.remove('reading', 'loading'));
+    if (i < 0) return;
+    sents[i].classList.add('reading');
+    const r = sents[i].getBoundingClientRect();
+    if (r.top < 90 || r.bottom > window.innerHeight - 40) sents[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  function stop() {
+    runId++;
+    clearTimeout(timer);
+    audio.pause();
+    if (window.speechSynthesis) speechSynthesis.cancel();
+    playingAll = false;
+    turn.classList.remove('show');
+    setPlayingUI(false);
+  }
+
+  let voice = null;
+  function pickVoice() {
+    if (!window.speechSynthesis) return;
+    const vs = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
+    const pref = [/natural/i, /google us english/i, /samantha/i, /aria|jenny|ava/i, /en[-_]us/i, /en[-_]gb/i];
+    for (const p of pref) { voice = vs.find(v => p.test(v.name) || p.test(v.lang)); if (voice) break; }
+    voice = voice || vs[0] || null;
+  }
+  if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+
+  function speakFallback(text, done) {
+    if (!window.speechSynthesis) { done(0); return; }
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US'; if (voice) u.voice = voice;
+    u.rate = TTS[speed];
+    const t0 = Date.now();
+    u.onend = () => done((Date.now() - t0) / 1000);
+    u.onerror = () => done(0);
+    speechSynthesis.speak(u);
+  }
+
+  // play sentence i; then(secondsTaken) runs when it ends
+  function playOne(i, then) {
+    const my = ++runId;
+    clearTimeout(timer);
+    turn.classList.remove('show');
+    current = i;
+    mark(i);
+    const s = sents[i], url = s.dataset.audio;
+    const finish = secs => { if (my === runId) then(secs); };
+    if (!url) { speakFallback(s.dataset.text, finish); return; }
+    audio.onended = () => finish(audio.duration / audio.playbackRate || 0);
+    audio.onerror = () => { if (my === runId) speakFallback(s.dataset.text, finish); };
+    if (!audio.src.endsWith(url)) { audio.src = url; s.classList.add('loading'); }
+    audio.currentTime = 0;
+    audio.playbackRate = RATES[speed];
+    audio.play().then(() => s.classList.remove('loading')).catch(() => { if (my === runId) speakFallback(s.dataset.text, finish); });
+    // warm the next recording so "Read all" has no gaps
+    const next = sents[i + 1];
+    if (next && next.dataset.audio) { const p = new Audio(); p.preload = 'auto'; p.src = next.dataset.audio; }
+  }
+
+  function afterSentence(i, secs) {
+    const echo = echoBox.checked;
+    if (!playingAll) {
+      if (echo) { turn.classList.add('show'); timer = setTimeout(() => { turn.classList.remove('show'); mark(-1); }, Math.max(1500, secs * 1000 + 800)); }
+      else timer = setTimeout(() => mark(-1), 400);
+      return;
+    }
+    if (i + 1 >= sents.length) { current = -1; stop(); mark(-1); return; }
+    const gap = echo ? Math.max(1500, secs * 1000 + 800) : 450;
+    if (echo) turn.classList.add('show');
+    const my = runId;
+    timer = setTimeout(() => { if (my === runId && playingAll) playOne(i + 1, s => afterSentence(i + 1, s)); }, gap);
+  }
+
+  sents.forEach((s, i) => {
+    const go = () => { const wasAll = playingAll; stop(); playingAll = false; playOne(i, secs => afterSentence(i, secs)); if (wasAll) setPlayingUI(false); };
+    s.addEventListener('click', go);
+    s.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+
+  playBtn.addEventListener('click', () => {
+    if (playingAll) { stop(); return; }
+    const start = current >= 0 && current < sents.length - 1 ? current + (audio.paused ? 0 : 1) : 0;
+    stop();
+    playingAll = true;
+    setPlayingUI(true);
+    playOne(start, secs => afterSentence(start, secs));
+  });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+})();
 </script>
 {% endblock %}
