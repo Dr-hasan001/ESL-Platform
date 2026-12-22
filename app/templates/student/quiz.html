@@ -7,47 +7,50 @@
   @media (max-width: 900px) { .grid { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 700px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 1.1rem; } }
 
-  .card-wrap { perspective: 1000px; height: 310px; cursor: pointer; border-radius: 18px; animation: cardIn .5s ease both; }
+  /* ── Quiz cards: "App style" (matches Study cards) ── */
+  .ca { --c: var(--ca); --tint: #FBE9E5; }
+  .cb { --c: var(--cb); --tint: #E3EFF3; }
+  .cc { --c: var(--cc); --tint: #ECE8F5; }
+  .cd { --c: var(--cd); --tint: #E4F1E7; }
+  .card-wrap { perspective: 1200px; height: 380px; cursor: pointer; border-radius: 22px; animation: cardIn .5s ease both; }
   .card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .6s cubic-bezier(.4,0,.2,1); }
   .card.flipped { transform: rotateY(180deg); }
-  .face { position: absolute; inset: 0; border-radius: 18px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; box-shadow: 0 4px 20px var(--shadow); padding: 1.5rem 1rem; }
-  .q-front { background: var(--back-bg); }
-  .ca .q-front { background: linear-gradient(145deg, #fff5f3, var(--back-bg)); }
-  .cb .q-front { background: linear-gradient(145deg, #f0f7fa, var(--back-bg)); }
-  .cc .q-front { background: linear-gradient(145deg, #f4f1fb, var(--back-bg)); }
-  .cd .q-front { background: linear-gradient(145deg, #f1f8f3, var(--back-bg)); }
-  .f-num { font-size: .62rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); opacity: .7; }
-  .q-mark { font-family: 'Playfair Display', serif; font-size: 7rem; font-weight: 900; line-height: 1; color: rgba(26,18,9,.08); }
-  .ca .q-mark { color: rgba(200,72,48,.13); }
-  .cb .q-mark { color: rgba(30,92,114,.13); }
-  .cc .q-mark { color: rgba(74,53,128,.13); }
-  .cd .q-mark { color: rgba(42,107,61,.13); }
-  .f-hint { font-size: .62rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); opacity: .55; }
+  /* only the face you can see takes taps */
+  .card.flipped .q-front, .card:not(.flipped) .q-back { pointer-events: none; }
+  .face { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+          box-shadow: 0 10px 30px rgba(26,18,9,.11), 0 0 0 1px rgba(26,18,9,.05); background: #fff; }
+  .q-front { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; text-align: center; padding: 1.5rem 1rem;
+             background: linear-gradient(160deg, var(--tint), #fff 55%, var(--tint)); }
+  .f-num { font-size: .78rem; font-weight: 900; letter-spacing: .14em; color: var(--c); }
+  .q-mark { font-family: 'Playfair Display', serif; font-size: 6.5rem; font-weight: 900; line-height: .9; color: var(--c); opacity: .2; }
+  .f-ask { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 900; color: var(--text); }
+  .f-hint { white-space: nowrap; font-size: .74rem; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; background: var(--c); color: #fff; padding: .6em 1.15em; border-radius: 999px; }
 
-  .q-back { transform: rotateY(180deg); padding: 0; justify-content: flex-start; gap: 0; }
-  .ca .q-back { background: var(--ca); }
-  .cb .q-back { background: var(--cb); }
-  .cc .q-back { background: var(--cc); }
-  .cd .q-back { background: var(--cd); }
-  .q-img-half { position: relative; width: 100%; height: 55%; overflow: hidden; border-radius: 18px 18px 0 0; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.12); cursor: zoom-in; flex-shrink: 0; }
-  .q-img-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(18px) brightness(.9); transform: scale(1.15); }
-  .q-card-img { position: relative; width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .25s; }
-  .q-img-half:hover .q-card-img { transform: scale(1.05); }
-  .q-emoji-big { font-size: 4rem; line-height: 1; pointer-events: none; }
-  .q-text-half { width: 100%; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .45rem; padding: .6rem 1rem; }
-  .q-num-back { font-size: .6rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.5); }
-  .q-word { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: #fff; pointer-events: none; display: none; }
-  .q-word.revealed { display: block; }
+  .q-back { transform: rotateY(180deg); display: flex; flex-direction: column; }
+  .q-img-half { position: relative; height: 60%; flex: none; overflow: hidden; background: var(--c); }
+  .q-img-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(20px) saturate(1.2); transform: scale(1.2); }
+  .q-card-img { position: relative; display: block; height: 100%; margin: 0 auto; aspect-ratio: 1; max-width: 100%; object-fit: cover; }
+  .q-emoji-big { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 4.5rem; pointer-events: none; }
+  .q-num-back { position: absolute; top: 10px; left: 12px; z-index: 2; background: rgba(255,255,255,.92); color: var(--text); font-weight: 900; font-size: .72rem; padding: .22em .55em; border-radius: 7px; }
+  .q-text-half { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; padding: .7rem 1rem; text-align: center; }
+  .q-ask { font-size: .9rem; font-weight: 800; color: var(--muted); }
+  .q-answer { display: none; align-items: center; justify-content: center; gap: .7rem; }
+  .q-answer.revealed { display: flex; }
+  .q-word { font-family: 'Playfair Display', serif; font-size: 1.85rem; font-weight: 900; color: var(--text); line-height: 1.05; overflow-wrap: anywhere; }
+  .q-answer .say-btn.fab { width: 54px; height: 54px; min-width: 54px; border-width: 3px; flex: none; }
+  .q-answer .say-btn.fab svg { width: 26px; height: 26px; }
   .q-reveal {
-    font-size: .62rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
-    padding: .5em 1.4em; border-radius: 50px; border: 2px solid rgba(255,255,255,.5);
-    background: transparent; color: #fff; cursor: pointer; transition: all .2s;
+    font-family: 'Nunito', sans-serif; font-size: .8rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase;
+    padding: .75em 1.4em; border-radius: 999px; border: none; background: var(--c); color: #fff; cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0,0,0,.15); min-height: 44px;
   }
-  .q-reveal:hover { background: rgba(255,255,255,.2); border-color: #fff; }
-  .q-reveal.hidden { display: none; }
+  .q-reveal:hover { filter: brightness(1.08); }
+  .q-reveal.hidden, .q-ask.hidden { display: none; }
 
   .footer { text-align: center; margin-top: 4rem; font-size: .72rem; color: var(--muted); opacity: .55; }
-  @media (max-width: 700px) { .q-mark { font-size: 6rem; } .q-emoji-big { font-size: 3.2rem; } .q-word { font-size: 1.6rem; } .stat-sep { display: none; } }
+  @media (max-width: 1000px) { .card-wrap { height: 360px; } }
+  @media (max-width: 700px) { .card-wrap { height: 330px; } .q-mark { font-size: 5rem; } .f-ask { font-size: 1.2rem; } .q-word { font-size: 1.45rem; } .q-answer { gap: .5rem; } .stat-sep { display: none; } }
+  @media (max-width: 400px) { .f-hint { font-size: .66rem; letter-spacing: .08em; padding: .6em .9em; } .card-wrap { height: 300px; } .q-word { font-size: 1.3rem; } .q-answer .say-btn.fab { width: 46px; height: 46px; min-width: 46px; } .q-reveal { font-size: .72rem; padding: .7em 1em; } }
 </style>
 {% endblock %}
 
@@ -116,24 +119,27 @@ function buildCard(w, position) {
       <div class="face q-front">
         <span class="f-num">${num}</span>
         <div class="q-mark">?</div>
-        <span class="f-hint">Tap for hint</span>
+        <span class="f-ask">What's the word?</span>
+        <span class="f-hint">Tap for a hint</span>
       </div>
       <div class="face q-back">
         <div class="q-img-half">
           ${w.image_url
-            ? `<img src="${w.image_url}" alt="" class="q-img-bg" aria-hidden="true"><img src="${w.image_url}" alt="${w.word}" class="q-card-img">`
+            ? `<img src="${w.image_url}" alt="" class="q-img-bg" aria-hidden="true" loading="lazy"><img src="${w.image_url}" alt="" class="q-card-img" loading="lazy">`
             : `<div class="q-emoji-big">${w.emoji || ''}</div>`}
+          <span class="q-num-back">${num}</span>
         </div>
         <div class="q-text-half">
-          <span class="q-num-back">${num}</span>
-          <div class="q-word">${w.word} ${sayButton(w.word, w.audio, "", "Listen")}</div>
-          <button class="q-reveal">Reveal Answer</button>
+          <span class="q-ask">Say it, then check</span>
+          <div class="q-answer"><span class="q-word">${w.word}</span>${sayButton(w.word, w.audio, 'fab')}</div>
+          <button class="q-reveal">Reveal answer</button>
         </div>
       </div>
     </div>`;
 
   const card      = wrap.querySelector('.card');
-  const wordEl    = wrap.querySelector('.q-word');
+  const wordEl    = wrap.querySelector('.q-answer');
+  const askEl     = wrap.querySelector('.q-ask');
   const revealBtn = wrap.querySelector('.q-reveal');
 
   let state = 'front';
@@ -148,6 +154,7 @@ function buildCard(w, position) {
       card.classList.remove('flipped');
       wordEl.classList.remove('revealed');
       revealBtn.classList.remove('hidden');
+      askEl.classList.remove('hidden');
       state = 'front';
     }
   });
@@ -156,6 +163,7 @@ function buildCard(w, position) {
     e.stopPropagation();
     wordEl.classList.add('revealed');
     revealBtn.classList.add('hidden');
+    askEl.classList.add('hidden');
     revealed.add(w.id);
     state = 'revealed';
     updateStats();

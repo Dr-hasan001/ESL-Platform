@@ -354,3 +354,14 @@ body {
   font-size: 1.15rem; font-weight: 600; line-height: 1.8; color: #1a1209; text-align: right;
 }
 .tr-line[hidden] { display: none; }
+
+/* Big round floating sound button on word cards (App-style cards) */
+.say-btn.fab {
+  width: 66px; height: 66px; min-width: 66px; border-radius: 50%;
+  background: var(--c, #1E5C72); color: #fff; border: 4px solid #fff;
+  box-shadow: 0 8px 22px rgba(0,0,0,.28);
+}
+.say-btn.fab svg { width: 30px; height: 30px; }
+.say-btn.fab:hover { transform: scale(1.06); }
+.say-btn.fab.playing { background: #FFE7A3; color: #1a1209; }
+.say-btn.fab.slow::after { transform: translate(1.6rem, -1.7rem); font-size: 1.05rem; }

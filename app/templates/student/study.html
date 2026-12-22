@@ -3,62 +3,66 @@
 
 {% block extra_css %}
 <style>
-  .card-col { display: flex; flex-direction: column; gap: .75rem; animation: cardIn .55s ease both; }
-  .card-wrap { perspective: 1200px; height: 480px; cursor: pointer; }
+  /* ── Study cards: "App style" (picked by Hassan 2026-12-23) ── */
+  .grid { max-width: 1280px; }
+  .card-col { display: flex; flex-direction: column; animation: cardIn .55s ease both; }
+  .ca { --c: var(--ca); --tint: #FBE9E5; --line: #F0C3B8; }
+  .cb { --c: var(--cb); --tint: #E3EFF3; --line: #B9D3DC; }
+  .cc { --c: var(--cc); --tint: #ECE8F5; --line: #CCC2E3; }
+  .cd { --c: var(--cd); --tint: #E4F1E7; --line: #BBD9C3; }
+  .card-wrap { perspective: 1400px; height: 590px; cursor: pointer; --ph: 47%; }
   .card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .65s cubic-bezier(.4,0,.2,1); }
   .card.flipped { transform: rotateY(180deg); }
-  .face { position: absolute; inset: 0; border-radius: 22px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem 1.5rem; box-shadow: 0 6px 32px var(--shadow); }
+  /* only the face you can see takes taps */
+  .card.flipped .front, .card:not(.flipped) .back { pointer-events: none; }
+  .face { position: absolute; inset: 0; border-radius: 26px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+          box-shadow: 0 14px 40px rgba(26,18,9,.12), 0 0 0 1px rgba(26,18,9,.05); background: #fff; }
 
-  /* Front */
-  .front { background: var(--back-bg); gap: .5rem; }
-  .ca .front { background: linear-gradient(145deg, #fff5f3, var(--back-bg)); }
-  .cb .front { background: linear-gradient(145deg, #f0f7fa, var(--back-bg)); }
-  .cc .front { background: linear-gradient(145deg, #f4f1fb, var(--back-bg)); }
-  .cd .front { background: linear-gradient(145deg, #f1f8f3, var(--back-bg)); }
-  .f-num { font-family: 'Playfair Display', serif; font-size: 5rem; font-weight: 900; line-height: 1; color: rgba(26,18,9,.07); }
-  .ca .f-num { color: rgba(200,72,48,.12); }
-  .cb .f-num { color: rgba(30,92,114,.12); }
-  .cc .f-num { color: rgba(74,53,128,.12); }
-  .cd .f-num { color: rgba(42,107,61,.12); }
-  .f-hint { font-size: .65rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); opacity: .6; }
+  /* Front: the picture, blurred, asks "What's the word?" */
+  .front { display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, var(--tint), #fff 55%, var(--tint)); }
+  .f-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(26px) brightness(.8) saturate(1.15); transform: scale(1.3); }
+  .f-q { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; padding: 2rem; color: var(--text); }
+  .front.has-img .f-q { color: #fff; }
+  .f-n { font-weight: 900; letter-spacing: .14em; font-size: .9rem; opacity: .9; }
+  .f-ask { font-family: 'Playfair Display', serif; font-size: 2.1rem; font-weight: 900; line-height: 1.15; }
+  .front.has-img .f-ask { text-shadow: 0 2px 14px rgba(0,0,0,.45); }
+  .f-tap { font-size: .82rem; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; background: rgba(255,255,255,.94); color: var(--text);
+           padding: .65em 1.3em; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+  .front:not(.has-img) .f-tap { background: var(--c); color: #fff; }
 
   /* Back */
-  .back { transform: rotateY(180deg); gap: 0; padding: 0; justify-content: flex-start; }
-  .ca .back { background: var(--ca); }
-  .cb .back { background: var(--cb); }
-  .cc .back { background: var(--cc); }
-  .cd .back { background: var(--cd); }
-  .b-img-half { position: relative; width: 100%; height: 50%; overflow: hidden; border-radius: 22px 22px 0 0; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.12); cursor: zoom-in; flex-shrink: 0; }
-  .b-img-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(18px) brightness(.9); transform: scale(1.15); }
-  .b-card-img { position: relative; width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .25s; }
-  .b-img-half:hover .b-card-img { transform: scale(1.05); }
-  .b-emoji-big { font-size: 5rem; line-height: 1; }
-  .b-text-half { width: 100%; flex: 1; padding: .85rem 1.4rem; display: flex; flex-direction: column; gap: .28rem; overflow: hidden; }
-  .b-word { font-family: 'Playfair Display', serif; font-size: 1.7rem; font-weight: 900; color: #fff; line-height: 1.1; }
-  .b-pos { font-size: .62rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.65); }
-  .b-divider { width: 100%; height: 1px; background: rgba(255,255,255,.2); margin: .1rem 0; }
-  .b-def { font-size: .85rem; color: rgba(255,255,255,.92); line-height: 1.5; font-weight: 400; }
-  .b-example { font-size: .78rem; color: rgba(255,255,255,.7); font-style: italic; line-height: 1.4; }
-  .b-deriv-label { font-size: .55rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5); align-self: flex-start; margin-top: .1rem; }
-  .b-chips { display: flex; flex-wrap: wrap; gap: .3rem; align-self: flex-start; }
-  .chip { font-size: .62rem; font-weight: 700; padding: .25em .7em; border-radius: 50px; background: rgba(255,255,255,.18); color: rgba(255,255,255,.9); }
+  .back { transform: rotateY(180deg); display: flex; flex-direction: column; }
+  .b-pic { position: relative; height: var(--ph); flex: none; overflow: hidden; background: var(--c); }
+  .b-pic .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(22px) saturate(1.2); transform: scale(1.2); }
+  .b-pic .fg { position: relative; display: block; height: 100%; margin: 0 auto; aspect-ratio: 1; max-width: 100%; object-fit: cover; }
+  .b-pic .emoji { position: absolute; inset: 0 0 25%; display: flex; align-items: center; justify-content: center; font-size: 5.5rem; }
+  .b-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,.74)); pointer-events: none; }
+  .b-num { position: absolute; top: 12px; left: 14px; z-index: 2; background: rgba(255,255,255,.92); color: var(--text); font-weight: 900; font-size: .75rem; padding: .25em .6em; border-radius: 8px; }
+  .b-head { position: absolute; left: 1.35rem; right: 6rem; bottom: 1rem; z-index: 2; color: #fff; }
+  .b-word { font-family: 'Playfair Display', serif; font-size: 2.35rem; font-weight: 900; line-height: 1.02; text-shadow: 0 2px 12px rgba(0,0,0,.45); overflow-wrap: anywhere; }
+  .b-pos { font-size: .74rem; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; opacity: .92; margin-top: .35rem; }
+  .back .say-btn.fab { position: absolute; right: 1.1rem; top: calc(var(--ph) - 34px); z-index: 3; }
+  .b-body { flex: 1; min-height: 0; padding: 1rem 1.35rem 1.15rem; display: flex; flex-direction: column; gap: .6rem; }
+  .b-def { font-size: 1.06rem; line-height: 1.5; font-weight: 700; color: var(--text); padding-right: 4.6rem; }
+  .b-example { font-size: .97rem; line-height: 1.45; font-style: italic; color: #4a4036; background: var(--bg); border-radius: 12px; padding: .55rem .85rem; }
+  .b-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+  .chip { font-size: .8rem; font-weight: 800; color: var(--c); border: 1.5px solid var(--line); padding: .22em .7em; border-radius: 999px; }
+  .b-ar { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: .8rem; width: 100%;
+          background: var(--tint); border: none; border-radius: 14px; padding: .6rem .95rem; min-height: 52px; cursor: pointer; font-family: inherit; }
+  .b-ar-lbl { font-size: .8rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; color: var(--c); }
+  .b-ar-val { font-family: 'Noto Sans Arabic', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--text); direction: rtl; }
+  .b-ar:not(.on) .b-ar-val { font-family: 'Nunito', sans-serif; font-size: .85rem; font-weight: 800; color: var(--c); opacity: .75; direction: ltr; }
 
-  /* Translation card */
-  .trans-wrap { perspective: 800px; height: 72px; cursor: pointer; }
-  .trans-card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .45s cubic-bezier(.4,0,.2,1); }
-  .trans-card.flipped { transform: rotateY(180deg); }
-  .trans-face { position: absolute; inset: 0; border-radius: 12px; backface-visibility: hidden; display: flex; align-items: center; justify-content: center; background: var(--back-bg); box-shadow: 0 2px 10px var(--shadow); border-left: 4px solid; padding: .75rem 1.25rem; }
-  .trans-back { transform: rotateY(180deg); }
-  .t-label { font-size: .8rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
-  .t-arabic { font-family: 'Noto Sans Arabic', sans-serif; font-size: 1.6rem; font-weight: 700; direction: rtl; color: var(--text); }
-  .ca .trans-face { border-left-color: var(--ca); }
-  .cb .trans-face { border-left-color: var(--cb); }
-  .cc .trans-face { border-left-color: var(--cc); }
-  .cd .trans-face { border-left-color: var(--cd); }
-  .ca .t-label { color: var(--ca); }
-  .cb .t-label { color: var(--cb); }
-  .cc .t-label { color: var(--cc); }
-  .cd .t-label { color: var(--cd); }
+  @media (max-width: 1100px) { .card-wrap { height: 610px; } }
+  @media (max-width: 900px)  { .card-wrap { height: 600px; } }
+  @media (max-width: 560px)  { .card-wrap { height: 580px; } .grid { gap: 1.6rem; } .stat-sep { display: none; } }
+  @media (max-width: 380px)  {
+    .card-wrap { height: 600px; }
+    .b-word { font-size: 2rem; }
+    .b-def { font-size: 1rem; }
+    .b-example { font-size: .92rem; }
+    .f-ask { font-size: 1.8rem; }
+  }
 
   .footer { text-align: center; margin-top: 4rem; font-size: .72rem; color: var(--muted); opacity: .55; }
 
@@ -105,16 +109,6 @@
   }
   .dl-modal-close:hover { color: var(--text); }
 
-  @media (max-width: 900px) { .card-wrap { height: 420px; } .trans-wrap { height: 80px; } }
-  @media (max-width: 560px) { .card-wrap { height: 380px; } .trans-wrap { height: 75px; } .stat-sep { display: none; } }
-  @media (max-width: 380px) {
-    .card-wrap { height: 340px; }
-    .face { padding: 1.5rem 1rem; }
-    .b-word { font-size: 1.5rem; }
-    .b-def { font-size: .82rem; }
-    .b-example { font-size: .75rem; }
-    .f-num { font-size: 3.5rem; }
-  }
 </style>
 {% endblock %}
 
@@ -130,7 +124,7 @@
 <header class="header">
   <p class="header-eyebrow">ESL Vocabulary &middot; Unit {{ unit.unit_number }}</p>
   <h1>Unit <em>{{ unit.unit_number }}</em>{% if unit.title %} · {{ unit.title }}{% endif %}</h1>
-  <p class="header-sub">Click each card to reveal its meaning</p>
+  <p class="header-sub">Guess the word, then tap the card to check</p>
   <span class="header-rule"></span>
 </header>
 
@@ -216,35 +210,38 @@ function buildCard(w, idx) {
   cardCol.className = `card-col ${col}`;
   cardCol.style.animationDelay = (idx * 0.04) + 's';
 
+  const img = w.image_url;
+  const ar = w.ar || w.arabic_translation || '';
   cardCol.innerHTML = `
     <div class="card-wrap">
       <div class="card${seen.has(w.id) ? ' flipped' : ''}">
-        <div class="face front">
-          <div class="f-num">${num}</div>
-          <span class="f-hint">Flip →</span>
+        <div class="face front${img ? ' has-img' : ''}">
+          ${img ? `<img src="${img}" alt="" class="f-bg" aria-hidden="true" loading="lazy">` : ''}
+          <div class="f-q">
+            <span class="f-n">${num} / ${String(words.length).padStart(2, '0')}</span>
+            <span class="f-ask">What's the word?</span>
+            <span class="f-tap">Tap to flip</span>
+          </div>
         </div>
         <div class="face back">
-          <div class="b-img-half">
-            ${w.image_url
-              ? `<img src="${w.image_url}" alt="" class="b-img-bg" aria-hidden="true"><img src="${w.image_url}" alt="${w.word}" class="b-card-img">`
-              : `<div class="b-emoji-big">${w.emoji || ''}</div>`}
+          <div class="b-pic">
+            ${img
+              ? `<img src="${img}" alt="" class="bg" aria-hidden="true" loading="lazy"><img src="${img}" alt="${w.word}" class="fg b-card-img" loading="lazy">`
+              : `<div class="emoji">${w.emoji || ''}</div>`}
+            <span class="b-num">${num}</span>
+            <div class="b-head">
+              <div class="b-word">${w.word}</div>
+              <div class="b-pos">${w.pos || w.part_of_speech || ''}</div>
+            </div>
           </div>
-          <div class="b-text-half">
-            <div class="b-word">${w.word} ${sayButton(w.word, w.audio, "", "Listen")}</div>
-            <span class="b-pos">${w.pos || w.part_of_speech || ''}</span>
-            <div class="b-divider"></div>
+          ${sayButton(w.word, w.audio, 'fab')}
+          <div class="b-body">
             <div class="b-def">${w.def || w.definition || ''}</div>
-            <div class="b-example">"${w.ex || w.example || ''}"</div>
-            <div class="b-deriv-label">Derivatives</div>
-            <div class="b-chips">${deriv.map(d => `<span class="chip">${d}</span>`).join('')}</div>
+            ${(w.ex || w.example) ? `<div class="b-example">"${w.ex || w.example}"</div>` : ''}
+            ${deriv.length ? `<div class="b-chips">${deriv.map(d => `<span class="chip">${d}</span>`).join('')}</div>` : ''}
+            ${ar ? `<button type="button" class="b-ar" aria-expanded="false"><span class="b-ar-lbl">Arabic</span><span class="b-ar-val">Tap to show</span></button>` : ''}
           </div>
         </div>
-      </div>
-    </div>
-    <div class="trans-wrap">
-      <div class="trans-card">
-        <div class="trans-face trans-front"><span class="t-label">Translation</span></div>
-        <div class="trans-face trans-back"><span class="t-arabic">${w.ar || w.arabic_translation || ''}</span></div>
       </div>
     </div>`;
 
@@ -253,8 +250,13 @@ function buildCard(w, idx) {
     seen.add(w.id);
     updateProgress();
   });
-  cardCol.querySelector('.trans-wrap').addEventListener('click', () => {
-    cardCol.querySelector('.trans-card').classList.toggle('flipped');
+  const arBtn = cardCol.querySelector('.b-ar');
+  if (arBtn) arBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    const on = !arBtn.classList.contains('on');
+    arBtn.classList.toggle('on', on);
+    arBtn.setAttribute('aria-expanded', String(on));
+    arBtn.querySelector('.b-ar-val').textContent = on ? ar : 'Tap to show';
   });
   return cardCol;
 }
