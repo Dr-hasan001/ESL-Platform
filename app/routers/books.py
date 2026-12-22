@@ -1,3 +1,7 @@
+import json
+import os
+from functools import lru_cache
+
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import RedirectResponse
 from fastapi.templating import Jinja2Templates
@@ -176,6 +180,31 @@ async def story_page(unit_id: int, request: Request, db: Session = Depends(get_d
         "story_html": unit_story.story_html if unit_story else None,
         "story_title": unit_story.story_title if unit_story else None,
         "story_questions": unit_story.story_questions if unit_story else [],
+    })
+
+
+@lru_cache(maxsize=8)
+def _book_exercises(book_number: int) -> dict:
+    """Unit exercises ship as static JSON in app/content (built by
+    tools/build_book{N}_exercises.py). Missing file = no exercises yet."""
+    path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "content", f"book{book_number}_exercises.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+@router.get("/units/{unit_id}/exercises")
+async def exercises_page(unit_id: int, request: Request, db: Session = Depends(get_db), user: User = Depends(current_user)):
+    unit = db.query(Unit).filter(Unit.id == unit_id).first()
+    if not unit:
+        raise HTTPException(status_code=404, detail="Unit not found.")
+    book = db.query(Book).filter(Book.id == unit.book_id).first()
+    _assert_level(book, user)
+    data = _book_exercises(book.book_number).get(str(unit.unit_number), {})
+    return templates.TemplateResponse("student/exercises.html", {
+        "request": request, "unit": unit, "user": user,
+        "sections": data.get("sections", []),
     })
 
 

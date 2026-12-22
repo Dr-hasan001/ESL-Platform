@@ -1,0 +1,7625 @@
+{
+ "1": {
+  "unit": 1,
+  "sections": [
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Tom uses a(n) ___ to take photos.",
+      "answers": [
+       "camera"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ today is hot and sunny.",
+      "answers": [
+       "weather"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "December is a cold ___ in South Korea.",
+      "answers": [
+       "month"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The parents ___ that their children should go to bed early.",
+      "answers": [
+       "agree"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My family likes to ___ during the winter.",
+      "answers": [
+       "travel"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "How many people did you ___ to the party?",
+      "answers": [
+       "invite"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy is annoying his sister like a(n) ___ brother does.",
+      "answers": [
+       "typical"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___ is in the summer in Canada.",
+      "answers": [
+       "August"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "What is the ___ of South Korea?",
+      "answers": [
+       "capital"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Let's take the ___ out on the lake tomorrow.",
+      "answers": [
+       "boat"
+      ],
+      "bank": [
+       "agree",
+       "invite",
+       "August",
+       "boat",
+       "camera",
+       "capital",
+       "month",
+       "travel",
+       "typical",
+       "weather"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are opposites.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "exciting",
+       "enjoy",
+       "dislike",
+       "disapprove"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "leave",
+       "fly",
+       "arrive",
+       "swim"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "stay",
+       "enjoy",
+       "walk",
+       "travel"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "nervous",
+       "tired",
+       "love",
+       "hate"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "wear",
+       "drop",
+       "use",
+       "catch"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that is similar in meaning to the bold part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "She will <b>ask</b> her friend <b>to</b> dinner.",
+      "answers": [
+       "invite"
+      ],
+      "hint": "i… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <b>bird</b> floats on the lake.",
+      "answers": [
+       "duck"
+      ],
+      "hint": "d… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "We will <b>go to other places</b> this coming fall.",
+      "answers": [
+       "travel"
+      ],
+      "hint": "t… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "He always eats cereal for <b>his first meal of the day</b>.",
+      "answers": [
+       "breakfast"
+      ],
+      "hint": "b… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Do you have a busy <b>period of seven days</b>?",
+      "answers": [
+       "week"
+      ],
+      "hint": "w… (4 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "unit": 2,
+  "sections": [
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "laboratory",
+       "experiment",
+       "shout",
+       "smell"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "shout",
+       "carefully",
+       "create",
+       "laugh"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "nervous",
+       "terrible",
+       "approach",
+       "worse"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "chemical",
+       "secret",
+       "loud",
+       "noise"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "nervous",
+       "adventure",
+       "project",
+       "scare"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined word(s).",
+    "items": [
+     {
+      "type": "write",
+      "text": "William wanted to <u>make a new thing</u>.",
+      "answers": [
+       "create"
+      ],
+      "hint": "c… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I'm not having fun, so let's go on an <u>exciting trip</u>.",
+      "answers": [
+       "adventure"
+      ],
+      "hint": "a… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Mrs. O'Malley asked me to <u>get close to</u> the desk and write my name.",
+      "answers": [
+       "approach"
+      ],
+      "hint": "a… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Don't worry. I won't tell anyone your <u>thing that other people don't know</u>.",
+      "answers": [
+       "secret"
+      ],
+      "hint": "s… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I have to finish my <u>special job</u> before I can go home.",
+      "answers": [
+       "project"
+      ],
+      "hint": "p… (7 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "When the jar hit the floor, ___.",
+      "options": [
+       "it made a very loud sound",
+       "it shouted on the ground"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "When the sun went down, ___.",
+      "options": [
+       "it was scared",
+       "the woods looked evil"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "To test his idea, the scientist ___.",
+      "options": [
+       "went on an adventure",
+       "did an experiment"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Your phone will not work ___.",
+      "options": [
+       "if it does not create something",
+       "if you don't carefully pay attention to your power supply"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "The dog seemed unhappy when ___.",
+      "options": [
+       "I approached it",
+       "it created me"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Alex likes his class because he gets to ___.",
+      "options": [
+       "do fun projects",
+       "be a laboratory"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What is wrong with your hair? ___",
+      "options": [
+       "It is a chemical.",
+       "It looks terrible."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "She's quite funny. We always ___.",
+      "options": [
+       "laugh at her jokes",
+       "don't tell me your secret"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Did you hear that? ___",
+      "options": [
+       "I just made it worse.",
+       "There was a noise."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "I have a very important test tomorrow. ___",
+      "options": [
+       "I am nervous.",
+       "I will smell it."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "unit": 3,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>suddenly</b>",
+      "options": [
+       "space",
+       "a list of information",
+       "unexpectedly",
+       "a picture"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>grade</b>",
+      "options": [
+       "a score or mark on someone's work",
+       "a small copy of something larger",
+       "where you go to read",
+       "a paper written for school"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>view</b>",
+      "options": [
+       "to find an answer",
+       "to not succeed in what you try to do",
+       "to guess",
+       "to look at something"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>ever</b>",
+      "options": [
+       "quickly and unexpectedly",
+       "at any time",
+       "all around you",
+       "to do the first thing"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>library</b>",
+      "options": [
+       "space and things in space",
+       "from a different world",
+       "a place where books are",
+       "a round thing in space"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>report</b>",
+      "options": [
+       "many of something",
+       "a round thing",
+       "drops of water in the sky",
+       "a paper"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>shape</b>",
+      "options": [
+       "something written for school",
+       "what something looks like",
+       "in place of",
+       "a small copy of something"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>chart</b>",
+      "options": [
+       "a paper",
+       "a copy",
+       "a group",
+       "a list"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>among</b>",
+      "options": [
+       "in the middle of something",
+       "a score or mark",
+       "at any time",
+       "to understand"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>solve</b>",
+      "options": [
+       "to guess",
+       "to look at something",
+       "to find an answer",
+       "to not succeed in what you try to do"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>without warning</b>",
+      "options": [
+       "universe",
+       "instead",
+       "suddenly",
+       "view"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>not an exact amount but less than many</b>",
+      "options": [
+       "ever",
+       "among",
+       "several",
+       "solve"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a picture from a camera</b>",
+      "options": [
+       "report",
+       "photograph",
+       "chart",
+       "among"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>in place of</b>",
+      "options": [
+       "solve",
+       "suppose",
+       "fail",
+       "instead"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to guess</b>",
+      "options": [
+       "fail",
+       "suppose",
+       "view",
+       "comprehend"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "What would be the most awesome gift you've ___ received?",
+      "answers": [
+       "ever"
+      ],
+      "bank": [
+       "ever",
+       "describe"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___ your home to me.",
+      "answers": [
+       "describe"
+      ],
+      "bank": [
+       "ever",
+       "describe"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This ___ tells what time the TV shows will be on.",
+      "answers": [
+       "chart"
+      ],
+      "bank": [
+       "photograph",
+       "chart"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Maybe a movie will give us more information than a ___.",
+      "answers": [
+       "photograph"
+      ],
+      "bank": [
+       "photograph",
+       "chart"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I think the most interesting ___ is Saturn.",
+      "answers": [
+       "planet"
+      ],
+      "bank": [
+       "planet",
+       "shape"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I wonder if its ___ is the same as Earth's.",
+      "answers": [
+       "shape"
+      ],
+      "bank": [
+       "planet",
+       "shape"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Do you like to ___ hard math problems?",
+      "answers": [
+       "solve"
+      ],
+      "bank": [
+       "fail",
+       "solve"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If I do not know the answers, I will ___ the test.",
+      "answers": [
+       "fail"
+      ],
+      "bank": [
+       "fail",
+       "solve"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___ days ago, I lost my backpack.",
+      "answers": [
+       "several"
+      ],
+      "bank": [
+       "several",
+       "view"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The girls in my class like to ___ pictures of pop stars.",
+      "answers": [
+       "view"
+      ],
+      "bank": [
+       "several",
+       "view"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "4": {
+  "unit": 4,
+  "sections": [
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "spr + ___",
+      "answers": [
+       "spread",
+       "ead"
+      ],
+      "bank": [
+       "tent",
+       "oid",
+       "ke",
+       "ead",
+       "ct"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "con + ___",
+      "answers": [
+       "content",
+       "tent"
+      ],
+      "bank": [
+       "tent",
+       "oid",
+       "ke",
+       "ead",
+       "ct"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "sha + ___",
+      "answers": [
+       "shake",
+       "ke"
+      ],
+      "bank": [
+       "tent",
+       "oid",
+       "ke",
+       "ead",
+       "ct"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "expe + ___",
+      "answers": [
+       "expect",
+       "ct"
+      ],
+      "bank": [
+       "tent",
+       "oid",
+       "ke",
+       "ead",
+       "ct"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "av + ___",
+      "answers": [
+       "avoid",
+       "oid"
+      ],
+      "bank": [
+       "tent",
+       "oid",
+       "ke",
+       "ead",
+       "ct"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Before Kimberly sang, ___.",
+      "options": [
+       "the teacher reminded everyone to behave",
+       "she instructed the people to go to sleep"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "When we heard the loud sound, ___.",
+      "options": [
+       "we turned around out of habit",
+       "there was none left"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The man told us to be quiet, ___.",
+      "options": [
+       "so I decided to stroll through town",
+       "so I knew it was not appropriate to talk"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "They asked us to wait, ___.",
+      "options": [
+       "so I felt concerned about them",
+       "so I had to be patient"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "I met a new friend yesterday, and ___.",
+      "options": [
+       "frequently I would sit and read",
+       "I shook his hand"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The girl's <b>positive</b> words made me feel better.",
+       "A <b>village</b> is only for animals."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The <b>calm</b> girl yelled a lot.",
+       "The team members asked Kate to <b>represent</b> them at the dinner."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I was <b>content</b> to stay at home by the warm fire.",
+       "My mom <b>punished</b> me for doing my homework."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The man <b>expected</b> me to say yes.",
+       "The <b>issue</b> did not taste very good."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I <b>behaved</b> wisely while I was asleep.",
+       "I <b>avoided</b> my friend because she had laughed at me."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "At first I was nervous, but then I started to feel <b>calm</b>.",
+       "The angry bear looked <b>content</b>."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "When my dog died, it made me feel <b>positive</b>.",
+       "Few people live in the <b>village</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I wanted to <b>avoid</b> food, so I bought a sandwich.",
+       "The class needed to talk about the <b>issue</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The students <b>behaved</b> quite well for their new teacher.",
+       "Students are <b>expected</b> to be late to class."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I was <b>punished</b> because I broke the window.",
+       "Black usually <b>represents</b> happiness."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "5": {
+  "unit": 5,
+  "sections": [
+   {
+    "title": "Circle the definition that fits the word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>active</b>",
+      "options": [
+       "friendly",
+       "kind",
+       "busy",
+       "tired"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>heart</b>",
+      "options": [
+       "a car",
+       "an organ",
+       "a shoe",
+       "a fruit"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>choose</b>",
+      "options": [
+       "to clean",
+       "to move",
+       "to drive",
+       "to pick"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>game</b>",
+      "options": [
+       "a competition",
+       "a country",
+       "a computer",
+       "a restaurant"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>kilometer</b>",
+      "options": [
+       "a weight",
+       "a measurement",
+       "a road",
+       "a material"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "My mom is a(n) ___.",
+      "answers": [
+       "adult"
+      ],
+      "bank": [
+       "adult",
+       "doctor"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She will visit the ___ on Saturday.",
+      "answers": [
+       "doctor"
+      ],
+      "bank": [
+       "adult",
+       "doctor"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She goes to her best friend's house ___.",
+      "answers": [
+       "often"
+      ],
+      "bank": [
+       "during",
+       "often"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They fell asleep ___ the play.",
+      "answers": [
+       "during"
+      ],
+      "bank": [
+       "during",
+       "often"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They had a ___ trip to the museum because it was boring.",
+      "answers": [
+       "bad"
+      ],
+      "bank": [
+       "bad",
+       "fun"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The class enjoyed the ___ visit to the ice cream factory.",
+      "answers": [
+       "fun"
+      ],
+      "bank": [
+       "bad",
+       "fun"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She loves to ride her ___ on weekends.",
+      "answers": [
+       "bike"
+      ],
+      "bank": [
+       "bike",
+       "football"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They play ___ after school.",
+      "answers": [
+       "football"
+      ],
+      "bank": [
+       "bike",
+       "football"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I love my ___!",
+      "answers": [
+       "life"
+      ],
+      "bank": [
+       "increase",
+       "life"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If you practice more, you will ___ your chance of winning.",
+      "answers": [
+       "increase"
+      ],
+      "bank": [
+       "increase",
+       "life"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I gained <b>weight</b> last year.",
+       "We didn't have enough apples because we had <b>plenty</b> of them."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "He likes to read the <b>heart</b> at night.",
+       "I like to play <b>golf</b>, but I don't like to watch it on TV."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The baby is an <b>adult</b>.",
+       "They are both 21, so they are the same <b>age</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "You need to have a <b>balance</b> between playing and studying.",
+       "It is so <b>fun</b> to be sick."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "He bought <b>plenty</b> of vegetables for the party.",
+       "They <b>often</b> fly on an airplane every day."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "in + ___",
+      "answers": [
+       "increase",
+       "crease"
+      ],
+      "bank": [
+       "ive",
+       "ball",
+       "meter",
+       "crease",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "act + ___",
+      "answers": [
+       "active",
+       "ive"
+      ],
+      "bank": [
+       "ive",
+       "ball",
+       "meter",
+       "crease",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "foot + ___",
+      "answers": [
+       "football",
+       "ball"
+      ],
+      "bank": [
+       "ive",
+       "ball",
+       "meter",
+       "crease",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "kilo + ___",
+      "answers": [
+       "kilometer",
+       "meter"
+      ],
+      "bank": [
+       "ive",
+       "ball",
+       "meter",
+       "crease",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "dur + ___",
+      "answers": [
+       "during",
+       "ing"
+      ],
+      "bank": [
+       "ive",
+       "ball",
+       "meter",
+       "crease",
+       "ing"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "6": {
+  "unit": 6,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Something completely different ___.",
+      "options": [
+       "looks very different",
+       "is not different",
+       "has finished changing",
+       "is a little different"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is NOT considered a sport?",
+      "options": [
+       "Baseball",
+       "Swimming",
+       "Soccer",
+       "Reading"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is NOT natural?",
+      "options": [
+       "Cars",
+       "Fruit",
+       "Water",
+       "Sunlight"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Positive attributes include being energetic, optimistic, and ___.",
+      "options": [
+       "vague",
+       "unsure",
+       "cheerful",
+       "negative"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is similar in meaning to the word <b>dash</b>?",
+      "options": [
+       "Stroll",
+       "Run",
+       "Sprint",
+       "Walk"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>surprised</b>",
+      "options": [
+       "angry",
+       "seeing something unusual",
+       "interested",
+       "being tired"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>disgust</b>",
+      "options": [
+       "information",
+       "detail",
+       "money",
+       "anger"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>gulf</b>",
+      "options": [
+       "island",
+       "gap",
+       "entrance",
+       "partnership"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>vague</b>",
+      "options": [
+       "pretty",
+       "useful",
+       "unclear",
+       "dirty"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>tense</b>",
+      "options": [
+       "lively",
+       "quiet",
+       "worried",
+       "shocking"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>bilingual</b>",
+      "options": [
+       "foreign",
+       "surprised",
+       "poison",
+       "using two languages"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>mirror</b>",
+      "options": [
+       "It is used for cooking.",
+       "It gets very hot.",
+       "We can find it in the forest.",
+       "You can see yourself in it."
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>totally</b>",
+      "options": [
+       "never",
+       "always",
+       "fully",
+       "sometimes"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>nowadays</b>",
+      "options": [
+       "in the future",
+       "now",
+       "in the past",
+       "yesterday"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>fashionable</b>",
+      "options": [
+       "popular",
+       "natural",
+       "open",
+       "disgusting"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Which of your wife's ___ do you like most?",
+      "answers": [
+       "attributes",
+       "attribute"
+      ],
+      "bank": [
+       "attribute",
+       "disgust"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Those kinds of bugs ___ me.",
+      "answers": [
+       "disgust"
+      ],
+      "bank": [
+       "attribute",
+       "disgust"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I didn't realize Sam was ___ and spoke French too!",
+      "answers": [
+       "bilingual"
+      ],
+      "bank": [
+       "bilingual",
+       "foreign"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is not difficult to see ___ tourists at the market.",
+      "answers": [
+       "foreign"
+      ],
+      "bank": [
+       "bilingual",
+       "foreign"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The dog ___ about the yard.",
+      "answers": [
+       "dashed",
+       "dashes",
+       "dash"
+      ],
+      "bank": [
+       "dash",
+       "apart"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have never been ___ from my family for longer than just a few hours.",
+      "answers": [
+       "apart"
+      ],
+      "bank": [
+       "dash",
+       "apart"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The terms of the contract seem very ___.",
+      "answers": [
+       "vague"
+      ],
+      "bank": [
+       "natural",
+       "vague"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "All of the ingredients in this product are ___.",
+      "answers": [
+       "natural"
+      ],
+      "bank": [
+       "natural",
+       "vague"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My sister is very ___ and wears the latest trends.",
+      "answers": [
+       "fashionable"
+      ],
+      "bank": [
+       "nowadays",
+       "fashionable"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___, I don't usually go to the mall.",
+      "answers": [
+       "nowadays"
+      ],
+      "bank": [
+       "nowadays",
+       "fashionable"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Each ___ will receive a t-shirt and a sticker.",
+      "answers": [
+       "participant"
+      ],
+      "bank": [
+       "participant",
+       "tense"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Everyone was very ___ before they announced the winner.",
+      "answers": [
+       "tense"
+      ],
+      "bank": [
+       "participant",
+       "tense"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If you break a ___, you will get seven years of bad luck.",
+      "answers": [
+       "mirror"
+      ],
+      "bank": [
+       "ritual",
+       "mirror"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The athlete has a pre-game ___ that he does before every game.",
+      "answers": [
+       "ritual"
+      ],
+      "bank": [
+       "ritual",
+       "mirror"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The idea Sally suggested was ___ new.",
+      "answers": [
+       "totally"
+      ],
+      "bank": [
+       "spoken",
+       "totally"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Even though it was a ___ agreement, it should be honored.",
+      "answers": [
+       "spoken"
+      ],
+      "bank": [
+       "spoken",
+       "totally"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This ___ requires very little physical strength.",
+      "answers": [
+       "sport"
+      ],
+      "bank": [
+       "sport",
+       "gulf"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I never noticed the ___ between the boss and me.",
+      "answers": [
+       "gulf"
+      ],
+      "bank": [
+       "sport",
+       "gulf"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We were ___ at the number of people who attended the festival.",
+      "answers": [
+       "surprised"
+      ],
+      "bank": [
+       "surprised",
+       "completely"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The performers are ___ different from last year's.",
+      "answers": [
+       "completely"
+      ],
+      "bank": [
+       "surprised",
+       "completely"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "7": {
+  "unit": 7,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>something difficult that you have to do</b>",
+      "options": [
+       "condition",
+       "sense",
+       "challenge",
+       "divide"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>the son of a king</b>",
+      "options": [
+       "prince",
+       "expert",
+       "famous",
+       "force"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to do something to help succeed</b>",
+      "options": [
+       "contribute",
+       "sudden",
+       "harm",
+       "peace"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>for this reason</b>",
+      "options": [
+       "allow",
+       "therefore",
+       "announce",
+       "beside"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to stop someone from getting hurt</b>",
+      "options": [
+       "claim",
+       "protect",
+       "lay",
+       "difference"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that is similar in meaning to the bold part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The child promised not to <b>hurt</b> our cat.",
+      "answers": [
+       "harm"
+      ],
+      "hint": "h… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Sarah <b>let</b> Tim go to the game.",
+      "answers": [
+       "allowed",
+       "allow"
+      ],
+      "hint": "a… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She was a <b>well-known</b> writer in our town.",
+      "answers": [
+       "famous"
+      ],
+      "hint": "f… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "You should <b>say it's true</b> that you never lie.",
+      "answers": [
+       "claim"
+      ],
+      "hint": "c… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The food was <b>cut into smaller parts</b> so we could all eat.",
+      "answers": [
+       "divided",
+       "divide"
+      ],
+      "hint": "d… (7 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "It wasn't right for the coach ___.",
+      "options": [
+       "to make the race such a challenge",
+       "to allow me to keep a cat"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "My sister and I were fighting. ___",
+      "options": [
+       "We announced the winners.",
+       "My sister claimed she didn't like me."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Everyone knew her ___.",
+      "options": [
+       "because I stood beside her",
+       "because she was famous"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "The man would not buy the bike ___.",
+      "options": [
+       "because of his difference",
+       "because of its bad condition"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "No one could win against Sally ___.",
+      "options": [
+       "because she was an expert",
+       "because she never used force"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "We were scared because the dog ___.",
+      "options": [
+       "might harm us",
+       "might bring us peace"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The police wanted ___.",
+      "options": [
+       "to protect us from danger",
+       "to not make any sense"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "You are too sick to play outside. ___",
+      "options": [
+       "Don't lay your feet on the table.",
+       "Therefore, play inside."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "She was surprised by ___.",
+      "options": [
+       "the expected amount contributed by the animals",
+       "the sudden noise outside"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Please be fair ___.",
+      "options": [
+       "when you meet the prince",
+       "when you divide the land"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "8": {
+  "unit": 8,
+  "sections": [
+   {
+    "title": "Write a word that is similar in meaning to the underlined word(s).",
+    "items": [
+     {
+      "type": "write",
+      "text": "She looks <u>like someone that I know well</u>.",
+      "answers": [
+       "familiar"
+      ],
+      "hint": "_ a _ i _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "Drinking water is <u>something that she must do</u>.",
+      "answers": [
+       "necessary"
+      ],
+      "hint": "_ e _ es _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "He has an <u>idea</u> of how the machine works.",
+      "answers": [
+       "theory"
+      ],
+      "hint": "_ he _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The <u>reason that I am doing this</u> is to help children.",
+      "answers": [
+       "purpose"
+      ],
+      "hint": "p _ r _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "My teacher will <u>make me want</u> to get good grades.",
+      "answers": [
+       "encourage"
+      ],
+      "hint": "_ _ _ _ _ _ _ _ _ (me)"
+     },
+     {
+      "type": "write",
+      "text": "I <u>agree with</u> your idea. I think it will work.",
+      "answers": [
+       "accept"
+      ],
+      "hint": "ac _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "He is <u>running after</u> her.",
+      "answers": [
+       "chasing",
+       "chase"
+      ],
+      "hint": "_ h _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "There is a <u>big difference</u> between day and night.",
+      "answers": [
+       "contrast"
+      ],
+      "hint": "c _ _ _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The Earth has a <u>solitary</u> moon.",
+      "answers": [
+       "single"
+      ],
+      "hint": "_ i _ _ _ _"
+     }
+    ]
+   },
+   {
+    "title": "Circle the right word for the given definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to say that it should be done</b>",
+      "options": [
+       "propose",
+       "hang",
+       "require",
+       "tear"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to run after someone</b>",
+      "options": [
+       "chase",
+       "arrange",
+       "attend",
+       "release"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a way that something is very different</b>",
+      "options": [
+       "grab",
+       "satisfy",
+       "accept",
+       "contrast"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>an idea about something</b>",
+      "options": [
+       "theory",
+       "familiar",
+       "necessary",
+       "encourage"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the only one</b>",
+      "options": [
+       "pattern",
+       "single",
+       "huge",
+       "attend"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "It started to rain, ___.",
+      "options": [
+       "so it hung on the wall",
+       "so I grabbed my umbrella"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "When she heard I was leaving, ___.",
+      "options": [
+       "she proposed a party",
+       "she had huge fun"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Don't pull on my shirt, or ___.",
+      "options": [
+       "you might tear it",
+       "you might arrange it"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If you try hard, ___.",
+      "options": [
+       "no one will agree",
+       "you will be satisfied"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "When I catch fish, ___.",
+      "options": [
+       "I usually release them back into the water",
+       "they require a good dinner"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "9": {
+  "unit": 9,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>hear</b>",
+      "options": [
+       "to use your hands",
+       "to use your eyes",
+       "to use your mouth",
+       "to use your ears"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>school</b>",
+      "options": [
+       "a place to learn",
+       "a place to sleep",
+       "a place to cook",
+       "a place to shop"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>hospital</b>",
+      "options": [
+       "a place to borrow money",
+       "a place to play",
+       "a place for sick people",
+       "a place to have a party"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>cat</b>",
+      "options": [
+       "a food",
+       "a game",
+       "an animal",
+       "a TV show"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>pull</b>",
+      "options": [
+       "to move toward you",
+       "to push away",
+       "to run",
+       "to kick"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "bag",
+       "window",
+       "door",
+       "dog"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "order",
+       "question",
+       "service",
+       "command"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "hospital",
+       "car",
+       "animal",
+       "bus"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "inside",
+       "open",
+       "down",
+       "close"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "look",
+       "see",
+       "hear",
+       "taste"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Can you ___ me move this big box?",
+      "answers": [
+       "help"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Gary went to the zoo and took a picture of every ___.",
+      "answers": [
+       "animal"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Maria needs to go to the hospital to get ___ treatment.",
+      "answers": [
+       "medical"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Babies ___ on their mothers for food.",
+      "answers": [
+       "depend"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Before there were cars, a person rode a(n) ___ to get around.",
+      "answers": [
+       "horse"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I will never go back to that restaurant because the ___ was very bad.",
+      "answers": [
+       "service"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Ben cannot walk because he hurt his ___.",
+      "answers": [
+       "leg"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man at the magic show pulled a(n) ___ with two long white ears out of his hat.",
+      "answers": [
+       "rabbit"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A good ___ is a person who will help you whenever you are in trouble.",
+      "answers": [
+       "friend"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My sister walks her ___ every morning before she goes to school.",
+      "answers": [
+       "dog"
+      ],
+      "bank": [
+       "dog",
+       "medical",
+       "animal",
+       "depend",
+       "help",
+       "leg",
+       "rabbit",
+       "friend",
+       "service",
+       "horse"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "10": {
+  "unit": 10,
+  "sections": [
+   {
+    "title": "Write a word that is similar in meaning to the underlined word(s).",
+    "items": [
+     {
+      "type": "write",
+      "text": "It is <u>very important</u> that you call your mother soon.",
+      "answers": [
+       "essential"
+      ],
+      "hint": "_ ss _ n _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The <u>good thing</u> about being old is that you know many things.",
+      "answers": [
+       "benefit"
+      ],
+      "hint": "_ ene _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "I have <u>problems</u> with my science homework.",
+      "answers": [
+       "trouble"
+      ],
+      "hint": "_ ro _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "I am <u>sure</u> that she will come to his party.",
+      "answers": [
+       "certain"
+      ],
+      "hint": "c _ r _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The <u>job</u> of the stove is to cook.",
+      "answers": [
+       "function"
+      ],
+      "hint": "_ _ n _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "That is the <u>place</u> where they met.",
+      "answers": [
+       "site"
+      ],
+      "hint": "_ i _ _"
+     },
+     {
+      "type": "write",
+      "text": "I saw his <u>picture</u> on TV.",
+      "answers": [
+       "image"
+      ],
+      "hint": "i _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The twins don't like to be <u>apart</u>.",
+      "answers": [
+       "separate",
+       "separated"
+      ],
+      "hint": "s _ _ _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "I like to <u>stay</u> at home on the weekends.",
+      "answers": [
+       "remain"
+      ],
+      "hint": "r _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The <u>part near the rear of the dog's body</u> was wagging because he was happy.",
+      "answers": [
+       "tail"
+      ],
+      "hint": "_ _ _ l"
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The ___ of the rain was slippery roads.",
+      "answers": [
+       "effect"
+      ],
+      "bank": [
+       "effect",
+       "benefit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of waking up early is being at work on time.",
+      "answers": [
+       "benefit"
+      ],
+      "bank": [
+       "effect",
+       "benefit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She had to make a(n) ___ phone call.",
+      "answers": [
+       "immediate"
+      ],
+      "bank": [
+       "primary",
+       "immediate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ cause of my problems is laziness.",
+      "answers": [
+       "primary"
+      ],
+      "bank": [
+       "primary",
+       "immediate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He was ___ when he got the best score.",
+      "answers": [
+       "proud"
+      ],
+      "bank": [
+       "rested",
+       "proud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We ___ in the shade of a tree.",
+      "answers": [
+       "rested"
+      ],
+      "bank": [
+       "rested",
+       "proud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her new school is ___ from here.",
+      "answers": [
+       "far"
+      ],
+      "bank": [
+       "far",
+       "separate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She and her best friend hate to be in ___ classrooms.",
+      "answers": [
+       "separate"
+      ],
+      "bank": [
+       "far",
+       "separate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have to ___ my money from my little brother.",
+      "answers": [
+       "guard"
+      ],
+      "bank": [
+       "guard",
+       "remain"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have to ___ in school for four more years.",
+      "answers": [
+       "remain"
+      ],
+      "bank": [
+       "guard",
+       "remain"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Every year for my birthday, ___.",
+      "options": [
+       "I return to the site of my birth",
+       "my cat has a short tail"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I believe her ___.",
+      "options": [
+       "because she has a chance to lie",
+       "because she's certain of the facts"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "My new watch is great. ___",
+      "options": [
+       "It has many functions.",
+       "It causes me trouble."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I was afraid ___.",
+      "options": [
+       "because I thought of a scary image of a snake",
+       "because I didn't focus on my work"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I eat many fruits ___.",
+      "options": [
+       "because they are essential for good health",
+       "because they taste like grass"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "11": {
+  "unit": 11,
+  "sections": [
+   {
+    "title": "Check the better response to each question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "How do you stay warm during the winter?",
+      "options": [
+       "I like watching a lot of TV.",
+       "I use an electric heater."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "How often do you wash the dishes?",
+      "options": [
+       "I sometimes play after school.",
+       "I do them every day after dinner."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What do you look like?",
+      "options": [
+       "I am tall with long, black hair.",
+       "I have a dog."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Why are you sad today?",
+      "options": [
+       "I am wearing a purple shirt.",
+       "I have a problem with my friends."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "How often do you travel?",
+      "options": [
+       "I visit a new country every year.",
+       "There is a spider on the table."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Chicago seems like a small city, ___.",
+      "options": [
+       "but many people live there",
+       "so I developed my film"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Be careful when you run because ___.",
+      "options": [
+       "there is ice on the street",
+       "there is never enough food"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The house is very dirty, ___.",
+      "options": [
+       "but I will buy a battery",
+       "so I will clean it this afternoon"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "It is important to study the past, ___.",
+      "options": [
+       "and my problem is I'm tired",
+       "so that's why I like history classes"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "After my cat dies, ___.",
+      "options": [
+       "I will eventually get a new pet",
+       "I think Thailand is my favorite country"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I need a(n) ___ for my camera.",
+      "answers": [
+       "battery"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Do you prefer to be indoors or outside in ___?",
+      "answers": [
+       "nature"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You should ___ before you make a decision.",
+      "answers": [
+       "think"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He wants to ___ his language abilities, so he will study more.",
+      "answers": [
+       "develop"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The company will ___ its new product.",
+      "answers": [
+       "advertise"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "There were pieces of ___ all over the floor after the baseball broke the window.",
+      "answers": [
+       "glass"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "What is a(n) ___ about the sun?",
+      "answers": [
+       "fact"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is important to be ___ of strange sounds when you are camping.",
+      "answers": [
+       "aware"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "More than one million people live in the ___.",
+      "answers": [
+       "city"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I don't buy ___ water bottles because I have a reusable one made of glass.",
+      "answers": [
+       "plastic"
+      ],
+      "bank": [
+       "develop",
+       "nature",
+       "battery",
+       "think",
+       "advertise",
+       "fact",
+       "glass",
+       "aware",
+       "plastic",
+       "city"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "12": {
+  "unit": 12,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a person who paints, draws, or sculpts</b>",
+      "options": [
+       "magazine",
+       "article",
+       "artist",
+       "alone"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to decide that something is good or bad</b>",
+      "options": [
+       "neighbor",
+       "judge",
+       "meal",
+       "compare"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a way of doing something</b>",
+      "options": [
+       "method",
+       "profit",
+       "professional",
+       "attitude"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>how good something is</b>",
+      "options": [
+       "apartment",
+       "thin",
+       "quality",
+       "stairs"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>something used to make other things</b>",
+      "options": [
+       "great",
+       "symbol",
+       "material",
+       "space"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write the word that is similar in meaning to the bold part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The doctor gave his <b>expert and qualified</b> advice.",
+      "answers": [
+       "professional"
+      ],
+      "hint": "p… (12 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I read a <b>regular publication</b> about sports.",
+      "answers": [
+       "magazine"
+      ],
+      "hint": "m… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "He <b>looked at the differences between</b> two books.",
+      "answers": [
+       "compared",
+       "compare"
+      ],
+      "hint": "c… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She has a good <b>way of thinking</b> about things.",
+      "answers": [
+       "attitude"
+      ],
+      "hint": "a… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I don't like the <b>person who lives near me</b>.",
+      "answers": [
+       "neighbor",
+       "neighbour"
+      ],
+      "hint": "n… (8 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "When you are <b>alone</b>, you are with another person.",
+       "You can read <b>articles</b> in a newspaper."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If you make a <b>profit</b>, you have more money than you did before.",
+       "If you have <b>professional</b> training, you can't do a difficult job."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The Earth is a very <b>thin</b> planet.",
+       "If something is a <b>symbol</b>, it stands for something else."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "You can use <b>stairs</b> to go up inside a building.",
+       "Since she is a lawyer, people call my wife an <b>artist</b>."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "There are many <b>apartments</b> in one building.",
+       "Your <b>attitude</b> is the way you look."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "You cannot get information from a <b>magazine</b>.",
+       "If you <b>compare</b> two things, you say how they are different."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If you <b>judge</b> something, you know if it is good or bad.",
+       "<b>Neighbors</b> are people who live far from you."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "A <b>meal</b> has food and a drink.",
+       "A <b>method</b> is something you cannot see."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "A <b>symbol</b> is a picture of two different things.",
+       "You must have <b>space</b> to add more things to a room."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If something has little <b>beauty</b>, it is very good.",
+       "A <b>material</b> is used to make something else."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "13": {
+  "unit": 13,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>salary</b>",
+      "options": [
+       "a system of beliefs",
+       "to lend something and get it back later",
+       "the money one makes at a job",
+       "the center of a town"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>former</b>",
+      "options": [
+       "in the past",
+       "existing for a short time",
+       "to establish something",
+       "a system of beliefs"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>accounting</b>",
+      "options": [
+       "to believe without proof",
+       "to try to get someone to act",
+       "the management of finance",
+       "money for school"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>practical</b>",
+      "options": [
+       "the way it used to be",
+       "useful",
+       "to complain",
+       "a valuable collection"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>borrow</b>",
+      "options": [
+       "to be wanted",
+       "to take for a short time",
+       "a system of beliefs",
+       "to make a person feel stupid"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>assume</b>",
+      "options": [
+       "to believe without proof",
+       "useful",
+       "25 cents",
+       "boring"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>downtown</b>",
+      "options": [
+       "a group of letters or numbers",
+       "the money you make at a job",
+       "food with a lot of sugar",
+       "the center of a city"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>dull</b>",
+      "options": [
+       "boring",
+       "to believe without proof",
+       "to take for a short time",
+       "to give, and receive back later"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>treasure</b>",
+      "options": [
+       "money for school",
+       "to encourage",
+       "a valuable collection",
+       "the center of a town"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>temporary</b>",
+      "options": [
+       "a small amount of money",
+       "to establish",
+       "existing for a short time",
+       "to give, and get back later"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Fill each blank with another form of a word from the same sentence. (Example: A salaried worker gets a salary.)",
+    "items": [
+     {
+      "type": "write",
+      "text": "You are there temporarily when you have a ___ job.",
+      "answers": [
+       "temporary"
+      ],
+      "hint": "t… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "When he overcame his embarrassment, he was not ___ anymore.",
+      "answers": [
+       "embarrassed"
+      ],
+      "hint": "e… (11 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She has a lot of investments because she ___ a lot of money.",
+      "answers": [
+       "invests",
+       "invested"
+      ],
+      "hint": "i… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "If you were formerly called Jackson, then that was your ___ name.",
+      "answers": [
+       "former"
+      ],
+      "hint": "f… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "A borrower is a person who ___s something.",
+      "answers": [
+       "borrow"
+      ],
+      "hint": "b… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "This is my treasured nephew. He is like a ___ to me.",
+      "answers": [
+       "treasure"
+      ],
+      "hint": "t… (8 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "If something is ___, you can use it often.",
+      "answers": [
+       "practical"
+      ],
+      "bank": [
+       "urge",
+       "borrow",
+       "practical",
+       "appeal",
+       "downtown"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You can ___ my hat, but you have to give it back to me.",
+      "answers": [
+       "borrow"
+      ],
+      "bank": [
+       "urge",
+       "borrow",
+       "practical",
+       "appeal",
+       "downtown"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I like living ___; it is an exciting place.",
+      "answers": [
+       "downtown"
+      ],
+      "bank": [
+       "urge",
+       "borrow",
+       "practical",
+       "appeal",
+       "downtown"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I ___ you to save money; you might need it later.",
+      "answers": [
+       "urge"
+      ],
+      "bank": [
+       "urge",
+       "borrow",
+       "practical",
+       "appeal",
+       "downtown"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Does flying ___ to you? I've always wanted to try it.",
+      "answers": [
+       "appeal"
+      ],
+      "bank": [
+       "urge",
+       "borrow",
+       "practical",
+       "appeal",
+       "downtown"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "14": {
+  "unit": 14,
+  "sections": [
+   {
+    "title": "Write a word that is similar in meaning to the underlined word(s).",
+    "items": [
+     {
+      "type": "write",
+      "text": "He got a low score on the science <u>test</u>.",
+      "answers": [
+       "exam"
+      ],
+      "hint": "_ x _ _"
+     },
+     {
+      "type": "write",
+      "text": "The evening was <u>filled with special things that made it different</u>.",
+      "answers": [
+       "magical"
+      ],
+      "hint": "_ _ _ _ _ _ l"
+     },
+     {
+      "type": "write",
+      "text": "He loves to have the best <u>new machines or electrical equipment</u>.",
+      "answers": [
+       "technology"
+      ],
+      "hint": "_ ec _ _ _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "I only read the <u>plan for the story</u>.",
+      "answers": [
+       "outline"
+      ],
+      "hint": "_ u _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The writer is good at giving <u>sentences about what someone looks like</u>.",
+      "answers": [
+       "descriptions"
+      ],
+      "hint": "_ e _ _ _ _ _ _ _ _ _ s"
+     }
+    ]
+   },
+   {
+    "title": "Check the better response to each question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Have you been to the local cinema?",
+      "options": [
+       "Yes, I went there yesterday.",
+       "No, it is in the other city."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Will you go to the store?",
+      "options": [
+       "No, I saw it yesterday.",
+       "Yes, I need a new hat."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Do you like the new coach?",
+      "options": [
+       "Yes, he's very nice.",
+       "No, it is too expensive."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What was your favorite scene?",
+      "options": [
+       "I didn't like any of them.",
+       "I bought it last week."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Did you buy the novel?",
+      "options": [
+       "Yes, he was very nice.",
+       "No, someone gave it to me."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "I like to read, ___.",
+      "options": [
+       "so I buy many novels",
+       "so I am a poet"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "He doesn't always use the best judgment, ___.",
+      "options": [
+       "so he prints his name",
+       "so he makes some silly mistakes"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "He has many computers. ___",
+      "options": [
+       "They are on sheets.",
+       "He loves technology."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "I don't play on the soccer team ___.",
+      "options": [
+       "because I don't like the coach",
+       "because the outline is too long"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "She likes her teacher. ___",
+      "options": [
+       "He uses helpful examples.",
+       "He writes a lot of mail in class."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The movie was so boring. ___",
+      "options": [
+       "They shouldn't have printed it.",
+       "It needed more exciting scenes."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "My dog won't bite you. ___",
+      "options": [
+       "I can control it.",
+       "He is taking an exam."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I need to buy some food, so ___.",
+      "options": [
+       "I'm going to the store",
+       "I am over the limit"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "She doesn't like that book because ___.",
+      "options": [
+       "she goes to the local shop",
+       "the examples are not clear enough"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "When he travels, ___.",
+      "options": [
+       "he always takes a direct flight",
+       "he gives a description of airplanes"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "15": {
+  "unit": 15,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>something of value that is given to the winner</b>",
+      "options": [
+       "opportunity",
+       "prize",
+       "risk",
+       "happen"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>lucky</b>",
+      "options": [
+       "extreme",
+       "across",
+       "fortunate",
+       "yet"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to eat</b>",
+      "options": [
+       "consume",
+       "breathe",
+       "realize",
+       "observe"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the feeling of being afraid</b>",
+      "options": [
+       "length",
+       "fear",
+       "happen",
+       "characteristic"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to do by chance</b>",
+      "options": [
+       "respond",
+       "realize",
+       "excite",
+       "happen"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>how long something is</b>",
+      "options": [
+       "length",
+       "characteristic",
+       "wonder",
+       "mistake"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to let air in and out of your body</b>",
+      "options": [
+       "observe",
+       "breathe",
+       "consume",
+       "excite"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>something you did wrong</b>",
+      "options": [
+       "happen",
+       "fear",
+       "mistake",
+       "risk"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>up to this point</b>",
+      "options": [
+       "extreme",
+       "length",
+       "across",
+       "yet"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to understand</b>",
+      "options": [
+       "realize",
+       "breathe",
+       "respond",
+       "observe"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that is similar in meaning to the bold part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Sarah ran around the park to get ready for the <b>contest where people run against each other</b>.",
+      "answers": [
+       "race"
+      ],
+      "hint": "r… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Michael <b>saw</b> the accident that occurred today.",
+      "answers": [
+       "observed",
+       "observe"
+      ],
+      "hint": "o… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Renee knew there was a <b>chance of something bad happening</b> when she went swimming in the ocean.",
+      "answers": [
+       "risk"
+      ],
+      "hint": "r… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I had to walk <b>to the other side of</b> the school to get to my next class.",
+      "answers": [
+       "across"
+      ],
+      "hint": "a… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Brad chose not to <b>give an answer</b> when I asked about his weekend.",
+      "answers": [
+       "respond"
+      ],
+      "hint": "r… (7 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Being tall is a <b>characteristic</b> of many trees.",
+       "I was <b>fortunate</b> because I received some useless gifts."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Because he left work early, Carl had an <b>opportunity</b> to go to the concert.",
+       "I could feel the <b>length</b> of the air outside."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Angela felt <b>fear</b> when she got a good grade on her test.",
+       "Our team won. We were <b>fortunate</b>."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "16": {
+  "unit": 16,
+  "sections": [
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Please ___ a white shirt to work tomorrow.",
+      "answers": [
+       "wear"
+      ],
+      "bank": [
+       "exchange",
+       "wear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Let's ___ email addresses.",
+      "answers": [
+       "exchange"
+      ],
+      "bank": [
+       "exchange",
+       "wear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My brother is a math professor at a ___.",
+      "answers": [
+       "university"
+      ],
+      "bank": [
+       "community",
+       "university"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My daughter teaches babies how to swim at our ___ center.",
+      "answers": [
+       "community"
+      ],
+      "bank": [
+       "community",
+       "university"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The beginning of the year is in ___.",
+      "answers": [
+       "January"
+      ],
+      "bank": [
+       "January",
+       "December"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We celebrate the end of the year in ___.",
+      "answers": [
+       "December"
+      ],
+      "bank": [
+       "January",
+       "December"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The author wrote a(n) ___ for his son.",
+      "answers": [
+       "book"
+      ],
+      "bank": [
+       "book",
+       "art"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The artist created a piece of ___ for the gallery.",
+      "answers": [
+       "art"
+      ],
+      "bank": [
+       "book",
+       "art"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It's snowing, so let's eat at ___.",
+      "answers": [
+       "home"
+      ],
+      "bank": [
+       "dinner",
+       "home"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We'll have chicken for ___ tonight.",
+      "answers": [
+       "dinner"
+      ],
+      "bank": [
+       "dinner",
+       "home"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My ___ flew on a plane to Hawaii on our vacation.",
+      "answers": [
+       "family"
+      ],
+      "bank": [
+       "clothes",
+       "family"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have to wash my dirty ___ today.",
+      "answers": [
+       "clothes"
+      ],
+      "bank": [
+       "clothes",
+       "family"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Take your pet to a veterinarian at least once a ___.",
+      "answers": [
+       "year"
+      ],
+      "bank": [
+       "year",
+       "together"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Let's go to the dance ___.",
+      "answers": [
+       "together"
+      ],
+      "bank": [
+       "year",
+       "together"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The flower is <u>the color of blood</u>.",
+      "answers": [
+       "red"
+      ],
+      "hint": "_ e _"
+     },
+     {
+      "type": "write",
+      "text": "I went to five countries in a <u>period of twelve months</u>.",
+      "answers": [
+       "year"
+      ],
+      "hint": "_ _ a _"
+     },
+     {
+      "type": "write",
+      "text": "I <u>begin</u> the day by taking a shower and eating breakfast.",
+      "answers": [
+       "start"
+      ],
+      "hint": "_ t _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The man is wearing a sweater that is <u>the color of growing grass</u>.",
+      "answers": [
+       "green"
+      ],
+      "hint": "_ _ _ _ n"
+     },
+     {
+      "type": "write",
+      "text": "I drove here <u>starting in</u> the city.",
+      "answers": [
+       "from"
+      ],
+      "hint": "f _ _ _"
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "My <b>family</b> includes my ___.",
+      "options": [
+       "in a week",
+       "in order to win the game",
+       "I go to sleep",
+       "mother, father, and three sisters",
+       "for school"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "At the <b>end</b> of the day, ___.",
+      "options": [
+       "in a week",
+       "in order to win the game",
+       "I go to sleep",
+       "mother, father, and three sisters",
+       "for school"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Diane needs new <b>clothes</b> ___.",
+      "options": [
+       "in a week",
+       "in order to win the game",
+       "I go to sleep",
+       "mother, father, and three sisters",
+       "for school"
+      ],
+      "answer": 4
+     },
+     {
+      "type": "choice",
+      "text": "We have to work <b>together</b> ___.",
+      "options": [
+       "in a week",
+       "in order to win the game",
+       "I go to sleep",
+       "mother, father, and three sisters",
+       "for school"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "There are <b>seven</b> days ___.",
+      "options": [
+       "in a week",
+       "in order to win the game",
+       "I go to sleep",
+       "mother, father, and three sisters",
+       "for school"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "17": {
+  "unit": 17,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>available</b>",
+      "options": [
+       "to answer",
+       "to win",
+       "to decide",
+       "able to get"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>level</b>",
+      "options": [
+       "a point on a scale",
+       "with much light",
+       "different",
+       "alone"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>appreciate</b>",
+      "options": [
+       "to go away",
+       "to have fun",
+       "to use little of",
+       "to know why an event is important"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>season</b>",
+      "options": [
+       "a pool of liquid",
+       "a part of the year",
+       "a high area of land",
+       "to move easily and continuously"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>solution</b>",
+      "options": [
+       "straight ahead",
+       "to show choice between two things",
+       "reasonable or in a right way",
+       "a way to solve a problem"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "dis + ___",
+      "answers": [
+       "disappear",
+       "appear"
+      ],
+      "bank": [
+       "te",
+       "cide",
+       "ir",
+       "ther",
+       "appear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "fa + ___",
+      "answers": [
+       "fair",
+       "ir"
+      ],
+      "bank": [
+       "te",
+       "cide",
+       "ir",
+       "ther",
+       "appear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "was + ___",
+      "answers": [
+       "waste",
+       "te"
+      ],
+      "bank": [
+       "te",
+       "cide",
+       "ir",
+       "ther",
+       "appear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "de + ___",
+      "answers": [
+       "decide",
+       "cide"
+      ],
+      "bank": [
+       "te",
+       "cide",
+       "ir",
+       "ther",
+       "appear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "whe + ___",
+      "answers": [
+       "whether",
+       "ther"
+      ],
+      "bank": [
+       "te",
+       "cide",
+       "ir",
+       "ther",
+       "appear"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "That ___ is too high to climb.",
+      "answers": [
+       "hill"
+      ],
+      "bank": [
+       "hill",
+       "appreciate",
+       "puddles",
+       "response",
+       "solution"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We must find a ___ to the difficult problem.",
+      "answers": [
+       "solution"
+      ],
+      "bank": [
+       "hill",
+       "appreciate",
+       "puddles",
+       "response",
+       "solution"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I asked you a question. What is your ___?",
+      "answers": [
+       "response"
+      ],
+      "bank": [
+       "hill",
+       "appreciate",
+       "puddles",
+       "response",
+       "solution"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The rain formed ___ on the road.",
+      "answers": [
+       "puddles"
+      ],
+      "bank": [
+       "hill",
+       "appreciate",
+       "puddles",
+       "response",
+       "solution"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Do you ___ the thought that went into the gifts you got?",
+      "answers": [
+       "appreciate"
+      ],
+      "bank": [
+       "hill",
+       "appreciate",
+       "puddles",
+       "response",
+       "solution"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Every New Year's Eve, we ___.",
+      "options": [
+       "celebrate with friends",
+       "enjoy the change of the season"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I put on my sunglasses because ___.",
+      "options": [
+       "the sun was so bright",
+       "a lone man stood on the road"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Do you want chicken, ___?",
+      "options": [
+       "whether it happens or not",
+       "or do you want something else"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "If we try hard, we can ___.",
+      "options": [
+       "beat the other team",
+       "waste our time"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Let's turn around and go back, ___.",
+      "options": [
+       "not forward",
+       "to the last season"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "18": {
+  "unit": 18,
+  "sections": [
+   {
+    "title": "Circle the word that best fits the given definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a clear liquid</b>",
+      "options": [
+       "water",
+       "orange juice",
+       "coffee",
+       "milkshake"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a yellow fruit</b>",
+      "options": [
+       "banana",
+       "coconut",
+       "lime",
+       "grape"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the condition of the body</b>",
+      "options": [
+       "diet",
+       "recipe",
+       "mask",
+       "health"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a sweet food</b>",
+      "options": [
+       "fish",
+       "potato",
+       "chocolate",
+       "water"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a place to order food and eat it</b>",
+      "options": [
+       "museum",
+       "restaurant",
+       "clothing store",
+       "swimming pool"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>disgusting</b>",
+      "options": [
+       "exciting",
+       "soft",
+       "delicious",
+       "simple"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>awful</b>",
+      "options": [
+       "sticky",
+       "great",
+       "hot",
+       "soft"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>never</b>",
+      "options": [
+       "always",
+       "sometimes",
+       "rarely",
+       "maybe"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>ordinary</b>",
+      "options": [
+       "sour",
+       "bumpy",
+       "healthy",
+       "special"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>answer</b>",
+      "options": [
+       "walk",
+       "ask",
+       "wipe",
+       "create"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined word(s).",
+    "items": [
+     {
+      "type": "write",
+      "text": "They grow <u>orange vegetables</u> in their garden.",
+      "answers": [
+       "carrots",
+       "carrot"
+      ],
+      "hint": "_ _ r _ _ t _"
+     },
+     {
+      "type": "write",
+      "text": "My mom bought a lot of <u>things you eat</u> at the grocery store.",
+      "answers": [
+       "food"
+      ],
+      "hint": "_ o _ _"
+     },
+     {
+      "type": "write",
+      "text": "Do you like white or wheat <u>food made from flour and water</u>?",
+      "answers": [
+       "bread"
+      ],
+      "hint": "_ _ e _ _"
+     },
+     {
+      "type": "write",
+      "text": "A healthy <u>group of foods that are regularly eaten</u> has a balance of the five food groups.",
+      "answers": [
+       "diet"
+      ],
+      "hint": "_ i _ _"
+     },
+     {
+      "type": "write",
+      "text": "Do you have a <u>set of cooking instructions</u> for spaghetti sauce?",
+      "answers": [
+       "recipe"
+      ],
+      "hint": "_ _ c i _ _"
+     },
+     {
+      "type": "write",
+      "text": "Oranges <u>have</u> a lot of vitamins.",
+      "answers": [
+       "contain"
+      ],
+      "hint": "_ o _ _ _ _ n"
+     },
+     {
+      "type": "write",
+      "text": "I like <u>food that grows on trees</u> better than vegetables.",
+      "answers": [
+       "fruit"
+      ],
+      "hint": "_ _ u _ _"
+     },
+     {
+      "type": "write",
+      "text": "Did you know that a <u>bird</u> lays eggs?",
+      "answers": [
+       "chicken"
+      ],
+      "hint": "_ _ _ c k _ _"
+     },
+     {
+      "type": "write",
+      "text": "I want to <u>put food in my mouth</u> because I'm so hungry!",
+      "answers": [
+       "eat"
+      ],
+      "hint": "_ _ t"
+     },
+     {
+      "type": "write",
+      "text": "That bakery makes the best ice cream <u>dessert</u>!",
+      "answers": [
+       "cake"
+      ],
+      "hint": "_ _ k _"
+     }
+    ]
+   }
+  ]
+ },
+ "19": {
+  "unit": 19,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>mention</b>",
+      "options": [
+       "to say",
+       "to look at",
+       "to not believed",
+       "to be happy"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>social</b>",
+      "options": [
+       "about many countries",
+       "not dead",
+       "about many people",
+       "about a different country"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>lawyer</b>",
+      "options": [
+       "to be treated unfairly",
+       "a person who works with the law",
+       "leader",
+       "a part of the body"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>however</b>",
+      "options": [
+       "the last part",
+       "part of a tree",
+       "a rule",
+       "but"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>bother</b>",
+      "options": [
+       "to look for new places",
+       "to make the effort to do something",
+       "to talk about something",
+       "to not believe"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that is similar in meaning to the bold part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "He is <b>not dead</b>; I saw him yesterday.",
+      "answers": [
+       "alive"
+      ],
+      "hint": "a… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Did anyone <b>make the effort</b> to do their homework?",
+      "answers": [
+       "bother",
+       "bothered"
+      ],
+      "hint": "b… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <b>group of workers</b> helped him with his work.",
+      "answers": [
+       "staff"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The chair is made of <b>the material trees are made of</b>.",
+      "answers": [
+       "wood"
+      ],
+      "hint": "w… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "He gave a <b>talk to a group of people</b> at the meeting.",
+      "answers": [
+       "speech"
+      ],
+      "hint": "s… (6 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each blank in the story.",
+    "items": [
+     {
+      "type": "write",
+      "text": "My teacher's name is Mrs. Smith. Yesterday, she gave a(n) ___ to our class.",
+      "answers": [
+       "speech"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She said there was a new ___ about the school diet. No one is allowed to eat cookies anymore!",
+      "answers": [
+       "policy"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The school's ___ decided that their students didn't eat healthily.",
+      "answers": [
+       "staff"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Everyone will have to drink a cup of milk at lunch. She said milk gives our bodies stronger ___.",
+      "answers": [
+       "bones"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She also ___ that sugar is bad for us.",
+      "answers": [
+       "mentioned"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She said she had no ___ that we would all feel better.",
+      "answers": [
+       "doubt"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We all thought that it was an ___.",
+      "answers": [
+       "injustice"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "But at the ___ of class, she told us one more thing, \"It was a joke!\"",
+      "answers": [
+       "conclusion"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___, no one thought that it was very funny.",
+      "answers": [
+       "however"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "And no students ___ to laugh.",
+      "answers": [
+       "bothered"
+      ],
+      "bank": [
+       "mentioned",
+       "however",
+       "policy",
+       "staff",
+       "speech",
+       "bothered",
+       "conclusion",
+       "injustice",
+       "bones",
+       "doubt"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "20": {
+  "unit": 20,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>achieve</b>",
+      "options": [
+       "to think about something",
+       "to get something",
+       "to tell someone what to do",
+       "to break into pieces"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>reflect</b>",
+      "options": [
+       "to tell someone what to do",
+       "to think about something",
+       "to damage something very badly",
+       "to send back an image"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>opinion</b>",
+      "options": [
+       "a thought",
+       "a plant",
+       "an animal",
+       "a fight"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>already</b>",
+      "options": [
+       "not made up",
+       "before a certain time",
+       "more than is needed",
+       "very simple"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>goal</b>",
+      "options": [
+       "a thought about someone or something",
+       "a fight between groups of people",
+       "something you work toward",
+       "a small amount of something"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Chicken, pork, and beef are all kinds of ___.",
+      "answers": [
+       "meat"
+      ],
+      "bank": [
+       "meat",
+       "war",
+       "serve",
+       "regard",
+       "destroy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Don't drop the glass bowl. You will ___ it.",
+      "answers": [
+       "destroy"
+      ],
+      "bank": [
+       "meat",
+       "war",
+       "serve",
+       "regard",
+       "destroy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Restaurants often ___ tea and coffee with breakfast.",
+      "answers": [
+       "serve"
+      ],
+      "bank": [
+       "meat",
+       "war",
+       "serve",
+       "regard",
+       "destroy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Many teachers ___ their students as smart kids.",
+      "answers": [
+       "regard"
+      ],
+      "bank": [
+       "meat",
+       "war",
+       "serve",
+       "regard",
+       "destroy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is sad when two countries start a ___ with each other.",
+      "answers": [
+       "war"
+      ],
+      "bank": [
+       "meat",
+       "war",
+       "serve",
+       "regard",
+       "destroy"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "A <b>basic</b> tool has many parts.",
+       "If a toy is <b>worth</b> $1, it costs $1."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Anyone can pet a <b>real</b> dog.",
+       "If a man has <b>extra</b> socks, he does not have enough."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "It is not smart to <b>lie</b> to your parents.",
+       "People <b>consider</b> potatoes to be a fruit."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If a bike is <b>worth</b> $50, it costs much less.",
+       "When you eat <b>vegetables</b>, you are eating plants."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "When a teacher <b>advises</b> her students, she does not help them.",
+       "Some people <b>entertain</b> others by telling funny stories."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If a boy <b>considers</b> studying, he is thinking about doing it.",
+       "Many people like inventing new types of <b>vegetables</b>."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "A <b>basic</b> answer is a simple one.",
+       "A <b>bit</b> of food is a lot of it."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If a girl brings <b>extra</b> paper, she has more than she needs.",
+       "People <b>entertain</b> others to make them sad."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "People believe others who <b>lie</b> often.",
+       "When you <b>advise</b> your friend, you tell him what to do."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "A <b>real</b> story never happened.",
+       "A <b>bit</b> of paper is a small piece."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "21": {
+  "unit": 21,
+  "sections": [
+   {
+    "title": "Write the word from the word bank that best fits each blank in the story.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I went to the video store last night. I wanted to ___ a DVD.",
+      "answers": [
+       "locate"
+      ],
+      "bank": [
+       "locate",
+       "hero",
+       "pain",
+       "hurried",
+       "clerk"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I didn't know the name of the movie, so I told the ___ what it was about.",
+      "answers": [
+       "clerk"
+      ],
+      "bank": [
+       "locate",
+       "hero",
+       "pain",
+       "hurried",
+       "clerk"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I told her there was a ___ who could fly",
+      "answers": [
+       "hero"
+      ],
+      "bank": [
+       "locate",
+       "hero",
+       "pain",
+       "hurried",
+       "clerk"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "and nothing caused him ___.",
+      "answers": [
+       "pain"
+      ],
+      "bank": [
+       "locate",
+       "hero",
+       "pain",
+       "hurried",
+       "clerk"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She went to the shelf and brought it to me. Then I ___ home to watch it.",
+      "answers": [
+       "hurried"
+      ],
+      "bank": [
+       "locate",
+       "hero",
+       "pain",
+       "hurried",
+       "clerk"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "When I went to the hospital, ___.",
+      "options": [
+       "the nurse gave me medicine",
+       "all the doctors and nurses will leave"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "He arrived on time, but Sarah won't be here ___.",
+      "options": [
+       "until much later",
+       "leaves in the morning"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I really like that writer. He wrote an ___.",
+      "options": [
+       "unusual piece of music",
+       "excellent book"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "After I dropped the book on my foot, ___.",
+      "options": [
+       "I was in pain",
+       "I hurried home"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "He did not want to go to the party. He ___.",
+      "options": [
+       "appeared ready to go",
+       "refused to get into the car"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Because the <b>base</b> of the lamp was broken, it could not stand up.",
+       "I decided to <b>leave</b> early so that I could be late."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The roof was at the <b>base</b> of the house.",
+       "I had an <b>operation</b> to fix my broken nose."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The <b>various</b> movies were all the same.",
+       "I like dogs; I don't like most animals, <b>though</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I will <b>leave</b> early in the morning to catch my plane.",
+       "Her grade was <b>excellent</b> because she failed the test."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "<b>Though</b> I was rich, I bought a lot of cars.",
+       "I made an <b>effort</b> to get the job done."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "He never used his <b>brain</b> when he faced problems!",
+       "The job <b>appeared</b> very quickly."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I <b>entered</b> the house through the door.",
+       "A <b>nurse</b> does not need training."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "She <b>appeared</b> very happy on her birthday.",
+       "You do not need to use your <b>brain</b> to think."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I <b>informed</b> him of the new rules.",
+       "I <b>entered</b> the room into the garden."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The rock <b>informed</b> me that I was too heavy.",
+       "There were <b>various</b> things to do at the event."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "22": {
+  "unit": 22,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to take something that does not belong to you</b>",
+      "options": [
+       "steal",
+       "include",
+       "amaze",
+       "plate"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to happen</b>",
+      "options": [
+       "manage",
+       "set",
+       "deliver",
+       "occur"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to make someone feel better</b>",
+      "options": [
+       "reward",
+       "earn",
+       "comfort",
+       "contact"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to get</b>",
+      "options": [
+       "receive",
+       "gate",
+       "charge",
+       "actual"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a person who buys something</b>",
+      "options": [
+       "opposite",
+       "mystery",
+       "customer",
+       "thief"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If I <b>receive</b> a present, I give someone something.",
+       "If you <b>steal</b> money, you can get in trouble."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "When you <b>contact</b> many people, you stay away from them.",
+       "If a woman is sad, someone should <b>comfort</b> her."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "He was given a <b>reward</b> for his poor work performance.",
+       "You eat dinner off a <b>plate</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Everything that is for sale has a <b>charge</b>.",
+       "A <b>customer</b> sells things to people."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "If you <b>earn</b> something, you give it to someone.",
+       "Postal carriers <b>deliver</b> mail from the post office to houses."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Check the better response to each question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Who should manage the classroom?",
+      "options": [
+       "The teacher should be in charge.",
+       "The students should go to the classroom."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "When did the theft occur?",
+      "options": [
+       "It happened this afternoon.",
+       "It stopped early."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What is the actual number of people there?",
+      "options": [
+       "There are 31,872 people there.",
+       "There are a lot of people there."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Did that movie amaze you?",
+      "options": [
+       "Yes, I had seen it many times before.",
+       "Yes, the ending surprised me very much."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Where should I set this book?",
+      "options": [
+       "Put it on the bookshelf.",
+       "It came from the library."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Does the wall have a gate?",
+      "options": [
+       "Yes, and it is often locked.",
+       "Yes, the wall is very high."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Does the book include a CD?",
+      "options": [
+       "No, it is inside the book.",
+       "No, we must buy the extra CD."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Has he received my present?",
+      "options": [
+       "He got it yesterday.",
+       "He sent it to you yesterday."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What happened to the plate?",
+      "options": [
+       "It broke when I dropped it.",
+       "It helped me with my homework."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Did you hear the news about the thief?",
+      "options": [
+       "He stole some expensive diamonds from the jewelry store.",
+       "There was a person buying something."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "23": {
+  "unit": 23,
+  "sections": [
+   {
+    "title": "Write a word that is similar in meaning to the underlined word(s).",
+    "items": [
+     {
+      "type": "write",
+      "text": "I need to find the other sock that <u>is the same as</u> this one.",
+      "answers": [
+       "matches",
+       "match"
+      ],
+      "hint": "_ a _ _ _ es"
+     },
+     {
+      "type": "write",
+      "text": "Please <u>take away</u> your feet from the table.",
+      "answers": [
+       "remove"
+      ],
+      "hint": "_ em _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "This is a(n) <u>very normal</u> morning. Nothing bad has happened.",
+      "answers": [
+       "average"
+      ],
+      "hint": "_ ve _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "The bell <u>rang</u>, so we changed classes.",
+      "answers": [
+       "sounded"
+      ],
+      "hint": "so _ _ _ ed"
+     },
+     {
+      "type": "write",
+      "text": "William wanted to <u>go forward</u>, but a wall stopped him.",
+      "answers": [
+       "advance"
+      ],
+      "hint": "_ dv _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "Clara is a <u>person in a group</u> of the running club.",
+      "answers": [
+       "member"
+      ],
+      "hint": "_ _ _ _ _ r"
+     },
+     {
+      "type": "write",
+      "text": "Jesse is a very good <u>sports player</u>.",
+      "answers": [
+       "athlete"
+      ],
+      "hint": "_ t _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "What is your favorite <u>class</u>?",
+      "answers": [
+       "course"
+      ],
+      "hint": "_ _ _ _ s _"
+     },
+     {
+      "type": "write",
+      "text": "He was a <u>person taking a ride</u> on the ship.",
+      "answers": [
+       "passenger"
+      ],
+      "hint": "_ a _ _ _ _ _ _ _"
+     },
+     {
+      "type": "write",
+      "text": "What <u>kind of character</u> does Ted have?",
+      "answers": [
+       "personality"
+      ],
+      "hint": "_ _ _ _ _ _ _ _ _ t _"
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I was <b>behind</b> the winner, so I won the race!",
+       "<b>Webs</b> are made by spiders."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Reading increases your <b>mental</b> activity.",
+       "We <b>removed</b> the city last week."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "My shoes were <b>behind</b> the couch.",
+       "This <b>mental</b> exercise makes my arms tired."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "Have you ever found a bird's <b>web</b>?",
+       "I <b>lowered</b> the box onto the ground."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "We <b>moved</b> up to a lower level.",
+       "Be sure to <b>remove</b> the trash from the house."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to move through water</b>",
+      "options": [
+       "lower",
+       "average",
+       "advance",
+       "swim"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>something nice to read</b>",
+      "options": [
+       "poem",
+       "web",
+       "member",
+       "behind"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the condition free from any danger</b>",
+      "options": [
+       "shoot",
+       "safety",
+       "athlete",
+       "personality"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a metal or wooden stick used to support things</b>",
+      "options": [
+       "pole",
+       "remove",
+       "passenger",
+       "sound"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the way you act</b>",
+      "options": [
+       "mental",
+       "match",
+       "course",
+       "behavior"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
+ },
+ "24": {
+  "unit": 24,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>probably</b>",
+      "options": [
+       "slowly",
+       "always",
+       "never",
+       "likely"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>lack</b>",
+      "options": [
+       "to not have enough",
+       "to try to make people act",
+       "to have many parts",
+       "to do activities to be healthy"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>term</b>",
+      "options": [
+       "available for everyone",
+       "to help something work",
+       "a thing that happens",
+       "a word for something"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>unite</b>",
+      "options": [
+       "a person who dislikes",
+       "relationship between people who are friends",
+       "to work together",
+       "to do something to entertain"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>task</b>",
+      "options": [
+       "a small pin",
+       "a group of people",
+       "an assigned job",
+       "a table to eat at"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "per + ___",
+      "answers": [
+       "perform",
+       "form"
+      ],
+      "bank": [
+       "cise",
+       "tion",
+       "ike",
+       "ure",
+       "form"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "str + ___",
+      "answers": [
+       "strike",
+       "ike"
+      ],
+      "bank": [
+       "cise",
+       "tion",
+       "ike",
+       "ure",
+       "form"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "direc + ___",
+      "answers": [
+       "direction",
+       "tion"
+      ],
+      "bank": [
+       "cise",
+       "tion",
+       "ike",
+       "ure",
+       "form"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "exer + ___",
+      "answers": [
+       "exercise",
+       "cise"
+      ],
+      "bank": [
+       "cise",
+       "tion",
+       "ike",
+       "ure",
+       "form"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "press + ___",
+      "answers": [
+       "pressure",
+       "ure"
+      ],
+      "bank": [
+       "cise",
+       "tion",
+       "ike",
+       "ure",
+       "form"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "They've known each other for years ___.",
+      "options": [
+       "and have a good friendship",
+       "so they were buried under the snow"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "I don't know where we are. ___",
+      "options": [
+       "We need a guide.",
+       "Let's perform right now."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The concert tonight ___.",
+      "options": [
+       "will strike the wall",
+       "will be a fun event"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "I gave him money because ___.",
+      "options": [
+       "I support his company",
+       "he didn't do any work"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "At the end of her speech, ___.",
+      "options": [
+       "don't forget to cheer loudly",
+       "fit into your clothes"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "You probably don't have to pay to get in when ___.",
+      "options": [
+       "you go to a movie",
+       "you go to a public park"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "You must think hard because ___.",
+      "options": [
+       "I am under pressure",
+       "the problem is complex"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Glad is ___.",
+      "options": [
+       "another term for happy",
+       "the way people unite"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The artist made his art ___.",
+      "options": [
+       "from a block of wood",
+       "the people cheered for victory"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "He thought the book was boring. ___",
+      "options": [
+       "He was a critic of it.",
+       "He really enjoyed it."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "25": {
+  "unit": 25,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to remember someone or something</b>",
+      "options": [
+       "mix",
+       "range",
+       "populate",
+       "recognize"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>the sharp end of a stick</b>",
+      "options": [
+       "instance",
+       "regular",
+       "tip",
+       "environment"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>large from side to side</b>",
+      "options": [
+       "wide",
+       "period",
+       "produce",
+       "factory"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to include as an important part</b>",
+      "options": [
+       "sign",
+       "medicine",
+       "involve",
+       "organize"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to make or create</b>",
+      "options": [
+       "feature",
+       "produce",
+       "associate",
+       "tradition"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Large companies can ___ many products.",
+      "answers": [
+       "produce"
+      ],
+      "bank": [
+       "produce",
+       "sign",
+       "populate",
+       "period",
+       "range"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I offered her a ___ of choices from one to ten.",
+      "answers": [
+       "range"
+      ],
+      "bank": [
+       "produce",
+       "sign",
+       "populate",
+       "period",
+       "range"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "How many people ___ this area?",
+      "answers": [
+       "populate"
+      ],
+      "bank": [
+       "produce",
+       "sign",
+       "populate",
+       "period",
+       "range"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Give me a ___ if you need help.",
+      "answers": [
+       "sign"
+      ],
+      "bank": [
+       "produce",
+       "sign",
+       "populate",
+       "period",
+       "range"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This ___ will last for one hour.",
+      "answers": [
+       "period"
+      ],
+      "bank": [
+       "produce",
+       "sign",
+       "populate",
+       "period",
+       "range"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "When you <b>mix</b> things, you take them somewhere.",
+       "They make toys in a toy <b>factory</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "A <b>feature</b> of this computer is its small size.",
+       "Every part of the world is heavily <b>populated</b>."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "We put the <b>trash</b> outside so it could be taken away.",
+       "We ate chicken once, so now it is a <b>tradition</b>."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "You can dance on the <b>tip</b> of a stick.",
+       "Doing a book report <b>involves</b> reading."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The garbage truck came and <b>produced</b> some sunshine.",
+       "I <b>associate</b> dogs with good pets."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "You <b>recognize</b> someone whom you have already met.",
+       "Children <b>range</b> in age from 20 to 40 years old."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "I hid the <b>sign</b> so that we could all see it.",
+       "I have a <b>regular</b> schedule. It doesn't change."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "It is easy to choose when there is a <b>wide</b> range of products.",
+       "Don't forget to <b>organize</b> a meeting for next week."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "The clothing store had a sale on <b>medicine</b>.",
+       "Our <b>environment</b> has many plants and animals."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "",
+      "options": [
+       "An <b>instance</b> of kindness is sharing food.",
+       "A second is a long <b>period</b> of time."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "26": {
+  "unit": 26,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to keep something going</b>",
+      "options": [
+       "maintain",
+       "react",
+       "standard",
+       "prove"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>not this one or that one</b>",
+      "options": [
+       "neither",
+       "further",
+       "along",
+       "situated"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>people and how they act</b>",
+      "options": [
+       "otherwise",
+       "society",
+       "advice",
+       "climb"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>describing the body</b>",
+      "options": [
+       "final",
+       "drop",
+       "physical",
+       "attention"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to make someone interested</b>",
+      "options": [
+       "imply",
+       "suggest",
+       "attract",
+       "ride"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write the word that is similar in meaning to the bold part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "In this <b>group of people</b>, wearing hats is common.",
+      "answers": [
+       "society"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "How did Clare <b>act</b> when you told her about the party?",
+      "answers": [
+       "react"
+      ],
+      "hint": "r… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I can jump higher than you. Watch me, and I will <b>show you that I can do</b> it.",
+      "answers": [
+       "prove"
+      ],
+      "hint": "p… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I've nearly finished the book. I'm on the <b>last</b> page.",
+      "answers": [
+       "final"
+      ],
+      "hint": "f… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I invited Jane and Lisa to my house, but <b>not Jane or Lisa</b> could come.",
+      "answers": [
+       "neither"
+      ],
+      "hint": "n… (7 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Can I give you some ___?",
+      "answers": [
+       "advice"
+      ],
+      "bank": [
+       "suggest",
+       "advice"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I ___ that you do your homework before you go out.",
+      "answers": [
+       "suggest"
+      ],
+      "bank": [
+       "suggest",
+       "advice"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I got everyone's ___ with my new dress.",
+      "answers": [
+       "attention"
+      ],
+      "bank": [
+       "situated",
+       "attention"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Where is your office ___ in the building?",
+      "answers": [
+       "situated"
+      ],
+      "bank": [
+       "situated",
+       "attention"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of his work is very high.",
+      "answers": [
+       "standard"
+      ],
+      "bank": [
+       "dropped",
+       "standard"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I accidentally ___ my phone in the snow.",
+      "answers": [
+       "dropped"
+      ],
+      "bank": [
+       "dropped",
+       "standard"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He ___ my attention by waving to me.",
+      "answers": [
+       "attracted"
+      ],
+      "bank": [
+       "attracted",
+       "reacted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She ___ badly to the news.",
+      "answers": [
+       "reacted"
+      ],
+      "bank": [
+       "attracted",
+       "reacted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "How much ___ is the beach? I'm tired!",
+      "answers": [
+       "further"
+      ],
+      "bank": [
+       "further",
+       "along"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We walked ___ the path for two hours.",
+      "answers": [
+       "along"
+      ],
+      "bank": [
+       "further",
+       "along"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "She was angry when ___.",
+      "options": [
+       "he implied that she was not smart",
+       "he proved that she was right"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If you want to win the race, you need to ___.",
+      "options": [
+       "be in good physical condition",
+       "gain more weight"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "His advice was that I should play sports, so I ___.",
+      "options": [
+       "thought about playing football",
+       "watched more television"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The sound of the car's horn ___.",
+      "options": [
+       "got everyone's attention",
+       "proved something"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Are we nearly at Jack's house? ___",
+      "options": [
+       "It's much further down the road.",
+       "He wants my advice."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "27": {
+  "unit": 27,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>gift</b>",
+      "options": [
+       "somewhere you go",
+       "something you give",
+       "someone at a doctor",
+       "something you think about"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>spider</b>",
+      "options": [
+       "an eight-legged insect",
+       "a secret agent",
+       "an athlete",
+       "a cooking appliance"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>figure out</b>",
+      "options": [
+       "to see many things",
+       "to find an answer",
+       "a need to eat",
+       "to work well"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>quite</b>",
+      "options": [
+       "to feel awake",
+       "instead",
+       "to look at",
+       "very much"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>puzzle</b>",
+      "options": [
+       "sand",
+       "to be gone a long time",
+       "in fact",
+       "a difficult question"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>deal</b>",
+      "options": [
+       "a lot of information",
+       "an agreement with another person",
+       "a game",
+       "to want to do one thing but not another"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>hunger</b>",
+      "options": [
+       "a strong need for food",
+       "a long trip to a place",
+       "when you feel awake",
+       "something worth a lot of money"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>desert</b>",
+      "options": [
+       "a place without water",
+       "something you give someone",
+       "in fact",
+       "something that is not correct"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>effective</b>",
+      "options": [
+       "to think in your head",
+       "to go somewhere",
+       "to choose something",
+       "working very well"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>coast</b>",
+      "options": [
+       "to look at something",
+       "to see many things",
+       "the ground moving",
+       "the edge of the ocean"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Check the better response to each question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Which would you have, juice or water?",
+      "options": [
+       "I would like water, please.",
+       "Yes, thank you."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Where did you go on your trip?",
+      "options": [
+       "We went to Rome.",
+       "We like to stay home."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Do you enjoy solving puzzles?",
+      "options": [
+       "They don't taste very good.",
+       "Yes, I think they are fun."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Try to imagine what your future husband or wife will look like.",
+      "options": [
+       "That's quite difficult.",
+       "OK, I will go there tomorrow."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Have you studied Spanish? I'm a little worried about taking the class.",
+      "options": [
+       "Actually, it's not as hard as you think.",
+       "Actually, I would rather sleep now."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I have a ___ for you.",
+      "answers": [
+       "gift"
+      ],
+      "bank": [
+       "imagine",
+       "gift"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Can you ___ what it is?",
+      "answers": [
+       "imagine"
+      ],
+      "bank": [
+       "imagine",
+       "gift"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I like to watch the ocean at the ___.",
+      "answers": [
+       "coast"
+      ],
+      "bank": [
+       "coast",
+       "desert"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is hot in the ___.",
+      "answers": [
+       "desert"
+      ],
+      "bank": [
+       "coast",
+       "desert"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Having dinner will make my ___ go away.",
+      "answers": [
+       "hunger"
+      ],
+      "bank": [
+       "bite",
+       "hunger"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Be careful around those dogs; they might ___ you.",
+      "answers": [
+       "bite"
+      ],
+      "bank": [
+       "bite",
+       "hunger"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I would like to take a ___ of the capital city sometime.",
+      "answers": [
+       "tour"
+      ],
+      "bank": [
+       "tour",
+       "journey"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I went on a ___ around the world last year.",
+      "answers": [
+       "journey"
+      ],
+      "bank": [
+       "tour",
+       "journey"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I think this dress is ___ pretty.",
+      "answers": [
+       "quite"
+      ],
+      "bank": [
+       "examine",
+       "quite"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___ your paper to check for mistakes.",
+      "answers": [
+       "examine"
+      ],
+      "bank": [
+       "examine",
+       "quite"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "28": {
+  "unit": 28,
+  "sections": [
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "If you don't understand the class, you should ask your ___ for help.",
+      "answers": [
+       "professor"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I could ___ hear his speech because of all the noise.",
+      "answers": [
+       "barely"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I ___ that tomorrow will be a good day.",
+      "answers": [
+       "predict"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "There was a lot of ___ in his closet.",
+      "answers": [
+       "garbage"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I made a ___ of things I want for my birthday.",
+      "answers": [
+       "list"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I think that this TV show is ___. Let's watch something else.",
+      "answers": [
+       "boring"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Have you ever heard this ___? I really like its music.",
+      "answers": [
+       "band"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Do you have time in your ___ to come over this week?",
+      "answers": [
+       "schedule"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If I am not home when you call, just leave a ___.",
+      "answers": [
+       "message"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If you wake up early, you don't need to ___ to get to school.",
+      "answers": [
+       "rush"
+      ],
+      "bank": [
+       "list",
+       "professor",
+       "band",
+       "barely",
+       "schedule",
+       "predict",
+       "message",
+       "boring",
+       "rush",
+       "garbage"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "cancel",
+       "see",
+       "notice",
+       "own"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "band",
+       "boring",
+       "instrument",
+       "predict"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "magic",
+       "rush",
+       "tour",
+       "trip"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "give",
+       "within",
+       "storm",
+       "share"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "schedule",
+       "message",
+       "stage",
+       "list"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "I don't like this show. ___",
+      "options": [
+       "It is very boring.",
+       "It is a long list."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Suddenly, the sun started shining. ___",
+      "options": [
+       "We felt sad.",
+       "It was like magic."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "The man read the weather report. ___",
+      "options": [
+       "Then he woke up.",
+       "It predicted rain."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "I have many things to do today. ___",
+      "options": [
+       "My schedule is full.",
+       "There is no need to rush."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "When the play started, ___.",
+      "options": [
+       "the actors walked onto the stage",
+       "everybody left"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "29": {
+  "unit": 29,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "If you are unusual, you are ___.",
+      "options": [
+       "funny",
+       "different",
+       "dishonest",
+       "sleepy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "If someone is too talkative during a movie, then others may ___.",
+      "options": [
+       "get sleepy",
+       "get angry",
+       "start to sing",
+       "join in"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "If someone has shivers, what should they do?",
+      "options": [
+       "Stop running",
+       "Put on a sweater",
+       "Be quiet",
+       "Sit down"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What would someone consider a burden?",
+      "options": [
+       "Working two jobs",
+       "A happy child",
+       "Resting",
+       "Taking a walk"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If someone exercised a moderate amount, they would be ___.",
+      "options": [
+       "stressed",
+       "healthy",
+       "very ill",
+       "a good leader"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Who would you probably see at a meeting?",
+      "options": [
+       "The people you work with",
+       "The police",
+       "Your father",
+       "Your barber"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Where is it safe to dive?",
+      "options": [
+       "From a tree",
+       "In a deep pool",
+       "Off the roof of your house",
+       "From a moving car"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What is a boat most likely to tow behind it?",
+      "options": [
+       "A trailer",
+       "A water skier",
+       "A fisherman",
+       "A rocket"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>fragile</b>",
+      "options": [
+       "sturdy",
+       "strong",
+       "robust",
+       "weak"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>shiver</b>",
+      "options": [
+       "jump",
+       "fall",
+       "shake",
+       "stand"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>payment</b>",
+      "options": [
+       "money",
+       "recent",
+       "waves",
+       "spend"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>overwhelm</b>",
+      "options": [
+       "too much",
+       "not enough",
+       "completed",
+       "unfinished"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>sociable</b>",
+      "options": [
+       "rude",
+       "friendly",
+       "cunning",
+       "wise"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>craft</b>",
+      "options": [
+       "to bend",
+       "to make",
+       "to ruin",
+       "to stir"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>usual</b>",
+      "options": [
+       "public",
+       "dramatic",
+       "common",
+       "parent"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>dive</b>",
+      "options": [
+       "go down headfirst",
+       "jump high",
+       "run quickly",
+       "walk backwards"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>merge</b>",
+      "options": [
+       "to pull apart",
+       "to float",
+       "to carry",
+       "to combine"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>burden</b>",
+      "options": [
+       "a deal",
+       "a resolution",
+       "an order",
+       "a hard responsibility"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
+ },
+ "30": {
+  "unit": 30,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>pocket</b>",
+      "options": [
+       "higher",
+       "the top layer",
+       "a part of your clothing",
+       "to look at"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>inside</b>",
+      "options": [
+       "in front",
+       "the inner part",
+       "proof",
+       "someone very good at something"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>proper</b>",
+      "options": [
+       "a strong feeling",
+       "to treat the same",
+       "correct",
+       "in the middle"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>different</b>",
+      "options": [
+       "not influenced",
+       "not the same",
+       "to show how to do",
+       "a phrase with a different meaning"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>memory</b>",
+      "options": [
+       "a bag in clothes",
+       "a normal thing",
+       "how much money",
+       "something you remember"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>idiom</b>",
+      "options": [
+       "higher",
+       "a meaning different from its words",
+       "facts that prove something",
+       "to look carefully"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>amount</b>",
+      "options": [
+       "how much there is",
+       "a part of something larger",
+       "to treat the same",
+       "the right thing to do"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>honesty</b>",
+      "options": [
+       "the top of something",
+       "to learn about something",
+       "in front of something",
+       "the quality of being truthful"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>master</b>",
+      "options": [
+       "a way of acting",
+       "someone who is very good at something",
+       "to show how to do something",
+       "a feeling that something is correct or true"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>for sale</b>",
+      "options": [
+       "to give something to someone",
+       "can be bought",
+       "something that happens a lot",
+       "something you remember"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Check the better response to each question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Is his picture above mine?",
+      "options": [
+       "Yes, it is much lower than yours.",
+       "Yes, it is much higher than yours."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Should we go straight ahead to get to your house?",
+      "options": [
+       "No, we must turn left.",
+       "No, it is in front of us."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Is this the correct amount?",
+      "options": [
+       "No, you must pay more money.",
+       "No, that is the wrong answer."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What is your belief about ghosts?",
+      "options": [
+       "I think they are real.",
+       "There are many movies about ghosts."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Did he put the table in the center of the room?",
+      "options": [
+       "Yes, it is against the wall.",
+       "Yes, it is right in the middle."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Is lightning common here?",
+      "options": [
+       "No, it happens all the time.",
+       "No, it never happens here."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Can you demonstrate how to solve the problem?",
+      "options": [
+       "Yes, I can show you.",
+       "No, I know how to do it."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Do you have evidence to prove it?",
+      "options": [
+       "Yes, I have a news article.",
+       "Yes, I think that I'm a nice person."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "How much did your shirt cost?",
+      "options": [
+       "It was on sale for $15.",
+       "I bought it at the mall last week."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Will he be an independent leader?",
+      "options": [
+       "Yes, he always does what other people do.",
+       "Yes, he makes his own decisions."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ }
+}

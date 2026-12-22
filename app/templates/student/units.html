@@ -65,7 +65,9 @@
 
   .unit-actions {
     display: flex;
-    gap: .5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .4rem;
     margin-top: .5rem;
     opacity: 0;
     transition: opacity .18s;
@@ -115,6 +117,7 @@
     <div class="unit-actions">
       <a class="unit-action-btn" href="/units/{{ unit.id }}/study" onclick="event.stopPropagation()">Cards</a>
       <a class="unit-action-btn" href="/units/{{ unit.id }}/quiz" onclick="event.stopPropagation()">Quiz</a>
+      <a class="unit-action-btn" href="/units/{{ unit.id }}/exercises" onclick="event.stopPropagation()">Exercises</a>
       <a class="unit-action-btn" href="/units/{{ unit.id }}/story" onclick="event.stopPropagation()">Story</a>
     </div>
   </div>

@@ -1,0 +1,423 @@
+# Book 1 stories that were missing from tools/stories_book1.json (units 1, 3-12, 26-30).
+# Text transcribed from the 2nd-edition book (OCR, checked by hand).
+# Merge with:  python tools/merge_book1_stories.py
+#
+# Format:  "# UNIT n | Title", then paragraphs separated by blank lines,
+# then "Q question :: opt | *correct | opt | opt" lines (first 4-5 follow the book's
+# Reading Comprehension page; the rest are extra checks on the same story).
+
+# UNIT 1 | The Amalfi Coast
+The Amalfi Coast in Italy is a beautiful place to travel. It's a beautiful area with an interesting culture. Located on the Tyrrhenian Sea next to the Mediterranean in southern Italy, the Amalfi Coast has high mountains and amazing beaches. Amalfi is on the west coast of Italy, and it takes less than four hours to drive there from Rome, the country's capital. You'll love it from the moment you arrive there!
+
+There are many activities for travelers, including beautiful beaches for swimming. You can also play games on the beach and catch frisbees. A boat trip is a good way to spend the day, and you may see ducks and other birds sitting on the water. Fishing is also a popular activity. There are dozens of villages on the Amalfi Coast, and you can visit one of them to see how a typical local person lives. If you're friendly, you might even get invited into someone's house to enjoy home-cooked Italian food!
+
+Italians like drinking alcohol, especially wine. The Amalfi Coast has lots of gardens to explore. Italy is famous for its pizza and pasta. However, the Amalfi Coast is also well known for fish and octopus because it is located next to the water. Pastries are a popular breakfast food on the Amalfi Coast.
+
+August is a popular month to travel to the Amalfi Coast because the weather is warm. It's easy to spend a week traveling around the area. Make sure to take a camera so you can take a lot of photos. We're sure you'll agree that it's a great place!
+Q What is the passage about? :: Eating Italian food | Traveling around the world | Going fishing | *Visiting the Amalfi Coast
+Q What is NOT an activity travelers can do on their trip? :: Go to the beach | *Ski in the mountains | Go on a boat | Eat great food
+Q What is a popular breakfast food? :: Potatoes | Pasta | *Pastries | Pizza
+Q According to the passage, why is August a popular time to visit? :: Many people do not work in August. | *The weather is warm. | Italian food is best in August. | It does not rain.
+Q Does the author like the Amalfi Coast? :: No, the author thinks it is too far from Rome. | *Yes, the author says it is a great place. | No, the author does not like the food. | The passage does not say.
+Q What is the capital of Italy? :: Amalfi | *Rome | Venice | Milan
+Q How long does it take to drive from Rome to Amalfi? :: More than one day | About ten hours | *Less than four hours | Thirty minutes
+Q What might you see on a boat trip? :: Lions and tigers | *Ducks and other birds | Snow and ice | Trains and buses
+Q Why is the Amalfi Coast known for fish and octopus? :: Because it is in the mountains | *Because it is next to the water | Because Italians don't like pizza | Because it is very cold
+Q What should you take so you can take a lot of photos? :: A boat | A map | *A camera | A bottle of wine
+
+# UNIT 3 | The Report
+Lee sat among the books at the library and thought about his group project. They had to turn it in soon, but he hadn't even started his part! Jack and Claire were in his group. They had worked hard. They were also very smart, and Lee didn't want them to get a bad grade.
+
+Jack did the report. He wrote a lot of very good sentences and described things clearly and carefully. Claire drew a nice map of the stars. Now, Lee needed to do his part of the project.
+
+"I suppose I need to start my model," Lee thought.
+
+Making a model of a planet was really hard. Lee tried to read several books, but he couldn't understand any of the charts. "We're going to fail because of me!" Lee said. He put his head down on the table and said, "I wish I could see a planet and an alien, instead of having to read about it!"
+
+Suddenly, he had a great idea that would help him solve his problem. Why not go on the web and look for photographs of the Earth and other planets taken from space? They would give him a really good view of the planets they had to talk about in their report. Instead of a bad grade, his group would have the best project ever. The photos of Earth showed lots of clouds, but you could still see the shapes of land and seas on Earth. He also looked at photos of Mars.
+
+Lee now had plenty of ideas for making a model of the planet Mars. All he had to do was to turn his ideas into a model. He used a small ball to help him make the shape he wanted and then painted it to look like the photos of Mars that he had seen. Sometimes seeing is much more helpful than just reading!
+Q What is this story about? :: Why a smart boy fails a class | *How to get the right kind of information | A boy who wants to write instead of draw | A boy's trip to the planets
+Q What is Lee unable to understand? :: How to make a model of a planet | Why there are maps among the books | Where the best place is to view the stars | *How to read the information in a chart
+Q What can you suppose is true of the group's report? :: It has three sentences. | It must describe clouds. | It is not due for several days. | *It is about the stars and planets.
+Q What did Lee do to learn more about Mars? :: Got several books from the library | *Looked at photos on the internet | Made a model of a planet | Solved his own problems
+Q What planets did Lee see in the photographs? :: Saturn and Jupiter | *Earth and Mars | Only the Moon | Venus and Mercury
+Q Where was Lee at the start of the story? :: At home | In a park | *In the library | In the science lab
+Q What did Claire do for the project? :: She wrote the report. | *She drew a map of the stars. | She made a model of Mars. | She took the photographs.
+Q Why was Lee worried? :: He lost his books. | *He hadn't started his part of the project. | He didn't like Jack and Claire. | He was sick.
+Q What did Lee use to make the shape of Mars? :: A piece of paper | A photograph | *A small ball | A chart
+Q What lesson does the story end with? :: Never work in a group. | *Sometimes seeing is more helpful than just reading. | Books are always better than photos. | Models are easy to make.
+
+# UNIT 4 | The Dog's Bell
+John's dog was a bad dog. He bit people frequently. John was concerned about this. It was not an appropriate way for a dog to behave. His friends in the village always expected the dog to bite them. The news about John's dog spread through the village. None of the people wanted to go to John's house. John tried to instruct the dog to behave, but it never worked. He tried to be patient and teach the dog to be calm. That also didn't work. John didn't want to punish the dog. "How will I stop my dog's bad habit?" John asked himself.
+
+John's friend came to talk to him about the issue. "During their important meeting," his friend said, "the people in the village asked me to represent them. We want your dog to stop this habit. Why don't you put a bell around the dog's neck? This way, we would hear your dog coming down the street."
+
+John thought this was a great idea. Now, people could stay away from the dog. It would not be able to bite anyone anymore.
+
+The dog liked the bell, too. People looked at him when they heard his bell. This made the dog very content. He liked the sound the bell made when he walked.
+
+One day, John's dog strolled through the village and met some other dogs. He expected them to want a bell like his. But they laughed at his bell. They said the bell made people avoid him. John's dog shook his head. "No, they look at me because they like the bell."
+
+The other dogs said, "You have the wrong idea about what makes you popular. Of course, they like your bell. It tells them where you are so they can avoid you. You aren't able to bite them anymore!"
+
+You see, being popular isn't something positive when it's for the wrong reason.
+Q What is this story mainly about? :: *A dog that is frequently bad | A dog's stroll through town | A content man and his dog | A village that liked John's dog
+Q What is true of the dog? :: He likes none of John's friends. | He shakes his head too much. | *He bites when it's not appropriate. | He expects people to be calm around him.
+Q Why did the issue with the dog bother John? :: People thought of John in a positive way. | *People avoided going to John's house. | People didn't want John to represent them. | People didn't like the song that John played.
+Q What did John do to stop the dog's bad habit? :: He instructed the dog on learning tricks. | He punished the dog for biting. | He was patient and showed concern. | *He put a bell around the dog's neck.
+Q What did the other dogs say about the bell? :: It was very beautiful. | They wanted one too. | *It made people avoid him. | It was too loud for them.
+Q Whose idea was the bell? :: John's | *John's friend's | The dog's | The other dogs'
+Q Why did the bell help the village? :: It made the dog sleep. | *People could hear the dog coming. | It scared the other dogs. | It made the dog calm.
+Q How did the bell make John's dog feel? :: Angry | Sad | *Content | Nervous
+Q What did John's dog believe? :: People avoided him. | *People looked at him because they liked the bell. | The bell was too heavy. | The other dogs were his friends.
+Q What lesson does the story teach? :: Dogs should never wear bells. | *Being popular isn't positive when it's for the wrong reason. | You should always punish bad dogs. | Bad habits are easy to stop.
+
+# UNIT 5 | Ironman Races
+Have you heard of the Ironman Triathlon? It's considered one of the most challenging sporting events in the world. Competitors swim, ride a bike, and run. The race consists of a 3.86-kilometer swim, a 180.25-kilometer bicycle ride, and a 42.2-kilometer run. There are no breaks during the race, so competitors must keep going no matter what. People who choose to enter this race must be healthy and prepared in both mind and body.
+
+Ironman races are held all over the world. Some well-known competitions take place in New Zealand, Germany, and California in the United States. There are several rules for those who want to compete in the Ironman. The minimum age of racers is 18, so everyone who competes is an adult. Training for the Ironman can take more than a year. People who train often start practicing the events at shorter distances first and then increase the amount of length and time they swim, bike, and run. Training can be difficult because people need to find a balance of strength and endurance training. Without enough training, people can get bad injuries. Some people even gain weight when training because their bodies store calories instead of using them for energy. All people in training should drink plenty of water.
+
+Doctors believe that exercise is good for people's health and helps the heart. People participate in other sports and games such as golf or American football, but the Ironman is a challenging way to stay fit. Even though it is hard, it can still be fun. It's a great way to stay active and enjoy life!
+Q What is the passage about? :: Eating healthy food | *Competing in Ironman races | Playing sports | Learning how to run
+Q How long is the run in an Ironman race? :: 3.86 kilometers | 180.25 kilometers | *42.2 kilometers | 226.31 kilometers
+Q How old must you be to be in the Ironman? :: Less than 18 years old | *At least 18 years old | 42 or older | There is no age limit
+Q According to the passage, why is it dangerous not to train before doing the Ironman? :: There are exciting races around the world. | It is fun and a good way to exercise. | Racers will win if they practice. | *Bad injuries can happen without good training.
+Q The Ironman is made up of which three sports? :: Golf, football, and running | *Swimming, bike riding, and running | Swimming, golf, and boating | Running, walking, and jumping
+Q How long can training for the Ironman take? :: One week | One month | *More than a year | Ten years
+Q How many breaks are there during the race? :: One | Two | Three | *None
+Q Why do some people gain weight when training? :: They eat too much pizza. | *Their bodies store calories instead of using them. | They stop training. | They drink too much water.
+Q What should all people in training drink? :: *Plenty of water | Coffee | Juice | Nothing
+Q Which is a place where an Ironman race is held? :: Egypt | *New Zealand | Brazil | Japan
+
+# UNIT 6 | The Twins
+Katie and Alice were twins. They were so alike that few people could tell them apart. They were almost like seeing one person looking in a mirror. They even spoke in the same way as each other. They were best friends.
+
+But the twins' attributes were not all exactly the same. Alice preferred sport and was a star athlete in soccer. Katie preferred foreign languages and was bilingual in French. Katie decided to be a participant at a summer camp in France. Alice wasn't interested in the French language, so she didn't go. But she was angry that Katie wanted to spend the summer away from her.
+
+Two months later, Katie returned. Alice dashed to the airport to greet her sister. But when Alice saw Katie, she was surprised. Katie now spoke French, and she looked completely different! She was wearing fashionable clothes, and she looked taller. Alice felt very messy next to her. She was just wearing an old t-shirt, and her hair looked untidy.
+
+When Alice asked Katie about France, Katie was vague and didn't say much. It made Alice feel tense and filled her with disgust because in the past, they'd always told each other everything. Now there was a huge gulf between them. Over the weeks, the sisters spoke even less.
+
+Two months later, it was the twins' birthday. All their lives, they'd had a ritual. Before their birthday, they'd talk all night long. That night, Alice came into Katie's bedroom.
+
+"I'm sorry I haven't spoken to you much lately," Katie said.
+
+"I understand. You have new friends now," said Alice, angrily.
+
+Katie said, "My French friends don't write much nowadays. For a while, I thought they were more exciting than my friends at home. But I was wrong. You're my sister, and you'll always be my best friend."
+
+Alice said, "I'm sorry, too. I wanted our relationship to stay the same forever. But it's totally natural for twins to have different interests. We can still be best friends without being together all the time."
+Q Which is NOT true about the twins? :: They looked very similar. | They spoke the same way. | They were each other's best friends. | *They had the same interests.
+Q Why did Alice get angry? :: *Because Katie went away for the summer | Because Katie did not invite her to France | Because Katie did not like sports | Because Katie started speaking French
+Q How did Alice feel after Katie returned? :: Happy and relieved | *Surprised and tense | Excited and grateful | Confused and nervous
+Q What did Katie change her mind about? :: Whether Alice was her best friend | Whether she should have French friends | How important friends are | *How exciting her French friends were
+Q What did Alice learn about twins that was helpful for her? :: Twins must always be together. | Twins should speak the same language. | *It is natural for twins to have different interests. | Twins cannot be best friends.
+Q What sport was Alice a star at? :: Tennis | *Soccer | Swimming | Basketball
+Q Where did Katie spend the summer? :: In Spain | *At a summer camp in France | At her grandmother's house | In Canada
+Q What was the twins' birthday ritual? :: Eating a big cake | Going to the airport | *Talking all night long | Buying fashionable clothes
+Q How did Katie look when she came back? :: Sick and tired | *Fashionable and taller | Messy and untidy | Exactly the same
+Q How does the story end? :: The twins stop talking. | Katie goes back to France. | *The twins are still best friends. | Alice starts learning French.
+
+# UNIT 7 | The Best Prince
+King Minos was very sick. His condition was getting worse. He had three sons. He loved them all. He had to announce who would become king.
+
+Two of the princes stood waiting outside the king's room. Theseus was the oldest and strongest. He thought his father would make him king. Pelias, the second son, thought differently. He was an expert in fighting. He thought the king would choose him.
+
+"When I'm king," Theseus told Pelias, "I'll let you contribute to protect our country. You can lead the army."
+
+Pelias became angry. "Father knows I'm famous for my fighting skills. He'll make me king."
+
+"You?" Theseus said. "He won't choose you!"
+
+"The kingdom is mine!" Pelias claimed. "Father will give it to me, or I'll use force to take it!"
+
+Theseus made a sudden move to take out his sword. Then Pelias did the same. "Beating me will be a challenge," Theseus said. "Fight me now. The winner gets the kingdom!"
+
+Pelias agreed.
+
+King Minos could hear his sons fighting. The youngest son, Jason, stood beside him. He sensed his father's sadness. The king laid his hand on Jason's arm.
+
+"Your brothers fight too much," the king told him. "I must protect my kingdom from all harm. They'll divide it between them. The people won't know what to do. There'll be war. I can't allow either of them to be king. Therefore, I'm making you king. Your kindness has always made you special. It's the difference between you and your brothers. You can bring peace. They can't."
+
+Then the king died. Theseus and Pelias heard that their youngest brother was king. They were surprised. They realized that their fighting was wrong. It had kept them from saying goodbye to their father. They agreed to have Jason as their king. He was the best choice.
+Q What is this story about? :: A sudden fight between kings | *A kind prince who got a kingdom | An expert sister and a famous king | The challenge to divide the kingdom
+Q What did the king need to protect the kingdom from? :: *The fighting between the two princes | The harm caused by sudden fights | The differences between the three brothers | The poor condition of the king's army
+Q What was probably true of Jason in the story? :: *He wanted to bring peace to the kingdom. | The challenge of being king was too much for him. | He wanted harm to come to his brothers. | He hoped to divide the kingdom.
+Q What was the difference between Jason and his brothers? :: He was an expert at fighting. | He was older and stronger. | He made more sense. | *He had always been kind.
+Q What did the king have to announce? :: Where the army would fight | *Who would become king | When the war would start | Why he was sick
+Q Who was the oldest son? :: *Theseus | Pelias | Jason | Minos
+Q What was Pelias an expert in? :: Singing | Building | *Fighting | Teaching
+Q Where was Jason while his brothers fought? :: Outside the castle | *Beside his father | In another country | With the army
+Q Why did the king not choose Theseus or Pelias? :: They were too young. | *They fought too much and would cause war. | They did not want to be king. | They were sick.
+Q How did the brothers feel when they heard Jason was king? :: Happy | Angry | *Surprised | Bored
+
+# UNIT 8 | How the Sun and the Moon Were Made
+Do you ever wonder where the moon and the sun came from? The Inuit people of Alaska have a theory.
+
+They tell a story about a beautiful girl. She was very nice. In contrast, her brother was a mean little boy. One day he proposed something. "We should go to a party," he said. The girl accepted. First, it was necessary for her to get ready. She arranged her hair and put on nice clothes. This required a lot of time. But the girl worked hard, and soon she was satisfied. She looked perfect.
+
+They attended the party together. The girl was having fun. Later, she walked into the bathroom. Suddenly, the lights were turned off. Someone grabbed her hair and tore her clothes. She ran out of the bathroom. She wanted to know who did this to her.
+
+Then she had an idea. She fixed her hair again. This time it was even more beautiful. She even arranged beautiful jewels in it. She wanted to encourage the person to grab it again. She put black dirt in her hair. The purpose of this was to catch the person.
+
+She went to the bathroom again, and it was the same pattern. The lights went off, and someone grabbed her hair. When he released it, his hand was black. The girl returned to the party. She knew there was only a single person with a black hand. When she saw that person, he was very familiar. It was her brother!
+
+He ran into the woods. The girl ran after him. They both carried fire so they could see in the dark. The smoke went into the air. As they ran, they grew. They became huge. Then they went into space. When the girl's fire went out, she hung in the sky. She became the moon, and her brother became the sun. They chase each other forever.
+Q What is this story about? :: The contrast between the sun and the moon | *A theory of how the moon and the sun were made | The purpose of the sun and the moon | An unhappy family
+Q Why does the girl encourage someone to grab her hair? :: She doesn't want him to tear her dress. | She wants to become huge and hang in the sky. | *She wants to know who grabbed her hair. | She was satisfied with the party.
+Q What was true of the boy in the story? :: He accepted the invitation when his sister proposed a party. | He didn't want to attend the party. | *He was the only person with a black hand. | He wore a shirt with a beautiful pattern.
+Q Why does the girl become angry? :: The boy doesn't release her hair. | She is required to arrange her hair. | The smoke from her fire went into the air. | *She sees someone familiar with a black hand.
+Q How does the girl get ready for the party? :: She buys a new dress. | *She arranges her hair and puts on nice clothes. | She paints her hands black. | She carries fire.
+Q Which people tell this story? :: The people of Italy | *The Inuit people of Alaska | The people of Egypt | The people of Greece
+Q What did the girl put in her hair to catch the person? :: Water | Flowers | *Black dirt | Fire
+Q What happened when the lights went off? :: The music stopped. | *Someone grabbed her hair. | Her brother left the party. | She fell asleep.
+Q Why did they carry fire? :: To cook food | To keep warm | *To see in the dark | To make smoke
+Q What did the girl become? :: The sun | *The moon | A star | A cloud
+
+# UNIT 9 | Service Animals
+Have you ever seen a blind person on the bus with a dog? This dog is most likely a service animal. A service animal is an animal that is trained to do things for people who cannot do them alone because of a disability.
+
+Dogs are most usually used as service animals because they are intelligent animals. They also have a good sense of smell and can sense dangerous situations. In addition, dogs are easy to train and are loyal to their owners. When they are close to their owners, dogs will do anything to keep them safe.
+
+Service dogs are sometimes called guide dogs or hearing dogs. These dogs can help people who cannot see or hear. They are trained to open and close a door, push a button, and listen to a command. These dogs can also help people who have a hurt leg and need to use a wheelchair to get around. Service dogs are strong and can even pull wheelchairs. If these people ever need medical attention, the dogs are trained to bark and get help.
+
+Dogs can also be used as therapy dogs. Therapy dogs may visit a school or hospital to help people who are feeling lonely or anxious. Their bad feelings can create health problems. Therapy dogs can provide kindness and love to improve a person's mood, which can then improve that person's health.
+
+Although dogs are the most common service animals, there are other animals that can be trained to be service animals as well. You might see a cat, a rabbit, or a horse that is used as a service animal. These animals can keep a person company and become a good friend.
+
+Many people depend on service animals for help. Service animals can do jobs that people cannot do alone. And they can help improve the health of people by making them feel happy.
+Q What is this reading about? :: How to improve health | Animals that people can buy | How to train dogs | *Animals that help people
+Q How can service dogs help people in wheelchairs? :: They can create health problems. | *They can pull the wheelchair around. | They can make the person stronger. | They can help the person stand up.
+Q What do therapy dogs do? :: They open doors. | *They make people feel happier. | They listen to commands. | They make people tired.
+Q Which of the following is true? :: Animals cannot be used to do jobs for people. | Dogs are more difficult to train than cats. | *Dogs are used as service animals because they are very smart. | Cats are strong service animals and pull wheelchairs.
+Q What are service dogs trained to do when a person needs medical help? :: Run away | Open the fridge | *Bark and get help | Call a doctor on the phone
+Q What is a service animal? :: A pet that lives in a zoo | *An animal trained to help people with a disability | An animal that works on a farm | A wild animal
+Q What are other names for service dogs? :: Farm dogs or house dogs | *Guide dogs or hearing dogs | Police dogs or army dogs | Baby dogs or old dogs
+Q Where might therapy dogs visit? :: A restaurant or a bank | *A school or a hospital | A beach or a park | A zoo or a farm
+Q Which animal is NOT named as a possible service animal? :: A cat | A rabbit | A horse | *A lion
+Q Why do dogs keep their owners safe? :: They are hungry. | *They are loyal to their owners. | They are scared. | They are paid.
+
+# UNIT 10 | The First Peacock
+Argos lived in Ancient Greece. He was a husband and a proud father. He worked hard and did well at his job. But one thing about him wasn't normal. He was born with 100 eyes. Having many eyes was usually a benefit to him. He had a chance to see many things.
+
+Also, since he had so many eyes, he was very good at guarding things. While sleeping, he only rested a few eyes at a time. The others stayed open. He worked for Hera, a great goddess. His primary function was to guard a special cow. The cow was very important to Hera. She loved it. The most essential part of his job was to keep the cow alone. It had to be kept separate from all the other cows and far away from people.
+
+This was an easy job for Argos. The cow just ate grass all day. But the god Zeus wanted the cow. He wanted to take it away from Hera. He had a plan. He found a great music player. He asked the man to play a beautiful song for Argos. Zeus was certain Argos would go to sleep.
+
+The song had an immediate effect. Argos couldn't focus on his job. He fell asleep.
+
+Zeus saw this, and he took the cow. Hera was very angry with Argos. She turned him into a peacock. She put his many eyes on his tail. Argos was very sad. Zeus saw how much trouble he had given Argos. He made another plan. He turned Argos into a group of stars. He wanted Argos to remain in the sky forever. Even today, Argos' image remains there, above the site where all his problems began. We can still see him in the night sky.
+Q What is this story about? :: Why it is essential to guard cows | How to play beautiful music | *How the image of a peacock came to be in the sky | How being born with 100 eyes benefited a man
+Q Why was guarding Hera's cow easy for Argos? :: *All it did was eat grass all day. | It was kept separate from all the other cows. | He had a chance to listen to music. | He was able to sleep instead of focusing on it.
+Q Why did Zeus turn Argos into a group of stars? :: He wanted Argos to see the site of his trouble. | He was certain that Argos would fall asleep. | *He wanted to make Argos remain in the sky forever. | He wanted to cause Argos immediate trouble.
+Q What was the primary function of Argos' job? :: To make sure the cow was never sad | *To keep the cow far away from people | To see the effects of music on the cow | To work for a proud goddess named Hera
+Q How did Argos sleep? :: With all his eyes closed | *He rested only a few eyes at a time. | He never slept. | Only during the day
+Q How many eyes was Argos born with? :: Two | Ten | Fifty | *100
+Q Who did Argos work for? :: Zeus | *Hera | A farmer | The music player
+Q How did Zeus make Argos fall asleep? :: He gave him food. | *He had a man play a beautiful song. | He told him a long story. | He turned off the lights.
+Q What did Hera turn Argos into? :: A cow | A star | *A peacock | A tree
+Q Where did Hera put Argos' eyes? :: On his head | On his wings | *On his tail | On his feet
+
+# UNIT 11 | Keeping Our Earth Clean
+Across the world, places are increasing their efforts to recycle and help the environment. Recycling is when trash is reused and not thrown away. In recent history, more and more cities and countries have started recycling. These places have developed their recycling programs to stop our Earth from being covered with trash and black, dirty air.
+
+According to the Environmental Protection Agency in the United States, recycling also helps save energy. The agency encourages the recycling of glass and plastic bottles, paper, and aluminum cans. Many European countries have strong recycling programs as well. Austria, Germany, and Norway are well known for being leaders in recycling, and South Korea and Wales are countries that have a lot of recycling as well.
+
+There are many reasons why some countries recycle more than others. The fact is that these governments support recycling, and they are aware of its importance. There is also a lot of money spent on recycling. However, it is also necessary for people to try hard to recycle what they can from their own homes.
+
+Other ways to fight the waste problem also exist. Many cities place recycling bins on their streets. There are recycling projects across some cities, and in these projects, companies advertise the need to recycle. This helps keep the city streets clean.
+
+Electric cars are another way to keep the environment clean. The motors of these cars are electric. They get their power from electricity and batteries rather than from gas.
+
+The hope is that eventually all cities in all countries will recycle and make our Earth a cleaner place. We must protect nature and never stop thinking about how to protect it. So think before you throw away something that can be recycled!
+Q Which of the following countries do lots of recycling? :: Austria | Germany | South Korea | *All of the above
+Q Which organization believes that "recycling helps save energy"? :: Doctors Without Borders | *Environmental Protection Agency | United Nations | World Health Organization
+Q What is an item that can be recycled? :: *Paper | Food | Forks | Pillows
+Q How are electric cars different from other cars? :: They come in many colors. | They are very fast. | *They have an electric motor. | They have five wheels.
+Q What do countries that are well known for recycling have in common? :: They are all very small. | *Their governments support recycling and spend money on it. | They have no cities. | They do not use electric cars.
+Q What is recycling? :: Throwing trash in the sea | *Reusing trash instead of throwing it away | Burning old paper | Buying new bottles
+Q Where do many cities place recycling bins? :: In schools only | *On their streets | In the forest | On the beach
+Q Where do electric cars get their power? :: From gas | *From electricity and batteries | From the sun only | From water
+Q Besides governments, who else must try hard to recycle? :: Only companies | *People in their own homes | Nobody else | Only doctors
+Q What does the writer ask you to do before you throw something away? :: Clean it | Sell it | *Think about whether it can be recycled | Give it to a friend
+
+# UNIT 12 | The Crazy Artist
+Frenhofer was the best artist in the world. Everyone loved him. The quality of his paintings was very high. He always used the best materials. He made a big profit from his paintings. He had delicious meals with his rich neighbors. He taught art classes. Life was good.
+
+Then his attitude changed. He stopped selling paintings and teaching. He tried a new method of painting. He stayed alone in his apartment all day. He worked all day and all night, rarely eating. Soon Frenhofer became very thin. But he kept working on the same painting for many years. He worked as hard as he could.
+
+Finally, he finished the painting. He was very happy and invited other artists to see it. "I want your professional opinion," he said. He wanted them to judge it and compare it to other paintings. Everyone was very excited as they went up the stairs to his apartment. Frenhofer was excited to show his painting, and the artists were excited to see it. "They'll love it," he thought. But they did not.
+
+They were surprised by his painting. There was no white anywhere. Frenhofer filled the whole painting with lines and colors. There was no space for a normal picture. It was full of strange shapes. It looked bad to the other artists. He used symbols, and they didn't understand them. They thought it was terrible. "Why did you paint this strange picture?" someone asked. They didn't understand its beauty.
+
+But after some time, many people began to like his painting. People wrote articles about it in magazines. They said it was his best work. They loved his strange symbols. They loved his strange colors. Frenhofer's painting reminded everyone that just because something was new didn't mean that it was bad. He also helped them to realize that sometimes it takes people a little time to understand great things.
+Q What is this story about? :: *A painting that is first disliked, then liked | An artist who teaches art classes in his apartment | A man who writes articles for a magazine | A thin man who eats meals with friends
+Q Why does Frenhofer want the artists to see his painting? :: He wants to sell it to them for a profit. | He wants them to judge his materials. | *He wants them to give their professional opinion. | He wants to compare his new method to theirs.
+Q What is true of Frenhofer's painting? :: It is made with low-quality materials. | *It is full of strange colors and shapes. | It does not have any symbols in it. | It is a picture of other artists.
+Q Where do the other artists see his painting? :: It is alone in the space used for art classes. | *They go to Frenhofer's apartment. | Frenhofer takes it to their apartment. | It is on sale at a famous store.
+Q How do the artists feel as they go up the stairs? :: Bored | Angry | *Excited | Tired
+Q Why did Frenhofer become very thin? :: He was sick. | *He worked all day and night and rarely ate. | He ran every day. | He had no money for food.
+Q How long did Frenhofer work on the painting? :: One day | One week | *Many years | One month
+Q What color was missing from the painting? :: Black | Red | *White | Blue
+Q What did the artists think of the painting at first? :: It was his best work. | *It was terrible. | It was very normal. | It was too small.
+Q What lesson does the story teach? :: New things are always bad. | Artists should never change. | *It sometimes takes time to understand great things. | Paintings must have white in them.
+
+# UNIT 26 | Archie and His Donkey
+Old Archie needed some money. He decided to sell his donkey. So he and his son Tom went to town. It was situated many miles away.
+
+Soon, they met a woman. "Where are you going?" she asked. "To town," said Archie.
+
+"Any smart person would ride the donkey," she said.
+
+"What are you implying?" Archie asked. "I'm very smart!" Archie wanted to look smart. So he climbed onto the donkey. Then they continued in the direction of the town.
+
+Further along the road, they met a farmer.
+
+"Hello," said Archie. "We want to sell this donkey. Do you want to buy it?"
+
+"I don't need a donkey," said the farmer. "But if you want my advice, don't ride it. The donkey needs to be in good physical condition."
+
+"Good idea," said Archie. "Tom, I want you to ride it. You're lighter."
+
+"Neither you nor your son should ride it. It looks very tired. You should carry the donkey," suggested the farmer.
+
+"You're right," said Archie. "Come on, Tom! We'll carry it for the final few miles!" The donkey was very heavy, and they couldn't maintain a good speed. They didn't arrive until late in the evening. At last, they walked into the town. But there, they attracted the attention of some teenage boys. They laughed at Tom and Archie. They started to throw stones at them. The donkey reacted by kicking. Tom and Archie dropped the donkey. It fell on the ground and then ran away. Archie lost his donkey. He went home with no money.
+
+What does this story teach us? We cannot please everyone in our society. Don't take everyone's advice, but set your own standards. Prove to everyone that you can make decisions by yourself. Otherwise, you may end up with nothing at all.
+Q What is the main idea of this story? :: You should always take the advice of older people. | Teenage boys are the nicest people in society. | *You should set your own standards. | You should neither ride nor carry a donkey.
+Q Why did Archie get on the donkey? :: *The woman implied that he wasn't smart. | The town was situated further away than he had thought. | He did not want to climb the final hill. | His walking speed was too slow.
+Q Why did the farmer suggest carrying the donkey? :: To attract people's attention | *To keep the donkey in good physical condition | To maintain their speed | To prove that Archie was strong
+Q Why did the donkey start kicking? :: It didn't want to be carried along the road. | It didn't want to go in the direction of the river. | *It reacted badly to a group of teenage boys' teasing. | It became very angry at Archie and Tom.
+Q What did the teenage boys do when they saw Archie, Tom, and the donkey? :: They bought the donkey. | They gave them advice. | *They laughed and threw stones at them. | They helped carry the donkey.
+Q Why did Archie want to go to town? :: To visit a friend | *To sell his donkey | To buy food | To see the teenage boys
+Q Who did Archie and Tom meet first? :: A farmer | *A woman | Some teenage boys | A doctor
+Q Why did Archie ask Tom to ride the donkey? :: Tom was tired. | *Tom was lighter. | Tom was older. | Tom wanted to.
+Q Why did they arrive late in the evening? :: They got lost. | *The donkey was heavy and they couldn't keep a good speed. | They stopped to eat. | The road was closed.
+Q How did the story end for Archie? :: He sold the donkey for a lot of money. | *He lost his donkey and went home with no money. | He bought a new donkey. | He stayed in town.
+
+# UNIT 27 | The Spider and the Bird
+There was once a very big spider. However, if a bug got into his web, he didn't eat it right away. He would carefully examine it. He asked the bug a question first. It was always quite a difficult puzzle. If the bug's answer was correct, he let it go. If not, he ate it.
+
+One day, a small bird on a journey flew into the spider's web. The spider couldn't imagine eating a bird. It was so big! But his hunger was too great. He said to the bird, "If you cannot give me a specific answer, I will eat you."
+
+The bird laughed, "I could eat you!" But the bird was actually scared. She had used all her energy trying to get out of the web. And a spider's bite can be very effective in killing animals.
+
+"Please don't eat me," the bird said. "I would rather make a deal with you."
+
+"OK," the spider said. "If your answer is right, I will let you go. If not, you must give me a gift. It must be something of great value."
+
+The bird said, "You can pick anything you want to eat. I will find it for you." The spider agreed.
+
+"Where can you take a trip to the coast, the desert, and the mountains at the same time?" the spider asked.
+
+The bird said, "Can you help me figure that one out?" But the spider did not say anything. "I can see those places when I fly. Is 'the sky' the right answer?" "False!" said the spider. "The answer is Hawaii! Now you must find some bugs for me."
+
+The spider climbed on the bird's back. They flew and ate bugs together. They took a tour of the forest. Then the bird took the spider home. From that day on, they were friends. And they never tried to eat each other again.
+Q Which is NOT part of the spider's puzzle? :: The coast | *Being friends | A mountain | The desert
+Q Why does the bird make a deal instead of flying away? :: Her wings are quite effective in the web. | *She is too tired from trying to get out of the web. | She cannot fly because of her hunger. | She would rather take the spider on a trip.
+Q What will be the bird's gift to the spider? :: A tour of the coast | A specific kind of web | *Anything the spider wants to eat | A trip to anywhere
+Q What is the spider's response to the bird's answer? :: *Your answer is false! | Can you imagine! | No deal! | That has no value!
+Q What is the first thing the spider does when a bug gets into his web? :: He eats it right away. | *He carefully examines it and asks a question. | He lets it go. | He calls his friends.
+Q What happens if a bug answers the puzzle correctly? :: The spider eats it. | *The spider lets it go. | The spider gives it a gift. | The bug stays in the web forever.
+Q Why couldn't the spider imagine eating the bird? :: The bird was his friend. | *The bird was so big. | He was not hungry. | He did not like birds.
+Q What was the bird's answer to the puzzle? :: Hawaii | *The sky | The forest | The coast
+Q What was the right answer to the puzzle? :: The sky | The mountains | *Hawaii | The desert
+Q How does the story end? :: The spider eats the bird. | The bird eats the spider. | *They become friends. | The spider moves to Hawaii.
+
+# UNIT 28 | The Party
+Cody's family moved to a new house. His dad got a new job as a professor. Cody liked his new town, but he missed his grandparents. For his birthday, Cody wanted to have a party. His dad said, "Yes, we could even have a band play!"
+
+On the day of the party, Cody woke up and rushed to get ready. He started to check his list of things to do. He was so excited! But then he noticed something terrible. There was snow on the ground and lots of it! "Dad!" he said. "How can the band play their instruments outside?"
+
+Dad said, "We'll move the stage inside." It barely fit within the garage because there were some boxes and garbage there. But when they finished, they got a call from the band. They did not want to come in the storm. Dad said, "Let's get someone to perform magic." But no one would come because of the snow.
+
+Finally, Dad said, "Cody, there's too much snow. We need to cancel the party."
+
+"Yes, sir," Cody said sadly. "It's going to be a boring birthday," he predicted. Cody wanted to share his birthday with someone. He wanted to be at his old home. He wanted to see his grandparents.
+
+But then something got his attention. He noticed a car in the driveway. His grandparents owned a car like that!
+
+Cody was right. His grandparents came for his birthday! "Happy birthday, Cody! We're sorry we are late. But there was so much snow. It made us go off schedule. We tried to leave a message to tell you."
+
+Cody told them what happened. "I'm sorry," said Grandpa.
+
+"I was sad," Cody said. "But I'm not anymore. I'm so happy to see you." Dad brought out something special for Cody's birthday. It was his favorite, a sundae with whipped cream on top. Then Cody told his grandparents about the new town. It was his best birthday ever.
+Q What does Cody's dad do as a job? :: *His dad is a professor. | His dad is in a band. | His dad owns a restaurant. | His dad does magic shows.
+Q What does Cody want for his birthday? :: A musical instrument | A stage to play music on | *Someone to share it with | Everything on his list
+Q What does Cody predict will happen? :: *He will have a boring birthday. | He will eat ice cream. | No one will notice the snow storm. | He will have to rush to get ready for the party.
+Q What gets Cody's attention? :: His dad calling him "sir" | *The car his grandparents own | The stage within the garage | That nothing is happening on schedule
+Q Why did his grandparents try to leave a message? :: They could not find the house. | *The snow made them late. | They wanted to cancel the party. | Their car was broken.
+Q Who did Cody miss after moving? :: His teacher | *His grandparents | His band | His dog
+Q What was the problem on the day of the party? :: It was very hot. | *There was a lot of snow. | Dad was sick. | The house was too small.
+Q Where did they move the stage? :: To the park | *Into the garage | To the school | Onto the roof
+Q Why did the band call? :: To ask for more money | *They did not want to come in the storm. | To say they were early | To ask for directions
+Q What special food did Dad bring out? :: A chocolate cake | Pizza | *A sundae with whipped cream | Cookies
+
+# UNIT 29 | The Demon's Bridge
+A young woman's cow had crossed the river in the morning when the water level was moderate. But when the woman returned with her dog to get the cow, she was overwhelmed by how high the water had risen. Even if she crossed, she still couldn't lead her cow back through the river.
+
+"What am I going to do?" she wondered.
+
+Suddenly, a man appeared across the river. "A fragile young lady like you shouldn't have to work so hard to get across a river," he said. "I'll build you a bridge."
+
+The man was not the usual kind of person she met. The young woman's perception of him was that he was a sociable person. He was talkative, yet something was strange about him. But her innocence allowed her to trust the man.
+
+"I don't want to be a burden to you, sir," the woman replied.
+
+"Don't worry," he told her as he began crafting a bridge. He merged the pieces of the bridge together with amazing speed. Soon, it was finished.
+
+"Oh, but how can I give you money for your work? Let's compromise. I am sure that we can find a fair solution. What do you think?" the woman asked.
+
+"The only payment I need is the first living thing that crosses the bridge," the man replied.
+
+She thought, "This deal sounds strange. Maybe he's actually a river demon." She shivered because she realized that he had taken advantage of her and settled the deal somehow. But she had a plan of her own. She pulled a piece of bread from her pocket and threw it across the bridge. Her dog ran after it.
+
+"The dog is the first living thing across the bridge," she said to the man.
+
+The man was angry. He suddenly changed into a half-human and half-fish. "What's the matter with you!" he shouted. "You tricked me. I have no use for your dog!" he screamed and dived into the river.
+
+The woman sped across the bridge to the other side and had a happy meeting with her dog and cow.
+Q Why did the woman go to the river? :: To speak to the man | To check the water level | To find her dog | *To get her cow
+Q The woman thought that the man seemed ___. :: unfriendly | *unusual | familiar | boring
+Q What did the man do for the woman? :: *He built a bridge. | He gave her money. | He warned her about a demon. | He took her across the bridge.
+Q Why did the woman throw the piece of bread? :: To pay the man | To feed her cow | To make the demon happy | *To make her dog cross the bridge
+Q Why was the man angry at the end? :: The bridge broke. | The woman didn't pay him any money. | *The woman tricked him, and the dog crossed first. | The cow ran away.
+Q What problem did the woman have at the start? :: She lost her dog. | *The river was too high to cross with her cow. | Her cow was sick. | She had no money.
+Q How fast did the man build the bridge? :: Very slowly | In one week | *With amazing speed | He never finished it
+Q What payment did the man want? :: A lot of gold | Her cow | *The first living thing that crossed the bridge | A piece of bread
+Q What did the man really turn out to be? :: A farmer | *A river demon, half-human and half-fish | A kind neighbor | A king
+Q What happened to the man at the end? :: He crossed the bridge. | He took the dog. | *He dived into the river. | He became friends with the woman.
+
+# UNIT 30 | Cats and Secrets
+In English, there is a common idiom: "let the cat out of the bag." It means to tell a secret. But where did this idiom start?
+
+It came from a part of England. Long ago, people there went from town to town to sell things like vegetables, clothes, and pigs. They had strong beliefs about honesty. They didn't like lying. One day, a man went to the town's center to sell things.
+
+"I have a baby pig for sale! It won't cost much," he said. He held the animal above his head. His style was different from honest people's style. He was a master of tricking people and lying.
+
+A woman named Beth looked at his pig. He offered her the pig for one gold coin. That was a very small amount. Beth gave him the coin. He put it in his pocket. He walked ahead of Beth to get the pig.
+
+He gave her a closed bag and said, "Here's your pig." He then left very quickly.
+
+Beth looked at the bag. It was moving. She opened it to let the pig out. A cat was inside! "He tricked me! That isn't proper," she said.
+
+Later, the man returned to trick more people. Beth saw him, and the memory of the cat came back. She told her friends. They stopped him. But no one knew what to do next.
+
+Someone said, "We need an independent and fair person to decide that." They went to the judge. Beth told him about the cat in the bag.
+
+The judge asked, "Is there evidence? Can you demonstrate how he did it?"
+
+"Look in his bag," said Beth. She opened it and let a cat out of the bag. They learned the man's secret, and he went to jail.
+
+That's how the idiom "let the cat out of the bag" came to mean to tell a secret.
+Q What is the main idea of this story? :: It is about a common belief about cats. | People should look at evidence carefully. | Masters of lying will go to jail. | *It is about the origin of an idiom.
+Q What did Beth say after she was tricked? :: *That's not proper. | That's a very small amount. | Can you demonstrate how he did it? | We need an independent and fair person to help.
+Q Where did the man hold the pig? :: In his pocket | Under his arm | *Above his head | Behind his back
+Q Why did Beth look at the bag? :: *The bag was moving. | The man had a different style. | The man was ahead of her. | He offered the pig for so little money.
+Q When did the memory of the cat come back to Beth? :: When she went home | *When the man returned to trick more people | When she saw a pig | When she met the judge
+Q What does "let the cat out of the bag" mean? :: To buy a pet | To lose something | *To tell a secret | To tell a lie
+Q Where did the idiom come from? :: America | *A part of England | Italy | Greece
+Q How much did Beth pay for the pig? :: Ten gold coins | *One gold coin | Nothing | A bag of vegetables
+Q What was really inside the bag? :: A pig | *A cat | Vegetables | Gold coins
+Q What happened to the man at the end? :: He gave Beth a pig. | He ran away. | *He went to jail. | He became a judge.

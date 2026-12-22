@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+{% block title %}Exercises — Unit {{ unit.unit_number }}{% endblock %}
+
+{% block extra_css %}
+<style>
+  .content { max-width: 860px; margin: 0 auto; }
+
+  .score-bar {
+    position: sticky; top: .75rem; z-index: 5;
+    background: #FFFDF8; border-radius: 16px; padding: 1rem 1.6rem;
+    box-shadow: 0 3px 16px var(--shadow), 0 0 0 1px rgba(26,18,9,.05);
+    margin-bottom: 2rem; display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+  }
+  .score-label { font-size: .7rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  .score-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; color: var(--cb); }
+  .score-progress { flex: 1; min-width: 140px; }
+  .score-track { height: 6px; background: rgba(26,18,9,.08); border-radius: 3px; overflow: hidden; margin-top: .3rem; }
+  .score-fill { height: 100%; width: 0%; border-radius: 3px; background: linear-gradient(90deg, var(--cb), var(--cd)); transition: width .5s ease; }
+  .best { font-size: .85rem; color: var(--muted); font-weight: 700; }
+  .reset-btn {
+    font-family: 'Nunito', sans-serif; font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase;
+    border: 2px solid rgba(26,18,9,.15); background: transparent; color: var(--text);
+    border-radius: 50px; padding: .45em 1.1em; cursor: pointer;
+  }
+  .reset-btn:hover { border-color: var(--text); }
+
+  .ex-section {
+    background: #FFFDF8; border-radius: 22px; padding: 2rem 2.2rem; margin-bottom: 2rem;
+    box-shadow: 0 6px 28px var(--shadow), 0 0 0 1px rgba(26,18,9,.05);
+  }
+  .ex-head { display: flex; align-items: flex-start; gap: .9rem; margin-bottom: 1.4rem; }
+  .ex-letter {
+    flex: none; width: 2.1rem; height: 2.1rem; border-radius: 8px; background: var(--text); color: var(--bg);
+    font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.2rem;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .ex-title { font-size: 1.25rem; font-weight: 800; line-height: 1.4; padding-top: .15rem; }
+  .ex-title b { color: var(--ca); }
+
+  .bank {
+    display: flex; flex-wrap: wrap; gap: .5rem; padding: .9rem 1rem; margin: .4rem 0 1.1rem;
+    background: rgba(30,92,114,.06); border-radius: 14px; border: 1px dashed rgba(30,92,114,.25);
+  }
+  .bank-label { width: 100%; font-size: .68rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--cb); }
+  .chip {
+    font-family: 'Nunito', sans-serif; font-size: 1.05rem; font-weight: 700; color: var(--cb);
+    background: #fff; border: 2px solid rgba(30,92,114,.2); border-radius: 50px; padding: .25em .9em; cursor: pointer;
+  }
+  .chip:hover { border-color: var(--cb); }
+
+  .item { padding: 1rem 0; border-top: 1px solid rgba(26,18,9,.07); }
+  .item:first-of-type { border-top: none; }
+  .item-row { display: flex; gap: .7rem; align-items: baseline; }
+  .num { flex: none; font-weight: 800; color: var(--muted); min-width: 1.6rem; }
+  .sentence { font-size: 1.25rem; line-height: 2.1; }
+  .sentence b { font-weight: 800; }
+  .sentence u { text-decoration-color: var(--ca); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+  .blank {
+    font-family: 'Nunito', sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--text);
+    width: 9.5em; padding: .15em .5em; margin: 0 .2em; border: none; border-bottom: 2px solid rgba(26,18,9,.35);
+    background: rgba(26,18,9,.03); border-radius: 6px 6px 0 0; outline: none;
+  }
+  .blank:focus { border-bottom-color: var(--cb); background: rgba(30,92,114,.07); }
+  .blank.ok  { border-bottom-color: var(--cd); background: rgba(42,107,61,.1); color: var(--cd); }
+  .blank.bad { border-bottom-color: var(--ca); background: rgba(200,72,48,.08); color: var(--ca); }
+  .hint { font-size: .85rem; color: var(--muted); font-weight: 600; letter-spacing: .05em; margin-left: 2.3rem; }
+  .reveal { font-size: .95rem; font-weight: 700; color: var(--cd); margin-left: 2.3rem; }
+
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: .6rem 0 0 2.3rem; }
+  .opts.four { grid-template-columns: repeat(4, 1fr); }
+  .opt {
+    font-family: 'Nunito', sans-serif; font-size: 1.08rem; font-weight: 600; line-height: 1.45; text-align: left;
+    padding: .7em 1em; border-radius: 12px; border: 2px solid rgba(26,18,9,.1); background: var(--bg); color: var(--text); cursor: pointer;
+  }
+  .opt:hover:not(:disabled) { border-color: var(--cb); background: rgba(30,92,114,.05); }
+  .opt:disabled { cursor: default; }
+  .opt.sel { border-color: var(--cb); background: rgba(30,92,114,.1); }
+  .opt.correct { background: rgba(42,107,61,.1); border-color: var(--cd); color: var(--cd); font-weight: 800; }
+  .opt.wrong   { background: rgba(200,72,48,.08); border-color: var(--ca); color: var(--ca); }
+
+  .check-row { display: flex; justify-content: flex-end; margin-top: 1.2rem; }
+  .check-btn {
+    font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1rem; border: none; cursor: pointer;
+    background: var(--text); color: var(--bg); border-radius: 50px; padding: .7em 1.8em;
+  }
+  .check-btn:disabled { opacity: .35; cursor: default; }
+  .gap { display: inline-block; width: 4.5em; border-bottom: 2px solid rgba(26,18,9,.35); margin: 0 .15em; }
+  .empty { text-align: center; color: var(--muted); font-size: 1.1rem; padding: 3rem 1rem; }
+
+  @media (max-width: 700px) {
+    .score-bar { position: static; padding: .8rem 1.1rem; gap: .8rem 1.2rem; }
+    .score-num { font-size: 1.4rem; }
+    .ex-section { padding: 1.4rem 1.1rem; }
+    .sentence { font-size: 1.08rem; }
+    .opts, .opts.four { grid-template-columns: 1fr 1fr; margin-left: 0; }
+    .hint, .reveal { margin-left: 0; }
+    .blank { width: 7.5em; }
+  }
+  @media (max-width: 440px) { .opts, .opts.four { grid-template-columns: 1fr; } }
+</style>
+{% endblock %}
+
+{% block content %}
+<nav class="page-nav">
+  <a href="/books/{{ unit.book_id }}" class="nav-link">← Units</a>
+  <a href="/units/{{ unit.id }}/study" class="nav-link">Study Cards</a>
+  <a href="/units/{{ unit.id }}/quiz"  class="nav-link">Quiz Mode</a>
+  <a href="/units/{{ unit.id }}/exercises" class="nav-link active">Exercises</a>
+  <a href="/units/{{ unit.id }}/story" class="nav-link">Story</a>
+</nav>
+
+<header class="header">
+  <p class="header-eyebrow">ESL Vocabulary &middot; Unit {{ unit.unit_number }}</p>
+  <h1>Unit <em>{{ unit.unit_number }}</em> — Exercises</h1>
+  <p class="header-sub">Practise this unit's words. You see the answers right away.</p>
+  <span class="header-rule"></span>
+</header>
+
+<div class="content">
+  {% if sections %}
+  <div class="score-bar">
+    <div>
+      <div class="score-label">Your score</div>
+      <div class="score-num"><span id="scoreNum">0</span> / <span id="totalNum">0</span></div>
+    </div>
+    <div class="score-progress">
+      <div class="score-label">Answered <span id="answeredNum">0</span></div>
+      <div class="score-track"><div class="score-fill" id="scoreFill"></div></div>
+    </div>
+    <span class="best" id="best"></span>
+    <button class="reset-btn" id="resetBtn" type="button">Start again</button>
+  </div>
+  <div id="sections"></div>
+  {% else %}
+  <div class="ex-section empty">Exercises for this unit will be added soon.</div>
+  {% endif %}
+</div>
+
+{% if sections %}
+<script>
+const SECTIONS = {{ sections | tojson }};
+const BEST_KEY = 'ex-best-{{ unit.id }}';
+const LETTERS = 'ABCDEFGH';
+let total = 0, score = 0, answered = 0;
+
+function norm(s) {
+  return (s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:"]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function updateScore() {
+  document.getElementById('scoreNum').textContent = score;
+  document.getElementById('totalNum').textContent = total;
+  document.getElementById('answeredNum').textContent = answered + ' of ' + total;
+  document.getElementById('scoreFill').style.width = (total ? Math.round(score / total * 100) : 0) + '%';
+  if (answered === total && total) {
+    const best = Math.max(score, parseInt(localStorage.getItem(BEST_KEY) || '0', 10));
+    localStorage.setItem(BEST_KEY, best);
+    showBest();
+  }
+}
+function showBest() {
+  const b = localStorage.getItem(BEST_KEY);
+  document.getElementById('best').textContent = b !== null ? 'Best: ' + b + ' / ' + total : '';
+}
+
+function el(tag, cls, html) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (html !== undefined) e.innerHTML = html;
+  return e;
+}
+
+let lastInput = null;
+
+function buildBank(words) {
+  const box = el('div', 'bank');
+  box.appendChild(el('div', 'bank-label', 'Word bank'));
+  words.forEach(w => {
+    const c = el('button', 'chip');
+    c.type = 'button';
+    c.textContent = w;
+    c.addEventListener('click', () => {
+      if (lastInput && !lastInput.disabled) { lastInput.value = w; lastInput.focus(); }
+    });
+    box.appendChild(c);
+  });
+  return box;
+}
+
+function buildWrite(item, n, checks) {
+  const wrap = el('div', 'item');
+  const row = el('div', 'item-row');
+  row.appendChild(el('span', 'num', n + '.'));
+  const sent = el('div', 'sentence');
+  const input = document.createElement('input');
+  input.className = 'blank';
+  input.type = 'text';
+  input.autocomplete = 'off';
+  input.spellcheck = false;
+  input.setAttribute('autocapitalize', 'off');
+  input.addEventListener('focus', () => { lastInput = input; });
+  if (item.text.includes('___')) {
+    const [before, ...rest] = item.text.split('___');
+    sent.appendChild(el('span', '', before));
+    sent.appendChild(input);
+    sent.appendChild(el('span', '', rest.join('___')));
+  } else {
+    sent.innerHTML = item.text + '<br>';
+    sent.appendChild(input);
+  }
+  row.appendChild(sent);
+  wrap.appendChild(row);
+  if (item.hint) wrap.appendChild(el('div', 'hint', 'Hint: ' + item.hint));
+  const reveal = el('div', 'reveal');
+  wrap.appendChild(reveal);
+
+  const answers = item.answers.map(norm);
+  const check = () => {
+    if (input.disabled || !input.value.trim()) return false;
+    input.disabled = true;
+    answered++;
+    if (answers.includes(norm(input.value))) {
+      input.classList.add('ok');
+      score++;
+    } else {
+      input.classList.add('bad');
+      reveal.textContent = '✓ ' + item.answers[0];
+    }
+    updateScore();
+    return true;
+  };
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+  checks.push(check);
+  return wrap;
+}
+
+function buildChoice(item, n) {
+  const wrap = el('div', 'item');
+  const row = el('div', 'item-row');
+  row.appendChild(el('span', 'num', n + '.'));
+  const short = item.options.every(o => o.replace(/<[^>]+>/g, '').length <= 18);
+  const opts = el('div', 'opts' + (item.options.length === 4 && short ? ' four' : ''));
+  const btns = item.options.map((o, i) => {
+    const b = el('button', 'opt', '<strong>' + 'abcde'[i] + '.</strong> ' + o);
+    b.type = 'button';
+    b.addEventListener('click', () => {
+      btns.forEach(x => x.disabled = true);
+      answered++;
+      if (i === item.answer) { b.classList.add('correct'); score++; }
+      else { b.classList.add('wrong'); btns[item.answer].classList.add('correct'); }
+      updateScore();
+    });
+    opts.appendChild(b);
+    return b;
+  });
+  if (item.text) {
+    row.appendChild(el('div', 'sentence', item.text.split('___').join('<span class="gap"></span>')));
+    wrap.appendChild(row);
+    wrap.appendChild(opts);
+  } else {
+    opts.style.marginLeft = '0';
+    opts.style.flex = '1';
+    row.appendChild(opts);
+    wrap.appendChild(row);
+  }
+  return wrap;
+}
+
+function buildPick2(item, n) {
+  const wrap = el('div', 'item');
+  const row = el('div', 'item-row');
+  row.appendChild(el('span', 'num', n + '.'));
+  const opts = el('div', 'opts four');
+  opts.style.marginLeft = '0';
+  opts.style.flex = '1';
+  const chosen = new Set();
+  const btns = item.options.map((o, i) => {
+    const b = el('button', 'opt', '<strong>' + 'abcd'[i] + '.</strong> ' + o);
+    b.type = 'button';
+    b.addEventListener('click', () => {
+      if (chosen.has(i)) { chosen.delete(i); b.classList.remove('sel'); return; }
+      chosen.add(i); b.classList.add('sel');
+      if (chosen.size === 2) {
+        btns.forEach(x => { x.disabled = true; x.classList.remove('sel'); });
+        answered++;
+        const ok = item.answer.every(a => chosen.has(a));
+        if (ok) score++;
+        btns.forEach((x, j) => {
+          if (item.answer.includes(j)) x.classList.add('correct');
+          else if (chosen.has(j)) x.classList.add('wrong');
+        });
+        updateScore();
+      }
+    });
+    opts.appendChild(b);
+    return b;
+  });
+  row.appendChild(opts);
+  wrap.appendChild(row);
+  return wrap;
+}
+
+function render() {
+  const root = document.getElementById('sections');
+  root.innerHTML = '';
+  total = score = answered = 0;
+  lastInput = null;
+  SECTIONS.forEach((sec, si) => {
+    const box = el('section', 'ex-section');
+    const head = el('div', 'ex-head');
+    head.appendChild(el('span', 'ex-letter', LETTERS[si]));
+    head.appendChild(el('div', 'ex-title', sec.title));
+    box.appendChild(head);
+    const checks = [];
+    let lastBank = null;
+    sec.items.forEach((item, i) => {
+      total++;
+      if (item.type === 'write') {
+        const key = item.bank ? item.bank.join('|') : null;
+        if (key && key !== lastBank) box.appendChild(buildBank(item.bank));
+        lastBank = key;
+        box.appendChild(buildWrite(item, i + 1, checks));
+      } else if (item.type === 'pick2') {
+        box.appendChild(buildPick2(item, i + 1));
+      } else {
+        box.appendChild(buildChoice(item, i + 1));
+      }
+    });
+    if (checks.length) {
+      const r = el('div', 'check-row');
+      const btn = el('button', 'check-btn', 'Check my answers');
+      btn.type = 'button';
+      btn.addEventListener('click', () => { checks.forEach(c => c()); });
+      r.appendChild(btn);
+      box.appendChild(r);
+    }
+    root.appendChild(box);
+  });
+  updateScore();
+  showBest();
+}
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+render();
+</script>
+{% endif %}
+{% endblock %}

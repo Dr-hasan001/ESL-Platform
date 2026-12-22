@@ -1,0 +1,860 @@
+# Book 1 (4000 Essential English Words 1, 2nd ed.) — unit exercises.
+# Source of truth for the Exercises page. Build with:
+#     python tools/build_book1_exercises.py
+# which writes app/content/book1_exercises.json (read by /units/{id}/exercises).
+#
+# Format
+#   # UNIT n                      start a unit
+#   ## Instruction text            start a section (shown as the section heading)
+#   bank: w1, w2, ...              word bank for the following W items (until the next bank: or ##)
+#   W sentence with ___ = answer   typed answer; alternatives separated by " / "
+#   M prompt :: opt | *opt | opt   one correct option, marked with *  (prompt may be empty)
+#   P opt | *opt | *opt | opt      pick the TWO marked options
+#   **bold**  and  {underlined}    formatting inside any text
+
+# UNIT 1
+## Write the word from the word bank that best fits each sentence.
+bank: agree, invite, August, boat, camera, capital, month, travel, typical, weather
+W Tom uses a(n) ___ to take photos. = camera
+W The ___ today is hot and sunny. = weather
+W December is a cold ___ in South Korea. = month
+W The parents ___ that their children should go to bed early. = agree
+W My family likes to ___ during the winter. = travel
+W How many people did you ___ to the party? = invite
+W The boy is annoying his sister like a(n) ___ brother does. = typical
+W ___ is in the summer in Canada. = August
+W What is the ___ of South Korea? = capital
+W Let's take the ___ out on the lake tomorrow. = boat
+## Circle the two words in each group that are opposites.
+P exciting | *enjoy | *dislike | disapprove
+P *leave | fly | *arrive | swim
+P *stay | enjoy | walk | *travel
+P nervous | tired | *love | *hate
+P wear | *drop | use | *catch
+## Write the word that is similar in meaning to the bold part.
+W She will **ask** her friend **to** dinner. = invite
+W The **bird** floats on the lake. = duck
+W We will **go to other places** this coming fall. = travel
+W He always eats cereal for **his first meal of the day**. = breakfast
+W Do you have a busy **period of seven days**? = week
+
+# UNIT 2
+## Circle the two words in each group that are most closely related.
+P *laboratory | *experiment | shout | smell
+P *shout | carefully | create | *laugh
+P nervous | *terrible | approach | *worse
+P chemical | secret | *loud | *noise
+P *nervous | adventure | project | *scare
+## Write a word that is similar in meaning to the underlined word(s).
+W William wanted to {make a new thing}. = create
+W I'm not having fun, so let's go on an {exciting trip}. = adventure
+W Mrs. O'Malley asked me to {get close to} the desk and write my name. = approach
+W Don't worry. I won't tell anyone your {thing that other people don't know}. = secret
+W I have to finish my {special job} before I can go home. = project
+## Check the one that best fits the blank.
+M When the jar hit the floor, ___. :: *it made a very loud sound | it shouted on the ground
+M When the sun went down, ___. :: it was scared | *the woods looked evil
+M To test his idea, the scientist ___. :: went on an adventure | *did an experiment
+M Your phone will not work ___. :: if it does not create something | *if you don't carefully pay attention to your power supply
+M The dog seemed unhappy when ___. :: *I approached it | it created me
+M Alex likes his class because he gets to ___. :: *do fun projects | be a laboratory
+M What is wrong with your hair? ___ :: It is a chemical. | *It looks terrible.
+M She's quite funny. We always ___. :: *laugh at her jokes | don't tell me your secret
+M Did you hear that? ___ :: I just made it worse. | *There was a noise.
+M I have a very important test tomorrow. ___ :: *I am nervous. | I will smell it.
+
+# UNIT 3
+## Circle the right definition for the given word.
+M **suddenly** :: space | a list of information | *unexpectedly | a picture
+M **grade** :: *a score or mark on someone's work | a small copy of something larger | where you go to read | a paper written for school
+M **view** :: to find an answer | to not succeed in what you try to do | to guess | *to look at something
+M **ever** :: quickly and unexpectedly | *at any time | all around you | to do the first thing
+M **library** :: space and things in space | from a different world | *a place where books are | a round thing in space
+M **report** :: many of something | a round thing | drops of water in the sky | *a paper
+M **shape** :: something written for school | *what something looks like | in place of | a small copy of something
+M **chart** :: a paper | a copy | a group | *a list
+M **among** :: *in the middle of something | a score or mark | at any time | to understand
+M **solve** :: to guess | to look at something | *to find an answer | to not succeed in what you try to do
+## Circle the word that fits the definition.
+M **without warning** :: universe | instead | *suddenly | view
+M **not an exact amount but less than many** :: ever | among | *several | solve
+M **a picture from a camera** :: report | *photograph | chart | among
+M **in place of** :: solve | suppose | fail | *instead
+M **to guess** :: fail | *suppose | view | comprehend
+## Write the word that best fits each sentence.
+bank: ever, describe
+W What would be the most awesome gift you've ___ received? = ever
+W ___ your home to me. = describe
+bank: photograph, chart
+W This ___ tells what time the TV shows will be on. = chart
+W Maybe a movie will give us more information than a ___. = photograph
+bank: planet, shape
+W I think the most interesting ___ is Saturn. = planet
+W I wonder if its ___ is the same as Earth's. = shape
+bank: fail, solve
+W Do you like to ___ hard math problems? = solve
+W If I do not know the answers, I will ___ the test. = fail
+bank: several, view
+W ___ days ago, I lost my backpack. = several
+W The girls in my class like to ___ pictures of pop stars. = view
+
+# UNIT 4
+## Match the two parts to complete each word. Type the whole word.
+bank: tent, oid, ke, ead, ct
+W spr + ___ = spread / ead
+W con + ___ = content / tent
+W sha + ___ = shake / ke
+W expe + ___ = expect / ct
+W av + ___ = avoid / oid
+## Check the one that best fits the blank.
+M Before Kimberly sang, ___. :: *the teacher reminded everyone to behave | she instructed the people to go to sleep
+M When we heard the loud sound, ___. :: *we turned around out of habit | there was none left
+M The man told us to be quiet, ___. :: so I decided to stroll through town | *so I knew it was not appropriate to talk
+M They asked us to wait, ___. :: so I felt concerned about them | *so I had to be patient
+M I met a new friend yesterday, and ___. :: frequently I would sit and read | *I shook his hand
+## Check the sentence that makes the most sense according to the bold word.
+M :: *The girl's **positive** words made me feel better. | A **village** is only for animals.
+M :: The **calm** girl yelled a lot. | *The team members asked Kate to **represent** them at the dinner.
+M :: *I was **content** to stay at home by the warm fire. | My mom **punished** me for doing my homework.
+M :: *The man **expected** me to say yes. | The **issue** did not taste very good.
+M :: I **behaved** wisely while I was asleep. | *I **avoided** my friend because she had laughed at me.
+M :: *At first I was nervous, but then I started to feel **calm**. | The angry bear looked **content**.
+M :: When my dog died, it made me feel **positive**. | *Few people live in the **village**.
+M :: I wanted to **avoid** food, so I bought a sandwich. | *The class needed to talk about the **issue**.
+M :: *The students **behaved** quite well for their new teacher. | Students are **expected** to be late to class.
+M :: *I was **punished** because I broke the window. | Black usually **represents** happiness.
+
+# UNIT 5
+## Circle the definition that fits the word.
+M **active** :: friendly | kind | *busy | tired
+M **heart** :: a car | *an organ | a shoe | a fruit
+M **choose** :: to clean | to move | to drive | *to pick
+M **game** :: *a competition | a country | a computer | a restaurant
+M **kilometer** :: a weight | *a measurement | a road | a material
+## Write the word that best fits each sentence.
+bank: adult, doctor
+W My mom is a(n) ___. = adult
+W She will visit the ___ on Saturday. = doctor
+bank: during, often
+W She goes to her best friend's house ___. = often
+W They fell asleep ___ the play. = during
+bank: bad, fun
+W They had a ___ trip to the museum because it was boring. = bad
+W The class enjoyed the ___ visit to the ice cream factory. = fun
+bank: bike, football
+W She loves to ride her ___ on weekends. = bike
+W They play ___ after school. = football
+bank: increase, life
+W I love my ___! = life
+W If you practice more, you will ___ your chance of winning. = increase
+## Check the sentence that makes the most sense according to the bold word.
+M :: *I gained **weight** last year. | We didn't have enough apples because we had **plenty** of them.
+M :: He likes to read the **heart** at night. | *I like to play **golf**, but I don't like to watch it on TV.
+M :: The baby is an **adult**. | *They are both 21, so they are the same **age**.
+M :: *You need to have a **balance** between playing and studying. | It is so **fun** to be sick.
+M :: *He bought **plenty** of vegetables for the party. | They **often** fly on an airplane every day.
+## Match the two parts to complete each word. Type the whole word.
+bank: ive, ball, meter, crease, ing
+W in + ___ = increase / crease
+W act + ___ = active / ive
+W foot + ___ = football / ball
+W kilo + ___ = kilometer / meter
+W dur + ___ = during / ing
+
+# UNIT 6
+## Circle the answer that best fits the question.
+M Something completely different ___. :: *looks very different | is not different | has finished changing | is a little different
+M Which of the following is NOT considered a sport? :: Baseball | Swimming | Soccer | *Reading
+M Which of the following is NOT natural? :: *Cars | Fruit | Water | Sunlight
+M Positive attributes include being energetic, optimistic, and ___. :: vague | unsure | *cheerful | negative
+M Which of the following is similar in meaning to the word **dash**? :: Stroll | Run | *Sprint | Walk
+## Circle the right definition for the given word.
+M **surprised** :: angry | *seeing something unusual | interested | being tired
+M **disgust** :: information | detail | money | *anger
+M **gulf** :: island | *gap | entrance | partnership
+M **vague** :: pretty | useful | *unclear | dirty
+M **tense** :: lively | quiet | *worried | shocking
+M **bilingual** :: foreign | surprised | poison | *using two languages
+M **mirror** :: It is used for cooking. | It gets very hot. | We can find it in the forest. | *You can see yourself in it.
+M **totally** :: never | always | *fully | sometimes
+M **nowadays** :: in the future | *now | in the past | yesterday
+M **fashionable** :: *popular | natural | open | disgusting
+## Write the word that best fits each sentence.
+bank: attribute, disgust
+W Which of your wife's ___ do you like most? = attributes / attribute
+W Those kinds of bugs ___ me. = disgust
+bank: bilingual, foreign
+W I didn't realize Sam was ___ and spoke French too! = bilingual
+W It is not difficult to see ___ tourists at the market. = foreign
+bank: dash, apart
+W The dog ___ about the yard. = dashed / dashes / dash
+W I have never been ___ from my family for longer than just a few hours. = apart
+bank: natural, vague
+W The terms of the contract seem very ___. = vague
+W All of the ingredients in this product are ___. = natural
+bank: nowadays, fashionable
+W My sister is very ___ and wears the latest trends. = fashionable
+W ___, I don't usually go to the mall. = nowadays
+bank: participant, tense
+W Each ___ will receive a t-shirt and a sticker. = participant
+W Everyone was very ___ before they announced the winner. = tense
+bank: ritual, mirror
+W If you break a ___, you will get seven years of bad luck. = mirror
+W The athlete has a pre-game ___ that he does before every game. = ritual
+bank: spoken, totally
+W The idea Sally suggested was ___ new. = totally
+W Even though it was a ___ agreement, it should be honored. = spoken
+bank: sport, gulf
+W This ___ requires very little physical strength. = sport
+W I never noticed the ___ between the boss and me. = gulf
+bank: surprised, completely
+W We were ___ at the number of people who attended the festival. = surprised
+W The performers are ___ different from last year's. = completely
+
+# UNIT 7
+## Circle the word that fits the definition.
+M **something difficult that you have to do** :: condition | sense | *challenge | divide
+M **the son of a king** :: *prince | expert | famous | force
+M **to do something to help succeed** :: *contribute | sudden | harm | peace
+M **for this reason** :: allow | *therefore | announce | beside
+M **to stop someone from getting hurt** :: claim | *protect | lay | difference
+## Write the word that is similar in meaning to the bold part.
+W The child promised not to **hurt** our cat. = harm
+W Sarah **let** Tim go to the game. = allowed / allow
+W She was a **well-known** writer in our town. = famous
+W You should **say it's true** that you never lie. = claim
+W The food was **cut into smaller parts** so we could all eat. = divided / divide
+## Check the one that best fits the blank.
+M It wasn't right for the coach ___. :: *to make the race such a challenge | to allow me to keep a cat
+M My sister and I were fighting. ___ :: We announced the winners. | *My sister claimed she didn't like me.
+M Everyone knew her ___. :: because I stood beside her | *because she was famous
+M The man would not buy the bike ___. :: because of his difference | *because of its bad condition
+M No one could win against Sally ___. :: *because she was an expert | because she never used force
+M We were scared because the dog ___. :: *might harm us | might bring us peace
+M The police wanted ___. :: *to protect us from danger | to not make any sense
+M You are too sick to play outside. ___ :: Don't lay your feet on the table. | *Therefore, play inside.
+M She was surprised by ___. :: the expected amount contributed by the animals | *the sudden noise outside
+M Please be fair ___. :: when you meet the prince | *when you divide the land
+
+# UNIT 8
+## Write a word that is similar in meaning to the underlined word(s).
+W She looks {like someone that I know well}. = familiar ?? _ a _ i _ _ _ _
+W Drinking water is {something that she must do}. = necessary ?? _ e _ es _ _ _ _
+W He has an {idea} of how the machine works. = theory ?? _ he _ _ _
+W The {reason that I am doing this} is to help children. = purpose ?? p _ r _ _ _ _
+W My teacher will {make me want} to get good grades. = encourage ?? _ _ _ _ _ _ _ _ _ (me)
+W I {agree with} your idea. I think it will work. = accept ?? ac _ _ _ _
+W He is {running after} her. = chasing / chase ?? _ h _ _ _
+W There is a {big difference} between day and night. = contrast ?? c _ _ _ _ _ _ _
+W The Earth has a {solitary} moon. = single ?? _ i _ _ _ _
+## Circle the right word for the given definition.
+M **to say that it should be done** :: *propose | hang | require | tear
+M **to run after someone** :: *chase | arrange | attend | release
+M **a way that something is very different** :: grab | satisfy | accept | *contrast
+M **an idea about something** :: *theory | familiar | necessary | encourage
+M **the only one** :: pattern | *single | huge | attend
+## Check the one that best fits the blank.
+M It started to rain, ___. :: so it hung on the wall | *so I grabbed my umbrella
+M When she heard I was leaving, ___. :: *she proposed a party | she had huge fun
+M Don't pull on my shirt, or ___. :: *you might tear it | you might arrange it
+M If you try hard, ___. :: no one will agree | *you will be satisfied
+M When I catch fish, ___. :: *I usually release them back into the water | they require a good dinner
+
+# UNIT 9
+## Circle the right definition for the given word.
+M **hear** :: to use your hands | to use your eyes | to use your mouth | *to use your ears
+M **school** :: *a place to learn | a place to sleep | a place to cook | a place to shop
+M **hospital** :: a place to borrow money | a place to play | *a place for sick people | a place to have a party
+M **cat** :: a food | a game | *an animal | a TV show
+M **pull** :: *to move toward you | to push away | to run | to kick
+## Circle the two words in each group that are most closely related.
+P bag | *window | *door | dog
+P *order | question | service | *command
+P hospital | *car | animal | *bus
+P inside | *open | down | *close
+P *look | *see | hear | taste
+## Write the word from the word bank that best fits each sentence.
+bank: dog, medical, animal, depend, help, leg, rabbit, friend, service, horse
+W Can you ___ me move this big box? = help
+W Gary went to the zoo and took a picture of every ___. = animal
+W Maria needs to go to the hospital to get ___ treatment. = medical
+W Babies ___ on their mothers for food. = depend
+W Before there were cars, a person rode a(n) ___ to get around. = horse
+W I will never go back to that restaurant because the ___ was very bad. = service
+W Ben cannot walk because he hurt his ___. = leg
+W The man at the magic show pulled a(n) ___ with two long white ears out of his hat. = rabbit
+W A good ___ is a person who will help you whenever you are in trouble. = friend
+W My sister walks her ___ every morning before she goes to school. = dog
+
+# UNIT 10
+## Write a word that is similar in meaning to the underlined word(s).
+W It is {very important} that you call your mother soon. = essential ?? _ ss _ n _ _ _ _
+W The {good thing} about being old is that you know many things. = benefit ?? _ ene _ _ _
+W I have {problems} with my science homework. = trouble ?? _ ro _ _ _ _
+W I am {sure} that she will come to his party. = certain ?? c _ r _ _ _ _
+W The {job} of the stove is to cook. = function ?? _ _ n _ _ _ _ _
+W That is the {place} where they met. = site ?? _ i _ _
+W I saw his {picture} on TV. = image ?? i _ _ _ _
+W The twins don't like to be {apart}. = separate / separated ?? s _ _ _ _ _ _ _
+W I like to {stay} at home on the weekends. = remain ?? r _ _ _ _ _
+W The {part near the rear of the dog's body} was wagging because he was happy. = tail ?? _ _ _ l
+## Write the word that best fits each sentence.
+bank: effect, benefit
+W The ___ of the rain was slippery roads. = effect
+W The ___ of waking up early is being at work on time. = benefit
+bank: primary, immediate
+W She had to make a(n) ___ phone call. = immediate
+W The ___ cause of my problems is laziness. = primary
+bank: rested, proud
+W He was ___ when he got the best score. = proud
+W We ___ in the shade of a tree. = rested
+bank: far, separate
+W Her new school is ___ from here. = far
+W She and her best friend hate to be in ___ classrooms. = separate
+bank: guard, remain
+W I have to ___ my money from my little brother. = guard
+W I have to ___ in school for four more years. = remain
+## Check the one that best fits the blank.
+M Every year for my birthday, ___. :: *I return to the site of my birth | my cat has a short tail
+M I believe her ___. :: because she has a chance to lie | *because she's certain of the facts
+M My new watch is great. ___ :: *It has many functions. | It causes me trouble.
+M I was afraid ___. :: *because I thought of a scary image of a snake | because I didn't focus on my work
+M I eat many fruits ___. :: *because they are essential for good health | because they taste like grass
+
+# UNIT 11
+## Check the better response to each question.
+M How do you stay warm during the winter? :: I like watching a lot of TV. | *I use an electric heater.
+M How often do you wash the dishes? :: I sometimes play after school. | *I do them every day after dinner.
+M What do you look like? :: *I am tall with long, black hair. | I have a dog.
+M Why are you sad today? :: I am wearing a purple shirt. | *I have a problem with my friends.
+M How often do you travel? :: *I visit a new country every year. | There is a spider on the table.
+## Check the one that best fits the blank.
+M Chicago seems like a small city, ___. :: *but many people live there | so I developed my film
+M Be careful when you run because ___. :: *there is ice on the street | there is never enough food
+M The house is very dirty, ___. :: but I will buy a battery | *so I will clean it this afternoon
+M It is important to study the past, ___. :: and my problem is I'm tired | *so that's why I like history classes
+M After my cat dies, ___. :: *I will eventually get a new pet | I think Thailand is my favorite country
+## Write the word from the word bank that best fits each sentence.
+bank: develop, nature, battery, think, advertise, fact, glass, aware, plastic, city
+W I need a(n) ___ for my camera. = battery
+W Do you prefer to be indoors or outside in ___? = nature
+W You should ___ before you make a decision. = think
+W He wants to ___ his language abilities, so he will study more. = develop
+W The company will ___ its new product. = advertise
+W There were pieces of ___ all over the floor after the baseball broke the window. = glass
+W What is a(n) ___ about the sun? = fact
+W It is important to be ___ of strange sounds when you are camping. = aware
+W More than one million people live in the ___. = city
+W I don't buy ___ water bottles because I have a reusable one made of glass. = plastic
+
+# UNIT 12
+## Circle the word that fits the definition.
+M **a person who paints, draws, or sculpts** :: magazine | article | *artist | alone
+M **to decide that something is good or bad** :: neighbor | *judge | meal | compare
+M **a way of doing something** :: *method | profit | professional | attitude
+M **how good something is** :: apartment | thin | *quality | stairs
+M **something used to make other things** :: great | symbol | *material | space
+## Write the word that is similar in meaning to the bold part.
+W The doctor gave his **expert and qualified** advice. = professional
+W I read a **regular publication** about sports. = magazine
+W He **looked at the differences between** two books. = compared / compare
+W She has a good **way of thinking** about things. = attitude
+W I don't like the **person who lives near me**. = neighbor / neighbour
+## Check the sentence that makes the most sense according to the bold word.
+M :: When you are **alone**, you are with another person. | *You can read **articles** in a newspaper.
+M :: *If you make a **profit**, you have more money than you did before. | If you have **professional** training, you can't do a difficult job.
+M :: The Earth is a very **thin** planet. | *If something is a **symbol**, it stands for something else.
+M :: *You can use **stairs** to go up inside a building. | Since she is a lawyer, people call my wife an **artist**.
+M :: *There are many **apartments** in one building. | Your **attitude** is the way you look.
+M :: You cannot get information from a **magazine**. | *If you **compare** two things, you say how they are different.
+M :: *If you **judge** something, you know if it is good or bad. | **Neighbors** are people who live far from you.
+M :: *A **meal** has food and a drink. | A **method** is something you cannot see.
+M :: A **symbol** is a picture of two different things. | *You must have **space** to add more things to a room.
+M :: If something has little **beauty**, it is very good. | *A **material** is used to make something else.
+
+# UNIT 13
+## Circle the right definition for the given word.
+M **salary** :: a system of beliefs | to lend something and get it back later | *the money one makes at a job | the center of a town
+M **former** :: *in the past | existing for a short time | to establish something | a system of beliefs
+M **accounting** :: to believe without proof | to try to get someone to act | *the management of finance | money for school
+M **practical** :: the way it used to be | *useful | to complain | a valuable collection
+M **borrow** :: to be wanted | *to take for a short time | a system of beliefs | to make a person feel stupid
+M **assume** :: *to believe without proof | useful | 25 cents | boring
+M **downtown** :: a group of letters or numbers | the money you make at a job | food with a lot of sugar | *the center of a city
+M **dull** :: *boring | to believe without proof | to take for a short time | to give, and receive back later
+M **treasure** :: money for school | to encourage | *a valuable collection | the center of a town
+M **temporary** :: a small amount of money | to establish | *existing for a short time | to give, and get back later
+## Fill each blank with another form of a word from the same sentence. (Example: A salaried worker gets a salary.)
+W You are there temporarily when you have a ___ job. = temporary
+W When he overcame his embarrassment, he was not ___ anymore. = embarrassed
+W She has a lot of investments because she ___ a lot of money. = invests / invested
+W If you were formerly called Jackson, then that was your ___ name. = former
+W A borrower is a person who ___s something. = borrow
+W This is my treasured nephew. He is like a ___ to me. = treasure
+## Write the word from the word bank that best fits each sentence.
+bank: urge, borrow, practical, appeal, downtown
+W If something is ___, you can use it often. = practical
+W You can ___ my hat, but you have to give it back to me. = borrow
+W I like living ___; it is an exciting place. = downtown
+W I ___ you to save money; you might need it later. = urge
+W Does flying ___ to you? I've always wanted to try it. = appeal
+
+# UNIT 14
+## Write a word that is similar in meaning to the underlined word(s).
+W He got a low score on the science {test}. = exam ?? _ x _ _
+W The evening was {filled with special things that made it different}. = magical ?? _ _ _ _ _ _ l
+W He loves to have the best {new machines or electrical equipment}. = technology ?? _ ec _ _ _ _ _ _ _
+W I only read the {plan for the story}. = outline ?? _ u _ _ _ _ _
+W The writer is good at giving {sentences about what someone looks like}. = descriptions ?? _ e _ _ _ _ _ _ _ _ _ s
+## Check the better response to each question.
+M Have you been to the local cinema? :: *Yes, I went there yesterday. | No, it is in the other city.
+M Will you go to the store? :: No, I saw it yesterday. | *Yes, I need a new hat.
+M Do you like the new coach? :: *Yes, he's very nice. | No, it is too expensive.
+M What was your favorite scene? :: *I didn't like any of them. | I bought it last week.
+M Did you buy the novel? :: Yes, he was very nice. | *No, someone gave it to me.
+## Check the one that best fits the blank.
+M I like to read, ___. :: *so I buy many novels | so I am a poet
+M He doesn't always use the best judgment, ___. :: so he prints his name | *so he makes some silly mistakes
+M He has many computers. ___ :: They are on sheets. | *He loves technology.
+M I don't play on the soccer team ___. :: *because I don't like the coach | because the outline is too long
+M She likes her teacher. ___ :: *He uses helpful examples. | He writes a lot of mail in class.
+M The movie was so boring. ___ :: They shouldn't have printed it. | *It needed more exciting scenes.
+M My dog won't bite you. ___ :: *I can control it. | He is taking an exam.
+M I need to buy some food, so ___. :: *I'm going to the store | I am over the limit
+M She doesn't like that book because ___. :: she goes to the local shop | *the examples are not clear enough
+M When he travels, ___. :: *he always takes a direct flight | he gives a description of airplanes
+
+# UNIT 15
+## Circle the word that fits the definition.
+M **something of value that is given to the winner** :: opportunity | *prize | risk | happen
+M **lucky** :: extreme | across | *fortunate | yet
+M **to eat** :: *consume | breathe | realize | observe
+M **the feeling of being afraid** :: length | *fear | happen | characteristic
+M **to do by chance** :: respond | realize | excite | *happen
+M **how long something is** :: *length | characteristic | wonder | mistake
+M **to let air in and out of your body** :: observe | *breathe | consume | excite
+M **something you did wrong** :: happen | fear | *mistake | risk
+M **up to this point** :: extreme | length | across | *yet
+M **to understand** :: *realize | breathe | respond | observe
+## Write the word that is similar in meaning to the bold part.
+W Sarah ran around the park to get ready for the **contest where people run against each other**. = race
+W Michael **saw** the accident that occurred today. = observed / observe
+W Renee knew there was a **chance of something bad happening** when she went swimming in the ocean. = risk
+W I had to walk **to the other side of** the school to get to my next class. = across
+W Brad chose not to **give an answer** when I asked about his weekend. = respond
+## Check the sentence that makes the most sense according to the bold word.
+M :: *Being tall is a **characteristic** of many trees. | I was **fortunate** because I received some useless gifts.
+M :: *Because he left work early, Carl had an **opportunity** to go to the concert. | I could feel the **length** of the air outside.
+M :: Angela felt **fear** when she got a good grade on her test. | *Our team won. We were **fortunate**.
+
+# UNIT 16
+## Write the word that best fits each sentence.
+bank: exchange, wear
+W Please ___ a white shirt to work tomorrow. = wear
+W Let's ___ email addresses. = exchange
+bank: community, university
+W My brother is a math professor at a ___. = university
+W My daughter teaches babies how to swim at our ___ center. = community
+bank: January, December
+W The beginning of the year is in ___. = January
+W We celebrate the end of the year in ___. = December
+bank: book, art
+W The author wrote a(n) ___ for his son. = book
+W The artist created a piece of ___ for the gallery. = art
+bank: dinner, home
+W It's snowing, so let's eat at ___. = home
+W We'll have chicken for ___ tonight. = dinner
+bank: clothes, family
+W My ___ flew on a plane to Hawaii on our vacation. = family
+W I have to wash my dirty ___ today. = clothes
+bank: year, together
+W Take your pet to a veterinarian at least once a ___. = year
+W Let's go to the dance ___. = together
+## Write a word that is similar in meaning to the underlined part.
+W The flower is {the color of blood}. = red ?? _ e _
+W I went to five countries in a {period of twelve months}. = year ?? _ _ a _
+W I {begin} the day by taking a shower and eating breakfast. = start ?? _ t _ _ _
+W The man is wearing a sweater that is {the color of growing grass}. = green ?? _ _ _ _ n
+W I drove here {starting in} the city. = from ?? f _ _ _
+## Choose the phrase that best fits each sentence.
+M My **family** includes my ___. :: in a week | in order to win the game | I go to sleep | *mother, father, and three sisters | for school
+M At the **end** of the day, ___. :: in a week | in order to win the game | *I go to sleep | mother, father, and three sisters | for school
+M Diane needs new **clothes** ___. :: in a week | in order to win the game | I go to sleep | mother, father, and three sisters | *for school
+M We have to work **together** ___. :: in a week | *in order to win the game | I go to sleep | mother, father, and three sisters | for school
+M There are **seven** days ___. :: *in a week | in order to win the game | I go to sleep | mother, father, and three sisters | for school
+
+# UNIT 17
+## Circle the right definition for the given word.
+M **available** :: to answer | to win | to decide | *able to get
+M **level** :: *a point on a scale | with much light | different | alone
+M **appreciate** :: to go away | to have fun | to use little of | *to know why an event is important
+M **season** :: a pool of liquid | *a part of the year | a high area of land | to move easily and continuously
+M **solution** :: straight ahead | to show choice between two things | reasonable or in a right way | *a way to solve a problem
+## Match the two parts to complete each word. Type the whole word.
+bank: te, cide, ir, ther, appear
+W dis + ___ = disappear / appear
+W fa + ___ = fair / ir
+W was + ___ = waste / te
+W de + ___ = decide / cide
+W whe + ___ = whether / ther
+## Write the word from the word bank that best fits each sentence.
+bank: hill, appreciate, puddles, response, solution
+W That ___ is too high to climb. = hill
+W We must find a ___ to the difficult problem. = solution
+W I asked you a question. What is your ___? = response
+W The rain formed ___ on the road. = puddles
+W Do you ___ the thought that went into the gifts you got? = appreciate
+## Check the one that best fits the blank.
+M Every New Year's Eve, we ___. :: *celebrate with friends | enjoy the change of the season
+M I put on my sunglasses because ___. :: *the sun was so bright | a lone man stood on the road
+M Do you want chicken, ___? :: whether it happens or not | *or do you want something else
+M If we try hard, we can ___. :: *beat the other team | waste our time
+M Let's turn around and go back, ___. :: *not forward | to the last season
+
+# UNIT 18
+## Circle the word that best fits the given definition.
+M **a clear liquid** :: *water | orange juice | coffee | milkshake
+M **a yellow fruit** :: *banana | coconut | lime | grape
+M **the condition of the body** :: diet | recipe | mask | *health
+M **a sweet food** :: fish | potato | *chocolate | water
+M **a place to order food and eat it** :: museum | *restaurant | clothing store | swimming pool
+## Circle the word that is opposite in meaning to the given word.
+M **disgusting** :: exciting | soft | *delicious | simple
+M **awful** :: sticky | *great | hot | soft
+M **never** :: *always | sometimes | rarely | maybe
+M **ordinary** :: sour | bumpy | healthy | *special
+M **answer** :: walk | *ask | wipe | create
+## Write a word that is similar in meaning to the underlined word(s).
+W They grow {orange vegetables} in their garden. = carrots / carrot ?? _ _ r _ _ t _
+W My mom bought a lot of {things you eat} at the grocery store. = food ?? _ o _ _
+W Do you like white or wheat {food made from flour and water}? = bread ?? _ _ e _ _
+W A healthy {group of foods that are regularly eaten} has a balance of the five food groups. = diet ?? _ i _ _
+W Do you have a {set of cooking instructions} for spaghetti sauce? = recipe ?? _ _ c i _ _
+W Oranges {have} a lot of vitamins. = contain ?? _ o _ _ _ _ n
+W I like {food that grows on trees} better than vegetables. = fruit ?? _ _ u _ _
+W Did you know that a {bird} lays eggs? = chicken ?? _ _ _ c k _ _
+W I want to {put food in my mouth} because I'm so hungry! = eat ?? _ _ t
+W That bakery makes the best ice cream {dessert}! = cake ?? _ _ k _
+
+# UNIT 19
+## Circle the right definition for the given word.
+M **mention** :: *to say | to look at | to not believed | to be happy
+M **social** :: about many countries | not dead | *about many people | about a different country
+M **lawyer** :: to be treated unfairly | *a person who works with the law | leader | a part of the body
+M **however** :: the last part | part of a tree | a rule | *but
+M **bother** :: to look for new places | *to make the effort to do something | to talk about something | to not believe
+## Write the word that is similar in meaning to the bold part.
+W He is **not dead**; I saw him yesterday. = alive
+W Did anyone **make the effort** to do their homework? = bother / bothered
+W The **group of workers** helped him with his work. = staff
+W The chair is made of **the material trees are made of**. = wood
+W He gave a **talk to a group of people** at the meeting. = speech
+## Write the word from the word bank that best fits each blank in the story.
+bank: mentioned, however, policy, staff, speech, bothered, conclusion, injustice, bones, doubt
+W My teacher's name is Mrs. Smith. Yesterday, she gave a(n) ___ to our class. = speech
+W She said there was a new ___ about the school diet. No one is allowed to eat cookies anymore! = policy
+W The school's ___ decided that their students didn't eat healthily. = staff
+W Everyone will have to drink a cup of milk at lunch. She said milk gives our bodies stronger ___. = bones
+W She also ___ that sugar is bad for us. = mentioned
+W She said she had no ___ that we would all feel better. = doubt
+W We all thought that it was an ___. = injustice
+W But at the ___ of class, she told us one more thing, "It was a joke!" = conclusion
+W ___, no one thought that it was very funny. = however
+W And no students ___ to laugh. = bothered
+
+# UNIT 20
+## Circle the right definition for the given word.
+M **achieve** :: to think about something | *to get something | to tell someone what to do | to break into pieces
+M **reflect** :: to tell someone what to do | to think about something | to damage something very badly | *to send back an image
+M **opinion** :: *a thought | a plant | an animal | a fight
+M **already** :: not made up | *before a certain time | more than is needed | very simple
+M **goal** :: a thought about someone or something | a fight between groups of people | *something you work toward | a small amount of something
+## Write the word from the word bank that best fits each sentence.
+bank: meat, war, serve, regard, destroy
+W Chicken, pork, and beef are all kinds of ___. = meat
+W Don't drop the glass bowl. You will ___ it. = destroy
+W Restaurants often ___ tea and coffee with breakfast. = serve
+W Many teachers ___ their students as smart kids. = regard
+W It is sad when two countries start a ___ with each other. = war
+## Check the sentence that makes the most sense according to the bold word.
+M :: A **basic** tool has many parts. | *If a toy is **worth** $1, it costs $1.
+M :: *Anyone can pet a **real** dog. | If a man has **extra** socks, he does not have enough.
+M :: *It is not smart to **lie** to your parents. | People **consider** potatoes to be a fruit.
+M :: If a bike is **worth** $50, it costs much less. | *When you eat **vegetables**, you are eating plants.
+M :: When a teacher **advises** her students, she does not help them. | *Some people **entertain** others by telling funny stories.
+M :: *If a boy **considers** studying, he is thinking about doing it. | Many people like inventing new types of **vegetables**.
+M :: *A **basic** answer is a simple one. | A **bit** of food is a lot of it.
+M :: *If a girl brings **extra** paper, she has more than she needs. | People **entertain** others to make them sad.
+M :: People believe others who **lie** often. | *When you **advise** your friend, you tell him what to do.
+M :: A **real** story never happened. | *A **bit** of paper is a small piece.
+
+# UNIT 21
+## Write the word from the word bank that best fits each blank in the story.
+bank: locate, hero, pain, hurried, clerk
+W I went to the video store last night. I wanted to ___ a DVD. = locate
+W I didn't know the name of the movie, so I told the ___ what it was about. = clerk
+W I told her there was a ___ who could fly = hero
+W and nothing caused him ___. = pain
+W She went to the shelf and brought it to me. Then I ___ home to watch it. = hurried
+## Check the one that best fits the blank.
+M When I went to the hospital, ___. :: *the nurse gave me medicine | all the doctors and nurses will leave
+M He arrived on time, but Sarah won't be here ___. :: *until much later | leaves in the morning
+M I really like that writer. He wrote an ___. :: unusual piece of music | *excellent book
+M After I dropped the book on my foot, ___. :: *I was in pain | I hurried home
+M He did not want to go to the party. He ___. :: appeared ready to go | *refused to get into the car
+## Check the sentence that makes the most sense according to the bold word.
+M :: *Because the **base** of the lamp was broken, it could not stand up. | I decided to **leave** early so that I could be late.
+M :: The roof was at the **base** of the house. | *I had an **operation** to fix my broken nose.
+M :: The **various** movies were all the same. | *I like dogs; I don't like most animals, **though**.
+M :: *I will **leave** early in the morning to catch my plane. | Her grade was **excellent** because she failed the test.
+M :: **Though** I was rich, I bought a lot of cars. | *I made an **effort** to get the job done.
+M :: *He never used his **brain** when he faced problems! | The job **appeared** very quickly.
+M :: *I **entered** the house through the door. | A **nurse** does not need training.
+M :: *She **appeared** very happy on her birthday. | You do not need to use your **brain** to think.
+M :: *I **informed** him of the new rules. | I **entered** the room into the garden.
+M :: The rock **informed** me that I was too heavy. | *There were **various** things to do at the event.
+
+# UNIT 22
+## Circle the word that fits the definition.
+M **to take something that does not belong to you** :: *steal | include | amaze | plate
+M **to happen** :: manage | set | deliver | *occur
+M **to make someone feel better** :: reward | earn | *comfort | contact
+M **to get** :: *receive | gate | charge | actual
+M **a person who buys something** :: opposite | mystery | *customer | thief
+## Check the sentence that makes the most sense according to the bold word.
+M :: If I **receive** a present, I give someone something. | *If you **steal** money, you can get in trouble.
+M :: When you **contact** many people, you stay away from them. | *If a woman is sad, someone should **comfort** her.
+M :: He was given a **reward** for his poor work performance. | *You eat dinner off a **plate**.
+M :: *Everything that is for sale has a **charge**. | A **customer** sells things to people.
+M :: If you **earn** something, you give it to someone. | *Postal carriers **deliver** mail from the post office to houses.
+## Check the better response to each question.
+M Who should manage the classroom? :: *The teacher should be in charge. | The students should go to the classroom.
+M When did the theft occur? :: *It happened this afternoon. | It stopped early.
+M What is the actual number of people there? :: *There are 31,872 people there. | There are a lot of people there.
+M Did that movie amaze you? :: Yes, I had seen it many times before. | *Yes, the ending surprised me very much.
+M Where should I set this book? :: *Put it on the bookshelf. | It came from the library.
+M Does the wall have a gate? :: *Yes, and it is often locked. | Yes, the wall is very high.
+M Does the book include a CD? :: No, it is inside the book. | *No, we must buy the extra CD.
+M Has he received my present? :: *He got it yesterday. | He sent it to you yesterday.
+M What happened to the plate? :: *It broke when I dropped it. | It helped me with my homework.
+M Did you hear the news about the thief? :: *He stole some expensive diamonds from the jewelry store. | There was a person buying something.
+
+# UNIT 23
+## Write a word that is similar in meaning to the underlined word(s).
+W I need to find the other sock that {is the same as} this one. = matches / match ?? _ a _ _ _ es
+W Please {take away} your feet from the table. = remove ?? _ em _ _ _
+W This is a(n) {very normal} morning. Nothing bad has happened. = average ?? _ ve _ _ _ _
+W The bell {rang}, so we changed classes. = sounded ?? so _ _ _ ed
+W William wanted to {go forward}, but a wall stopped him. = advance ?? _ dv _ _ _ _
+W Clara is a {person in a group} of the running club. = member ?? _ _ _ _ _ r
+W Jesse is a very good {sports player}. = athlete ?? _ t _ _ _ _ _
+W What is your favorite {class}? = course ?? _ _ _ _ s _
+W He was a {person taking a ride} on the ship. = passenger ?? _ a _ _ _ _ _ _ _
+W What {kind of character} does Ted have? = personality ?? _ _ _ _ _ _ _ _ _ t _
+## Check the sentence that makes the most sense according to the bold word.
+M :: I was **behind** the winner, so I won the race! | ***Webs** are made by spiders.
+M :: *Reading increases your **mental** activity. | We **removed** the city last week.
+M :: *My shoes were **behind** the couch. | This **mental** exercise makes my arms tired.
+M :: Have you ever found a bird's **web**? | *I **lowered** the box onto the ground.
+M :: We **moved** up to a lower level. | *Be sure to **remove** the trash from the house.
+## Circle the word that fits the definition.
+M **to move through water** :: lower | average | advance | *swim
+M **something nice to read** :: *poem | web | member | behind
+M **the condition free from any danger** :: shoot | *safety | athlete | personality
+M **a metal or wooden stick used to support things** :: *pole | remove | passenger | sound
+M **the way you act** :: mental | match | course | *behavior
+
+# UNIT 24
+## Circle the right definition for the given word.
+M **probably** :: slowly | always | never | *likely
+M **lack** :: *to not have enough | to try to make people act | to have many parts | to do activities to be healthy
+M **term** :: available for everyone | to help something work | a thing that happens | *a word for something
+M **unite** :: a person who dislikes | relationship between people who are friends | *to work together | to do something to entertain
+M **task** :: a small pin | a group of people | *an assigned job | a table to eat at
+## Match the two parts to complete each word. Type the whole word.
+bank: cise, tion, ike, ure, form
+W per + ___ = perform / form
+W str + ___ = strike / ike
+W direc + ___ = direction / tion
+W exer + ___ = exercise / cise
+W press + ___ = pressure / ure
+## Check the one that best fits the blank.
+M They've known each other for years ___. :: *and have a good friendship | so they were buried under the snow
+M I don't know where we are. ___ :: *We need a guide. | Let's perform right now.
+M The concert tonight ___. :: will strike the wall | *will be a fun event
+M I gave him money because ___. :: *I support his company | he didn't do any work
+M At the end of her speech, ___. :: *don't forget to cheer loudly | fit into your clothes
+M You probably don't have to pay to get in when ___. :: you go to a movie | *you go to a public park
+M You must think hard because ___. :: I am under pressure | *the problem is complex
+M Glad is ___. :: *another term for happy | the way people unite
+M The artist made his art ___. :: *from a block of wood | the people cheered for victory
+M He thought the book was boring. ___ :: *He was a critic of it. | He really enjoyed it.
+
+# UNIT 25
+## Circle the word that fits the definition.
+M **to remember someone or something** :: mix | range | populate | *recognize
+M **the sharp end of a stick** :: instance | regular | *tip | environment
+M **large from side to side** :: *wide | period | produce | factory
+M **to include as an important part** :: sign | medicine | *involve | organize
+M **to make or create** :: feature | *produce | associate | tradition
+## Write the word from the word bank that best fits each sentence.
+bank: produce, sign, populate, period, range
+W Large companies can ___ many products. = produce
+W I offered her a ___ of choices from one to ten. = range
+W How many people ___ this area? = populate
+W Give me a ___ if you need help. = sign
+W This ___ will last for one hour. = period
+## Check the sentence that makes the most sense according to the bold word.
+M :: When you **mix** things, you take them somewhere. | *They make toys in a toy **factory**.
+M :: *A **feature** of this computer is its small size. | Every part of the world is heavily **populated**.
+M :: *We put the **trash** outside so it could be taken away. | We ate chicken once, so now it is a **tradition**.
+M :: You can dance on the **tip** of a stick. | *Doing a book report **involves** reading.
+M :: The garbage truck came and **produced** some sunshine. | *I **associate** dogs with good pets.
+M :: *You **recognize** someone whom you have already met. | Children **range** in age from 20 to 40 years old.
+M :: I hid the **sign** so that we could all see it. | *I have a **regular** schedule. It doesn't change.
+M :: It is easy to choose when there is a **wide** range of products. | *Don't forget to **organize** a meeting for next week.
+M :: The clothing store had a sale on **medicine**. | *Our **environment** has many plants and animals.
+M :: *An **instance** of kindness is sharing food. | A second is a long **period** of time.
+
+# UNIT 26
+## Circle the word that fits the definition.
+M **to keep something going** :: *maintain | react | standard | prove
+M **not this one or that one** :: *neither | further | along | situated
+M **people and how they act** :: otherwise | *society | advice | climb
+M **describing the body** :: final | drop | *physical | attention
+M **to make someone interested** :: imply | suggest | *attract | ride
+## Write the word that is similar in meaning to the bold part.
+W In this **group of people**, wearing hats is common. = society
+W How did Clare **act** when you told her about the party? = react
+W I can jump higher than you. Watch me, and I will **show you that I can do** it. = prove
+W I've nearly finished the book. I'm on the **last** page. = final
+W I invited Jane and Lisa to my house, but **not Jane or Lisa** could come. = neither
+## Write the word that best fits each sentence.
+bank: suggest, advice
+W Can I give you some ___? = advice
+W I ___ that you do your homework before you go out. = suggest
+bank: situated, attention
+W I got everyone's ___ with my new dress. = attention
+W Where is your office ___ in the building? = situated
+bank: dropped, standard
+W The ___ of his work is very high. = standard
+W I accidentally ___ my phone in the snow. = dropped
+bank: attracted, reacted
+W He ___ my attention by waving to me. = attracted
+W She ___ badly to the news. = reacted
+bank: further, along
+W How much ___ is the beach? I'm tired! = further
+W We walked ___ the path for two hours. = along
+## Check the one that best fits the blank.
+M She was angry when ___. :: *he implied that she was not smart | he proved that she was right
+M If you want to win the race, you need to ___. :: *be in good physical condition | gain more weight
+M His advice was that I should play sports, so I ___. :: *thought about playing football | watched more television
+M The sound of the car's horn ___. :: *got everyone's attention | proved something
+M Are we nearly at Jack's house? ___ :: *It's much further down the road. | He wants my advice.
+
+# UNIT 27
+## Circle the right definition for the given word.
+M **gift** :: somewhere you go | *something you give | someone at a doctor | something you think about
+M **spider** :: *an eight-legged insect | a secret agent | an athlete | a cooking appliance
+M **figure out** :: to see many things | *to find an answer | a need to eat | to work well
+M **quite** :: to feel awake | instead | to look at | *very much
+M **puzzle** :: sand | to be gone a long time | in fact | *a difficult question
+M **deal** :: a lot of information | *an agreement with another person | a game | to want to do one thing but not another
+M **hunger** :: *a strong need for food | a long trip to a place | when you feel awake | something worth a lot of money
+M **desert** :: *a place without water | something you give someone | in fact | something that is not correct
+M **effective** :: to think in your head | to go somewhere | to choose something | *working very well
+M **coast** :: to look at something | to see many things | the ground moving | *the edge of the ocean
+## Check the better response to each question.
+M Which would you have, juice or water? :: *I would like water, please. | Yes, thank you.
+M Where did you go on your trip? :: *We went to Rome. | We like to stay home.
+M Do you enjoy solving puzzles? :: They don't taste very good. | *Yes, I think they are fun.
+M Try to imagine what your future husband or wife will look like. :: *That's quite difficult. | OK, I will go there tomorrow.
+M Have you studied Spanish? I'm a little worried about taking the class. :: *Actually, it's not as hard as you think. | Actually, I would rather sleep now.
+## Write the word that best fits each sentence.
+bank: imagine, gift
+W I have a ___ for you. = gift
+W Can you ___ what it is? = imagine
+bank: coast, desert
+W I like to watch the ocean at the ___. = coast
+W It is hot in the ___. = desert
+bank: bite, hunger
+W Having dinner will make my ___ go away. = hunger
+W Be careful around those dogs; they might ___ you. = bite
+bank: tour, journey
+W I would like to take a ___ of the capital city sometime. = tour
+W I went on a ___ around the world last year. = journey
+bank: examine, quite
+W I think this dress is ___ pretty. = quite
+W ___ your paper to check for mistakes. = examine
+
+# UNIT 28
+## Write the word from the word bank that best fits each sentence.
+bank: list, professor, band, barely, schedule, predict, message, boring, rush, garbage
+W If you don't understand the class, you should ask your ___ for help. = professor
+W I could ___ hear his speech because of all the noise. = barely
+W I ___ that tomorrow will be a good day. = predict
+W There was a lot of ___ in his closet. = garbage
+W I made a ___ of things I want for my birthday. = list
+W I think that this TV show is ___. Let's watch something else. = boring
+W Have you ever heard this ___? I really like its music. = band
+W Do you have time in your ___ to come over this week? = schedule
+W If I am not home when you call, just leave a ___. = message
+W If you wake up early, you don't need to ___ to get to school. = rush
+## Circle the two words in each group that are most closely related.
+P cancel | *see | *notice | own
+P *band | boring | *instrument | predict
+P magic | rush | *tour | *trip
+P *give | within | storm | *share
+P *schedule | message | stage | *list
+## Check the one that best fits the blank.
+M I don't like this show. ___ :: *It is very boring. | It is a long list.
+M Suddenly, the sun started shining. ___ :: We felt sad. | *It was like magic.
+M The man read the weather report. ___ :: Then he woke up. | *It predicted rain.
+M I have many things to do today. ___ :: *My schedule is full. | There is no need to rush.
+M When the play started, ___. :: *the actors walked onto the stage | everybody left
+
+# UNIT 29
+## Circle the answer that best fits the question.
+M If you are unusual, you are ___. :: funny | *different | dishonest | sleepy
+M If someone is too talkative during a movie, then others may ___. :: get sleepy | *get angry | start to sing | join in
+M If someone has shivers, what should they do? :: Stop running | *Put on a sweater | Be quiet | Sit down
+M What would someone consider a burden? :: *Working two jobs | A happy child | Resting | Taking a walk
+M If someone exercised a moderate amount, they would be ___. :: stressed | *healthy | very ill | a good leader
+M Who would you probably see at a meeting? :: *The people you work with | The police | Your father | Your barber
+M Where is it safe to dive? :: From a tree | *In a deep pool | Off the roof of your house | From a moving car
+M What is a boat most likely to tow behind it? :: A trailer | *A water skier | A fisherman | A rocket
+## Circle the one that is similar in meaning to the given word.
+M **fragile** :: sturdy | strong | robust | *weak
+M **shiver** :: jump | fall | *shake | stand
+M **payment** :: *money | recent | waves | spend
+M **overwhelm** :: *too much | not enough | completed | unfinished
+M **sociable** :: rude | *friendly | cunning | wise
+M **craft** :: to bend | *to make | to ruin | to stir
+M **usual** :: public | dramatic | *common | parent
+M **dive** :: *go down headfirst | jump high | run quickly | walk backwards
+M **merge** :: to pull apart | to float | to carry | *to combine
+M **burden** :: a deal | a resolution | an order | *a hard responsibility
+
+# UNIT 30
+## Circle the right definition for the given word.
+M **pocket** :: higher | the top layer | *a part of your clothing | to look at
+M **inside** :: in front | *the inner part | proof | someone very good at something
+M **proper** :: a strong feeling | to treat the same | *correct | in the middle
+M **different** :: not influenced | *not the same | to show how to do | a phrase with a different meaning
+M **memory** :: a bag in clothes | a normal thing | how much money | *something you remember
+M **idiom** :: higher | *a meaning different from its words | facts that prove something | to look carefully
+M **amount** :: *how much there is | a part of something larger | to treat the same | the right thing to do
+M **honesty** :: the top of something | to learn about something | in front of something | *the quality of being truthful
+M **master** :: a way of acting | *someone who is very good at something | to show how to do something | a feeling that something is correct or true
+M **for sale** :: to give something to someone | *can be bought | something that happens a lot | something you remember
+## Check the better response to each question.
+M Is his picture above mine? :: Yes, it is much lower than yours. | *Yes, it is much higher than yours.
+M Should we go straight ahead to get to your house? :: *No, we must turn left. | No, it is in front of us.
+M Is this the correct amount? :: *No, you must pay more money. | No, that is the wrong answer.
+M What is your belief about ghosts? :: *I think they are real. | There are many movies about ghosts.
+M Did he put the table in the center of the room? :: Yes, it is against the wall. | *Yes, it is right in the middle.
+M Is lightning common here? :: No, it happens all the time. | *No, it never happens here.
+M Can you demonstrate how to solve the problem? :: *Yes, I can show you. | No, I know how to do it.
+M Do you have evidence to prove it? :: *Yes, I have a news article. | Yes, I think that I'm a nice person.
+M How much did your shirt cost? :: *It was on sale for $15. | I bought it at the mall last week.
+M Will he be an independent leader? :: Yes, he always does what other people do. | *Yes, he makes his own decisions.
