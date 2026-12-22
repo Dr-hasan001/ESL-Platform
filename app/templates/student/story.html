@@ -3,187 +3,187 @@
 
 {% block extra_css %}
 <style>
-  .content { max-width: 860px; margin: 0 auto; }
+  /* Story page — design "A" (picked by Hassan 2026-12-23). Rules: docs/DESIGN_STANDARD.md */
+  .content { max-width: 860px; margin: 0 auto; --c: var(--cb); --tint: color-mix(in oklch, var(--cb) 10%, white); --tint2: color-mix(in oklch, var(--cb) 24%, white); --hair: 0 0 0 1px rgb(26 18 9 / .06); }
+  .story-wrap { scroll-margin-top: 110px; }
 
-  .story-card {
-    background: #FFFDF8;
-    border-radius: 24px;
-    padding: 3rem 3.5rem;
-    box-shadow: 0 6px 32px var(--shadow), 0 0 0 1px rgba(26,18,9,.05);
-    margin-bottom: 3rem;
+  /* meta chips */
+  .meta { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: -1.4rem 0 1.6rem; }
+  .meta span { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; font-weight: 800; color: var(--muted); background: #fff; padding: .4rem .8rem; border-radius: 999px; box-shadow: var(--hair); }
+  .meta svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ── Player (sticky) ───────────────────────────────────────── */
+  .player {
+    position: sticky; top: 12px; z-index: 20;
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px;
+    background: rgb(255 255 255 / .9); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-radius: 20px; padding: 12px 14px; margin-bottom: 14px;
+    box-shadow: 0 14px 40px rgb(26 18 9 / .12), var(--hair);
   }
-  .story-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.2rem;
-    font-weight: 900;
-    color: var(--ca);
-    font-style: italic;
-    margin-bottom: 1.8rem;
-    padding-bottom: 1.2rem;
-    border-bottom: 2px solid rgba(200,72,48,.12);
+  .play {
+    position: relative; width: 54px; height: 54px; border-radius: 50%; border: none; cursor: pointer;
+    background: var(--c); color: #fff; display: grid; place-items: center;
+    box-shadow: 0 6px 16px color-mix(in oklch, var(--c) 45%, transparent);
+    transition: transform .15s ease, background .25s ease; -webkit-tap-highlight-color: transparent;
   }
-  .story-body p {
-    font-size: 1.6rem;
-    line-height: 1.9;
-    color: var(--text);
-    margin-bottom: 1.6rem;
-    font-weight: 400;
+  .play svg { width: 22px; height: 22px; fill: currentColor; }
+  .play:active { transform: scale(.9); }
+  .play:focus-visible { outline: 3px solid var(--c); outline-offset: 3px; }
+  .play.playing { background: var(--ca); }
+  .play.playing::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; border: 2px solid var(--ca); opacity: .5; animation: ring 1.6s ease-out infinite; }
+  @keyframes ring { from { transform: scale(.92); opacity: .55; } to { transform: scale(1.22); opacity: 0; } }
+  .p-mid { min-width: 0; }
+  .p-title { font-size: .98rem; font-weight: 900; line-height: 1.2; }
+  .p-stat { font-size: .82rem; font-weight: 700; color: var(--muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .p-stat.turn { color: var(--cd); font-weight: 900; animation: blink 1s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .45; } }
+  .p-bar { height: 4px; border-radius: 4px; background: rgb(26 18 9 / .08); margin-top: 8px; overflow: hidden; }
+  .p-bar i { display: block; height: 100%; width: 0; background: var(--c); border-radius: 4px; transition: width .35s ease; }
+
+  /* speed: segmented control with a sliding indicator */
+  .seg { position: relative; display: inline-flex; background: rgb(26 18 9 / .055); border-radius: 13px; padding: 3px; }
+  .seg-ind { position: absolute; top: 3px; bottom: 3px; left: 0; width: 0; border-radius: 10px; background: #fff; box-shadow: 0 1px 5px rgb(26 18 9 / .16); transition: transform .28s cubic-bezier(.34,1.4,.64,1), width .28s ease; }
+  .seg button { position: relative; z-index: 1; border: none; background: none; cursor: pointer; font-family: 'Nunito', sans-serif; font-size: .86rem; font-weight: 800; color: var(--muted); padding: .55rem .8rem; min-height: 38px; border-radius: 10px; transition: color .2s, transform .12s; -webkit-tap-highlight-color: transparent; }
+  .seg button[aria-pressed="true"] { color: var(--text); }
+  .seg button:active { transform: scale(.95); }
+  .seg button:focus-visible { outline: 2px solid var(--c); outline-offset: 1px; }
+
+  /* ── Switches: Repeat after me / Arabic ─────────────────── */
+  .opts-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 2px 18px; }
+  .sw {
+    display: inline-flex; align-items: center; gap: .6rem; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent;
+    border: 1.5px solid rgb(26 18 9 / .1); background: #fff; color: var(--text);
+    font-family: 'Nunito', sans-serif; font-size: .95rem; font-weight: 800;
+    padding: .4rem .95rem .4rem .45rem; min-height: 46px; border-radius: 999px;
+    transition: background .25s ease, border-color .25s ease, color .25s ease, transform .12s ease, box-shadow .25s ease;
   }
+  .sw:hover { border-color: rgb(26 18 9 / .22); }
+  .sw:active { transform: scale(.96); }
+  .sw:focus-visible { outline: 3px solid var(--c); outline-offset: 2px; }
+  .sw[aria-checked="true"] { background: var(--tint); border-color: var(--tint2); color: var(--c); box-shadow: 0 4px 14px color-mix(in oklch, var(--c) 18%, transparent); }
+  .sw-track { position: relative; flex: none; width: 50px; height: 30px; border-radius: 999px; background: rgb(26 18 9 / .16); transition: background .25s ease; }
+  .sw[aria-checked="true"] .sw-track { background: var(--c); }
+  .sw-thumb {
+    position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 999px; background: #fff; color: rgb(26 18 9 / .45);
+    display: grid; place-items: center; box-shadow: 0 2px 5px rgb(0 0 0 / .25);
+    transition: left .32s cubic-bezier(.34,1.56,.64,1), width .18s ease, color .25s ease;
+  }
+  .sw[aria-checked="true"] .sw-thumb { left: 23px; color: var(--c); }
+  .sw:active .sw-thumb { width: 30px; }                        /* stretches while pressed */
+  .sw[aria-checked="true"]:active .sw-thumb { left: 17px; }
+  .sw-thumb svg { width: 14px; height: 14px; fill: currentColor; }
+  .sw-thumb .ain { font-family: 'Noto Sans Arabic', sans-serif; font-size: .8rem; font-weight: 700; line-height: 1; margin-top: -1px; }
+  .sw-track::after { content: ''; position: absolute; inset: -4px; border-radius: 999px; border: 2px solid var(--c); opacity: 0; pointer-events: none; }
+  .sw.pop .sw-track::after { animation: swPop .5s ease-out; }
+  @keyframes swPop { from { opacity: .6; transform: scale(.85); } to { opacity: 0; transform: scale(1.25); } }
+  .sw-text { white-space: nowrap; }
+  .sw-text .ar-lbl { font-family: 'Noto Sans Arabic', sans-serif; font-weight: 700; }
+  .opts-hint { font-size: .85rem; font-weight: 700; color: var(--muted); margin-left: auto; }
+  .opts-hint[lang="ar"] { font-family: 'Noto Sans Arabic', sans-serif; font-size: .92rem; color: var(--c); }
+
+  /* ── Story ─────────────────────────────────────────────────── */
+  .story-card { background: #fff; border-radius: 26px; padding: clamp(1.5rem, 4vw, 3rem) clamp(1.2rem, 5vw, 3.5rem); box-shadow: 0 6px 24px rgb(26 18 9 / .07), var(--hair); margin-bottom: 3.2rem; }
+  .story-title { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.3rem); font-weight: 900; color: var(--ca); font-style: italic; max-width: 66ch; margin: 0 auto 1.4rem; padding-bottom: 1rem; border-bottom: 2px solid rgb(200 72 48 / .12); }
+  .story-body { max-width: 66ch; margin: 0 auto; }
+  .story-body p { font-size: clamp(1.2rem, 1rem + .8vw, 1.5rem); line-height: 1.85; color: var(--text); margin: 0 0 1.2em; }
   .story-body p:last-child { margin-bottom: 0; }
-  .vocab {
-    font-weight: 800;
-    color: var(--ca);
-    background: rgba(200,72,48,.07);
-    padding: .05em .25em;
-    border-radius: 4px;
-  }
+  .vocab { font-weight: 800; color: var(--ca); text-decoration: underline; text-decoration-color: rgb(200 72 48 / .28); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  .story-body .sent { cursor: pointer; border-radius: 6px; padding: .06em 0; transition: background .2s ease, box-shadow .2s ease; -webkit-tap-highlight-color: transparent; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .story-body .sent:hover { background: rgb(26 18 9 / .045); }
+  .story-body .sent:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+  .story-body .sent.reading { background: #FFE7A3; box-shadow: 0 0 0 3px #FFE7A3; }
+  .story-body .sent.loading { background: rgb(255 231 163 / .5); }
 
-  .section-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+  /* Arabic of the tapped / playing sentence, opened right under it */
+  .tr-inline {
+    display: block; margin: .55em 0 .8em; padding: .75rem 1rem .8rem; border-radius: 16px;
+    background: var(--tint); border-right: 4px solid var(--c); font-size: 1rem; line-height: 1.5;
+    animation: trIn .24s ease-out;
+  }
+  @keyframes trIn { from { opacity: 0; transform: translateY(-6px); } }
+  .tr-inline .tr-ar { font-family: 'Noto Sans Arabic', sans-serif; font-size: clamp(1.2rem, 1.05rem + .6vw, 1.5rem); font-weight: 600; line-height: 1.85; color: var(--text); text-align: right; }
+  .tr-inline .tr-ar.none { font-size: 1rem; color: var(--muted); }
+  .tr-tools { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-top: .5rem; direction: ltr; }
+  .tr-tool {
+    display: inline-flex; align-items: center; gap: .35rem; border: none; cursor: pointer; -webkit-tap-highlight-color: transparent;
+    background: #fff; color: var(--c); box-shadow: var(--hair), 0 1px 3px rgb(26 18 9 / .08);
+    font-family: 'Nunito', sans-serif; font-size: .82rem; font-weight: 800; padding: .4rem .8rem; min-height: 36px; border-radius: 999px;
+    transition: transform .12s ease, background .2s;
+  }
+  .tr-tool:active { transform: scale(.94); }
+  .tr-tool:hover { background: rgb(255 255 255 / .7); }
+  .tr-tool svg { width: 16px; height: 16px; fill: currentColor; }
+  .tr-tool.x { color: var(--muted); padding: .4rem .65rem; }
+
+  /* ── Questions ─────────────────────────────────────────────── */
+  .section-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.4rem; }
   .section-header h2 { font-family: 'Playfair Display', serif; font-size: 1.9rem; font-weight: 700; white-space: nowrap; }
   .section-header h2 em { font-style: italic; color: var(--cb); }
   .section-line { flex: 1; height: 2px; background: linear-gradient(90deg, rgba(26,18,9,.1), transparent); border-radius: 1px; }
-
-  .score-bar {
-    background: #FFFDF8;
-    border-radius: 16px;
-    padding: 1.2rem 1.8rem;
-    box-shadow: 0 3px 16px var(--shadow), 0 0 0 1px rgba(26,18,9,.05);
-    margin-bottom: 2rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-  }
+  .score-bar { background: #fff; border-radius: 18px; padding: 1rem 1.5rem; box-shadow: 0 6px 20px rgb(26 18 9 / .07), var(--hair); margin-bottom: 1.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
   .score-label { font-size: .7rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
   .score-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--cb); }
   .score-progress { flex: 1; min-width: 120px; }
   .score-track { height: 6px; background: rgba(26,18,9,.08); border-radius: 3px; overflow: hidden; margin-top: .3rem; }
   .score-fill { height: 100%; width: 0%; border-radius: 3px; background: linear-gradient(90deg, var(--cb), var(--cd)); transition: width .6s cubic-bezier(.4,0,.2,1); }
-
-  .questions { display: flex; flex-direction: column; gap: 1.5rem; }
-  .q-card {
-    background: #FFFDF8;
-    border-radius: 20px;
-    padding: 2rem 2.2rem;
-    box-shadow: 0 4px 20px var(--shadow), 0 0 0 1px rgba(26,18,9,.05);
-    transition: box-shadow .2s ease;
-  }
-  .q-card.correct-card { box-shadow: 0 4px 20px rgba(42,107,61,.15), 0 0 0 2px var(--cd); }
-  .q-card.wrong-card   { box-shadow: 0 4px 20px rgba(200,72,48,.12), 0 0 0 2px var(--ca); }
-  .q-num { font-size: .68rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-bottom: .6rem; }
-  .q-text { font-size: 1.5rem; font-weight: 700; color: var(--text); line-height: 1.5; margin-bottom: 1.3rem; }
-  .q-options { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .questions { display: flex; flex-direction: column; gap: 1rem; }
+  .q-card { background: #fff; border-radius: 22px; padding: 1.4rem 1.5rem 1.5rem; box-shadow: 0 6px 20px rgb(26 18 9 / .07), var(--hair); transition: box-shadow .25s ease; }
+  .q-card.correct-card { box-shadow: 0 6px 20px rgba(42,107,61,.14), 0 0 0 2px var(--cd); }
+  .q-card.wrong-card   { box-shadow: 0 6px 20px rgba(200,72,48,.12), 0 0 0 2px var(--ca); }
+  .q-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-bottom: .55rem; }
+  .q-num { font-size: .72rem; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .q-text { font-size: 1.3rem; font-weight: 800; color: var(--text); line-height: 1.45; margin-bottom: 1rem; }
+  .q-card .tr-line { margin: -.5rem 0 1rem; }
+  .q-options { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
   .opt-btn {
-    font-family: 'Nunito', sans-serif;
-    font-size: 1.2rem;
-    font-weight: 600;
-    padding: .85em 1.1em;
-    border-radius: 12px;
-    border: 2px solid rgba(26,18,9,.1);
-    background: var(--bg);
-    color: var(--text);
-    cursor: pointer;
-    text-align: left;
-    line-height: 1.45;
-    transition: border-color .15s, background .15s, color .15s;
+    display: flex; align-items: center; gap: .75rem; text-align: left; cursor: pointer;
+    font-family: 'Nunito', sans-serif; font-size: 1.08rem; font-weight: 700; line-height: 1.4; color: var(--text);
+    padding: .75rem .9rem; min-height: 54px; border-radius: 14px; border: 1.5px solid rgb(26 18 9 / .1); background: var(--bg);
+    transition: border-color .15s, background .15s, color .15s, transform .12s;
   }
-  .opt-btn:hover:not(:disabled) { border-color: var(--cb); background: rgba(30,92,114,.05); }
+  .opt-btn strong { flex: none; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: #fff; box-shadow: var(--hair); font-size: .9rem; }
+  .opt-btn:hover:not(:disabled) { border-color: var(--cb); background: rgb(30 92 114 / .05); }
+  .opt-btn:active:not(:disabled) { transform: scale(.98); }
   .opt-btn:disabled { cursor: default; }
-  .opt-btn.correct { background: rgba(42,107,61,.1); border-color: var(--cd); color: var(--cd); font-weight: 800; }
-  .opt-btn.wrong   { background: rgba(200,72,48,.08); border-color: var(--ca); color: var(--ca); }
-  .q-feedback { margin-top: .9rem; font-size: 1.1rem; font-weight: 700; opacity: 0; transition: opacity .3s ease; }
+  .opt-btn.correct { background: rgb(42 107 61 / .1); border-color: var(--cd); color: var(--cd); font-weight: 800; }
+  .opt-btn.correct strong { background: var(--cd); color: #fff; }
+  .opt-btn.wrong { background: rgb(200 72 48 / .08); border-color: var(--ca); color: var(--ca); }
+  .opt-btn.wrong strong { background: var(--ca); color: #fff; }
+  .q-feedback { margin-top: .8rem; font-size: 1.05rem; font-weight: 800; opacity: 0; transition: opacity .3s ease; }
   .q-feedback.show { opacity: 1; }
   .q-feedback.ok  { color: var(--cd); }
   .q-feedback.bad { color: var(--ca); }
 
-  /* ── Read-aloud ─────────────────────────────────────────── */
-  .reader-bar {
-    position: sticky; top: .75rem; z-index: 6;
-    display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .9rem;
-    background: #fff; border-radius: 16px; padding: .75rem 1rem;
-    box-shadow: 0 4px 18px var(--shadow), 0 0 0 1px rgba(26,18,9,.06);
-    margin: -1rem 0 .7rem;
-  }
-  .reader-opts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem; margin: 0 .2rem 1.7rem; }
-  .rb-play {
-    font-family: 'Nunito', sans-serif; font-size: 1.05rem; font-weight: 800;
-    display: inline-flex; align-items: center; gap: .5rem;
-    padding: .6em 1.15em; border: none; border-radius: 999px; cursor: pointer;
-    background: var(--cb); color: #fff; min-height: 44px;
-  }
-  .rb-play:hover { filter: brightness(1.08); }
-  .rb-play.playing { background: var(--ca); }
-  .rb-icon { width: 1.05em; height: 1.05em; fill: currentColor; }
-  .rb-speed { display: inline-flex; background: var(--bg); border-radius: 999px; padding: 3px; border: 1px solid rgba(26,18,9,.08); }
-  .rb-speed button {
-    font-family: 'Nunito', sans-serif; font-size: .9rem; font-weight: 700;
-    border: none; background: transparent; color: var(--muted);
-    padding: .45em .85em; border-radius: 999px; cursor: pointer; min-height: 36px;
-  }
-  .rb-speed button[aria-pressed="true"] { background: #fff; color: var(--text); box-shadow: 0 1px 4px rgba(26,18,9,.15); }
-  .rb-echo { display: inline-flex; align-items: center; gap: .45rem; font-size: .95rem; font-weight: 700; color: var(--text); cursor: pointer; user-select: none; }
-  .rb-echo input { width: 1.15rem; height: 1.15rem; accent-color: var(--cb); cursor: pointer; }
-  .rb-hint { font-size: .88rem; color: var(--muted); font-weight: 600; }
-  .rb-turn { display: none; font-weight: 800; color: var(--cd); font-size: .95rem; }
-  .rb-turn.show { display: inline-flex; align-items: center; gap: .35rem; animation: rbPulse 1s ease-in-out infinite; }
-  @keyframes rbPulse { 50% { opacity: .45; } }
-
-  .story-body .sent { cursor: pointer; border-radius: 6px; transition: background .2s ease, box-shadow .2s ease; -webkit-tap-highlight-color: transparent; }
-  .story-body .sent:hover { background: rgba(30,92,114,.06); }
-  .story-body .sent:focus-visible { outline: 2px solid var(--cb); outline-offset: 2px; }
-  .story-body .sent.reading { background: #FFE7A3; box-shadow: 0 0 0 3px #FFE7A3; }
-  .story-body .sent.reading .vocab { background: rgba(200,72,48,.14); }
-  .story-body .sent.loading { background: rgba(255,231,163,.5); }
-
-  /* Arabic of the tapped sentence: a card pinned to the bottom of the screen */
-  .tr-panel {
-    position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 20;
-    width: min(760px, calc(100% - 1.5rem));
-    background: #fff; border-radius: 16px; padding: .85rem 1.1rem .95rem;
-    box-shadow: 0 10px 34px rgba(26,18,9,.22), 0 0 0 1px rgba(26,18,9,.06);
-    border-top: 4px solid var(--cb);
-  }
-  .tr-panel[hidden] { display: none; }
-  .tr-panel-en { font-size: .92rem; color: var(--muted); font-weight: 600; line-height: 1.5; padding-right: 2.2rem; }
-  .tr-panel-ar {
-    font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
-    font-size: 1.3rem; font-weight: 700; line-height: 1.8; color: var(--text); margin-top: .25rem;
-  }
-  .tr-panel-ar.hint { font-size: 1.05rem; color: var(--muted); font-weight: 600; }
-  .tr-panel-x {
-    position: absolute; top: .45rem; right: .5rem; width: 36px; height: 36px; border-radius: 50%;
-    border: none; background: var(--bg); color: var(--text); font-size: 1.2rem; cursor: pointer;
-  }
-  .story-body.tr-on { padding-bottom: 7rem; }
-  .q-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-bottom: .6rem; }
-  .q-top .q-num { margin-bottom: 0; }
-  .q-card .tr-line { margin: -.7rem 0 1.2rem; }
-
   @media (max-width: 700px) {
-    .tr-panel-ar { font-size: 1.15rem; }
-    .reader-bar { top: .4rem; margin: -.4rem -.4rem .6rem; padding: .5rem .6rem; gap: .5rem; flex-wrap: nowrap; }
-    .reader-bar:has(.rb-turn.show) { flex-wrap: wrap; }
-    .rb-play { padding: .55em .9em; font-size: .95rem; flex-shrink: 0; }
-    .rb-speed button { padding: .45em .6em; font-size: .85rem; }
-    .reader-opts { margin-bottom: 1.3rem; }
-    .story-card { padding: 2rem 1.5rem; }
-    .story-body p { font-size: 1.3rem; }
+    .player { top: 6px; gap: 10px; padding: 8px 10px; border-radius: 18px; }
+    .play { width: 46px; height: 46px; }
+    .p-title { font-size: .88rem; }
+    .p-stat { font-size: .74rem; }
+    .seg button { font-size: .74rem; padding: .45rem .5rem; min-height: 36px; }
+    .opts-hint { display: none; }
+    .opts-hint[lang="ar"] { display: block; width: 100%; margin: 0; }
+    .sw { font-size: .9rem; padding-right: .8rem; }
     .q-options { grid-template-columns: 1fr; }
-    .q-text { font-size: 1.25rem; }
-    .opt-btn { font-size: 1.05rem; }
+    .q-text { font-size: 1.15rem; }
     .section-header h2 { font-size: 1.5rem; }
-    .score-bar { padding: 1rem 1.25rem; }
+    .score-bar { padding: .9rem 1.2rem; }
   }
-  @media (max-width: 480px) {
-    #rbPlayLabel { display: none; }
-    .rb-play { width: 44px; height: 44px; padding: 0; justify-content: center; }
-    .story-card { padding: 1.5rem 1.1rem; }
-    .story-title { font-size: 1.6rem; margin-bottom: 1.2rem; }
-    .story-body p { font-size: 1.1rem; line-height: 1.75; }
-    .q-card { padding: 1.25rem 1.1rem; }
-    .q-text { font-size: 1.1rem; }
-    .opt-btn { font-size: .95rem; padding: .75em .85em; }
+  @media (max-width: 440px) {
+    .opts-row { gap: 8px; }
+    .sw { gap: .45rem; padding: .35rem .7rem .35rem .35rem; min-height: 44px; font-size: .84rem; }
+    .sw-track { width: 44px; height: 26px; }
+    .sw-thumb { width: 20px; height: 20px; }
+    .sw[aria-checked="true"] .sw-thumb { left: 21px; }
+    .sw:active .sw-thumb { width: 25px; }
+    .sw[aria-checked="true"]:active .sw-thumb { left: 16px; }
+  }
+  @media (max-width: 380px) {
+    .seg button { font-size: .7rem; padding: .45rem .4rem; }
+    .p-title { font-size: .82rem; }
+    .sw { font-size: .8rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .player *, .player *::after, .opts-row *, .opts-row *::after, .tr-inline, .story-body .sent { animation: none !important; transition: none !important; }
   }
 </style>
 {% endblock %}
@@ -205,37 +205,46 @@
 </header>
 
 <div class="content">
+  {% if story_html %}
+  {% set n_sent = story_html.count('class="sent"') %}
+  <div class="meta">
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>{{ n_sent }} sentences</span>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></svg>Listen to every sentence</span>
+    {% if story_questions %}<span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.2-2.5 3.9M12 17.2v.1"/></svg>{{ story_questions | length }} questions</span>{% endif %}
+  </div>
 
-  <div class="story-card">
+  <section class="player" id="readerBar" aria-label="Read aloud">
+    <button type="button" class="play" id="rbPlay" aria-label="Read the whole story aloud">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path id="rbIconPath" d="M8 5v14l11-7z"/></svg>
+    </button>
+    <div class="p-mid">
+      <div class="p-title" id="rbPlayLabel">Read all</div>
+      <div class="p-stat" id="rbStat" aria-live="polite">{{ n_sent }} sentences</div>
+      <div class="p-bar" aria-hidden="true"><i id="rbBar"></i></div>
+    </div>
+    <div class="seg rb-speed" role="group" aria-label="Reading speed">
+      <span class="seg-ind" aria-hidden="true"></span>
+      <button type="button" data-speed="0">Very slow</button>
+      <button type="button" data-speed="1">Slow</button>
+      <button type="button" data-speed="2">Normal</button>
+    </div>
+  </section>
+
+  <div class="opts-row">
+    <button type="button" class="sw" role="switch" aria-checked="false" id="rbEcho" title="After each sentence, a pause for you to say it aloud">
+      <span class="sw-track"><span class="sw-thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v7a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-2.1a7 7 0 0 0 6-6.9z"/></svg></span></span>
+      <span class="sw-text">Repeat after me</span>
+    </button>
+    <button type="button" class="sw" role="switch" aria-checked="false" id="rbAr" title="Show the Arabic of the sentence you tap">
+      <span class="sw-track"><span class="sw-thumb"><span class="ain" aria-hidden="true">ع</span></span></span>
+      <span class="sw-text">Arabic <span class="ar-lbl" lang="ar">· ترجمة</span></span>
+    </button>
+    <span class="opts-hint" id="rbHint">Tap any sentence to hear it. Tap again to hear it again.</span>
+  </div>
+  {% endif %}
+
+  <div class="story-card story-wrap">
     <div class="story-title">{{ story_title or unit.title or 'Story' }}</div>
-    {% if story_html %}
-    <div class="reader-bar" id="readerBar">
-      <button type="button" class="rb-play" id="rbPlay" aria-label="Read the whole story aloud">
-        <svg class="rb-icon" viewBox="0 0 24 24" aria-hidden="true"><path id="rbIconPath" d="M8 5v14l11-7z"/></svg>
-        <span id="rbPlayLabel">Read all</span>
-      </button>
-      <div class="rb-speed" role="group" aria-label="Reading speed">
-        <button type="button" data-speed="0">Very slow</button>
-        <button type="button" data-speed="1">Slow</button>
-        <button type="button" data-speed="2">Normal</button>
-      </div>
-      <span class="rb-turn" id="rbTurn" aria-live="polite">🎤 Your turn: say it</span>
-    </div>
-    <div class="reader-opts">
-      <label class="rb-echo" title="After each sentence, a pause for you to say it aloud">
-        <input type="checkbox" id="rbEcho"> 🎤 Repeat after me
-      </label>
-      <label class="rb-echo" title="Show the Arabic of the sentence you tap">
-        <input type="checkbox" id="rbAr"> <span class="tr-ain" aria-hidden="true">ع</span> ترجمة الجملة
-      </label>
-      <span class="rb-hint">Tap any sentence to hear it. Tap again to hear it again.</span>
-    </div>
-    {% endif %}
-    <div class="tr-panel" id="trPanel" hidden aria-live="polite">
-      <button type="button" class="tr-panel-x" id="trClose" aria-label="Hide translation">×</button>
-      <div class="tr-panel-en" id="trEn"></div>
-      <div class="tr-panel-ar" id="trAr" dir="rtl" lang="ar"></div>
-    </div>
     <div class="story-body">
       {% if story_html %}
         {{ story_html | safe }}
@@ -297,7 +306,7 @@ function buildQuestion(q, idx) {
     <div class="q-options">
       ${(q.opts || q.options || []).map((opt, i) => `
         <button class="opt-btn" data-idx="${i}">
-          <strong>${letters[i]}.</strong> ${opt}
+          <strong>${letters[i]}</strong><span>${opt}</span>
         </button>`).join('')}
     </div>
     <div class="q-feedback" id="fb-${idx}"></div>`;
@@ -340,77 +349,137 @@ if (questions.length) updateScore();
 // Each sentence has a recording made with a neural voice at a slow pace ("Slow").
 // "Very slow" and "Normal" change the playback speed of that recording (pitch kept).
 // If a recording is missing, the browser's own English voice reads the sentence.
+// With "Arabic" on, the Arabic of the tapped / playing sentence opens right under it.
 (function () {
   const sents = Array.from(document.querySelectorAll('.story-body .sent'));
   if (!sents.length) return;
   const RATES  = [0.8, 1.0, 1.33];   // playback rate of the slow recording
   const TTS    = [0.6, 0.75, 1.0];   // browser voice fallback
+  const SLOWER = 0.65;               // the "Slower" button under a translation
   const playBtn = document.getElementById('rbPlay');
   const playLabel = document.getElementById('rbPlayLabel');
   const iconPath = document.getElementById('rbIconPath');
-  const echoBox = document.getElementById('rbEcho');
-  const turn = document.getElementById('rbTurn');
-  const speedBtns = document.querySelectorAll('.rb-speed button');
+  const stat = document.getElementById('rbStat');
+  const bar = document.getElementById('rbBar');
+  const echoSw = document.getElementById('rbEcho');
+  const arSw = document.getElementById('rbAr');
+  const hint = document.getElementById('rbHint');
+  const seg = document.querySelector('.rb-speed');
+  const segInd = seg.querySelector('.seg-ind');
+  const speedBtns = seg.querySelectorAll('button');
   const PLAY = 'M8 5v14l11-7z', PAUSE = 'M6 5h4v14H6zM14 5h4v14h-4z';
+  const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
+  const HINT_EN = hint.textContent;
+  const store = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const read = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
 
-  let speed = parseInt(localStorage.getItem('read-speed') ?? '1', 10);
+  let speed = parseInt(read('read-speed') ?? '1', 10);
   if (!(speed in RATES)) speed = 1;
-  echoBox.checked = localStorage.getItem('read-echo') === '1';
   const audio = new Audio();
   audio.preload = 'auto';
   if ('preservesPitch' in audio) audio.preservesPitch = true;
-  let current = -1, playingAll = false, timer = null, runId = 0;
+  let current = -1, playingAll = false, timer = null, runId = 0, trFor = -1;
 
+  // ── switches ──
+  const isOn = sw => sw.getAttribute('aria-checked') === 'true';
+  function setSwitch(sw, on, animate) {
+    sw.setAttribute('aria-checked', String(on));
+    if (animate) {
+      sw.classList.remove('pop'); void sw.offsetWidth; sw.classList.add('pop');
+      if (navigator.vibrate) { try { navigator.vibrate(8); } catch (e) {} }
+    }
+  }
+  echoSw.addEventListener('click', () => { setSwitch(echoSw, !isOn(echoSw), true); store('read-echo', isOn(echoSw) ? '1' : '0'); });
+  arSw.addEventListener('click', () => setAr(!isOn(arSw), true));
+  setSwitch(echoSw, read('read-echo') === '1', false);
+
+  // ── speed (segmented control with sliding indicator) ──
+  function placeInd() {
+    const b = speedBtns[speed];
+    segInd.style.width = b.offsetWidth + 'px';
+    segInd.style.transform = `translateX(${b.offsetLeft}px)`;
+  }
   function setSpeed(i) {
     speed = i;
-    localStorage.setItem('read-speed', i);
+    store('read-speed', i);
     speedBtns.forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.speed === i)));
     audio.playbackRate = RATES[i];
+    placeInd();
   }
   speedBtns.forEach(b => b.addEventListener('click', () => setSpeed(+b.dataset.speed)));
   setSpeed(speed);
-  echoBox.addEventListener('change', () => localStorage.setItem('read-echo', echoBox.checked ? '1' : '0'));
+  window.addEventListener('resize', placeInd);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeInd);
 
+  // ── player status ──
   function setPlayingUI(on) {
     playBtn.classList.toggle('playing', on);
     iconPath.setAttribute('d', on ? PAUSE : PLAY);
+    playBtn.setAttribute('aria-label', on ? 'Stop reading' : 'Read the whole story aloud');
     playLabel.textContent = on ? 'Stop' : (current > 0 && current < sents.length - 1 ? 'Continue' : 'Read all');
   }
+  function setStat(i) {
+    stat.classList.remove('turn');
+    stat.textContent = i < 0 ? `${sents.length} sentences` : `Sentence ${i + 1} of ${sents.length}`;
+    bar.style.width = i < 0 ? '0' : ((i + 1) / sents.length * 100) + '%';
+  }
+  function showTurn(on) {
+    if (on) { stat.textContent = '🎤 Your turn: say it'; stat.classList.add('turn'); }
+    else if (stat.classList.contains('turn')) setStat(current);
+  }
+
+  // ── Arabic under the sentence ──
+  function resetHint() { hint.textContent = HINT_EN; hint.removeAttribute('lang'); hint.removeAttribute('dir'); }
+  function removeTr() { document.querySelectorAll('.tr-inline').forEach(e => e.remove()); trFor = -1; }
+  function showTr(i) {
+    if (!isOn(arSw) || i < 0 || trFor === i) return;
+    removeTr();
+    const s = sents[i];
+    const box = document.createElement('span');
+    box.className = 'tr-inline';
+    box.dir = 'rtl';
+    const ar = s.dataset.ar;
+    box.innerHTML =
+      `<span class="tr-ar" lang="ar" style="display:block"></span>` +
+      `<span class="tr-tools">` +
+      `<button type="button" class="tr-tool" data-a="again">${SPK} Again</button>` +
+      `<button type="button" class="tr-tool" data-a="slow">Slower</button>` +
+      `<button type="button" class="tr-tool x" data-a="close" aria-label="Hide this translation">✕</button></span>`;
+    const arEl = box.querySelector('.tr-ar');
+    arEl.textContent = ar || 'لا توجد ترجمة لهذه الجملة';
+    if (!ar) arEl.classList.add('none');
+    box.addEventListener('click', e => {
+      e.stopPropagation();
+      const b = e.target.closest('[data-a]');
+      if (!b) return;
+      if (b.dataset.a === 'close') { removeTr(); return; }
+      playSingle(i, b.dataset.a === 'slow');
+    });
+    s.after(box);
+    trFor = i;
+  }
+  function setAr(on, animate) {
+    setSwitch(arSw, on, animate);
+    store('readerAr', on ? '1' : '0');
+    if (!on) { removeTr(); resetHint(); return; }
+    const i = sents.findIndex(s => s.classList.contains('reading'));
+    if (i >= 0) showTr(i);
+    else if (trFor < 0) { hint.textContent = 'اضغط على أي جملة لترى ترجمتها تحتها.'; hint.lang = 'ar'; hint.dir = 'rtl'; }
+  }
+  if (read('readerAr') === '1') setAr(true, false);
+
   function mark(i) {
     sents.forEach(s => s.classList.remove('reading', 'loading'));
     if (i < 0) return;
-    showTr(i);
     sents[i].classList.add('reading');
-    const r = sents[i].getBoundingClientRect();
-    if (r.top < 90 || r.bottom > window.innerHeight - 40) sents[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setStat(i);
+    showTr(i);
+    if (hint.lang) resetHint();
+    const box = trFor === i ? sents[i].nextElementSibling : null;
+    const top = sents[i].getBoundingClientRect().top;
+    const bottom = (box || sents[i]).getBoundingClientRect().bottom;
+    if (top < 110 || bottom > window.innerHeight - 30) sents[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
-  // ── Arabic translation of the tapped / playing sentence ──
-  const arBox = document.getElementById('rbAr');
-  const panel = document.getElementById('trPanel');
-  const trEn = document.getElementById('trEn'), trAr = document.getElementById('trAr');
-  const body = document.querySelector('.story-body');
-  function showTr(i) {
-    if (!arBox.checked) return;
-    panel.hidden = false;
-    if (i < 0) {
-      trEn.textContent = '';
-      trAr.textContent = 'اضغط على أي جملة لترى ترجمتها هنا.';
-      trAr.classList.add('hint');
-      return;
-    }
-    trEn.textContent = sents[i].dataset.text;
-    trAr.textContent = sents[i].dataset.ar || '— لا توجد ترجمة لهذه الجملة —';
-    trAr.classList.remove('hint');
-  }
-  function setAr(on) {
-    arBox.checked = on;
-    body.classList.toggle('tr-on', on);
-    try { localStorage.setItem('readerAr', on ? '1' : '0'); } catch (e) {}
-    if (on) showTr(sents.findIndex(s => s.classList.contains('reading'))); else panel.hidden = true;
-  }
-  arBox.addEventListener('change', () => setAr(arBox.checked));
-  document.getElementById('trClose').addEventListener('click', () => setAr(false));
-  try { if (localStorage.getItem('readerAr') === '1') setAr(true); } catch (e) {}
 
   function stop() {
     runId++;
@@ -418,7 +487,7 @@ if (questions.length) updateScore();
     audio.pause();
     if (window.speechSynthesis) speechSynthesis.cancel();
     playingAll = false;
-    turn.classList.remove('show');
+    showTurn(false);
     setPlayingUI(false);
   }
 
@@ -432,11 +501,11 @@ if (questions.length) updateScore();
   }
   if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 
-  function speakFallback(text, done) {
+  function speakFallback(text, done, slower) {
     if (!window.speechSynthesis) { done(0); return; }
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'en-US'; if (voice) u.voice = voice;
-    u.rate = TTS[speed];
+    u.rate = slower ? 0.5 : TTS[speed];
     const t0 = Date.now();
     u.onend = () => done((Date.now() - t0) / 1000);
     u.onerror = () => done(0);
@@ -444,44 +513,52 @@ if (questions.length) updateScore();
   }
 
   // play sentence i; then(secondsTaken) runs when it ends
-  function playOne(i, then) {
+  function playOne(i, then, slower) {
     const my = ++runId;
     clearTimeout(timer);
-    turn.classList.remove('show');
+    showTurn(false);
     current = i;
     mark(i);
     const s = sents[i], url = s.dataset.audio;
     const finish = secs => { if (my === runId) then(secs); };
-    if (!url) { speakFallback(s.dataset.text, finish); return; }
+    if (!url) { speakFallback(s.dataset.text, finish, slower); return; }
     audio.onended = () => finish(audio.duration / audio.playbackRate || 0);
-    audio.onerror = () => { if (my === runId) speakFallback(s.dataset.text, finish); };
+    audio.onerror = () => { if (my === runId) speakFallback(s.dataset.text, finish, slower); };
     if (!audio.src.endsWith(url)) { audio.src = url; s.classList.add('loading'); }
     audio.currentTime = 0;
-    audio.playbackRate = RATES[speed];
-    audio.play().then(() => s.classList.remove('loading')).catch(() => { if (my === runId) speakFallback(s.dataset.text, finish); });
+    audio.playbackRate = slower ? SLOWER : RATES[speed];
+    audio.play().then(() => s.classList.remove('loading')).catch(() => { if (my === runId) speakFallback(s.dataset.text, finish, slower); });
     // warm the next recording so "Read all" has no gaps
     const next = sents[i + 1];
     if (next && next.dataset.audio) { const p = new Audio(); p.preload = 'auto'; p.src = next.dataset.audio; }
   }
 
   function afterSentence(i, secs) {
-    const echo = echoBox.checked;
+    const echo = isOn(echoSw);
     if (!playingAll) {
-      if (echo) { turn.classList.add('show'); timer = setTimeout(() => { turn.classList.remove('show'); mark(-1); }, Math.max(1500, secs * 1000 + 800)); }
+      if (echo) { showTurn(true); timer = setTimeout(() => { showTurn(false); mark(-1); }, Math.max(1500, secs * 1000 + 800)); }
       else timer = setTimeout(() => mark(-1), 400);
       return;
     }
-    if (i + 1 >= sents.length) { current = -1; stop(); mark(-1); return; }
+    if (i + 1 >= sents.length) { current = -1; stop(); mark(-1); setStat(-1); return; }
     const gap = echo ? Math.max(1500, secs * 1000 + 800) : 450;
-    if (echo) turn.classList.add('show');
+    if (echo) showTurn(true);
     const my = runId;
     timer = setTimeout(() => { if (my === runId && playingAll) playOne(i + 1, s => afterSentence(i + 1, s)); }, gap);
   }
 
+  // one sentence on its own (a tap, or Again / Slower under its translation)
+  function playSingle(i, slower) {
+    const wasAll = playingAll;
+    stop();
+    playingAll = false;
+    playOne(i, secs => afterSentence(i, secs), slower);
+    if (wasAll) setPlayingUI(false);
+  }
+
   sents.forEach((s, i) => {
-    const go = () => { const wasAll = playingAll; stop(); playingAll = false; playOne(i, secs => afterSentence(i, secs)); if (wasAll) setPlayingUI(false); };
-    s.addEventListener('click', go);
-    s.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    s.addEventListener('click', () => playSingle(i, false));
+    s.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playSingle(i, false); } });
   });
 
   playBtn.addEventListener('click', () => {
