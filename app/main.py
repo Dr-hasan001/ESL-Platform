@@ -4,11 +4,20 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
+from sqlalchemy import text
+
 from app.database import Base, engine
 from app.routers import auth, books, homework, media, submissions, admin, pdfs, words
 
 # Create all tables (dev convenience — in prod use Alembic)
 Base.metadata.create_all(bind=engine)
+
+# Unit PDFs used to be cached inside Neon (unit_pdf_cache, ~3 MB per PDF).
+# They now live in a temporary server-disk cache (app/routers/pdfs.py), so the
+# old table is removed to give its space back to the free 1 GB plan.
+# IF EXISTS makes this a no-op after the first start.
+with engine.begin() as _conn:
+    _conn.execute(text("DROP TABLE IF EXISTS unit_pdf_cache"))
 
 app = FastAPI(title="ESL Learning Platform", docs_url="/api/docs")
 

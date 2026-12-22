@@ -1,10 +1,16 @@
+import os
+import tempfile
+import threading
+import time
+from pathlib import Path
+
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import Response
 from fastapi.templating import Jinja2Templates
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models.book import Book, Unit, Word, UnitPDFCache
+from app.models.book import Book, Unit, Word
 from app.models.user import User
 from app.pdf_generator import PDF_GENERATORS, generate_exam_pdf
 from app.routers.deps import current_user, current_teacher
@@ -13,31 +19,89 @@ router = APIRouter()
 templates = Jinja2Templates(directory="app/templates")
 
 
-def _get_or_build_pdf(db: Session, unit: Unit, pdf_type: str) -> bytes:
-    cached = (
-        db.query(UnitPDFCache)
-        .filter(UnitPDFCache.unit_id == unit.id, UnitPDFCache.pdf_type == pdf_type)
-        .first()
-    )
-    if cached:
-        return cached.pdf_data
+# ── Unit PDF cache ─────────────────────────────────────────────────────────────
+# Unit PDFs are rebuilt from the database, so they are never stored in Neon
+# (free plan: 1 GB for everything, and deleted rows keep counting for hours).
+# One copy per unit per type lives on the server's own temporary disk. Each
+# copy expires after 24 hours; Render's free disk is also wiped whenever the
+# service sleeps, restarts or redeploys. 30 students downloading one unit
+# share a single copy and use no database space.
 
+CACHE_DIR = Path(tempfile.gettempdir()) / "esl_pdf_cache"
+CACHE_TTL = 24 * 60 * 60          # seconds
+CACHE_MAX_BYTES = 400 * 1024 * 1024
+_locks: dict[str, threading.Lock] = {}
+_locks_guard = threading.Lock()
+
+
+def _lock_for(key: str) -> threading.Lock:
+    with _locks_guard:
+        return _locks.setdefault(key, threading.Lock())
+
+
+def _prune_cache() -> None:
+    """Delete expired copies, then the oldest ones if the folder grows too big."""
+    try:
+        files = [(f, f.stat()) for f in CACHE_DIR.glob("*.pdf")]
+    except OSError:
+        return
+    now = time.time()
+    alive = []
+    for f, st in files:
+        if now - st.st_mtime > CACHE_TTL:
+            f.unlink(missing_ok=True)
+        else:
+            alive.append((f, st))
+    total = sum(st.st_size for _, st in alive)
+    for f, st in sorted(alive, key=lambda x: x[1].st_mtime):
+        if total <= CACHE_MAX_BYTES:
+            break
+        f.unlink(missing_ok=True)
+        total -= st.st_size
+
+
+def _read_fresh(path: Path) -> bytes | None:
+    try:
+        if time.time() - path.stat().st_mtime < CACHE_TTL:
+            return path.read_bytes()
+    except OSError:
+        pass
+    return None
+
+
+def _get_or_build_pdf(db: Session, unit: Unit, pdf_type: str) -> bytes:
     if pdf_type not in PDF_GENERATORS:
         raise HTTPException(status_code=400, detail=f"Unknown pdf_type: {pdf_type}")
 
-    words = (
-        db.query(Word)
-        .filter(Word.unit_id == unit.id)
-        .order_by(Word.position)
-        .all()
-    )
-    if not words:
-        raise HTTPException(status_code=404, detail="Unit has no words to render.")
+    path = CACHE_DIR / f"unit{unit.id}_{pdf_type}.pdf"
+    cached = _read_fresh(path)
+    if cached is not None:
+        return cached
 
-    pdf_bytes = PDF_GENERATORS[pdf_type](unit, words)
-    db.add(UnitPDFCache(unit_id=unit.id, pdf_type=pdf_type, pdf_data=pdf_bytes))
-    db.commit()
-    return pdf_bytes
+    with _lock_for(path.name):          # many students tap at once → build once
+        cached = _read_fresh(path)
+        if cached is not None:
+            return cached
+
+        words = (
+            db.query(Word)
+            .filter(Word.unit_id == unit.id)
+            .order_by(Word.position)
+            .all()
+        )
+        if not words:
+            raise HTTPException(status_code=404, detail="Unit has no words to render.")
+
+        pdf_bytes = PDF_GENERATORS[pdf_type](unit, words)
+        try:
+            CACHE_DIR.mkdir(parents=True, exist_ok=True)
+            _prune_cache()
+            tmp = path.with_suffix(f".{os.getpid()}.{threading.get_ident()}.tmp")
+            tmp.write_bytes(pdf_bytes)
+            os.replace(tmp, path)
+        except OSError:
+            pass                         # serving still works without the cache
+        return pdf_bytes
 
 
 def _filename(unit: Unit, label: str) -> str:
@@ -48,12 +112,19 @@ def _pdf_response(pdf_bytes: bytes, filename: str) -> Response:
     return Response(
         content=pdf_bytes,
         media_type="application/pdf",
-        headers={"Content-Disposition": f'attachment; filename="{filename}"'},
+        headers={
+            "Content-Disposition": f'attachment; filename="{filename}"',
+            # the student's own phone keeps the file for the day
+            "Cache-Control": "private, max-age=86400",
+        },
     )
 
 
+# Students download the whole unit (revision sheet). The other unit PDFs are
+# class materials, for the teacher only.
+
 @router.get("/units/{unit_id}/download/flashcards.pdf")
-async def download_flashcards(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def download_flashcards(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_teacher)):
     unit = db.query(Unit).filter(Unit.id == unit_id).first()
     if not unit:
         raise HTTPException(status_code=404, detail="Unit not found")
@@ -62,7 +133,7 @@ async def download_flashcards(unit_id: int, db: Session = Depends(get_db), user:
 
 
 @router.get("/units/{unit_id}/download/images.pdf")
-async def download_images_only(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def download_images_only(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_teacher)):
     unit = db.query(Unit).filter(Unit.id == unit_id).first()
     if not unit:
         raise HTTPException(status_code=404, detail="Unit not found")
@@ -71,7 +142,7 @@ async def download_images_only(unit_id: int, db: Session = Depends(get_db), user
 
 
 @router.get("/units/{unit_id}/download/revision.pdf")
-async def download_revision(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def download_revision(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
     unit = db.query(Unit).filter(Unit.id == unit_id).first()
     if not unit:
         raise HTTPException(status_code=404, detail="Unit not found")
@@ -80,7 +151,7 @@ async def download_revision(unit_id: int, db: Session = Depends(get_db), user: U
 
 
 @router.get("/units/{unit_id}/download/definitions/study.pdf")
-async def download_definitions_study(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def download_definitions_study(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_teacher)):
     unit = db.query(Unit).filter(Unit.id == unit_id).first()
     if not unit:
         raise HTTPException(status_code=404, detail="Unit not found")
@@ -89,7 +160,7 @@ async def download_definitions_study(unit_id: int, db: Session = Depends(get_db)
 
 
 @router.get("/units/{unit_id}/download/definitions/game.pdf")
-async def download_definitions_game(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def download_definitions_game(unit_id: int, db: Session = Depends(get_db), user: User = Depends(current_teacher)):
     unit = db.query(Unit).filter(Unit.id == unit_id).first()
     if not unit:
         raise HTTPException(status_code=404, detail="Unit not found")

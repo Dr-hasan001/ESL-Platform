@@ -152,6 +152,7 @@
 </div>
 
 <div class="dl-bar">
+  {% if user.role == 'teacher' %}
   <a class="dl-btn" href="/units/{{ unit.id }}/download/flashcards.pdf">
     <span class="dl-ico">⬇</span> Download Flash Cards
   </a>
@@ -161,11 +162,13 @@
   <a class="dl-btn" href="/units/{{ unit.id }}/download/images.pdf">
     <span class="dl-ico">⬇</span> Download Image Cards
   </a>
+  {% endif %}
   <a class="dl-btn" href="/units/{{ unit.id }}/download/revision.pdf">
     <span class="dl-ico">⬇</span> Download Unit
   </a>
 </div>
 
+{% if user.role == 'teacher' %}
 <div class="dl-modal-overlay" id="dlDefModal" onclick="if(event.target===this)this.classList.remove('show')">
   <div class="dl-modal">
     <h3>Download Definitions</h3>
@@ -187,6 +190,7 @@
     <button class="dl-modal-close" type="button" onclick="document.getElementById('dlDefModal').classList.remove('show')">Cancel</button>
   </div>
 </div>
+{% endif %}
 
 <main class="grid" id="grid"></main>
 <footer class="footer">Tap a card to flip &bull; Tap again to return</footer>
