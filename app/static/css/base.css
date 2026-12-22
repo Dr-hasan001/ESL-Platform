@@ -294,3 +294,26 @@ body {
   .top-bar-logout { padding: .35em .8em; font-size: .6rem; }
   .nav-pill { padding: .5em 1em; }
 }
+
+/* ── Word pronunciation button (app/static/js/say.js) ───────────── */
+.say-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.5rem; height: 2.5rem; min-width: 40px; min-height: 40px;
+  border-radius: 50%; border: none; cursor: pointer; padding: 0;
+  background: rgba(255,255,255,.92); color: var(--cb, #1E5C72);
+  box-shadow: 0 2px 8px rgba(0,0,0,.18);
+  vertical-align: middle; pointer-events: auto;
+  transition: transform .15s ease, background .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.say-btn svg { width: 1.3rem; height: 1.3rem; fill: currentColor; }
+.say-btn:hover { transform: scale(1.08); }
+.say-btn:focus-visible { outline: 3px solid var(--cb, #1E5C72); outline-offset: 2px; }
+.say-btn.playing { background: #FFE7A3; color: #1a1209; }
+.say-btn.playing .say-wave, .say-btn.playing .say-wave2 { animation: sayPulse .6s ease-in-out infinite alternate; }
+.say-btn.slow::after { content: '🐢'; position: absolute; transform: translate(1.15rem, -1.1rem); font-size: .85rem; }
+.say-btn { position: relative; }
+.say-btn.tinted { background: rgba(30,92,114,.1); box-shadow: none; }
+.say-btn.tinted.playing { background: #FFE7A3; }
+@keyframes sayPulse { from { opacity: .35; } to { opacity: 1; } }
+.b-word .say-btn, .q-word .say-btn { margin-left: .4rem; width: 2.3rem; height: 2.3rem; vertical-align: .15em; }

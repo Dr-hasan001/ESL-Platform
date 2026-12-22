@@ -11,7 +11,7 @@ from app.database import get_db
 from app.models.book import Book, Unit, Word, UnitProgress, UnitStory
 from app.models.user import User
 from app.routers.deps import current_user
-from app.sentences import split_story
+from app.speech import split_story, word_audio_url
 
 
 def _assert_level(book: Book, user: User):
@@ -67,6 +67,7 @@ def _serialize_words(words):
             "ex": w.example,
             "ar": w.arabic_translation,
             "deriv": w.derivatives or [],
+            "audio": word_audio_url(w.word),
         }
         for w in words
     ]

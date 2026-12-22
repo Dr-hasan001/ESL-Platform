@@ -5,7 +5,7 @@ from fastapi.templating import Jinja2Templates
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app.database import Base, engine
-from app.routers import auth, books, homework, media, submissions, admin, pdfs
+from app.routers import auth, books, homework, media, submissions, admin, pdfs, words
 
 # Create all tables (dev convenience — in prod use Alembic)
 Base.metadata.create_all(bind=engine)
@@ -23,6 +23,7 @@ app.include_router(media.router)
 app.include_router(submissions.router)
 app.include_router(admin.router)
 app.include_router(pdfs.router)
+app.include_router(words.router)
 
 templates = Jinja2Templates(directory="app/templates")
 

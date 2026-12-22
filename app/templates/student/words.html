@@ -1,0 +1,183 @@
+{% extends "base.html" %}
+{% block title %}Find a word{% endblock %}
+
+{% block extra_css %}
+<style>
+  .content { max-width: 760px; margin: 0 auto; padding-bottom: 3rem; }
+
+  .search-box {
+    position: sticky; top: .75rem; z-index: 6;
+    display: flex; align-items: center; gap: .6rem;
+    background: #fff; border-radius: 18px; padding: .55rem .6rem .55rem 1.1rem;
+    box-shadow: 0 6px 26px var(--shadow), 0 0 0 2px rgba(30,92,114,.15);
+    margin-bottom: 1.6rem;
+  }
+  .search-box:focus-within { box-shadow: 0 6px 26px var(--shadow), 0 0 0 3px var(--cb); }
+  .search-box svg { width: 1.4rem; height: 1.4rem; fill: var(--muted); flex-shrink: 0; }
+  .search-box input {
+    flex: 1; min-width: 0; border: none; outline: none; background: transparent;
+    font-family: 'Nunito', 'Noto Sans Arabic', sans-serif; font-size: 1.35rem; font-weight: 700;
+    color: var(--text); padding: .55rem 0;
+  }
+  .search-box input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+  .search-box input::placeholder { color: var(--muted); font-weight: 600; opacity: .75; }
+  .clear-btn {
+    border: none; background: rgba(26,18,9,.06); color: var(--muted); cursor: pointer;
+    width: 40px; height: 40px; border-radius: 50%; font-size: 1.2rem; font-weight: 800; display: none;
+  }
+  .clear-btn.show { display: inline-block; }
+
+  .tips { text-align: center; color: var(--muted); font-weight: 600; font-size: 1rem; line-height: 1.8; }
+  .tips .ar { font-family: 'Noto Sans Arabic', sans-serif; direction: rtl; display: block; font-size: 1.1rem; color: var(--text); }
+  .try { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
+  .try button {
+    font-family: 'Nunito', 'Noto Sans Arabic', sans-serif; font-size: 1.05rem; font-weight: 700;
+    border: 2px solid rgba(26,18,9,.1); background: #FFFDF8; color: var(--text);
+    padding: .45em 1em; border-radius: 999px; cursor: pointer;
+  }
+  .try button:hover { border-color: var(--cb); }
+
+  .results { display: flex; flex-direction: column; gap: 1.1rem; }
+  .w-card {
+    display: grid; grid-template-columns: 112px 1fr; gap: 1.3rem; align-items: start;
+    background: #FFFDF8; border-radius: 20px; padding: 1.2rem;
+    box-shadow: 0 4px 20px var(--shadow), 0 0 0 1px rgba(26,18,9,.05);
+    animation: wIn .25s ease both;
+  }
+  @keyframes wIn { from { opacity: 0; transform: translateY(6px); } }
+  .w-pic {
+    width: 112px; height: 112px; border-radius: 14px; overflow: hidden;
+    background: linear-gradient(135deg, rgba(30,92,114,.08), rgba(200,72,48,.08));
+    display: flex; align-items: center; justify-content: center; font-size: 3.4rem;
+  }
+  .w-pic img { width: 100%; height: 100%; object-fit: cover; }
+  .w-head { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+  .w-word { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: var(--text); line-height: 1.1; }
+  .w-pos { font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+           background: rgba(26,18,9,.05); padding: .25em .7em; border-radius: 999px; }
+  .w-ar { font-family: 'Noto Sans Arabic', sans-serif; direction: rtl; text-align: left; font-size: 1.3rem; font-weight: 700;
+          color: var(--ca); margin: .45rem 0 .35rem; }
+  .w-def { font-size: 1.08rem; line-height: 1.55; color: var(--text); }
+  .w-ex { font-size: 1.02rem; line-height: 1.5; color: var(--muted); font-style: italic; margin-top: .35rem; }
+  .w-deriv { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .55rem; }
+  .w-deriv span { font-size: .85rem; font-weight: 700; color: var(--cb); background: rgba(30,92,114,.08); padding: .2em .65em; border-radius: 999px; }
+  .w-foot { margin-top: .7rem; font-size: .85rem; font-weight: 700; }
+  .w-foot a { color: var(--cb); text-decoration: none; }
+  .w-foot a:hover { text-decoration: underline; }
+
+  .none { text-align: center; background: #FFFDF8; border-radius: 20px; padding: 1.8rem 1.4rem;
+          box-shadow: 0 4px 20px var(--shadow), 0 0 0 1px rgba(26,18,9,.05); }
+  .none p { font-size: 1.1rem; font-weight: 700; color: var(--text); margin-bottom: .3rem; }
+  .none .ar { font-family: 'Noto Sans Arabic', sans-serif; direction: rtl; color: var(--muted); font-weight: 600; }
+  .gt-link { display: inline-block; margin-top: 1rem; font-weight: 800; color: #fff; background: var(--cb);
+             padding: .6em 1.2em; border-radius: 999px; text-decoration: none; }
+
+  @media (max-width: 560px) {
+    .w-card { grid-template-columns: 72px 1fr; gap: .9rem; padding: 1rem; }
+    .w-pic { width: 72px; height: 72px; font-size: 2.3rem; border-radius: 12px; }
+    .w-word { font-size: 1.6rem; }
+    .w-ar { font-size: 1.15rem; }
+    .search-box { top: .4rem; }
+    .search-box input { font-size: 1.15rem; }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<header class="header">
+  <p class="header-eyebrow">ESL Vocabulary &middot; All units</p>
+  <h1>Find a <em>word</em></h1>
+  <p class="header-sub">Need a word while you speak? Type it in Arabic or English.</p>
+  <span class="header-rule"></span>
+</header>
+
+<div class="content">
+  <form class="search-box" id="searchForm" role="search" onsubmit="return false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    <input id="q" type="search" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false"
+           placeholder="اكتب الكلمة… / Type a word…" value="{{ q }}" aria-label="Search for a word" autofocus>
+    <button type="button" class="clear-btn" id="clearBtn" aria-label="Clear">×</button>
+  </form>
+
+  <div id="out"></div>
+</div>
+
+<script>
+(function () {
+  const input = document.getElementById('q');
+  const out = document.getElementById('out');
+  const clearBtn = document.getElementById('clearBtn');
+  const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  let timer = null, seq = 0;
+
+  function tips() {
+    out.innerHTML = `
+      <div class="tips">
+        <span class="ar">اكتب الكلمة اللي تحتاجها بالعربي أو بالإنجليزي، وتطلع لك مع لفظها.</span>
+        Every word from your units is here, with its picture, meaning and pronunciation.
+        <div class="try">
+          ${['يأكل', 'سعيد', 'travel', 'جائزة', 'weather'].map(t => `<button type="button" data-try="${t}">${t}</button>`).join('')}
+        </div>
+      </div>`;
+  }
+
+  function card(w) {
+    const pic = w.image_url ? `<img src="${esc(w.image_url)}" alt="" loading="lazy">` : esc(w.emoji || '🔤');
+    const deriv = (w.deriv || []).filter(Boolean);
+    return `
+      <article class="w-card">
+        <div class="w-pic">${pic}</div>
+        <div>
+          <div class="w-head">
+            <span class="w-word">${esc(w.word)}</span>
+            ${sayButton(w.word, w.audio, 'tinted')}
+            ${w.pos ? `<span class="w-pos">${esc(w.pos)}</span>` : ''}
+          </div>
+          ${w.ar ? `<div class="w-ar">${esc(w.ar)}</div>` : ''}
+          ${w.def ? `<div class="w-def">${esc(w.def)}</div>` : ''}
+          ${w.ex ? `<div class="w-ex">“${esc(w.ex)}”</div>` : ''}
+          ${deriv.length ? `<div class="w-deriv">${deriv.map(d => `<span>${esc(d)}</span>`).join('')}</div>` : ''}
+          <div class="w-foot"><a href="/units/${w.unit_id}/study">Book ${w.book} · Unit ${w.unit} → study cards</a></div>
+        </div>
+      </article>`;
+  }
+
+  function none(q) {
+    const arabic = /[\u0600-\u06FF]/.test(q);
+    const gt = `https://translate.google.com/?sl=${arabic ? 'ar' : 'en'}&tl=${arabic ? 'en' : 'ar'}&text=${encodeURIComponent(q)}&op=translate`;
+    out.innerHTML = `
+      <div class="none">
+        <p>“${esc(q)}” is not in your units yet.</p>
+        <div class="ar">هذي الكلمة مو موجودة بالوحدات بعد.</div>
+        <a class="gt-link" href="${gt}" target="_blank" rel="noopener">Look it up in Google Translate ↗</a>
+      </div>`;
+  }
+
+  async function run() {
+    const q = input.value.trim();
+    clearBtn.classList.toggle('show', !!q);
+    history.replaceState(null, '', q ? `/words?q=${encodeURIComponent(q)}` : '/words');
+    if (!q) { tips(); return; }
+    const my = ++seq;
+    try {
+      const r = await fetch(`/api/words/search?q=${encodeURIComponent(q)}`);
+      const data = await r.json();
+      if (my !== seq) return;
+      if (!data.results.length) { none(q); return; }
+      out.innerHTML = `<div class="results">${data.results.map(card).join('')}</div>`;
+    } catch (e) {
+      if (my === seq) out.innerHTML = '<div class="none"><p>Could not search. Check your internet and try again.</p></div>';
+    }
+  }
+
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 220); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(timer); run(); input.blur(); } });
+  clearBtn.addEventListener('click', () => { input.value = ''; run(); input.focus(); });
+  out.addEventListener('click', e => {
+    const t = e.target.closest('[data-try]');
+    if (t) { input.value = t.dataset.try; run(); }
+  });
+  run();
+})();
+</script>
+{% endblock %}
