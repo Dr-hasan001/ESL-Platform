@@ -60,7 +60,7 @@
     const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
     return `<button type="button" class="say-btn ${label ? 'labeled ' : ''}${extraClass || ''}" data-say="${esc(url)}" data-text="${esc(word)}"` +
       ` aria-label="Hear ${esc(word)}" title="Hear it (tap again: slower)">` +
-      `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z"/>` +
+      `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z"/>` +
       `<path class="say-wave" d="M16.5 12A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/>` +
       `<path class="say-wave2" d="M14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>` +
       (label ? `<span class="say-label">${esc(label)}</span>` : '') + `</button>`;

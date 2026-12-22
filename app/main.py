@@ -28,6 +28,32 @@ app.include_router(words.router)
 templates = Jinja2Templates(directory="app/templates")
 
 
+# Phones kept an old base.css after updates (no Cache-Control, same URL), so new buttons
+# showed unstyled. base.html adds ?v=<hash of the files> to its CSS/JS links, and CSS/JS
+# are always re-checked with the server (a cheap 304 when unchanged).
+def _asset_version() -> str:
+    import hashlib
+    h = hashlib.sha1()
+    for path in ("app/static/css/base.css", "app/static/js/say.js"):
+        with open(path, "rb") as f:
+            h.update(f.read())
+    return h.hexdigest()[:10]
+
+
+ASSET_V = _asset_version()
+for _t in (templates, auth.templates, books.templates, homework.templates, admin.templates, pdfs.templates, words.templates):
+    _t.env.globals["asset_v"] = ASSET_V
+
+
+@app.middleware("http")
+async def revalidate_css_js(request: Request, call_next):
+    response = await call_next(request)
+    path = request.url.path
+    if path.startswith("/static/") and path.endswith((".css", ".js")):
+        response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
 @app.exception_handler(StarletteHTTPException)
 async def auth_redirect_handler(request: Request, exc: StarletteHTTPException):
     if exc.status_code == 401:
