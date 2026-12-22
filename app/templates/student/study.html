@@ -230,7 +230,7 @@ function buildCard(w, idx) {
               : `<div class="b-emoji-big">${w.emoji || ''}</div>`}
           </div>
           <div class="b-text-half">
-            <div class="b-word">${w.word} ${sayButton(w.word, w.audio)}</div>
+            <div class="b-word">${w.word} ${sayButton(w.word, w.audio, "", "Listen")}</div>
             <span class="b-pos">${w.pos || w.part_of_speech || ''}</span>
             <div class="b-divider"></div>
             <div class="b-def">${w.def || w.definition || ''}</div>

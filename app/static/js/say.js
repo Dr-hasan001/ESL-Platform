@@ -55,12 +55,45 @@
     play(btn);
   }, true);
 
-  window.sayButton = function (word, url, extraClass) {
+  // label: optional text shown beside the speaker ("Listen") so the button cannot be missed
+  window.sayButton = function (word, url, extraClass, label) {
     const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-    return `<button type="button" class="say-btn ${extraClass || ''}" data-say="${esc(url)}" data-text="${esc(word)}"` +
+    return `<button type="button" class="say-btn ${label ? 'labeled ' : ''}${extraClass || ''}" data-say="${esc(url)}" data-text="${esc(word)}"` +
       ` aria-label="Hear ${esc(word)}" title="Hear it (tap again: slower)">` +
       `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z"/>` +
       `<path class="say-wave" d="M16.5 12A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/>` +
-      `<path class="say-wave2" d="M14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></button>`;
+      `<path class="say-wave2" d="M14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>` +
+      (label ? `<span class="say-label">${esc(label)}</span>` : '') + `</button>`;
   };
+
+  // ── Translate buttons ─────────────────────────────────────────
+  // <button class="tr-btn" data-ar="…"> inside a .tr-host: tap shows / hides the Arabic line
+  // right after the host's .tr-anchor (or at the end of the host).
+  window.trButton = function (ar) {
+    if (!ar) return '';
+    const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    return `<button type="button" class="tr-btn" data-ar="${esc(ar)}" aria-expanded="false" title="Arabic translation">` +
+      `<span class="tr-ain" aria-hidden="true">ع</span><span class="tr-word">ترجمة</span></button>`;
+  };
+  document.addEventListener('click', e => {
+    const btn = e.target.closest && e.target.closest('.tr-btn');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const host = btn.closest('.tr-host') || btn.parentElement;
+    let line = host.querySelector(':scope .tr-line');
+    if (!line) {
+      line = document.createElement('div');
+      line.className = 'tr-line';
+      line.dir = 'rtl';
+      line.lang = 'ar';
+      line.textContent = btn.dataset.ar;
+      const anchor = host.querySelector('.tr-anchor');
+      if (anchor) anchor.insertAdjacentElement('afterend', line); else host.appendChild(line);
+      line.hidden = true;
+    }
+    line.hidden = !line.hidden;
+    btn.classList.toggle('on', !line.hidden);
+    btn.setAttribute('aria-expanded', String(!line.hidden));
+  }, true);
 })();

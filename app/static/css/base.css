@@ -317,3 +317,40 @@ body {
 .say-btn.tinted.playing { background: #FFE7A3; }
 @keyframes sayPulse { from { opacity: .35; } to { opacity: 1; } }
 .b-word .say-btn, .q-word .say-btn { margin-left: .4rem; width: 2.3rem; height: 2.3rem; vertical-align: .15em; }
+
+/* Clear "Listen" pill on word cards */
+.say-btn.labeled {
+  width: auto; height: auto; min-height: 40px; border-radius: 999px;
+  padding: .35rem .95rem .35rem .7rem; gap: .4rem;
+  background: #fff; color: #1E5C72; box-shadow: 0 3px 10px rgba(0,0,0,.22);
+  font-family: 'Nunito', sans-serif; font-size: .95rem; font-weight: 800; letter-spacing: .02em;
+}
+.say-btn.labeled svg { width: 1.55rem; height: 1.55rem; }
+.say-btn.labeled.playing { background: #FFE7A3; color: #1a1209; }
+.say-label { line-height: 1; }
+.say-btn.labeled.slow::after { transform: translate(2.6rem, -1.2rem); }
+.b-word .say-btn.labeled, .q-word .say-btn.labeled { width: auto; height: auto; margin: .55rem 0 0; display: flex; width: max-content; }
+
+/* Translate buttons + Arabic line */
+.tr-btn {
+  display: inline-flex; align-items: center; gap: .35rem; flex: none;
+  font-family: 'Nunito', 'Segoe UI', Tahoma, sans-serif; font-size: .85rem; font-weight: 800;
+  padding: .3rem .75rem .3rem .4rem; min-height: 34px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid rgba(30,92,114,.25); background: #fff; color: #1E5C72;
+  vertical-align: middle; -webkit-tap-highlight-color: transparent;
+}
+.tr-btn:hover { border-color: #1E5C72; }
+.tr-btn.on { background: #1E5C72; color: #fff; border-color: #1E5C72; }
+.tr-ain {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.45rem; height: 1.45rem; border-radius: 50%;
+  background: rgba(30,92,114,.12); font-size: .95rem; line-height: 1;
+}
+.tr-btn.on .tr-ain { background: rgba(255,255,255,.22); }
+.tr-line {
+  margin: .45rem 0 .2rem; padding: .55rem .9rem; border-radius: 10px;
+  background: rgba(30,92,114,.07); border-right: 3px solid #1E5C72;
+  font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 1.15rem; font-weight: 600; line-height: 1.8; color: #1a1209; text-align: right;
+}
+.tr-line[hidden] { display: none; }

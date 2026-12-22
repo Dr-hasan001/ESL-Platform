@@ -97,6 +97,12 @@
     .hint, .reveal { margin-left: 0; }
     .blank { width: 7.5em; }
   }
+  .item-row .sentence { flex: 1; }
+  .item-row .tr-btn { align-self: center; }
+  .item .tr-line { margin-left: 2.3rem; }
+  .ex-title .tr-btn { margin-left: .5rem; vertical-align: .12em; }
+  .ex-title .tr-line { font-size: 1.05rem; }
+  @media (max-width: 700px) { .item .tr-line { margin-left: 0; } .item-row { flex-wrap: wrap; } .item-row .sentence { flex: 1 1 calc(100% - 2.6rem); } .item-row .tr-btn { margin-left: 2.3rem; margin-top: -.3rem; } }
   @media (max-width: 440px) { .opts, .opts.four { grid-template-columns: 1fr; } }
 </style>
 {% endblock %}
@@ -188,6 +194,14 @@ function buildBank(words) {
   return box;
 }
 
+// "ترجمة" button at the end of a sentence row; the Arabic line opens under the row
+function addTr(wrap, row, ar) {
+  if (!ar) return;
+  wrap.classList.add('tr-host');
+  row.classList.add('tr-anchor');
+  row.insertAdjacentHTML('beforeend', trButton(ar));
+}
+
 function buildWrite(item, n, checks) {
   const wrap = el('div', 'item');
   const row = el('div', 'item-row');
@@ -211,6 +225,7 @@ function buildWrite(item, n, checks) {
   }
   row.appendChild(sent);
   wrap.appendChild(row);
+  addTr(wrap, row, item.ar);
   if (item.hint) wrap.appendChild(el('div', 'hint', 'Hint: ' + item.hint));
   const reveal = el('div', 'reveal');
   wrap.appendChild(reveal);
@@ -257,6 +272,7 @@ function buildChoice(item, n) {
   if (item.text) {
     row.appendChild(el('div', 'sentence', item.text.split('___').join('<span class="gap"></span>')));
     wrap.appendChild(row);
+    addTr(wrap, row, item.ar);
     wrap.appendChild(opts);
   } else {
     opts.style.marginLeft = '0';
@@ -310,7 +326,7 @@ function render() {
     const box = el('section', 'ex-section');
     const head = el('div', 'ex-head');
     head.appendChild(el('span', 'ex-letter', LETTERS[si]));
-    head.appendChild(el('div', 'ex-title', sec.title));
+    head.appendChild(el('div', 'ex-title tr-host', sec.title + ' ' + trButton(sec.title_ar)));
     box.appendChild(head);
     const checks = [];
     let lastBank = null;

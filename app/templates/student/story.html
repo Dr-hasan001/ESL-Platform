@@ -136,7 +136,32 @@
   .story-body .sent.reading .vocab { background: rgba(200,72,48,.14); }
   .story-body .sent.loading { background: rgba(255,231,163,.5); }
 
+  /* Arabic of the tapped sentence: a card pinned to the bottom of the screen */
+  .tr-panel {
+    position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 20;
+    width: min(760px, calc(100% - 1.5rem));
+    background: #fff; border-radius: 16px; padding: .85rem 1.1rem .95rem;
+    box-shadow: 0 10px 34px rgba(26,18,9,.22), 0 0 0 1px rgba(26,18,9,.06);
+    border-top: 4px solid var(--cb);
+  }
+  .tr-panel[hidden] { display: none; }
+  .tr-panel-en { font-size: .92rem; color: var(--muted); font-weight: 600; line-height: 1.5; padding-right: 2.2rem; }
+  .tr-panel-ar {
+    font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    font-size: 1.3rem; font-weight: 700; line-height: 1.8; color: var(--text); margin-top: .25rem;
+  }
+  .tr-panel-ar.hint { font-size: 1.05rem; color: var(--muted); font-weight: 600; }
+  .tr-panel-x {
+    position: absolute; top: .45rem; right: .5rem; width: 36px; height: 36px; border-radius: 50%;
+    border: none; background: var(--bg); color: var(--text); font-size: 1.2rem; cursor: pointer;
+  }
+  .story-body.tr-on { padding-bottom: 7rem; }
+  .q-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-bottom: .6rem; }
+  .q-top .q-num { margin-bottom: 0; }
+  .q-card .tr-line { margin: -.7rem 0 1.2rem; }
+
   @media (max-width: 700px) {
+    .tr-panel-ar { font-size: 1.15rem; }
     .reader-bar { top: .4rem; margin: -.4rem -.4rem .6rem; padding: .5rem .6rem; gap: .5rem; flex-wrap: nowrap; }
     .reader-bar:has(.rb-turn.show) { flex-wrap: wrap; }
     .rb-play { padding: .55em .9em; font-size: .95rem; flex-shrink: 0; }
@@ -200,9 +225,17 @@
       <label class="rb-echo" title="After each sentence, a pause for you to say it aloud">
         <input type="checkbox" id="rbEcho"> 🎤 Repeat after me
       </label>
+      <label class="rb-echo" title="Show the Arabic of the sentence you tap">
+        <input type="checkbox" id="rbAr"> <span class="tr-ain" aria-hidden="true">ع</span> ترجمة الجملة
+      </label>
       <span class="rb-hint">Tap any sentence to hear it. Tap again to hear it again.</span>
     </div>
     {% endif %}
+    <div class="tr-panel" id="trPanel" hidden aria-live="polite">
+      <button type="button" class="tr-panel-x" id="trClose" aria-label="Hide translation">×</button>
+      <div class="tr-panel-en" id="trEn"></div>
+      <div class="tr-panel-ar" id="trAr" dir="rtl" lang="ar"></div>
+    </div>
     <div class="story-body">
       {% if story_html %}
         {{ story_html | safe }}
@@ -255,12 +288,12 @@ function updateScore() {
 
 function buildQuestion(q, idx) {
   const card = document.createElement('div');
-  card.className = 'q-card';
+  card.className = 'q-card tr-host';
   const letters = ['a', 'b', 'c', 'd'];
 
   card.innerHTML = `
-    <div class="q-num">Question ${idx + 1} of ${questions.length}</div>
-    <div class="q-text">${q.q || q.question_text || ''}</div>
+    <div class="q-top"><div class="q-num">Question ${idx + 1} of ${questions.length}</div>${trButton(q.ar)}</div>
+    <div class="q-text tr-anchor">${q.q || q.question_text || ''}</div>
     <div class="q-options">
       ${(q.opts || q.options || []).map((opt, i) => `
         <button class="opt-btn" data-idx="${i}">
@@ -346,10 +379,39 @@ if (questions.length) updateScore();
   function mark(i) {
     sents.forEach(s => s.classList.remove('reading', 'loading'));
     if (i < 0) return;
+    showTr(i);
     sents[i].classList.add('reading');
     const r = sents[i].getBoundingClientRect();
     if (r.top < 90 || r.bottom > window.innerHeight - 40) sents[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
+  // ── Arabic translation of the tapped / playing sentence ──
+  const arBox = document.getElementById('rbAr');
+  const panel = document.getElementById('trPanel');
+  const trEn = document.getElementById('trEn'), trAr = document.getElementById('trAr');
+  const body = document.querySelector('.story-body');
+  function showTr(i) {
+    if (!arBox.checked) return;
+    panel.hidden = false;
+    if (i < 0) {
+      trEn.textContent = '';
+      trAr.textContent = 'اضغط على أي جملة لترى ترجمتها هنا.';
+      trAr.classList.add('hint');
+      return;
+    }
+    trEn.textContent = sents[i].dataset.text;
+    trAr.textContent = sents[i].dataset.ar || '— لا توجد ترجمة لهذه الجملة —';
+    trAr.classList.remove('hint');
+  }
+  function setAr(on) {
+    arBox.checked = on;
+    body.classList.toggle('tr-on', on);
+    try { localStorage.setItem('readerAr', on ? '1' : '0'); } catch (e) {}
+    if (on) showTr(sents.findIndex(s => s.classList.contains('reading'))); else panel.hidden = true;
+  }
+  arBox.addEventListener('change', () => setAr(arBox.checked));
+  document.getElementById('trClose').addEventListener('click', () => setAr(false));
+  try { if (localStorage.getItem('readerAr') === '1') setAr(true); } catch (e) {}
+
   function stop() {
     runId++;
     clearTimeout(timer);

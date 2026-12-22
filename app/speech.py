@@ -14,6 +14,8 @@ import html as htmllib
 import os
 import re
 
+from app import translate
+
 VOICE = "en-US-AvaNeural"
 RATE = "-25%"  # the recorded speed is the "Slow" preset; the player changes speed from there
 AUDIO_DIR = os.path.join(os.path.dirname(__file__), "static", "tts")
@@ -161,7 +163,8 @@ def split_story(story_html: str) -> tuple[str, list[str]]:
     """Return (html with each sentence wrapped in <span class="sent">, plain sentence texts).
 
     Each span carries data-i (its order) and data-text (the plain text to speak) and
-    data-audio (the URL of its recording, or "" when none exists yet).
+    data-audio (the URL of its recording, or "" when none exists yet) and
+    data-ar (its Arabic translation, or "").
     """
     sentences: list[str] = []
 
@@ -173,7 +176,8 @@ def split_story(story_html: str) -> tuple[str, list[str]]:
             url = f"{AUDIO_URL}/{name}" if os.path.exists(os.path.join(AUDIO_DIR, name)) else ""
             parts.append(
                 f'<span class="sent" data-i="{len(sentences)}" data-audio="{url}" '
-                f'data-text="{htmllib.escape(text, quote=True)}" role="button" tabindex="0">{frag}</span>'
+                f'data-text="{htmllib.escape(text, quote=True)}" '
+                f'data-ar="{htmllib.escape(translate.ar(text), quote=True)}" role="button" tabindex="0">{frag}</span>'
             )
             sentences.append(text)
         return m.group(1) + " ".join(parts) + m.group(3)

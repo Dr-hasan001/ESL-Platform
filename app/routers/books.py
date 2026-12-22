@@ -12,6 +12,7 @@ from app.models.book import Book, Unit, Word, UnitProgress, UnitStory
 from app.models.user import User
 from app.routers.deps import current_user
 from app.speech import split_story, word_audio_url
+from app.translate import ar
 
 
 def _assert_level(book: Book, user: User):
@@ -181,7 +182,10 @@ async def story_page(unit_id: int, request: Request, db: Session = Depends(get_d
         "words_json": _serialize_words(words), "story_score": story_score, "user": user,
         "story_html": split_story(unit_story.story_html)[0] if unit_story and unit_story.story_html else None,
         "story_title": unit_story.story_title if unit_story else None,
-        "story_questions": unit_story.story_questions if unit_story else [],
+        "story_questions": [
+            {**q, "ar": ar(q.get("q") or q.get("question_text") or "")}
+            for q in (unit_story.story_questions or [])
+        ] if unit_story else [],
     })
 
 
@@ -206,7 +210,11 @@ async def exercises_page(unit_id: int, request: Request, db: Session = Depends(g
     data = _book_exercises(book.book_number).get(str(unit.unit_number), {})
     return templates.TemplateResponse("student/exercises.html", {
         "request": request, "unit": unit, "user": user,
-        "sections": data.get("sections", []),
+        "sections": [
+            {**sec, "title_ar": ar(sec.get("title", "")),
+             "items": [{**it, "ar": ar(it.get("text", ""))} for it in sec.get("items", [])]}
+            for sec in data.get("sections", [])
+        ],
     })
 
 
