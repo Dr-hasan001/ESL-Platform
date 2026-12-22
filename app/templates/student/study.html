@@ -10,7 +10,7 @@
   .cb { --c: var(--cb); --tint: #E3EFF3; --line: #B9D3DC; }
   .cc { --c: var(--cc); --tint: #ECE8F5; --line: #CCC2E3; }
   .cd { --c: var(--cd); --tint: #E4F1E7; --line: #BBD9C3; }
-  .card-wrap { perspective: 1400px; height: 590px; cursor: pointer; --ph: 47%; }
+  .card-wrap { perspective: 1400px; height: 540px; cursor: pointer; --ph: 47%; }
   .card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .65s cubic-bezier(.4,0,.2,1); }
   .card.flipped { transform: rotateY(180deg); }
   /* only the face you can see takes taps */
@@ -47,17 +47,27 @@
   .b-example { font-size: .97rem; line-height: 1.45; font-style: italic; color: #4a4036; background: var(--bg); border-radius: 12px; padding: .55rem .85rem; }
   .b-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
   .chip { font-size: .8rem; font-weight: 800; color: var(--c); border: 1.5px solid var(--line); padding: .22em .7em; border-radius: 999px; }
-  .b-ar { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: .8rem; width: 100%;
-          background: var(--tint); border: none; border-radius: 14px; padding: .6rem .95rem; min-height: 52px; cursor: pointer; font-family: inherit; }
-  .b-ar-lbl { font-size: .8rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; color: var(--c); }
-  .b-ar-val { font-family: 'Noto Sans Arabic', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--text); direction: rtl; }
-  .b-ar:not(.on) .b-ar-val { font-family: 'Nunito', sans-serif; font-size: .85rem; font-weight: 800; color: var(--c); opacity: .75; direction: ltr; }
+  .b-pic.zoomable { cursor: zoom-in; }
 
-  @media (max-width: 1100px) { .card-wrap { height: 610px; } }
-  @media (max-width: 900px)  { .card-wrap { height: 600px; } }
-  @media (max-width: 560px)  { .card-wrap { height: 580px; } .grid { gap: 1.6rem; } .stat-sep { display: none; } }
+  /* Translation card: separate from the word card, tap to flip (students use it later) */
+  .trans-wrap { perspective: 900px; height: 74px; cursor: pointer; margin-top: .85rem; }
+  .trans-card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .45s cubic-bezier(.4,0,.2,1); }
+  .trans-card.flipped { transform: rotateY(180deg); }
+  .trans-face { position: absolute; inset: 0; border-radius: 16px; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+                display: flex; align-items: center; justify-content: center; gap: .6rem; padding: .75rem 1.25rem;
+                background: #fff; border-left: 5px solid var(--c); box-shadow: 0 6px 20px rgba(26,18,9,.08), 0 0 0 1px rgba(26,18,9,.05); }
+  .trans-back { transform: rotateY(180deg); background: var(--tint); }
+  .trans-card.flipped .trans-front, .trans-card:not(.flipped) .trans-back { pointer-events: none; }
+  .t-label { font-size: .82rem; font-weight: 900; letter-spacing: .22em; text-transform: uppercase; color: var(--c); }
+  .t-ain { display: inline-flex; align-items: center; justify-content: center; width: 1.7rem; height: 1.7rem; border-radius: 50%;
+           background: var(--tint); color: var(--c); font-family: 'Noto Sans Arabic', sans-serif; font-size: 1rem; font-weight: 700; }
+  .t-arabic { font-family: 'Noto Sans Arabic', sans-serif; font-size: 1.65rem; font-weight: 700; direction: rtl; color: var(--text); }
+
+  @media (max-width: 1100px) { .card-wrap { height: 560px; } }
+  @media (max-width: 900px)  { .card-wrap { height: 550px; } }
+  @media (max-width: 560px)  { .card-wrap { height: 530px; } .grid { gap: 1.6rem; } .stat-sep { display: none; } }
   @media (max-width: 380px)  {
-    .card-wrap { height: 600px; }
+    .card-wrap { height: 550px; }
     .b-word { font-size: 2rem; }
     .b-def { font-size: 1rem; }
     .b-example { font-size: .92rem; }
@@ -224,11 +234,12 @@ function buildCard(w, idx) {
           </div>
         </div>
         <div class="face back">
-          <div class="b-pic">
+          <div class="b-pic${img ? ' zoomable' : ''}">
             ${img
               ? `<img src="${img}" alt="" class="bg" aria-hidden="true" loading="lazy"><img src="${img}" alt="${w.word}" class="fg b-card-img" loading="lazy">`
               : `<div class="emoji">${w.emoji || ''}</div>`}
             <span class="b-num">${num}</span>
+            ${img ? `<span class="zoom-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span>` : ''}
             <div class="b-head">
               <div class="b-word">${w.word}</div>
               <div class="b-pos">${w.pos || w.part_of_speech || ''}</div>
@@ -239,25 +250,32 @@ function buildCard(w, idx) {
             <div class="b-def">${w.def || w.definition || ''}</div>
             ${(w.ex || w.example) ? `<div class="b-example">"${w.ex || w.example}"</div>` : ''}
             ${deriv.length ? `<div class="b-chips">${deriv.map(d => `<span class="chip">${d}</span>`).join('')}</div>` : ''}
-            ${ar ? `<button type="button" class="b-ar" aria-expanded="false"><span class="b-ar-lbl">Arabic</span><span class="b-ar-val">Tap to show</span></button>` : ''}
           </div>
         </div>
       </div>
+    </div>
+    <div class="trans-wrap" role="button" tabindex="0" aria-label="Show the Arabic translation">
+      <div class="trans-card">
+        <div class="trans-face trans-front"><span class="t-ain" aria-hidden="true">ع</span><span class="t-label">Translation</span></div>
+        <div class="trans-face trans-back"><span class="t-arabic">${ar}</span></div>
+      </div>
     </div>`;
 
-  cardCol.querySelector('.card-wrap').addEventListener('click', () => {
-    cardCol.querySelector('.card').classList.toggle('flipped');
+  const card = cardCol.querySelector('.card');
+  cardCol.querySelector('.card-wrap').addEventListener('click', e => {
+    // on the back, tapping the photo opens it full screen; anywhere else flips the card
+    if (img && card.classList.contains('flipped') && e.target.closest('.b-pic')) {
+      zoomImage(img, w.word);
+      return;
+    }
+    card.classList.toggle('flipped');
     seen.add(w.id);
     updateProgress();
   });
-  const arBtn = cardCol.querySelector('.b-ar');
-  if (arBtn) arBtn.addEventListener('click', e => {
-    e.stopPropagation();
-    const on = !arBtn.classList.contains('on');
-    arBtn.classList.toggle('on', on);
-    arBtn.setAttribute('aria-expanded', String(on));
-    arBtn.querySelector('.b-ar-val').textContent = on ? ar : 'Tap to show';
-  });
+  const trans = cardCol.querySelector('.trans-wrap');
+  const flipTrans = () => cardCol.querySelector('.trans-card').classList.toggle('flipped');
+  trans.addEventListener('click', flipTrans);
+  trans.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flipTrans(); } });
   return cardCol;
 }
 
@@ -265,20 +283,7 @@ const grid = document.getElementById('grid');
 words.forEach((w, i) => grid.appendChild(buildCard(w, i)));
 updateProgress();
 
-const overlay = document.getElementById('zoom-overlay');
-const zoomImg  = document.getElementById('zoom-img');
-overlay.addEventListener('click', () => { overlay.style.display = 'none'; });
-document.addEventListener('click', e => {
-  if (e.target.classList.contains('b-card-img')) {
-    e.stopPropagation();
-    zoomImg.src = e.target.src;
-    overlay.style.display = 'flex';
-  }
-});
-document.addEventListener('keydown', e => { if (e.key === 'Escape') overlay.style.display = 'none'; });
 </script>
 
-<div id="zoom-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9999;cursor:zoom-out;align-items:center;justify-content:center;">
-  <img id="zoom-img" style="max-width:90vw;max-height:90vh;border-radius:16px;box-shadow:0 8px 60px rgba(0,0,0,.7);">
-</div>
+
 {% endblock %}

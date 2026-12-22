@@ -96,4 +96,28 @@
     btn.classList.toggle('on', !line.hidden);
     btn.setAttribute('aria-expanded', String(!line.hidden));
   }, true);
+
+  // ── Full-screen photo (word cards) ─────────────────────────────
+  // window.zoomImage(src, caption): tap anywhere, × or Esc closes it.
+  let zoomBox = null;
+  function closeZoom() { if (zoomBox) { zoomBox.classList.remove('show'); document.body.style.overflow = ''; } }
+  window.zoomImage = function (src, caption) {
+    if (!zoomBox) {
+      zoomBox = document.createElement('div');
+      zoomBox.className = 'zoom-box';
+      zoomBox.setAttribute('role', 'dialog');
+      zoomBox.setAttribute('aria-modal', 'true');
+      zoomBox.innerHTML = '<button type="button" class="zoom-x" aria-label="Close picture">×</button>' +
+        '<figure><img alt=""><figcaption></figcaption></figure>';
+      zoomBox.addEventListener('click', closeZoom);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeZoom(); });
+      document.body.appendChild(zoomBox);
+    }
+    zoomBox.querySelector('img').src = src;
+    zoomBox.querySelector('img').alt = caption || '';
+    zoomBox.querySelector('figcaption').textContent = caption || '';
+    zoomBox.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    zoomBox.querySelector('.zoom-x').focus();
+  };
 })();

@@ -10,6 +10,7 @@
   .card-wrap { perspective: 1000px; height: 310px; cursor: pointer; border-radius: 18px; animation: cardIn .5s ease both; }
   .card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .6s cubic-bezier(.4,0,.2,1); }
   .card.flipped { transform: rotateY(180deg); }
+  .card.flipped .q-front, .card:not(.flipped) .q-back { pointer-events: none; }
   .face { position: absolute; inset: 0; border-radius: 18px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; box-shadow: 0 4px 20px var(--shadow); padding: 1.5rem 1rem; }
   .q-front { background: var(--back-bg); }
   .ca .q-front { background: linear-gradient(145deg, #fff5f3, var(--back-bg)); }
@@ -133,7 +134,12 @@ function buildCard(w, position) {
 
   let state = 'front';
 
-  wrap.addEventListener('click', () => {
+  wrap.addEventListener('click', e => {
+    // on the back, tapping the photo opens it full screen (the word only if already revealed)
+    if (state !== 'front' && w.image_url && e.target.closest('.q-img-half')) {
+      zoomImage(w.image_url, state === 'revealed' ? w.word : '');
+      return;
+    }
     if (state === 'front') {
       card.classList.add('flipped');
       hinted.add(w.id);
@@ -169,20 +175,7 @@ const grid = document.getElementById('grid');
 words.forEach((w, i) => grid.appendChild(buildCard(w, i + 1)));
 updateStats();
 
-const overlay = document.getElementById('zoom-overlay');
-const zoomImg = document.getElementById('zoom-img');
-overlay.addEventListener('click', () => { overlay.style.display = 'none'; });
-document.addEventListener('click', e => {
-  if (e.target.classList.contains('q-card-img')) {
-    e.stopPropagation();
-    zoomImg.src = e.target.src;
-    overlay.style.display = 'flex';
-  }
-});
-document.addEventListener('keydown', e => { if (e.key === 'Escape') overlay.style.display = 'none'; });
 </script>
 
-<div id="zoom-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9999;cursor:zoom-out;align-items:center;justify-content:center;">
-  <img id="zoom-img" style="max-width:90vw;max-height:90vh;border-radius:16px;box-shadow:0 8px 60px rgba(0,0,0,.7);">
-</div>
+
 {% endblock %}
