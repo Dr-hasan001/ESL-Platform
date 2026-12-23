@@ -1356,5 +1356,102 @@
     "ans": 1
    }
   ]
+ },
+ "15": {
+  "unit": 15,
+  "title": "Microchips",
+  "story_html": "<p>The bond between humans and computers is becoming more <span class=\"vocab\">intimate</span> than ever before. Scientists are now even putting <span class=\"vocab\">microchips</span> inside people's bodies. They are made up of <span class=\"vocab\">compressed</span> electrical <span class=\"vocab\">circuits</span> that can detect and record data about the body. They are tiny, but they hold the <span class=\"vocab\">equivalent</span> amount of data as some computers.</p><p>A microchip is put to use inside a person with a simple procedure. First, a doctor must put data about the patient onto a chip. <span class=\"vocab\">Input</span> about the person's age, race, gender, and medical history is stored on the chip. The second <span class=\"vocab\">phase</span> of the process involves putting it under the person's skin. The doctor <span class=\"vocab\">pinches</span> a piece of skin and cuts a tiny hole with a tool shaped like a <span class=\"vocab\">spiral</span>. The chip is inserted, and the skin is allowed to heal. Lastly, it begins sending data to the <span class=\"vocab\">database</span>.</p><p>Microchips scan the patient's body to record what is happening on the <span class=\"vocab\">quantum</span> level. They can find problems with the person's <span class=\"vocab\">metabolism</span> and organs. They can also detect <span class=\"vocab\">viral</span> infections. They can find the <span class=\"vocab\">aggregate</span> number of <span class=\"vocab\">immune</span> and infected cells and present the results in a <span class=\"vocab\">ratio</span>. They can even tell doctors what type of <span class=\"vocab\">antibiotic</span> to give to the patient!</p><p>To recover the chip's data, the doctor uses a special <span class=\"vocab\">magnet</span> that copies it. This way, the doctor can put the information from the chip onto a computer. Then, they can find out exactly what is wrong with the person.</p><p>The idea of putting chips in people is still very new. However, it is now becoming more <span class=\"vocab\">prevalent</span>. Scientists and doctors are hopeful about the future uses of microchips. Someday, all new babies might get a microchip soon after they are born. Doctors will be able to know about any problems from the very beginning. It is obvious that medicine and computers <span class=\"vocab\">complement</span> each other well.</p>",
+  "questions": [
+   {
+    "q": "True or false: Microchips are made up of compressed electrical circuits.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Chips express the aggregate number of immune and intimate cells in a ratio.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Chips detect viral infections and problems with people's metabolism.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A doctor pinches the skin and cuts a hole with a tool shaped like a spiral.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Putting antibiotics in people is becoming more prevalent.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Microchips in healthcare",
+     "Tracking medical histories",
+     "Microchip development",
+     "Recovering data"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What does the doctor's special magnet do?",
+    "opts": [
+     "It removes the chip from the body",
+     "It copies the chip's data",
+     "It heals the skin",
+     "It kills bacteria"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "After the input is stored on the chip, what is the next phase of the process?",
+    "opts": [
+     "Sending data to the database",
+     "Giving the patient an antibiotic",
+     "Putting the chip under the person's skin",
+     "Copying the data with a magnet"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'prevalent' means:",
+    "opts": [
+     "common",
+     "dangerous",
+     "expensive",
+     "secret"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'compressed' circuits are:",
+    "opts": [
+     "broken",
+     "pressed into a small space",
+     "very old",
+     "made of wood"
+    ],
+    "ans": 1
+   }
+  ]
  }
 }

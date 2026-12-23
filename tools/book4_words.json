@@ -3289,5 +3289,231 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "15": [
+  {
+   "word": "aggregate",
+   "part_of_speech": "adjective",
+   "definition": "When something is aggregate, it is made up of smaller amounts added together.",
+   "example": "The company totaled its aggregate sales for the entire year.",
+   "emoji": "➕",
+   "arabic": "إجمالي / مجموع",
+   "derivatives": [
+    "aggregate (v)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "antibiotic",
+   "part_of_speech": "noun",
+   "definition": "An antibiotic is a medical drug used to kill bacteria and treat infections.",
+   "example": "The doctor gave me a shot of an antibiotic when I got the flu.",
+   "emoji": "💊",
+   "arabic": "مضادّ حيوي",
+   "derivatives": [
+    "antibiotics (pl)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "circuit",
+   "part_of_speech": "noun",
+   "definition": "A circuit is a piece of an electronic device that allows electricity to flow.",
+   "example": "Be very careful not to shock yourself when fixing an electrical circuit.",
+   "emoji": "🔌",
+   "arabic": "دائرة كهربائية",
+   "derivatives": [
+    "circuits (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "complement",
+   "part_of_speech": "verb",
+   "definition": "To complement something or someone is to make them better.",
+   "example": "The wool scarf complemented her lovely eyes.",
+   "emoji": "🧣",
+   "arabic": "يُكمّل / يُبرز",
+   "derivatives": [
+    "complementary (adj)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "compress",
+   "part_of_speech": "verb",
+   "definition": "To compress something means to press or squeeze it so that it takes up less space.",
+   "example": "I compressed my clothes to fit into a single suitcase.",
+   "emoji": "🧳",
+   "arabic": "يضغط",
+   "derivatives": [
+    "compressed (adj)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "database",
+   "part_of_speech": "noun",
+   "definition": "A database is a collection of data that is stored in a computer.",
+   "example": "The company has a database of all the names and accounts of their customers.",
+   "emoji": "🗃️",
+   "arabic": "قاعدة بيانات",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "equivalent",
+   "part_of_speech": "noun",
+   "definition": "An equivalent is an amount or value that is the same as another amount or value.",
+   "example": "I worked the equivalent of sixty hours this week.",
+   "emoji": "🟰",
+   "arabic": "مُعادِل / ما يساوي",
+   "derivatives": [
+    "equivalent (adj)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "immune",
+   "part_of_speech": "adjective",
+   "definition": "When someone is immune to a disease, they cannot be affected by it.",
+   "example": "Children usually get shots to make them immune to certain diseases.",
+   "emoji": "🛡️",
+   "arabic": "مُحصَّن / منيع",
+   "derivatives": [
+    "immunity (n)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "input",
+   "part_of_speech": "noun",
+   "definition": "Input is information that is put into a computer.",
+   "example": "Type the input into the computer program.",
+   "emoji": "⌨️",
+   "arabic": "مُدخَلات",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "intimate",
+   "part_of_speech": "adjective",
+   "definition": "When a relationship is intimate, the two things are very closely connected.",
+   "example": "I only tell my secrets to my most intimate friends.",
+   "emoji": "🤗",
+   "arabic": "حميم / وثيق",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "magnet",
+   "part_of_speech": "noun",
+   "definition": "A magnet is a piece of iron or other material which attracts iron toward it.",
+   "example": "I used a magnet to pick up the nails that were scattered on the floor.",
+   "emoji": "🧲",
+   "arabic": "مغناطيس",
+   "derivatives": [
+    "magnetic (adj)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "metabolism",
+   "part_of_speech": "noun",
+   "definition": "A person's metabolism is the way chemical processes in their body use energy.",
+   "example": "If you exercise every day, your metabolism speeds up.",
+   "emoji": "🔥",
+   "arabic": "الأيض / التمثيل الغذائي",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "microchip",
+   "part_of_speech": "noun",
+   "definition": "A microchip is a small device in a computer that holds information.",
+   "example": "I can put more data on my computer if I buy a more powerful microchip.",
+   "emoji": "💾",
+   "arabic": "رقاقة إلكترونية",
+   "derivatives": [
+    "microchips (pl)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "phase",
+   "part_of_speech": "noun",
+   "definition": "A phase is a stage in a process or the gradual development of something.",
+   "example": "The first phase in the recycling project involves finding volunteers to help out.",
+   "emoji": "📶",
+   "arabic": "مرحلة",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "pinch",
+   "part_of_speech": "verb",
+   "definition": "To pinch means to take a piece of skin between one's fingers and squeeze.",
+   "example": "I pinched my nose so I couldn't smell the odor from the garbage.",
+   "emoji": "🤏",
+   "arabic": "يقرص",
+   "derivatives": [
+    "pinches (v)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "prevalent",
+   "part_of_speech": "adjective",
+   "definition": "When something is prevalent, it is common.",
+   "example": "Growing a beard is more prevalent in some countries than in others.",
+   "emoji": "🧔",
+   "arabic": "شائع / منتشر",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "quantum",
+   "part_of_speech": "noun",
+   "definition": "When something is quantum, it relates to the behavior of atomic particles.",
+   "example": "The physics student studied quantum mechanics.",
+   "emoji": "⚛️",
+   "arabic": "كَمّي",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "ratio",
+   "part_of_speech": "noun",
+   "definition": "A ratio is a relationship between two things expressed in numbers or amounts.",
+   "example": "The boy-to-girl ratio is one to three.",
+   "emoji": "➗",
+   "arabic": "نسبة",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "spiral",
+   "part_of_speech": "noun",
+   "definition": "A spiral is a shape which winds round and round as if around a cylinder.",
+   "example": "A strand of DNA looks like two interlocking spirals.",
+   "emoji": "🌀",
+   "arabic": "حلزون / لولب",
+   "derivatives": [
+    "spiral (adj)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "viral",
+   "part_of_speech": "adjective",
+   "definition": "When something is viral, it is a disease or infection that is caused by a virus.",
+   "example": "The girl was in bed for a week when she had a viral infection.",
+   "emoji": "🦠",
+   "arabic": "فيروسي",
+   "derivatives": [
+    "virus (n)"
+   ],
+   "position": 20
+  }
  ]
 }

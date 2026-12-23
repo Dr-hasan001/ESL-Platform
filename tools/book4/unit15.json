@@ -1,0 +1,666 @@
+{
+ "unit": 15,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 15, book pages 92-97",
+ "words": [
+  {
+   "word": "aggregate",
+   "part_of_speech": "adjective",
+   "definition": "When something is aggregate, it is made up of smaller amounts added together.",
+   "example": "The company totaled its aggregate sales for the entire year.",
+   "emoji": "➕",
+   "arabic": "إجمالي / مجموع",
+   "derivatives": [
+    "aggregate (v)"
+   ]
+  },
+  {
+   "word": "antibiotic",
+   "part_of_speech": "noun",
+   "definition": "An antibiotic is a medical drug used to kill bacteria and treat infections.",
+   "example": "The doctor gave me a shot of an antibiotic when I got the flu.",
+   "emoji": "💊",
+   "arabic": "مضادّ حيوي",
+   "derivatives": [
+    "antibiotics (pl)"
+   ]
+  },
+  {
+   "word": "circuit",
+   "part_of_speech": "noun",
+   "definition": "A circuit is a piece of an electronic device that allows electricity to flow.",
+   "example": "Be very careful not to shock yourself when fixing an electrical circuit.",
+   "emoji": "🔌",
+   "arabic": "دائرة كهربائية",
+   "derivatives": [
+    "circuits (pl)"
+   ]
+  },
+  {
+   "word": "complement",
+   "part_of_speech": "verb",
+   "definition": "To complement something or someone is to make them better.",
+   "example": "The wool scarf complemented her lovely eyes.",
+   "emoji": "🧣",
+   "arabic": "يُكمّل / يُبرز",
+   "derivatives": [
+    "complementary (adj)"
+   ]
+  },
+  {
+   "word": "compress",
+   "part_of_speech": "verb",
+   "definition": "To compress something means to press or squeeze it so that it takes up less space.",
+   "example": "I compressed my clothes to fit into a single suitcase.",
+   "emoji": "🧳",
+   "arabic": "يضغط",
+   "derivatives": [
+    "compressed (adj)"
+   ]
+  },
+  {
+   "word": "database",
+   "part_of_speech": "noun",
+   "definition": "A database is a collection of data that is stored in a computer.",
+   "example": "The company has a database of all the names and accounts of their customers.",
+   "emoji": "🗃️",
+   "arabic": "قاعدة بيانات",
+   "derivatives": []
+  },
+  {
+   "word": "equivalent",
+   "part_of_speech": "noun",
+   "definition": "An equivalent is an amount or value that is the same as another amount or value.",
+   "example": "I worked the equivalent of sixty hours this week.",
+   "emoji": "🟰",
+   "arabic": "مُعادِل / ما يساوي",
+   "derivatives": [
+    "equivalent (adj)"
+   ]
+  },
+  {
+   "word": "immune",
+   "part_of_speech": "adjective",
+   "definition": "When someone is immune to a disease, they cannot be affected by it.",
+   "example": "Children usually get shots to make them immune to certain diseases.",
+   "emoji": "🛡️",
+   "arabic": "مُحصَّن / منيع",
+   "derivatives": [
+    "immunity (n)"
+   ]
+  },
+  {
+   "word": "input",
+   "part_of_speech": "noun",
+   "definition": "Input is information that is put into a computer.",
+   "example": "Type the input into the computer program.",
+   "emoji": "⌨️",
+   "arabic": "مُدخَلات",
+   "derivatives": []
+  },
+  {
+   "word": "intimate",
+   "part_of_speech": "adjective",
+   "definition": "When a relationship is intimate, the two things are very closely connected.",
+   "example": "I only tell my secrets to my most intimate friends.",
+   "emoji": "🤗",
+   "arabic": "حميم / وثيق",
+   "derivatives": []
+  },
+  {
+   "word": "magnet",
+   "part_of_speech": "noun",
+   "definition": "A magnet is a piece of iron or other material which attracts iron toward it.",
+   "example": "I used a magnet to pick up the nails that were scattered on the floor.",
+   "emoji": "🧲",
+   "arabic": "مغناطيس",
+   "derivatives": [
+    "magnetic (adj)"
+   ]
+  },
+  {
+   "word": "metabolism",
+   "part_of_speech": "noun",
+   "definition": "A person's metabolism is the way chemical processes in their body use energy.",
+   "example": "If you exercise every day, your metabolism speeds up.",
+   "emoji": "🔥",
+   "arabic": "الأيض / التمثيل الغذائي",
+   "derivatives": []
+  },
+  {
+   "word": "microchip",
+   "part_of_speech": "noun",
+   "definition": "A microchip is a small device in a computer that holds information.",
+   "example": "I can put more data on my computer if I buy a more powerful microchip.",
+   "emoji": "💾",
+   "arabic": "رقاقة إلكترونية",
+   "derivatives": [
+    "microchips (pl)"
+   ]
+  },
+  {
+   "word": "phase",
+   "part_of_speech": "noun",
+   "definition": "A phase is a stage in a process or the gradual development of something.",
+   "example": "The first phase in the recycling project involves finding volunteers to help out.",
+   "emoji": "📶",
+   "arabic": "مرحلة",
+   "derivatives": []
+  },
+  {
+   "word": "pinch",
+   "part_of_speech": "verb",
+   "definition": "To pinch means to take a piece of skin between one's fingers and squeeze.",
+   "example": "I pinched my nose so I couldn't smell the odor from the garbage.",
+   "emoji": "🤏",
+   "arabic": "يقرص",
+   "derivatives": [
+    "pinches (v)"
+   ]
+  },
+  {
+   "word": "prevalent",
+   "part_of_speech": "adjective",
+   "definition": "When something is prevalent, it is common.",
+   "example": "Growing a beard is more prevalent in some countries than in others.",
+   "emoji": "🧔",
+   "arabic": "شائع / منتشر",
+   "derivatives": []
+  },
+  {
+   "word": "quantum",
+   "part_of_speech": "noun",
+   "definition": "When something is quantum, it relates to the behavior of atomic particles.",
+   "example": "The physics student studied quantum mechanics.",
+   "emoji": "⚛️",
+   "arabic": "كَمّي",
+   "derivatives": []
+  },
+  {
+   "word": "ratio",
+   "part_of_speech": "noun",
+   "definition": "A ratio is a relationship between two things expressed in numbers or amounts.",
+   "example": "The boy-to-girl ratio is one to three.",
+   "emoji": "➗",
+   "arabic": "نسبة",
+   "derivatives": []
+  },
+  {
+   "word": "spiral",
+   "part_of_speech": "noun",
+   "definition": "A spiral is a shape which winds round and round as if around a cylinder.",
+   "example": "A strand of DNA looks like two interlocking spirals.",
+   "emoji": "🌀",
+   "arabic": "حلزون / لولب",
+   "derivatives": [
+    "spiral (adj)"
+   ]
+  },
+  {
+   "word": "viral",
+   "part_of_speech": "adjective",
+   "definition": "When something is viral, it is a disease or infection that is caused by a virus.",
+   "example": "The girl was in bed for a week when she had a viral infection.",
+   "emoji": "🦠",
+   "arabic": "فيروسي",
+   "derivatives": [
+    "virus (n)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Microchips",
+  "paragraphs": [
+   "The bond between humans and computers is becoming more [intimate] than ever before. Scientists are now even putting [microchips] inside people's bodies. They are made up of [compressed] electrical [circuits] that can detect and record data about the body. They are tiny, but they hold the [equivalent] amount of data as some computers.",
+   "A microchip is put to use inside a person with a simple procedure. First, a doctor must put data about the patient onto a chip. [Input] about the person's age, race, gender, and medical history is stored on the chip. The second [phase] of the process involves putting it under the person's skin. The doctor [pinches] a piece of skin and cuts a tiny hole with a tool shaped like a [spiral]. The chip is inserted, and the skin is allowed to heal. Lastly, it begins sending data to the [database].",
+   "Microchips scan the patient's body to record what is happening on the [quantum] level. They can find problems with the person's [metabolism] and organs. They can also detect [viral] infections. They can find the [aggregate] number of [immune] and infected cells and present the results in a [ratio]. They can even tell doctors what type of [antibiotic] to give to the patient!",
+   "To recover the chip's data, the doctor uses a special [magnet] that copies it. This way, the doctor can put the information from the chip onto a computer. Then, they can find out exactly what is wrong with the person.",
+   "The idea of putting chips in people is still very new. However, it is now becoming more [prevalent]. Scientists and doctors are hopeful about the future uses of microchips. Someday, all new babies might get a microchip soon after they are born. Doctors will be able to know about any problems from the very beginning. It is obvious that medicine and computers [complement] each other well."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Microchips are made up of compressed electrical circuits.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Chips express the aggregate number of immune and intimate cells in a ratio.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Chips detect viral infections and problems with people's metabolism.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A doctor pinches the skin and cuts a hole with a tool shaped like a spiral.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Putting antibiotics in people is becoming more prevalent.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Microchips in healthcare",
+     "Tracking medical histories",
+     "Microchip development",
+     "Recovering data"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What does the doctor's special magnet do?",
+    "opts": [
+     "It removes the chip from the body",
+     "It copies the chip's data",
+     "It heals the skin",
+     "It kills bacteria"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "After the input is stored on the chip, what is the next phase of the process?",
+    "opts": [
+     "Sending data to the database",
+     "Giving the patient an antibiotic",
+     "Putting the chip under the person's skin",
+     "Copying the data with a magnet"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'prevalent' means:",
+    "opts": [
+     "common",
+     "dangerous",
+     "expensive",
+     "secret"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'compressed' circuits are:",
+    "opts": [
+     "broken",
+     "pressed into a small space",
+     "very old",
+     "made of wood"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "Where would you find a microchip?",
+     [
+      "In a salad",
+      "In a laptop",
+      "In a chair",
+      "In your dog"
+     ],
+     1
+    ],
+    [
+     "What is found at the quantum level?",
+     [
+      "A comet",
+      "Atomic particles",
+      "A scale",
+      "Biological theories"
+     ],
+     1
+    ],
+    [
+     "What does a magnet attract?",
+     [
+      "Metal",
+      "Trees",
+      "Water",
+      "Plastic"
+     ],
+     0
+    ],
+    [
+     "What is an example of a ratio?",
+     [
+      "Rough to smooth",
+      "Cat to dog",
+      "Two to one",
+      "Black and white"
+     ],
+     2
+    ],
+    [
+     "What is the equivalent of 60 minutes?",
+     [
+      "One hour",
+      "30 minutes",
+      "One day",
+      "One century"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "spiral",
+    "database",
+    "prevalent",
+    "antibiotic",
+    "immune",
+    "input",
+    "ratio",
+    "viral",
+    "phase",
+    "magnet"
+   ],
+   "items": [
+    [
+     "The doctors just found out that the infection is ___.",
+     "viral"
+    ],
+    [
+     "Since a virus is not a bacteria, it cannot be treated with a(n) ___.",
+     "antibiotic"
+    ],
+    [
+     "He looked at the information that was stored in the ___.",
+     "database"
+    ],
+    [
+     "After comparing the data, he expressed the results in a(n) ___.",
+     "ratio"
+    ],
+    [
+     "The process of building the house is in the final ___.",
+     "phase"
+    ],
+    [
+     "The last step is putting in a staircase in the shape of a(n) ___.",
+     "spiral"
+    ],
+    [
+     "We learned what metals are attracted to a(n) ___.",
+     "magnet"
+    ],
+    [
+     "We entered our results into the computer as ___.",
+     "input"
+    ],
+    [
+     "In this country, polio is not ___.",
+     "prevalent"
+    ],
+    [
+     "It is so uncommon because most people are ___, thanks to vaccines.",
+     "immune"
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "In the future, humans might get a ___ implant to learn things.",
+     "microchip",
+     [
+      "magnet",
+      "microchip"
+     ]
+    ],
+    [
+     "She used a ___ on the refrigerator to attach her picture to it.",
+     "magnet",
+     [
+      "magnet",
+      "microchip"
+     ]
+    ],
+    [
+     "Due to his quick ___, he is able to eat a lot without gaining weight.",
+     "metabolism",
+     [
+      "metabolism",
+      "antibiotic"
+     ]
+    ],
+    [
+     "The doctor prescribed a(n) ___ to treat the infection.",
+     "antibiotic",
+     [
+      "metabolism",
+      "antibiotic"
+     ]
+    ],
+    [
+     "This kind of tree is ___ in this area.",
+     "prevalent",
+     [
+      "prevalent",
+      "equivalent"
+     ]
+    ],
+    [
+     "A degree from this university is ___ to a degree in another country.",
+     "equivalent",
+     [
+      "prevalent",
+      "equivalent"
+     ]
+    ],
+    [
+     "The lecture goes over one of the ___ theories.",
+     "quantum",
+     [
+      "quantum",
+      "complements"
+     ]
+    ],
+    [
+     "I bought this dress because it really ___ my eyes.",
+     "complements",
+     [
+      "quantum",
+      "complements"
+     ]
+    ],
+    [
+     "The ___ of men to women in the club is even.",
+     "ratio",
+     [
+      "ratio",
+      "phase"
+     ]
+    ],
+    [
+     "The next ___ of construction won't begin until next year.",
+     "phase",
+     [
+      "ratio",
+      "phase"
+     ]
+    ],
+    [
+     "The ___ staircase was made of wood and marble.",
+     "spiral",
+     [
+      "viral",
+      "spiral"
+     ]
+    ],
+    [
+     "The video went ___, reaching one million viewers.",
+     "viral",
+     [
+      "viral",
+      "spiral"
+     ]
+    ],
+    [
+     "I'd like your ___ on the design of this logo.",
+     "input",
+     [
+      "input",
+      "aggregate"
+     ]
+    ],
+    [
+     "Once we ___ our earnings, we get a better idea of our income.",
+     "aggregate",
+     [
+      "input",
+      "aggregate"
+     ]
+    ],
+    [
+     "The ___ friendship between Deborah and me no longer exists.",
+     "intimate",
+     [
+      "immune",
+      "intimate"
+     ]
+    ],
+    [
+     "The man is ___ to many modern diseases.",
+     "immune",
+     [
+      "immune",
+      "intimate"
+     ]
+    ],
+    [
+     "The lightning strike blew the ___ and caused all the lights to go out.",
+     "circuit",
+     [
+      "database",
+      "circuit"
+     ]
+    ],
+    [
+     "We'll enter your information into our ___.",
+     "database",
+     [
+      "database",
+      "circuit"
+     ]
+    ],
+    [
+     "This machine ___ the food to make it fit into the can.",
+     "compresses",
+     [
+      "compresses",
+      "pinch"
+     ]
+    ],
+    [
+     "She asked the woman to ___ her after hearing her name announced as the winner.",
+     "pinch",
+     [
+      "compresses",
+      "pinch"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "The bond between humans and computers is becoming more intimate than ever before.": "أصبحت العلاقة بين البشر والحواسيب أوثق من أيّ وقت مضى.",
+  "Scientists are now even putting microchips inside people's bodies.": "بل إن العلماء صاروا يضعون رقاقات إلكترونية داخل أجسام الناس.",
+  "They are made up of compressed electrical circuits that can detect and record data about the body.": "وهي مكوّنة من دوائر كهربائية مضغوطة تستطيع رصد بيانات الجسم وتسجيلها.",
+  "They are tiny, but they hold the equivalent amount of data as some computers.": "وهي صغيرة جدًا، لكنها تحمل من البيانات ما يعادل ما تحمله بعض الحواسيب.",
+  "A microchip is put to use inside a person with a simple procedure.": "تُوضَع الرقاقة داخل جسم الإنسان بإجراء بسيط.",
+  "First, a doctor must put data about the patient onto a chip.": "أولًا، يجب أن يضع الطبيب بيانات المريض على الرقاقة.",
+  "Input about the person's age, race, gender, and medical history is stored on the chip.": "فتُخزَّن على الرقاقة مُدخَلات عن عمر الشخص وعِرقه وجنسه وتاريخه الطبي.",
+  "The second phase of the process involves putting it under the person's skin.": "والمرحلة الثانية من العملية هي وضعها تحت جلد الشخص.",
+  "The doctor pinches a piece of skin and cuts a tiny hole with a tool shaped like a spiral.": "يقرص الطبيب جزءًا من الجلد ويفتح ثقبًا صغيرًا بأداة على شكل لولب.",
+  "The chip is inserted, and the skin is allowed to heal.": "ثم تُدخَل الرقاقة ويُترك الجلد ليلتئم.",
+  "Lastly, it begins sending data to the database.": "وأخيرًا، تبدأ بإرسال البيانات إلى قاعدة البيانات.",
+  "Microchips scan the patient's body to record what is happening on the quantum level.": "تفحص الرقاقات جسم المريض لتسجّل ما يحدث على المستوى الكَمّي.",
+  "They can find problems with the person's metabolism and organs.": "وتستطيع اكتشاف مشكلات في الأيض وفي أعضاء الجسم.",
+  "They can also detect viral infections.": "وتستطيع أيضًا رصد العدوى الفيروسية.",
+  "They can find the aggregate number of immune and infected cells and present the results in a ratio.": "وتستطيع إيجاد العدد الإجمالي للخلايا المحصّنة والمصابة وعرض النتائج على شكل نسبة.",
+  "They can even tell doctors what type of antibiotic to give to the patient!": "بل تستطيع أن تخبر الأطباء بنوع المضادّ الحيوي الذي يجب إعطاؤه للمريض!",
+  "To recover the chip's data, the doctor uses a special magnet that copies it.": "لاسترجاع بيانات الرقاقة، يستخدم الطبيب مغناطيسًا خاصًا ينسخها.",
+  "This way, the doctor can put the information from the chip onto a computer.": "وبهذه الطريقة يستطيع الطبيب نقل المعلومات من الرقاقة إلى الحاسوب.",
+  "Then, they can find out exactly what is wrong with the person.": "ثم يستطيعون معرفة علّة الشخص بدقّة.",
+  "The idea of putting chips in people is still very new.": "ما زالت فكرة وضع رقاقات في أجسام الناس جديدة جدًا.",
+  "However, it is now becoming more prevalent.": "لكنها صارت الآن أكثر انتشارًا.",
+  "Scientists and doctors are hopeful about the future uses of microchips.": "والعلماء والأطباء متفائلون باستخدامات الرقاقات في المستقبل.",
+  "Someday, all new babies might get a microchip soon after they are born.": "فربما يحصل كل المواليد الجدد يومًا ما على رقاقة بعد ولادتهم بقليل.",
+  "Doctors will be able to know about any problems from the very beginning.": "وسيتمكّن الأطباء من معرفة أيّ مشكلة منذ البداية.",
+  "It is obvious that medicine and computers complement each other well.": "من الواضح أن الطب والحواسيب يكمّل أحدهما الآخر جيدًا.",
+  "True or false: Microchips are made up of compressed electrical circuits.": "صح أم خطأ: الرقاقات مكوّنة من دوائر كهربائية مضغوطة.",
+  "True or false: Chips express the aggregate number of immune and intimate cells in a ratio.": "صح أم خطأ: تعرض الرقاقات العدد الإجمالي للخلايا المحصّنة والخلايا «intimate» على شكل نسبة.",
+  "True or false: Chips detect viral infections and problems with people's metabolism.": "صح أم خطأ: ترصد الرقاقات العدوى الفيروسية ومشكلات الأيض لدى الناس.",
+  "True or false: A doctor pinches the skin and cuts a hole with a tool shaped like a spiral.": "صح أم خطأ: يقرص الطبيب الجلد ويفتح ثقبًا بأداة على شكل لولب.",
+  "True or false: Putting antibiotics in people is becoming more prevalent.": "صح أم خطأ: صار وضع المضادّات الحيوية داخل أجسام الناس أكثر انتشارًا.",
+  "What does the doctor's special magnet do?": "ماذا يفعل مغناطيس الطبيب الخاص؟",
+  "After the input is stored on the chip, what is the next phase of the process?": "بعد تخزين المُدخَلات على الرقاقة، ما المرحلة التالية من العملية؟",
+  "In the story, the word 'prevalent' means:": "في القصة، كلمة «prevalent» تعني:",
+  "In the story, 'compressed' circuits are:": "في القصة، الدوائر «compressed» هي دوائر:",
+  "Where would you find a microchip?": "أين تجد رقاقة إلكترونية؟",
+  "What is found at the quantum level?": "ما الذي يوجد على المستوى الكَمّي؟",
+  "What does a magnet attract?": "ماذا يجذب المغناطيس؟",
+  "What is an example of a ratio?": "ما مثال على النسبة؟",
+  "What is the equivalent of 60 minutes?": "ما الذي يعادل 60 دقيقة؟",
+  "The doctors just found out that the infection is ....": "اكتشف الأطباء للتوّ أن العدوى ... .",
+  "Since a virus is not a bacteria, it cannot be treated with a ....": "بما أن الفيروس ليس بكتيريا، فلا يمكن علاجه بـ... .",
+  "He looked at the information that was stored in the ....": "نظر إلى المعلومات المخزّنة في ... .",
+  "After comparing the data, he expressed the results in a ....": "بعد مقارنة البيانات، عبّر عن النتائج على شكل ... .",
+  "The process of building the house is in the final ....": "عملية بناء البيت في ... الأخيرة.",
+  "The last step is putting in a staircase in the shape of a ....": "الخطوة الأخيرة هي تركيب درج على شكل ... .",
+  "We learned what metals are attracted to a ....": "تعلّمنا أيّ المعادن تنجذب إلى ... .",
+  "We entered our results into the computer as ....": "أدخلنا نتائجنا في الحاسوب على شكل ... .",
+  "In this country, polio is not ....": "في هذا البلد، شلل الأطفال ليس ... .",
+  "It is so uncommon because most people are ..., thanks to vaccines.": "إنه نادر جدًا لأن معظم الناس ...، بفضل اللقاحات.",
+  "In the future, humans might get a ... implant to learn things.": "في المستقبل، قد يحصل البشر على زرعة ... ليتعلّموا الأشياء.",
+  "She used a ... on the refrigerator to attach her picture to it.": "استخدمت ... على الثلاجة لتثبّت صورتها عليها.",
+  "Due to his quick ..., he is able to eat a lot without gaining weight.": "بسبب ... السريع لديه، يستطيع أن يأكل كثيرًا دون أن يزيد وزنه.",
+  "The doctor prescribed a ... to treat the infection.": "وصف الطبيب ... لعلاج العدوى.",
+  "This kind of tree is ... in this area.": "هذا النوع من الأشجار ... في هذه المنطقة.",
+  "A degree from this university is ... to a degree in another country.": "الشهادة من هذه الجامعة ... لشهادة في بلد آخر.",
+  "The lecture goes over one of the ... theories.": "تتناول المحاضرة إحدى النظريات ... .",
+  "I bought this dress because it really ... my eyes.": "اشتريت هذا الفستان لأنه حقًا ... عينيّ.",
+  "The ... of men to women in the club is even.": "... الرجال إلى النساء في النادي متساوية.",
+  "The next ... of construction won't begin until next year.": "لن تبدأ ... التالية من البناء قبل العام القادم.",
+  "The ... staircase was made of wood and marble.": "كان الدرج ... مصنوعًا من الخشب والرخام.",
+  "The video went ..., reaching one million viewers.": "انتشر الفيديو بشكل ...، ووصل إلى مليون مشاهد.",
+  "I'd like your ... on the design of this logo.": "أودّ أن أسمع ... على تصميم هذا الشعار.",
+  "Once we ... our earnings, we get a better idea of our income.": "عندما ... أرباحنا، نكوّن فكرة أوضح عن دخلنا.",
+  "The ... friendship between Deborah and me no longer exists.": "لم تعد الصداقة ... بيني وبين ديبورا موجودة.",
+  "The man is ... to many modern diseases.": "الرجل ... ضدّ كثير من الأمراض الحديثة.",
+  "The lightning strike blew the ... and caused all the lights to go out.": "أحرقت ضربة البرق ... وتسبّبت في انطفاء كل الأضواء.",
+  "We'll enter your information into our ....": "سندخل معلوماتك في ... الخاصة بنا.",
+  "This machine ... the food to make it fit into the can.": "هذه الآلة ... الطعام ليتّسع في العلبة.",
+  "She asked the woman to ... her after hearing her name announced as the winner.": "طلبت من المرأة أن ... بعد أن سمعت اسمها يُعلَن فائزة."
+ }
+}

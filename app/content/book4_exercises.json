@@ -4652,5 +4652,490 @@
     ]
    }
   ]
+ },
+ "15": {
+  "unit": 15,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>Where would you find a microchip?</b>",
+      "options": [
+       "In a salad",
+       "In a laptop",
+       "In a chair",
+       "In your dog"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is found at the quantum level?</b>",
+      "options": [
+       "A comet",
+       "Atomic particles",
+       "A scale",
+       "Biological theories"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does a magnet attract?</b>",
+      "options": [
+       "Metal",
+       "Trees",
+       "Water",
+       "Plastic"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is an example of a ratio?</b>",
+      "options": [
+       "Rough to smooth",
+       "Cat to dog",
+       "Two to one",
+       "Black and white"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is the equivalent of 60 minutes?</b>",
+      "options": [
+       "One hour",
+       "30 minutes",
+       "One day",
+       "One century"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The doctors just found out that the infection is ___.",
+      "answers": [
+       "viral"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Since a virus is not a bacteria, it cannot be treated with a(n) ___.",
+      "answers": [
+       "antibiotic"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He looked at the information that was stored in the ___.",
+      "answers": [
+       "database"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After comparing the data, he expressed the results in a(n) ___.",
+      "answers": [
+       "ratio"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The process of building the house is in the final ___.",
+      "answers": [
+       "phase"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The last step is putting in a staircase in the shape of a(n) ___.",
+      "answers": [
+       "spiral"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We learned what metals are attracted to a(n) ___.",
+      "answers": [
+       "magnet"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We entered our results into the computer as ___.",
+      "answers": [
+       "input"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In this country, polio is not ___.",
+      "answers": [
+       "prevalent"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is so uncommon because most people are ___, thanks to vaccines.",
+      "answers": [
+       "immune"
+      ],
+      "bank": [
+       "spiral",
+       "database",
+       "prevalent",
+       "antibiotic",
+       "immune",
+       "input",
+       "ratio",
+       "viral",
+       "phase",
+       "magnet"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "In the future, humans might get a ___ implant to learn things.",
+      "answers": [
+       "microchip"
+      ],
+      "bank": [
+       "magnet",
+       "microchip"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She used a ___ on the refrigerator to attach her picture to it.",
+      "answers": [
+       "magnet"
+      ],
+      "bank": [
+       "magnet",
+       "microchip"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Due to his quick ___, he is able to eat a lot without gaining weight.",
+      "answers": [
+       "metabolism"
+      ],
+      "bank": [
+       "metabolism",
+       "antibiotic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The doctor prescribed a(n) ___ to treat the infection.",
+      "answers": [
+       "antibiotic"
+      ],
+      "bank": [
+       "metabolism",
+       "antibiotic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This kind of tree is ___ in this area.",
+      "answers": [
+       "prevalent"
+      ],
+      "bank": [
+       "prevalent",
+       "equivalent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A degree from this university is ___ to a degree in another country.",
+      "answers": [
+       "equivalent"
+      ],
+      "bank": [
+       "prevalent",
+       "equivalent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The lecture goes over one of the ___ theories.",
+      "answers": [
+       "quantum"
+      ],
+      "bank": [
+       "quantum",
+       "complements"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I bought this dress because it really ___ my eyes.",
+      "answers": [
+       "complements"
+      ],
+      "bank": [
+       "quantum",
+       "complements"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of men to women in the club is even.",
+      "answers": [
+       "ratio"
+      ],
+      "bank": [
+       "ratio",
+       "phase"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The next ___ of construction won't begin until next year.",
+      "answers": [
+       "phase"
+      ],
+      "bank": [
+       "ratio",
+       "phase"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ staircase was made of wood and marble.",
+      "answers": [
+       "spiral"
+      ],
+      "bank": [
+       "viral",
+       "spiral"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The video went ___, reaching one million viewers.",
+      "answers": [
+       "viral"
+      ],
+      "bank": [
+       "viral",
+       "spiral"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I'd like your ___ on the design of this logo.",
+      "answers": [
+       "input"
+      ],
+      "bank": [
+       "input",
+       "aggregate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Once we ___ our earnings, we get a better idea of our income.",
+      "answers": [
+       "aggregate"
+      ],
+      "bank": [
+       "input",
+       "aggregate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ friendship between Deborah and me no longer exists.",
+      "answers": [
+       "intimate"
+      ],
+      "bank": [
+       "immune",
+       "intimate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man is ___ to many modern diseases.",
+      "answers": [
+       "immune"
+      ],
+      "bank": [
+       "immune",
+       "intimate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The lightning strike blew the ___ and caused all the lights to go out.",
+      "answers": [
+       "circuit"
+      ],
+      "bank": [
+       "database",
+       "circuit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We'll enter your information into our ___.",
+      "answers": [
+       "database"
+      ],
+      "bank": [
+       "database",
+       "circuit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This machine ___ the food to make it fit into the can.",
+      "answers": [
+       "compresses"
+      ],
+      "bank": [
+       "compresses",
+       "pinch"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She asked the woman to ___ her after hearing her name announced as the winner.",
+      "answers": [
+       "pinch"
+      ],
+      "bank": [
+       "compresses",
+       "pinch"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
