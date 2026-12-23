@@ -1,3 +1,4 @@
+import gc
 import os
 import tempfile
 import threading
@@ -30,6 +31,9 @@ templates = Jinja2Templates(directory="app/templates")
 CACHE_DIR = Path(tempfile.gettempdir()) / "esl_pdf_cache"
 CACHE_TTL = 24 * 60 * 60          # seconds
 CACHE_MAX_BYTES = 400 * 1024 * 1024
+# One build peaks at ~130 MB of memory; the free server has 512 MB in total.
+# Only one PDF is built at a time, so different units can never stack up.
+_build_slot = threading.BoundedSemaphore(1)
 _locks: dict[str, threading.Lock] = {}
 _locks_guard = threading.Lock()
 
@@ -41,11 +45,14 @@ def _lock_for(key: str) -> threading.Lock:
 
 def _prune_cache() -> None:
     """Delete expired copies, then the oldest ones if the folder grows too big."""
+    now = time.time()
     try:
+        for f in CACHE_DIR.glob("*.tmp"):          # half-written leftovers
+            if now - f.stat().st_mtime > 600:
+                f.unlink(missing_ok=True)
         files = [(f, f.stat()) for f in CACHE_DIR.glob("*.pdf")]
     except OSError:
         return
-    now = time.time()
     alive = []
     for f, st in files:
         if now - st.st_mtime > CACHE_TTL:
@@ -92,7 +99,12 @@ def _get_or_build_pdf(db: Session, unit: Unit, pdf_type: str) -> bytes:
         if not words:
             raise HTTPException(status_code=404, detail="Unit has no words to render.")
 
-        pdf_bytes = PDF_GENERATORS[pdf_type](unit, words)
+        with _build_slot:
+            pdf_bytes = PDF_GENERATORS[pdf_type](unit, words)
+            # ReportLab leaves each finished PDF (~60 MB of working memory) in
+            # reference cycles; collect them now instead of letting several
+            # builds pile up before Python's garbage collector runs.
+            gc.collect()
         try:
             CACHE_DIR.mkdir(parents=True, exist_ok=True)
             _prune_cache()
@@ -191,7 +203,7 @@ async def exam_create_page(request: Request, db: Session = Depends(get_db), user
 
 
 @router.get("/teacher/exam/download.pdf")
-async def exam_download(
+def exam_download(
     request: Request,
     unit_ids: str,
     num_image: int = 8,
@@ -226,6 +238,8 @@ async def exam_download(
     if not words:
         raise HTTPException(status_code=404, detail="Chosen units have no words")
 
-    pdf = generate_exam_pdf(unit_label, words, num_image, num_blank, exam_title=title)
+    with _build_slot:
+        pdf = generate_exam_pdf(unit_label, words, num_image, num_blank, exam_title=title)
+        gc.collect()
     safe = "".join(c if c.isalnum() or c in " -_" else "_" for c in title).strip().replace(" ", "_") or "exam"
     return _pdf_response(pdf, f"{safe}.pdf")

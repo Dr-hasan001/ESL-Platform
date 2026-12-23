@@ -23,7 +23,6 @@ from reportlab.lib.enums import TA_CENTER
 # Print resolution: ~200 DPI at card size (~95mm wide) = ~750px. Bumping a bit for crisp output.
 TARGET_IMG_W = 900
 JPEG_QUALITY = 78
-_image_reader_cache: dict[str, ImageReader] = {}
 
 PAGE_W, PAGE_H = A4
 COLS, ROWS = 2, 5
@@ -94,8 +93,9 @@ def _resolve_image_path(image_url: str | None) -> str | None:
 
 
 def _compressed_reader(img_path: str) -> ImageReader | None:
-    if img_path in _image_reader_cache:
-        return _image_reader_cache[img_path]
+    # No module-level cache: keeping every ImageReader alive grew the process
+    # by ~110 MB per unit and would crash the 512 MB free server after a few
+    # units. Each image is shrunk to a small JPEG and released after drawing.
     try:
         with Image.open(img_path) as im:
             im = im.convert("RGB")
@@ -105,9 +105,7 @@ def _compressed_reader(img_path: str) -> ImageReader | None:
             buf = BytesIO()
             im.save(buf, format="JPEG", quality=JPEG_QUALITY, optimize=True)
             buf.seek(0)
-            reader = ImageReader(buf)
-            _image_reader_cache[img_path] = reader
-            return reader
+            return ImageReader(buf)
     except Exception:
         return None
 
