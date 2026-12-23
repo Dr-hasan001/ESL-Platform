@@ -1,0 +1,476 @@
+{
+ "unit": 19,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 19, book pages 116-121. Exercise A left out: its sentences use words from other units (rotates, volatile) and most pairs have two correct answers.",
+ "words": [
+  {
+   "word": "astrology",
+   "part_of_speech": "noun",
+   "definition": "Astrology is the study of the stars in the belief that they influence people's lives.",
+   "example": "Jack, who studies astrology, believes that the stars can predict the future.",
+   "emoji": "✨",
+   "arabic": "التنجيم",
+   "derivatives": [
+    "astrological (adj)"
+   ]
+  },
+  {
+   "word": "couple",
+   "part_of_speech": "noun",
+   "definition": "A couple is made of two things that go together.",
+   "example": "There were a couple of problems I had to solve.",
+   "emoji": "✌️",
+   "arabic": "زوج / اثنان",
+   "derivatives": []
+  },
+  {
+   "word": "deviate",
+   "part_of_speech": "verb",
+   "definition": "To deviate is to move away from your proper course.",
+   "example": "Very few deviate much from the average.",
+   "emoji": "↪️",
+   "arabic": "ينحرف / يحيد",
+   "derivatives": [
+    "deviation (n)"
+   ]
+  },
+  {
+   "word": "differentiate",
+   "part_of_speech": "verb",
+   "definition": "To differentiate things or people is to show the difference between them.",
+   "example": "It was hard to differentiate between the identical twins.",
+   "emoji": "🔍",
+   "arabic": "يميّز / يفرّق",
+   "derivatives": []
+  },
+  {
+   "word": "disrupt",
+   "part_of_speech": "verb",
+   "definition": "To disrupt something or someone is to prevent them from working.",
+   "example": "The loud crash disrupted the class lecture.",
+   "emoji": "💥",
+   "arabic": "يعطّل / يقاطع",
+   "derivatives": [
+    "disruption (n)"
+   ]
+  },
+  {
+   "word": "equation",
+   "part_of_speech": "noun",
+   "definition": "An equation is a math operation to determine the value of something.",
+   "example": "I used the Pythagorean theorem to solve the equation.",
+   "emoji": "🧮",
+   "arabic": "معادلة",
+   "derivatives": [
+    "equations (pl)"
+   ]
+  },
+  {
+   "word": "err",
+   "part_of_speech": "verb",
+   "definition": "To err means to make a mistake.",
+   "example": "The pilot erred in his estimate of the time it would take to make the trip.",
+   "emoji": "❌",
+   "arabic": "يُخطئ",
+   "derivatives": [
+    "erred (past)"
+   ]
+  },
+  {
+   "word": "erroneous",
+   "part_of_speech": "adjective",
+   "definition": "When something is erroneous, it is incorrect or only partly correct.",
+   "example": "The child held the erroneous belief that time machines were real.",
+   "emoji": "🚫",
+   "arabic": "خاطئ",
+   "derivatives": []
+  },
+  {
+   "word": "frantic",
+   "part_of_speech": "adjective",
+   "definition": "If people or things are frantic, they behave in a wild way because they are frightened.",
+   "example": "The cat became frantic when I tried to give it a bath.",
+   "emoji": "😱",
+   "arabic": "مذعور / هائج",
+   "derivatives": []
+  },
+  {
+   "word": "inadvertent",
+   "part_of_speech": "adjective",
+   "definition": "When an action is inadvertent, it is done without realizing what you are doing.",
+   "example": "She made an inadvertent error when she knocked over the nail polish.",
+   "emoji": "🙊",
+   "arabic": "غير مقصود",
+   "derivatives": [
+    "inadvertently (adv)"
+   ]
+  },
+  {
+   "word": "improvise",
+   "part_of_speech": "verb",
+   "definition": "To improvise something is to do it with whatever is available or without planning.",
+   "example": "There was no meat for the pizza, so we improvised with what was in the fridge.",
+   "emoji": "🍕",
+   "arabic": "يرتجل",
+   "derivatives": [
+    "improvised (past)"
+   ]
+  },
+  {
+   "word": "latitude",
+   "part_of_speech": "noun",
+   "definition": "The latitude of a place is its distance from the equator.",
+   "example": "The device was able to tell the traveler his exact latitude.",
+   "emoji": "🌐",
+   "arabic": "خطّ العرض",
+   "derivatives": []
+  },
+  {
+   "word": "mariner",
+   "part_of_speech": "noun",
+   "definition": "A mariner is a sailor.",
+   "example": "The old mariner used his telescope to find the shore.",
+   "emoji": "⚓",
+   "arabic": "بحّار",
+   "derivatives": [
+    "mariners (pl)"
+   ]
+  },
+  {
+   "word": "multitude",
+   "part_of_speech": "noun",
+   "definition": "A multitude of things or people is a very large number of them.",
+   "example": "A multitude of people were waiting at the airport.",
+   "emoji": "👥",
+   "arabic": "حشد / عدد كبير",
+   "derivatives": []
+  },
+  {
+   "word": "nuisance",
+   "part_of_speech": "noun",
+   "definition": "A nuisance is a person or thing that is annoying or causes a lot of problems.",
+   "example": "The teenager considered her noisy little brothers to be quite a nuisance.",
+   "emoji": "😤",
+   "arabic": "مصدر إزعاج",
+   "derivatives": [
+    "nuisances (pl)"
+   ]
+  },
+  {
+   "word": "permanence",
+   "part_of_speech": "noun",
+   "definition": "The permanence of something is its ability to last forever.",
+   "example": "Poor results threaten the permanence of the new system.",
+   "emoji": "♾️",
+   "arabic": "الدوام / الثبات",
+   "derivatives": [
+    "permanent (adj)"
+   ]
+  },
+  {
+   "word": "revolve",
+   "part_of_speech": "verb",
+   "definition": "To revolve around something is to keep it as the main feature or focus.",
+   "example": "My life revolves around sports.",
+   "emoji": "🔄",
+   "arabic": "يدور حول",
+   "derivatives": []
+  },
+  {
+   "word": "soothe",
+   "part_of_speech": "verb",
+   "definition": "To soothe means to calm someone who is angry or upset.",
+   "example": "The mother soothed her crying baby by rocking him in her arms.",
+   "emoji": "🤱",
+   "arabic": "يهدّئ",
+   "derivatives": [
+    "soothed (past)"
+   ]
+  },
+  {
+   "word": "stranded",
+   "part_of_speech": "adjective",
+   "definition": "If someone is stranded, they are prevented from leaving a place.",
+   "example": "When the plane left, my sister and I were stranded in China.",
+   "emoji": "🏝️",
+   "arabic": "عالق",
+   "derivatives": []
+  },
+  {
+   "word": "technique",
+   "part_of_speech": "noun",
+   "definition": "A technique is a way of doing something.",
+   "example": "There are a lot of teaching techniques that are well supported by research.",
+   "emoji": "🎯",
+   "arabic": "أسلوب / تقنية",
+   "derivatives": [
+    "techniques (pl)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "The North Star",
+  "paragraphs": [
+   "Among the [multitude] of stars in the universe, there are a [couple] that are of great importance to people. The sun, of course, is one of them. The other is known as Polaris, the North Star. Polaris is special because it is the only star that always appears to be in the same place in the sky. Therefore, Polaris is a great compass. When people in the northern hemisphere of Earth look toward Polaris, they can be certain that they are facing north. The [permanence] of Polaris in the north sky has helped countless people find their destinations.",
+   "Before the invention of modern navigation tools, [mariners] relied on Polaris. Their [technique] was to look for Polaris to figure out their place at sea. They figured out the angle between the star and the horizon to determine their [latitude]. As long as the [equations] weren't [erroneous], the results were very reliable. Polaris also let sailors determine North, South, East, and West. By knowing directions and their location, mariners could easily navigate their ships.",
+   "To those who sail at night, wild storms and dark clouds were more than [nuisances]. They could [disrupt] entire journeys by blocking the view of Polaris. A captain could [err] and make an [inadvertent] turn, [deviating] from the correct course. The ship could become [stranded] at sea, and the [frantic] captain would have no way to [improvise] to get the ship back on the right course. The mariner's fears wouldn't be [soothed] until the clouds cleared and Polaris came back into view. Even today, sailors sometimes choose to navigate by using Polaris on clear nights.",
+   "It's not difficult to [differentiate] Polaris from other stars. The Big Dipper, which is well known in [astrology], appears to [revolve] around Polaris. The handle of the Big Dipper always points to the North Star. When people get lost, it's comforting to know that their problems can be solved by looking at the sky."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Even today, sailors choose to improvise by using Polaris on clear nights.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: A ship could become stranded if a captain erred and made an inadvertent wrong turn.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The three of them made a nice couple.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Wild storms were more than nuisances because they disrupted entire journeys.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: It is not difficult to differentiate Polaris from the multitude of other stars in the universe.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Polaris' importance to people",
+     "Polaris' location",
+     "Polaris' astrological meaning",
+     "Polaris' origins"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What has the permanence of Polaris done for people?",
+    "opts": [
+     "It has caused storms at sea",
+     "It has helped countless people find their destinations",
+     "It has made ships faster",
+     "It has predicted the future"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How did sailors figure out their latitude?",
+    "opts": [
+     "By counting the stars",
+     "By figuring out the angle between Polaris and the horizon",
+     "By asking other ships",
+     "By watching the sun set"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'stranded' means:",
+    "opts": [
+     "prevented from leaving a place",
+     "very fast",
+     "safe at home",
+     "lost in thought"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'mariners' are:",
+    "opts": [
+     "sailors",
+     "stars",
+     "storms",
+     "maps"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "nuisance",
+    "latitude",
+    "soothed",
+    "multitude",
+    "mariners",
+    "frantic",
+    "deviate",
+    "erroneous",
+    "technique",
+    "stranded"
+   ],
+   "items": [
+    [
+     "When the heat was turned off, we became quite ___.",
+     "frantic"
+    ],
+    [
+     "When it finally came back on, our concerns and fears were ___.",
+     "soothed"
+    ],
+    [
+     "They did not ___ at all from the marked path.",
+     "deviate"
+    ],
+    [
+     "The motor stopped working, and the ship became ___.",
+     "stranded"
+    ],
+    [
+     "He used the unusual ___ of catching it with his bare hands.",
+     "technique"
+    ],
+    [
+     "His unpredictable behavior is not dangerous, but he is a(n) ___.",
+     "nuisance"
+    ],
+    [
+     "During our journey, we arrived at the wrong ___.",
+     "latitude"
+    ],
+    [
+     "I suppose our calculations were ___.",
+     "erroneous"
+    ],
+    [
+     "When the ship came in, I was surprised at the number of ___.",
+     "mariners"
+    ],
+    [
+     "I thought there would only be a few sailors, but there was a(n) ___.",
+     "multitude"
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "Applying the ointment to the cut helped ___ the pain.",
+     "soothe",
+     [
+      "stranded",
+      "soothe"
+     ]
+    ],
+    [
+     "The man was ___ on the island for a month before he was rescued.",
+     "stranded",
+     [
+      "stranded",
+      "soothe"
+     ]
+    ],
+    [
+     "I was surprised to find out New York City and Seoul are at almost the same ___.",
+     "latitude",
+     [
+      "latitude",
+      "equation"
+     ]
+    ],
+    [
+     "It took me hours to solve this ___ given to us during class.",
+     "equation",
+     [
+      "latitude",
+      "equation"
+     ]
+    ],
+    [
+     "The ___ asked for a room upgrade since it was their honeymoon.",
+     "couple",
+     [
+      "couple",
+      "mariner"
+     ]
+    ],
+    [
+     "Being a ___ with many years' experience, he knew when the best time to sail was.",
+     "mariner",
+     [
+      "couple",
+      "mariner"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Among the multitude of stars in the universe, there are a couple that are of great importance to people.": "من بين العدد الهائل من النجوم في الكون، هناك نجمان لهما أهمية كبيرة للناس.",
+  "The sun, of course, is one of them.": "الشمس بالطبع واحدة منهما.",
+  "The other is known as Polaris, the North Star.": "والآخر يُعرف باسم بولاريس، أي نجم الشمال.",
+  "Polaris is special because it is the only star that always appears to be in the same place in the sky.": "بولاريس مميّز لأنه النجم الوحيد الذي يبدو دائمًا في المكان نفسه من السماء.",
+  "Therefore, Polaris is a great compass.": "لذلك فهو بوصلة رائعة.",
+  "When people in the northern hemisphere of Earth look toward Polaris, they can be certain that they are facing north.": "عندما ينظر الناس في نصف الكرة الشمالي إلى بولاريس، يمكنهم التأكّد من أنهم متّجهون نحو الشمال.",
+  "The permanence of Polaris in the north sky has helped countless people find their destinations.": "وقد ساعد ثبات بولاريس في سماء الشمال عددًا لا يُحصى من الناس على الوصول إلى وجهاتهم.",
+  "Before the invention of modern navigation tools, mariners relied on Polaris.": "قبل اختراع أدوات الملاحة الحديثة، كان البحّارة يعتمدون على بولاريس.",
+  "Their technique was to look for Polaris to figure out their place at sea.": "كان أسلوبهم أن يبحثوا عن بولاريس ليعرفوا موقعهم في البحر.",
+  "They figured out the angle between the star and the horizon to determine their latitude.": "كانوا يحسبون الزاوية بين النجم والأفق ليحدّدوا خطّ العرض الذي هم عليه.",
+  "As long as the equations weren't erroneous, the results were very reliable.": "وما دامت المعادلات غير خاطئة، كانت النتائج موثوقة جدًا.",
+  "Polaris also let sailors determine North, South, East, and West.": "كما مكّن بولاريس البحّارة من تحديد الشمال والجنوب والشرق والغرب.",
+  "By knowing directions and their location, mariners could easily navigate their ships.": "وبمعرفة الاتجاهات وموقعهم، كان البحّارة يوجّهون سفنهم بسهولة.",
+  "To those who sail at night, wild storms and dark clouds were more than nuisances.": "بالنسبة لمن يُبحرون ليلًا، كانت العواصف الهوجاء والغيوم الداكنة أكثر من مجرّد إزعاج.",
+  "They could disrupt entire journeys by blocking the view of Polaris.": "فقد كانت تستطيع تعطيل رحلات كاملة لأنها تحجب رؤية بولاريس.",
+  "A captain could err and make an inadvertent turn, deviating from the correct course.": "قد يُخطئ القبطان ويستدير دون قصد، فينحرف عن المسار الصحيح.",
+  "The ship could become stranded at sea, and the frantic captain would have no way to improvise to get the ship back on the right course.": "وقد تعلق السفينة في البحر، ولا يجد القبطان المذعور طريقة يرتجلها ليعيد السفينة إلى المسار الصحيح.",
+  "The mariner's fears wouldn't be soothed until the clouds cleared and Polaris came back into view.": "ولا تهدأ مخاوف البحّار حتى تنقشع الغيوم ويعود بولاريس إلى الظهور.",
+  "Even today, sailors sometimes choose to navigate by using Polaris on clear nights.": "وحتى اليوم، يختار البحّارة أحيانًا الملاحة بالاعتماد على بولاريس في الليالي الصافية.",
+  "It's not difficult to differentiate Polaris from other stars.": "ليس من الصعب تمييز بولاريس عن النجوم الأخرى.",
+  "The Big Dipper, which is well known in astrology, appears to revolve around Polaris.": "فمجموعة الدبّ الأكبر، المعروفة جيدًا في التنجيم، تبدو كأنها تدور حول بولاريس.",
+  "The handle of the Big Dipper always points to the North Star.": "ويشير مقبض الدبّ الأكبر دائمًا إلى نجم الشمال.",
+  "When people get lost, it's comforting to know that their problems can be solved by looking at the sky.": "وعندما يضلّ الناس طريقهم، من المريح أن يعرفوا أن مشكلتهم يمكن حلّها بالنظر إلى السماء.",
+  "True or false: Even today, sailors choose to improvise by using Polaris on clear nights.": "صح أم خطأ: حتى اليوم، يختار البحّارة الارتجال باستخدام بولاريس في الليالي الصافية.",
+  "True or false: A ship could become stranded if a captain erred and made an inadvertent wrong turn.": "صح أم خطأ: قد تعلق السفينة إذا أخطأ القبطان واستدار استدارة خاطئة دون قصد.",
+  "True or false: The three of them made a nice couple.": "صح أم خطأ: شكّل الثلاثة «couple» جميلًا.",
+  "True or false: Wild storms were more than nuisances because they disrupted entire journeys.": "صح أم خطأ: كانت العواصف الهوجاء أكثر من مجرّد إزعاج لأنها عطّلت رحلات كاملة.",
+  "True or false: It is not difficult to differentiate Polaris from the multitude of other stars in the universe.": "صح أم خطأ: ليس من الصعب تمييز بولاريس عن العدد الهائل من النجوم الأخرى في الكون.",
+  "What has the permanence of Polaris done for people?": "ماذا فعل ثبات بولاريس للناس؟",
+  "How did sailors figure out their latitude?": "كيف عرف البحّارة خطّ العرض الذي هم عليه؟",
+  "In the story, the word 'stranded' means:": "في القصة، كلمة «stranded» تعني:",
+  "In the story, 'mariners' are:": "في القصة، «mariners» هم:",
+  "When the heat was turned off, we became quite ....": "عندما أُطفئت التدفئة، أصبحنا ... جدًا.",
+  "When it finally came back on, our concerns and fears were ....": "وعندما عادت أخيرًا، ... قلقنا ومخاوفنا.",
+  "They did not ... at all from the marked path.": "لم ... أبدًا عن الطريق المحدّد.",
+  "The motor stopped working, and the ship became ....": "توقّف المحرّك عن العمل، وأصبحت السفينة ... .",
+  "He used the unusual ... of catching it with his bare hands.": "استخدم ... غير المألوف بالإمساك به بيديه العاريتين.",
+  "His unpredictable behavior is not dangerous, but he is a ....": "سلوكه غير المتوقّع ليس خطيرًا، لكنه ... .",
+  "During our journey, we arrived at the wrong ....": "خلال رحلتنا، وصلنا إلى ... الخطأ.",
+  "I suppose our calculations were ....": "أظنّ أن حساباتنا كانت ... .",
+  "When the ship came in, I was surprised at the number of ....": "عندما وصلت السفينة، فوجئت بعدد ... .",
+  "I thought there would only be a few sailors, but there was a ....": "ظننت أنه لن يكون هناك إلا بضعة بحّارة، لكن كان هناك ... .",
+  "Applying the ointment to the cut helped ... the pain.": "ساعد وضع المرهم على الجرح في ... الألم.",
+  "The man was ... on the island for a month before he was rescued.": "ظلّ الرجل ... على الجزيرة شهرًا قبل أن يُنقَذ.",
+  "I was surprised to find out New York City and Seoul are at almost the same ....": "فوجئت عندما عرفت أن نيويورك وسيول تقعان تقريبًا على ... نفسه.",
+  "It took me hours to solve this ... given to us during class.": "استغرق مني حلّ هذه ... التي أُعطيت لنا في الصف ساعات.",
+  "The ... asked for a room upgrade since it was their honeymoon.": "طلب ... ترقية الغرفة لأنه كان شهر عسلهما.",
+  "Being a ... with many years' experience, he knew when the best time to sail was.": "ولأنه ... ذو خبرة سنوات طويلة، كان يعرف أفضل وقت للإبحار."
+ }
+}

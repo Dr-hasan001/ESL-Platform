@@ -6307,5 +6307,276 @@
     ]
    }
   ]
+ },
+ "19": {
+  "unit": 19,
+  "sections": [
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "When the heat was turned off, we became quite ___.",
+      "answers": [
+       "frantic"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When it finally came back on, our concerns and fears were ___.",
+      "answers": [
+       "soothed"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They did not ___ at all from the marked path.",
+      "answers": [
+       "deviate"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The motor stopped working, and the ship became ___.",
+      "answers": [
+       "stranded"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He used the unusual ___ of catching it with his bare hands.",
+      "answers": [
+       "technique"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "His unpredictable behavior is not dangerous, but he is a(n) ___.",
+      "answers": [
+       "nuisance"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "During our journey, we arrived at the wrong ___.",
+      "answers": [
+       "latitude"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I suppose our calculations were ___.",
+      "answers": [
+       "erroneous"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When the ship came in, I was surprised at the number of ___.",
+      "answers": [
+       "mariners"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I thought there would only be a few sailors, but there was a(n) ___.",
+      "answers": [
+       "multitude"
+      ],
+      "bank": [
+       "nuisance",
+       "latitude",
+       "soothed",
+       "multitude",
+       "mariners",
+       "frantic",
+       "deviate",
+       "erroneous",
+       "technique",
+       "stranded"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Applying the ointment to the cut helped ___ the pain.",
+      "answers": [
+       "soothe"
+      ],
+      "bank": [
+       "stranded",
+       "soothe"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man was ___ on the island for a month before he was rescued.",
+      "answers": [
+       "stranded"
+      ],
+      "bank": [
+       "stranded",
+       "soothe"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was surprised to find out New York City and Seoul are at almost the same ___.",
+      "answers": [
+       "latitude"
+      ],
+      "bank": [
+       "latitude",
+       "equation"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It took me hours to solve this ___ given to us during class.",
+      "answers": [
+       "equation"
+      ],
+      "bank": [
+       "latitude",
+       "equation"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ asked for a room upgrade since it was their honeymoon.",
+      "answers": [
+       "couple"
+      ],
+      "bank": [
+       "couple",
+       "mariner"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Being a ___ with many years' experience, he knew when the best time to sail was.",
+      "answers": [
+       "mariner"
+      ],
+      "bank": [
+       "couple",
+       "mariner"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

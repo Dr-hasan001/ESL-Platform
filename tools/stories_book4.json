@@ -1744,5 +1744,102 @@
     "ans": 1
    }
   ]
+ },
+ "19": {
+  "unit": 19,
+  "title": "The North Star",
+  "story_html": "<p>Among the <span class=\"vocab\">multitude</span> of stars in the universe, there are a <span class=\"vocab\">couple</span> that are of great importance to people. The sun, of course, is one of them. The other is known as Polaris, the North Star. Polaris is special because it is the only star that always appears to be in the same place in the sky. Therefore, Polaris is a great compass. When people in the northern hemisphere of Earth look toward Polaris, they can be certain that they are facing north. The <span class=\"vocab\">permanence</span> of Polaris in the north sky has helped countless people find their destinations.</p><p>Before the invention of modern navigation tools, <span class=\"vocab\">mariners</span> relied on Polaris. Their <span class=\"vocab\">technique</span> was to look for Polaris to figure out their place at sea. They figured out the angle between the star and the horizon to determine their <span class=\"vocab\">latitude</span>. As long as the <span class=\"vocab\">equations</span> weren't <span class=\"vocab\">erroneous</span>, the results were very reliable. Polaris also let sailors determine North, South, East, and West. By knowing directions and their location, mariners could easily navigate their ships.</p><p>To those who sail at night, wild storms and dark clouds were more than <span class=\"vocab\">nuisances</span>. They could <span class=\"vocab\">disrupt</span> entire journeys by blocking the view of Polaris. A captain could <span class=\"vocab\">err</span> and make an <span class=\"vocab\">inadvertent</span> turn, <span class=\"vocab\">deviating</span> from the correct course. The ship could become <span class=\"vocab\">stranded</span> at sea, and the <span class=\"vocab\">frantic</span> captain would have no way to <span class=\"vocab\">improvise</span> to get the ship back on the right course. The mariner's fears wouldn't be <span class=\"vocab\">soothed</span> until the clouds cleared and Polaris came back into view. Even today, sailors sometimes choose to navigate by using Polaris on clear nights.</p><p>It's not difficult to <span class=\"vocab\">differentiate</span> Polaris from other stars. The Big Dipper, which is well known in <span class=\"vocab\">astrology</span>, appears to <span class=\"vocab\">revolve</span> around Polaris. The handle of the Big Dipper always points to the North Star. When people get lost, it's comforting to know that their problems can be solved by looking at the sky.</p>",
+  "questions": [
+   {
+    "q": "True or false: Even today, sailors choose to improvise by using Polaris on clear nights.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: A ship could become stranded if a captain erred and made an inadvertent wrong turn.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The three of them made a nice couple.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Wild storms were more than nuisances because they disrupted entire journeys.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: It is not difficult to differentiate Polaris from the multitude of other stars in the universe.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Polaris' importance to people",
+     "Polaris' location",
+     "Polaris' astrological meaning",
+     "Polaris' origins"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What has the permanence of Polaris done for people?",
+    "opts": [
+     "It has caused storms at sea",
+     "It has helped countless people find their destinations",
+     "It has made ships faster",
+     "It has predicted the future"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How did sailors figure out their latitude?",
+    "opts": [
+     "By counting the stars",
+     "By figuring out the angle between Polaris and the horizon",
+     "By asking other ships",
+     "By watching the sun set"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'stranded' means:",
+    "opts": [
+     "prevented from leaving a place",
+     "very fast",
+     "safe at home",
+     "lost in thought"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'mariners' are:",
+    "opts": [
+     "sailors",
+     "stars",
+     "storms",
+     "maps"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

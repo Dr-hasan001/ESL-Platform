@@ -4182,5 +4182,231 @@
    ],
    "position": 20
   }
+ ],
+ "19": [
+  {
+   "word": "astrology",
+   "part_of_speech": "noun",
+   "definition": "Astrology is the study of the stars in the belief that they influence people's lives.",
+   "example": "Jack, who studies astrology, believes that the stars can predict the future.",
+   "emoji": "✨",
+   "arabic": "التنجيم",
+   "derivatives": [
+    "astrological (adj)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "couple",
+   "part_of_speech": "noun",
+   "definition": "A couple is made of two things that go together.",
+   "example": "There were a couple of problems I had to solve.",
+   "emoji": "✌️",
+   "arabic": "زوج / اثنان",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "deviate",
+   "part_of_speech": "verb",
+   "definition": "To deviate is to move away from your proper course.",
+   "example": "Very few deviate much from the average.",
+   "emoji": "↪️",
+   "arabic": "ينحرف / يحيد",
+   "derivatives": [
+    "deviation (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "differentiate",
+   "part_of_speech": "verb",
+   "definition": "To differentiate things or people is to show the difference between them.",
+   "example": "It was hard to differentiate between the identical twins.",
+   "emoji": "🔍",
+   "arabic": "يميّز / يفرّق",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "disrupt",
+   "part_of_speech": "verb",
+   "definition": "To disrupt something or someone is to prevent them from working.",
+   "example": "The loud crash disrupted the class lecture.",
+   "emoji": "💥",
+   "arabic": "يعطّل / يقاطع",
+   "derivatives": [
+    "disruption (n)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "equation",
+   "part_of_speech": "noun",
+   "definition": "An equation is a math operation to determine the value of something.",
+   "example": "I used the Pythagorean theorem to solve the equation.",
+   "emoji": "🧮",
+   "arabic": "معادلة",
+   "derivatives": [
+    "equations (pl)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "err",
+   "part_of_speech": "verb",
+   "definition": "To err means to make a mistake.",
+   "example": "The pilot erred in his estimate of the time it would take to make the trip.",
+   "emoji": "❌",
+   "arabic": "يُخطئ",
+   "derivatives": [
+    "erred (past)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "erroneous",
+   "part_of_speech": "adjective",
+   "definition": "When something is erroneous, it is incorrect or only partly correct.",
+   "example": "The child held the erroneous belief that time machines were real.",
+   "emoji": "🚫",
+   "arabic": "خاطئ",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "frantic",
+   "part_of_speech": "adjective",
+   "definition": "If people or things are frantic, they behave in a wild way because they are frightened.",
+   "example": "The cat became frantic when I tried to give it a bath.",
+   "emoji": "😱",
+   "arabic": "مذعور / هائج",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "inadvertent",
+   "part_of_speech": "adjective",
+   "definition": "When an action is inadvertent, it is done without realizing what you are doing.",
+   "example": "She made an inadvertent error when she knocked over the nail polish.",
+   "emoji": "🙊",
+   "arabic": "غير مقصود",
+   "derivatives": [
+    "inadvertently (adv)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "improvise",
+   "part_of_speech": "verb",
+   "definition": "To improvise something is to do it with whatever is available or without planning.",
+   "example": "There was no meat for the pizza, so we improvised with what was in the fridge.",
+   "emoji": "🍕",
+   "arabic": "يرتجل",
+   "derivatives": [
+    "improvised (past)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "latitude",
+   "part_of_speech": "noun",
+   "definition": "The latitude of a place is its distance from the equator.",
+   "example": "The device was able to tell the traveler his exact latitude.",
+   "emoji": "🌐",
+   "arabic": "خطّ العرض",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "mariner",
+   "part_of_speech": "noun",
+   "definition": "A mariner is a sailor.",
+   "example": "The old mariner used his telescope to find the shore.",
+   "emoji": "⚓",
+   "arabic": "بحّار",
+   "derivatives": [
+    "mariners (pl)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "multitude",
+   "part_of_speech": "noun",
+   "definition": "A multitude of things or people is a very large number of them.",
+   "example": "A multitude of people were waiting at the airport.",
+   "emoji": "👥",
+   "arabic": "حشد / عدد كبير",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "nuisance",
+   "part_of_speech": "noun",
+   "definition": "A nuisance is a person or thing that is annoying or causes a lot of problems.",
+   "example": "The teenager considered her noisy little brothers to be quite a nuisance.",
+   "emoji": "😤",
+   "arabic": "مصدر إزعاج",
+   "derivatives": [
+    "nuisances (pl)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "permanence",
+   "part_of_speech": "noun",
+   "definition": "The permanence of something is its ability to last forever.",
+   "example": "Poor results threaten the permanence of the new system.",
+   "emoji": "♾️",
+   "arabic": "الدوام / الثبات",
+   "derivatives": [
+    "permanent (adj)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "revolve",
+   "part_of_speech": "verb",
+   "definition": "To revolve around something is to keep it as the main feature or focus.",
+   "example": "My life revolves around sports.",
+   "emoji": "🔄",
+   "arabic": "يدور حول",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "soothe",
+   "part_of_speech": "verb",
+   "definition": "To soothe means to calm someone who is angry or upset.",
+   "example": "The mother soothed her crying baby by rocking him in her arms.",
+   "emoji": "🤱",
+   "arabic": "يهدّئ",
+   "derivatives": [
+    "soothed (past)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "stranded",
+   "part_of_speech": "adjective",
+   "definition": "If someone is stranded, they are prevented from leaving a place.",
+   "example": "When the plane left, my sister and I were stranded in China.",
+   "emoji": "🏝️",
+   "arabic": "عالق",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "technique",
+   "part_of_speech": "noun",
+   "definition": "A technique is a way of doing something.",
+   "example": "There are a lot of teaching techniques that are well supported by research.",
+   "emoji": "🎯",
+   "arabic": "أسلوب / تقنية",
+   "derivatives": [
+    "techniques (pl)"
+   ],
+   "position": 20
+  }
  ]
 }
