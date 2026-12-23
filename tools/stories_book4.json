@@ -2326,5 +2326,102 @@
     "ans": 0
    }
   ]
+ },
+ "25": {
+  "unit": 25,
+  "title": "The End of Smallpox",
+  "story_html": "<p><span class=\"vocab\">Smallpox</span> was once the most deadly <span class=\"vocab\">widespread</span> disease in the world. During the 1800s, more than 20 million people got the disease every year. Of those, nearly half died. At the <span class=\"vocab\">onset</span> of smallpox, people suffered from high fevers, headaches, vomiting, and aching muscles. Yet, the worst symptom of all was the irritation over the entire body. Those who survived the disease were often <span class=\"vocab\">rendered</span> blind or left with <span class=\"vocab\">gross</span> scars on their face and body.</p><p>Today, however, cases of smallpox are very rare due to the work of many countries during the late 1900s. This <span class=\"vocab\">federation</span> of countries <span class=\"vocab\">collaborated</span> to completely destroy smallpox. Early in the century, wealthy countries in Europe and North America had developed a substance that made the body immune to smallpox. They had required all their citizens to get this vaccine to fight the disease. Hence, the people of these countries no longer had to worry about smallpox.</p><p>However, many of the <span class=\"vocab\">needy</span> people in poorer parts of the world still suffered from the disease. Their countries could not afford the vaccine nor supply enough doctors to <span class=\"vocab\">curb</span> the spread of smallpox.</p><p>In 1950, the wealthier countries of the world <span class=\"vocab\">vowed</span> to rid the world of the disease. They worked out a <span class=\"vocab\">coherent</span> strategy to do this. They <span class=\"vocab\">pledged</span> to supply the vaccine to any country that could not afford it. Scientists <span class=\"vocab\">compiled</span> lists of areas where the disease still thrived. Then doctors <span class=\"vocab\">diagnosed</span> people who had the disease in these areas. They <span class=\"vocab\">enacted</span> laws that <span class=\"vocab\">prohibited</span> people with smallpox from mixing with those who did not. In this way, they could not <span class=\"vocab\">transmit</span> the disease to others. Then the doctors gave all of them the vaccine.</p><p>It took a long time and a lot of work. But nearly thirty years later, on December 9, 1979, a group of scientists <span class=\"vocab\">certified</span> that smallpox had been successfully stopped. The <span class=\"vocab\">humane</span> efforts of people from all over the world had accomplished a great task and <span class=\"vocab\">transformed</span> people's lives.</p>",
+  "questions": [
+   {
+    "q": "True or false: In the 1800s, more than 20 million people were diagnosed with smallpox each year.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Smallpox rendered people bald and left gross scars.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Laws were enacted to prohibit sick people from mixing with healthy people.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The wealthier countries pledged to give North America a vaccine to fight smallpox.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The humane efforts of people everywhere helped to successfully stop smallpox.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Dying from a disease",
+     "Giving medicine to poor countries",
+     "Getting rid of a disease",
+     "Traveling the world"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the federation of countries collaborate in order to do?",
+    "opts": [
+     "Build new hospitals",
+     "Completely destroy smallpox",
+     "Sell vaccines for money",
+     "Train more scientists"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why couldn't the needy people's countries curb the spread of smallpox?",
+    "opts": [
+     "They did not want the vaccine",
+     "They could not afford the vaccine or enough doctors",
+     "The disease was not there",
+     "Their laws prohibited doctors"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'onset' means:",
+    "opts": [
+     "the beginning of something unpleasant",
+     "the end",
+     "a cure",
+     "a scar"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'widespread' means:",
+    "opts": [
+     "spread widely across the world",
+     "very rare",
+     "easy to cure",
+     "only in one city"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

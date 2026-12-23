@@ -1,0 +1,639 @@
+{
+ "unit": 25,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 25, book pages 152-157. Exercise C item 4 ('a sore and infected area of skin') left out: no unit word fits.",
+ "words": [
+  {
+   "word": "certify",
+   "part_of_speech": "verb",
+   "definition": "To certify something means to confirm that its results are true.",
+   "example": "The photograph on her passport certified that she was indeed Jolene Sawyer.",
+   "emoji": "📜",
+   "arabic": "يُصدّق / يشهد بصحّة",
+   "derivatives": [
+    "certified (past)"
+   ]
+  },
+  {
+   "word": "coherent",
+   "part_of_speech": "adjective",
+   "definition": "The parts of a coherent plan fit well together.",
+   "example": "This was a coherent program for solving the flooding problem.",
+   "emoji": "🧩",
+   "arabic": "متماسك / مترابط",
+   "derivatives": []
+  },
+  {
+   "word": "collaborate",
+   "part_of_speech": "verb",
+   "definition": "To collaborate means to work together on something.",
+   "example": "When they collaborated, they managed to finish their chores early.",
+   "emoji": "🤝",
+   "arabic": "يتعاون",
+   "derivatives": [
+    "collaboration (n)"
+   ]
+  },
+  {
+   "word": "compile",
+   "part_of_speech": "verb",
+   "definition": "To compile things means to collect a variety of them into a group.",
+   "example": "She compiled a list of people who she wanted to attend her birthday party.",
+   "emoji": "🗂️",
+   "arabic": "يجمع / يُعدّ (قائمة)",
+   "derivatives": [
+    "compiled (past)"
+   ]
+  },
+  {
+   "word": "curb",
+   "part_of_speech": "verb",
+   "definition": "To curb something means to prevent it from happening or increasing.",
+   "example": "She curbed her anger by listening to a relaxing song.",
+   "emoji": "🛑",
+   "arabic": "يكبح / يحدّ من",
+   "derivatives": []
+  },
+  {
+   "word": "diagnose",
+   "part_of_speech": "verb",
+   "definition": "To diagnose someone means to identify the medical condition they have.",
+   "example": "Several of the children were diagnosed with the flu.",
+   "emoji": "🩺",
+   "arabic": "يشخّص",
+   "derivatives": [
+    "diagnosis (n)"
+   ]
+  },
+  {
+   "word": "enact",
+   "part_of_speech": "verb",
+   "definition": "To enact something means to make it into a law.",
+   "example": "The council enacted a law that would only allow buses to drive downtown.",
+   "emoji": "⚖️",
+   "arabic": "يسنّ (قانونًا)",
+   "derivatives": [
+    "enacted (past)"
+   ]
+  },
+  {
+   "word": "federation",
+   "part_of_speech": "noun",
+   "definition": "A federation is a group of states or businesses working for a common cause.",
+   "example": "The United Nations is a federation designed to prevent war, disease, and famine.",
+   "emoji": "🌐",
+   "arabic": "اتّحاد",
+   "derivatives": []
+  },
+  {
+   "word": "gross",
+   "part_of_speech": "adjective",
+   "definition": "If something is gross, then it is disgusting.",
+   "example": "The food was so gross that the dog couldn't eat it without feeling sick.",
+   "emoji": "🤢",
+   "arabic": "مقرف",
+   "derivatives": []
+  },
+  {
+   "word": "humane",
+   "part_of_speech": "adjective",
+   "definition": "If something is humane, then it is good and kind.",
+   "example": "Helping build homes for poor people is very humane.",
+   "emoji": "💗",
+   "arabic": "إنساني / رحيم",
+   "derivatives": []
+  },
+  {
+   "word": "needy",
+   "part_of_speech": "adjective",
+   "definition": "If someone is needy, they are very poor.",
+   "example": "After he lost his job, he became very needy.",
+   "emoji": "🥣",
+   "arabic": "محتاج / فقير",
+   "derivatives": []
+  },
+  {
+   "word": "onset",
+   "part_of_speech": "noun",
+   "definition": "The onset of something unpleasant is the beginning of it.",
+   "example": "At the onset of the battle, the enemy wasn't prepared for such a large attack.",
+   "emoji": "🚩",
+   "arabic": "بداية / بدء",
+   "derivatives": []
+  },
+  {
+   "word": "pledge",
+   "part_of_speech": "verb",
+   "definition": "To pledge means to make a promise to do something.",
+   "example": "Her mother pledged that she would find her daughter's lost kitten.",
+   "emoji": "🤞",
+   "arabic": "يتعهّد",
+   "derivatives": [
+    "pledge (n)"
+   ]
+  },
+  {
+   "word": "prohibit",
+   "part_of_speech": "verb",
+   "definition": "To prohibit something means to not allow it.",
+   "example": "She prohibited the students from speaking until their work was done.",
+   "emoji": "🚫",
+   "arabic": "يمنع / يحظر",
+   "derivatives": [
+    "prohibited (past)"
+   ]
+  },
+  {
+   "word": "render",
+   "part_of_speech": "verb",
+   "definition": "To render something means to make it become something else.",
+   "example": "His report was rendered unimportant by the release of new information.",
+   "emoji": "🔄",
+   "arabic": "يجعل / يُصيِّر",
+   "derivatives": [
+    "rendered (past)"
+   ]
+  },
+  {
+   "word": "smallpox",
+   "part_of_speech": "noun",
+   "definition": "Smallpox is a disease that causes tiny bumps on the skin and high fevers.",
+   "example": "When she saw the tiny bumps, she thought her son might have smallpox.",
+   "emoji": "💉",
+   "arabic": "الجُدَري",
+   "derivatives": []
+  },
+  {
+   "word": "transform",
+   "part_of_speech": "verb",
+   "definition": "To transform something is to change it in a very significant way.",
+   "example": "The education system has been completely transformed.",
+   "emoji": "🦋",
+   "arabic": "يحوّل / يغيّر جذريًا",
+   "derivatives": [
+    "transformation (n)"
+   ]
+  },
+  {
+   "word": "transmit",
+   "part_of_speech": "verb",
+   "definition": "To transmit something means to pass it from one person or place to another.",
+   "example": "The radio tower transmits a signal to all the radios in a 20-kilometer radius.",
+   "emoji": "📡",
+   "arabic": "ينقل / يبثّ",
+   "derivatives": []
+  },
+  {
+   "word": "vow",
+   "part_of_speech": "verb",
+   "definition": "To vow means to make a promise to do something.",
+   "example": "Before they are allowed to work, all senators must vow to never accept bribes.",
+   "emoji": "✋",
+   "arabic": "يُقسم / ينذر",
+   "derivatives": [
+    "vowed (past)"
+   ]
+  },
+  {
+   "word": "widespread",
+   "part_of_speech": "adjective",
+   "definition": "Something that is widespread is spread widely across the world.",
+   "example": "It is a widespread belief that colds are caused by cold weather.",
+   "emoji": "🌍",
+   "arabic": "واسع الانتشار",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "The End of Smallpox",
+  "paragraphs": [
+   "[Smallpox] was once the most deadly [widespread] disease in the world. During the 1800s, more than 20 million people got the disease every year. Of those, nearly half died. At the [onset] of smallpox, people suffered from high fevers, headaches, vomiting, and aching muscles. Yet, the worst symptom of all was the irritation over the entire body. Those who survived the disease were often [rendered] blind or left with [gross] scars on their face and body.",
+   "Today, however, cases of smallpox are very rare due to the work of many countries during the late 1900s. This [federation] of countries [collaborated] to completely destroy smallpox. Early in the century, wealthy countries in Europe and North America had developed a substance that made the body immune to smallpox. They had required all their citizens to get this vaccine to fight the disease. Hence, the people of these countries no longer had to worry about smallpox.",
+   "However, many of the [needy] people in poorer parts of the world still suffered from the disease. Their countries could not afford the vaccine nor supply enough doctors to [curb] the spread of smallpox.",
+   "In 1950, the wealthier countries of the world [vowed] to rid the world of the disease. They worked out a [coherent] strategy to do this. They [pledged] to supply the vaccine to any country that could not afford it. Scientists [compiled] lists of areas where the disease still thrived. Then doctors [diagnosed] people who had the disease in these areas. They [enacted] laws that [prohibited] people with smallpox from mixing with those who did not. In this way, they could not [transmit] the disease to others. Then the doctors gave all of them the vaccine.",
+   "It took a long time and a lot of work. But nearly thirty years later, on December 9, 1979, a group of scientists [certified] that smallpox had been successfully stopped. The [humane] efforts of people from all over the world had accomplished a great task and [transformed] people's lives."
+  ],
+  "questions": [
+   {
+    "q": "True or false: In the 1800s, more than 20 million people were diagnosed with smallpox each year.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Smallpox rendered people bald and left gross scars.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Laws were enacted to prohibit sick people from mixing with healthy people.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The wealthier countries pledged to give North America a vaccine to fight smallpox.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The humane efforts of people everywhere helped to successfully stop smallpox.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Dying from a disease",
+     "Giving medicine to poor countries",
+     "Getting rid of a disease",
+     "Traveling the world"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the federation of countries collaborate in order to do?",
+    "opts": [
+     "Build new hospitals",
+     "Completely destroy smallpox",
+     "Sell vaccines for money",
+     "Train more scientists"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why couldn't the needy people's countries curb the spread of smallpox?",
+    "opts": [
+     "They did not want the vaccine",
+     "They could not afford the vaccine or enough doctors",
+     "The disease was not there",
+     "Their laws prohibited doctors"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'onset' means:",
+    "opts": [
+     "the beginning of something unpleasant",
+     "the end",
+     "a cure",
+     "a scar"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'widespread' means:",
+    "opts": [
+     "spread widely across the world",
+     "very rare",
+     "easy to cure",
+     "only in one city"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "federation",
+     [
+      "motion",
+      "union",
+      "suction",
+      "tension"
+     ],
+     1
+    ],
+    [
+     "render",
+     [
+      "stop",
+      "tear",
+      "rent",
+      "make"
+     ],
+     3
+    ],
+    [
+     "smallpox",
+     [
+      "disease",
+      "match",
+      "arrive",
+      "hide"
+     ],
+     0
+    ],
+    [
+     "curb",
+     [
+      "drain",
+      "excuse",
+      "prevent",
+      "breathe"
+     ],
+     2
+    ],
+    [
+     "diagnose",
+     [
+      "smell",
+      "continue",
+      "extend",
+      "identify"
+     ],
+     3
+    ],
+    [
+     "certify",
+     [
+      "apply",
+      "reduce",
+      "confirm",
+      "listen"
+     ],
+     2
+    ],
+    [
+     "coherent",
+     [
+      "well used",
+      "well planned",
+      "difficult",
+      "easy"
+     ],
+     1
+    ],
+    [
+     "needy",
+     [
+      "poor",
+      "sweet",
+      "moist",
+      "short"
+     ],
+     0
+    ],
+    [
+     "onset",
+     [
+      "fork",
+      "show",
+      "light",
+      "start"
+     ],
+     3
+    ],
+    [
+     "collaborate",
+     [
+      "cooperate",
+      "estimate",
+      "understand",
+      "determine"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "enact",
+     [
+      "open",
+      "travel",
+      "cancel",
+      "recline"
+     ],
+     2
+    ],
+    [
+     "widespread",
+     [
+      "common",
+      "washable",
+      "local",
+      "honorable"
+     ],
+     2
+    ],
+    [
+     "pledge",
+     [
+      "lie",
+      "write",
+      "throw",
+      "fall"
+     ],
+     0
+    ],
+    [
+     "transform",
+     [
+      "pretend",
+      "arrange",
+      "maintain",
+      "repair"
+     ],
+     2
+    ],
+    [
+     "vow",
+     [
+      "command",
+      "gather",
+      "elect",
+      "deceive"
+     ],
+     3
+    ],
+    [
+     "prohibit",
+     [
+      "examine",
+      "undo",
+      "allow",
+      "chew"
+     ],
+     2
+    ],
+    [
+     "transmit",
+     [
+      "ride",
+      "hold",
+      "dig",
+      "burn"
+     ],
+     1
+    ],
+    [
+     "gross",
+     [
+      "little",
+      "similar",
+      "powerful",
+      "pretty"
+     ],
+     3
+    ],
+    [
+     "compile",
+     [
+      "tower",
+      "scatter",
+      "mound",
+      "dinner"
+     ],
+     1
+    ],
+    [
+     "humane",
+     [
+      "hairy",
+      "kind",
+      "close",
+      "cruel"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "render",
+    "needy",
+    "compiled",
+    "diagnosed",
+    "gross",
+    "transmitted",
+    "federation",
+    "humane",
+    "collaborate"
+   ],
+   "items": [
+    [
+     "The new law will <u>make</u> the schools less effective at teaching certain subjects. → ___",
+     "render"
+    ],
+    [
+     "Some countries have a larger population of <u>poor</u> citizens than other countries do. → ___",
+     "needy"
+    ],
+    [
+     "The teachers <u>collected</u> the names of all the students who passed the test in her book. → ___",
+     "compiled"
+    ],
+    [
+     "The doctor <u>identified</u> her illness as being only a mild stomach flu. → ___",
+     "diagnosed"
+    ],
+    [
+     "I don't like those kinds of movies because they have scenes that are really <u>disgusting</u>. → ___",
+     "gross"
+    ],
+    [
+     "Many diseases are <u>passed</u> from one person to another when they shake hands. → ___",
+     "transmitted"
+    ],
+    [
+     "The companies agreed that it would be cheaper to ship the fruit if they formed a <u>group</u>. → ___",
+     "federation"
+    ],
+    [
+     "Her treatment of the patients was <u>good and kind</u>, and they seemed to heal much faster. → ___",
+     "humane"
+    ],
+    [
+     "The two artists decided to <u>work together</u> on their next series of sculptures. → ___",
+     "collaborate"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Smallpox was once the most deadly widespread disease in the world.": "كان الجُدَري يومًا أشدّ الأمراض الواسعة الانتشار فتكًا في العالم.",
+  "During the 1800s, more than 20 million people got the disease every year.": "في القرن التاسع عشر، كان أكثر من عشرين مليون شخص يُصابون به كل عام.",
+  "Of those, nearly half died.": "ومات منهم نحو النصف.",
+  "At the onset of smallpox, people suffered from high fevers, headaches, vomiting, and aching muscles.": "في بداية الجُدَري، كان الناس يعانون من حمّى شديدة وصداع وتقيّؤ وآلام في العضلات.",
+  "Yet, the worst symptom of all was the irritation over the entire body.": "لكن أسوأ الأعراض كلها كان التهيّج على الجسم كله.",
+  "Those who survived the disease were often rendered blind or left with gross scars on their face and body.": "وكثيرًا ما أصبح الناجون منه عميانًا أو بقيت على وجوههم وأجسامهم ندوب بشعة.",
+  "Today, however, cases of smallpox are very rare due to the work of many countries during the late 1900s.": "أما اليوم فحالات الجُدَري نادرة جدًا بفضل عمل كثير من الدول في أواخر القرن العشرين.",
+  "This federation of countries collaborated to completely destroy smallpox.": "فقد تعاون هذا الاتحاد من الدول للقضاء على الجُدَري تمامًا.",
+  "Early in the century, wealthy countries in Europe and North America had developed a substance that made the body immune to smallpox.": "في أوائل القرن، كانت الدول الغنية في أوروبا وأمريكا الشمالية قد طوّرت مادة تجعل الجسم محصّنًا ضد الجُدَري.",
+  "They had required all their citizens to get this vaccine to fight the disease.": "وألزمت كل مواطنيها بأخذ هذا اللقاح لمحاربة المرض.",
+  "Hence, the people of these countries no longer had to worry about smallpox.": "ولذلك لم يعد على شعوب هذه الدول أن تقلق من الجُدَري.",
+  "However, many of the needy people in poorer parts of the world still suffered from the disease.": "لكن كثيرًا من المحتاجين في المناطق الأفقر من العالم ظلّوا يعانون من المرض.",
+  "Their countries could not afford the vaccine nor supply enough doctors to curb the spread of smallpox.": "فدولهم لم تكن تستطيع شراء اللقاح ولا توفير ما يكفي من الأطباء للحدّ من انتشار الجُدَري.",
+  "In 1950, the wealthier countries of the world vowed to rid the world of the disease.": "في عام 1950، أقسمت الدول الأغنى في العالم على تخليص العالم من هذا المرض.",
+  "They worked out a coherent strategy to do this.": "ووضعت خطّة متماسكة لتحقيق ذلك.",
+  "They pledged to supply the vaccine to any country that could not afford it.": "وتعهّدت بتوفير اللقاح لأيّ دولة لا تستطيع شراءه.",
+  "Scientists compiled lists of areas where the disease still thrived.": "وجمع العلماء قوائم بالمناطق التي ما زال المرض منتشرًا فيها.",
+  "Then doctors diagnosed people who had the disease in these areas.": "ثم شخّص الأطباء المصابين بالمرض في تلك المناطق.",
+  "They enacted laws that prohibited people with smallpox from mixing with those who did not.": "وسنّوا قوانين تمنع المصابين بالجُدَري من الاختلاط بغير المصابين.",
+  "In this way, they could not transmit the disease to others.": "وبهذه الطريقة لا يستطيعون نقل المرض إلى غيرهم.",
+  "Then the doctors gave all of them the vaccine.": "ثم أعطى الأطباء الجميع اللقاح.",
+  "It took a long time and a lot of work.": "استغرق الأمر وقتًا طويلًا وجهدًا كبيرًا.",
+  "But nearly thirty years later, on December 9, 1979, a group of scientists certified that smallpox had been successfully stopped.": "لكن بعد نحو ثلاثين عامًا، في 9 كانون الأول 1979، شهدت مجموعة من العلماء بأن الجُدَري قد أُوقف بنجاح.",
+  "The humane efforts of people from all over the world had accomplished a great task and transformed people's lives.": "لقد أنجزت الجهود الإنسانية لأناس من أنحاء العالم مهمّة عظيمة، وغيّرت حياة الناس جذريًا.",
+  "True or false: In the 1800s, more than 20 million people were diagnosed with smallpox each year.": "صح أم خطأ: في القرن التاسع عشر، كان أكثر من عشرين مليون شخص يُشخَّصون بالجُدَري كل عام.",
+  "True or false: Smallpox rendered people bald and left gross scars.": "صح أم خطأ: جعل الجُدَري الناس صُلعًا وترك ندوبًا بشعة.",
+  "True or false: Laws were enacted to prohibit sick people from mixing with healthy people.": "صح أم خطأ: سُنّت قوانين تمنع المرضى من الاختلاط بالأصحّاء.",
+  "True or false: The wealthier countries pledged to give North America a vaccine to fight smallpox.": "صح أم خطأ: تعهّدت الدول الأغنى بإعطاء أمريكا الشمالية لقاحًا لمحاربة الجُدَري.",
+  "True or false: The humane efforts of people everywhere helped to successfully stop smallpox.": "صح أم خطأ: ساعدت الجهود الإنسانية للناس في كل مكان على إيقاف الجُدَري بنجاح.",
+  "What did the federation of countries collaborate in order to do?": "لأيّ هدف تعاون اتحاد الدول؟",
+  "Why couldn't the needy people's countries curb the spread of smallpox?": "لماذا لم تستطع دول المحتاجين الحدّ من انتشار الجُدَري؟",
+  "In the story, the word 'onset' means:": "في القصة، كلمة «onset» تعني:",
+  "In the story, 'widespread' means:": "في القصة، «widespread» تعني:",
+  "federation": "«federation»",
+  "render": "«render»",
+  "smallpox": "«smallpox»",
+  "curb": "«curb»",
+  "diagnose": "«diagnose»",
+  "certify": "«certify»",
+  "coherent": "«coherent»",
+  "needy": "«needy»",
+  "onset": "«onset»",
+  "collaborate": "«collaborate»",
+  "enact": "«enact»",
+  "widespread": "«widespread»",
+  "pledge": "«pledge»",
+  "transform": "«transform»",
+  "vow": "«vow»",
+  "prohibit": "«prohibit»",
+  "transmit": "«transmit»",
+  "gross": "«gross»",
+  "compile": "«compile»",
+  "humane": "«humane»",
+  "The new law will make the schools less effective at teaching certain subjects. → ...": "سيجعل القانون الجديد المدارس أقلّ فاعلية في تدريس بعض المواد. ← ...",
+  "Some countries have a larger population of poor citizens than other countries do. → ...": "في بعض الدول عدد أكبر من المواطنين الفقراء مقارنة بدول أخرى. ← ...",
+  "The teachers collected the names of all the students who passed the test in her book. → ...": "جمعت المعلّمات أسماء كل الطلاب الذين نجحوا في الاختبار في دفترها. ← ...",
+  "The doctor identified her illness as being only a mild stomach flu. → ...": "حدّد الطبيب مرضها على أنه مجرّد نزلة معوية خفيفة. ← ...",
+  "I don't like those kinds of movies because they have scenes that are really disgusting. → ...": "لا أحبّ هذا النوع من الأفلام لأن فيها مشاهد مقرفة جدًا. ← ...",
+  "Many diseases are passed from one person to another when they shake hands. → ...": "تنتقل أمراض كثيرة من شخص إلى آخر عند المصافحة. ← ...",
+  "The companies agreed that it would be cheaper to ship the fruit if they formed a group. → ...": "اتّفقت الشركات على أن شحن الفاكهة سيكون أرخص إذا شكّلت مجموعة. ← ...",
+  "Her treatment of the patients was good and kind, and they seemed to heal much faster. → ...": "كانت معاملتها للمرضى طيّبة ولطيفة، وبدا أنهم يُشفون أسرع بكثير. ← ...",
+  "The two artists decided to work together on their next series of sculptures. → ...": "قرّر الفنّانان أن يعملا معًا على سلسلة منحوتاتهما القادمة. ← ..."
+ }
+}

@@ -8451,5 +8451,407 @@
     ]
    }
   ]
+ },
+ "25": {
+  "unit": 25,
+  "sections": [
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>federation</b>",
+      "options": [
+       "motion",
+       "union",
+       "suction",
+       "tension"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>render</b>",
+      "options": [
+       "stop",
+       "tear",
+       "rent",
+       "make"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>smallpox</b>",
+      "options": [
+       "disease",
+       "match",
+       "arrive",
+       "hide"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>curb</b>",
+      "options": [
+       "drain",
+       "excuse",
+       "prevent",
+       "breathe"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>diagnose</b>",
+      "options": [
+       "smell",
+       "continue",
+       "extend",
+       "identify"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>certify</b>",
+      "options": [
+       "apply",
+       "reduce",
+       "confirm",
+       "listen"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>coherent</b>",
+      "options": [
+       "well used",
+       "well planned",
+       "difficult",
+       "easy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>needy</b>",
+      "options": [
+       "poor",
+       "sweet",
+       "moist",
+       "short"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>onset</b>",
+      "options": [
+       "fork",
+       "show",
+       "light",
+       "start"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>collaborate</b>",
+      "options": [
+       "cooperate",
+       "estimate",
+       "understand",
+       "determine"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>enact</b>",
+      "options": [
+       "open",
+       "travel",
+       "cancel",
+       "recline"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>widespread</b>",
+      "options": [
+       "common",
+       "washable",
+       "local",
+       "honorable"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>pledge</b>",
+      "options": [
+       "lie",
+       "write",
+       "throw",
+       "fall"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>transform</b>",
+      "options": [
+       "pretend",
+       "arrange",
+       "maintain",
+       "repair"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>vow</b>",
+      "options": [
+       "command",
+       "gather",
+       "elect",
+       "deceive"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>prohibit</b>",
+      "options": [
+       "examine",
+       "undo",
+       "allow",
+       "chew"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>transmit</b>",
+      "options": [
+       "ride",
+       "hold",
+       "dig",
+       "burn"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>gross</b>",
+      "options": [
+       "little",
+       "similar",
+       "powerful",
+       "pretty"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>compile</b>",
+      "options": [
+       "tower",
+       "scatter",
+       "mound",
+       "dinner"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>humane</b>",
+      "options": [
+       "hairy",
+       "kind",
+       "close",
+       "cruel"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The new law will <u>make</u> the schools less effective at teaching certain subjects. → ___",
+      "answers": [
+       "render"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Some countries have a larger population of <u>poor</u> citizens than other countries do. → ___",
+      "answers": [
+       "needy"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The teachers <u>collected</u> the names of all the students who passed the test in her book. → ___",
+      "answers": [
+       "compiled"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The doctor <u>identified</u> her illness as being only a mild stomach flu. → ___",
+      "answers": [
+       "diagnosed"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I don't like those kinds of movies because they have scenes that are really <u>disgusting</u>. → ___",
+      "answers": [
+       "gross"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Many diseases are <u>passed</u> from one person to another when they shake hands. → ___",
+      "answers": [
+       "transmitted"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The companies agreed that it would be cheaper to ship the fruit if they formed a <u>group</u>. → ___",
+      "answers": [
+       "federation"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her treatment of the patients was <u>good and kind</u>, and they seemed to heal much faster. → ___",
+      "answers": [
+       "humane"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The two artists decided to <u>work together</u> on their next series of sculptures. → ___",
+      "answers": [
+       "collaborate"
+      ],
+      "bank": [
+       "render",
+       "needy",
+       "compiled",
+       "diagnosed",
+       "gross",
+       "transmitted",
+       "federation",
+       "humane",
+       "collaborate"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
