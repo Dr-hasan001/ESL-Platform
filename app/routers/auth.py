@@ -35,7 +35,8 @@ async def logout(response: Response):
 
 @router.post("/api/auth/login")
 async def api_login(form: LoginForm, response: Response, db: Session = Depends(get_db)):
-    user = authenticate_user(db, form.username, form.password)
+    # Phones capitalise the first letter and add spaces; all usernames are lower case.
+    user = authenticate_user(db, form.username.strip().lower(), form.password)
     if not user:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid username or password")
     token = create_access_token(user.id, user.role)
