@@ -2229,5 +2229,102 @@
     "ans": 0
    }
   ]
+ },
+ "24": {
+  "unit": 24,
+  "title": "The Lydian King",
+  "story_html": "<p>King Croesus was once one of the richest kings in the world. He ruled over Lydia, an ancient empire located near modern-day Turkey, and controlled a valuable <span class=\"vocab\">commodity</span>: gold. Many people were very <span class=\"vocab\">envious</span> of him.</p><p>One day, a messenger <span class=\"vocab\">disclosed</span> some interesting news: political <span class=\"vocab\">unrest</span> in Persia had weakened the empire. Before then, the Persians had taken over many countries. Many leaders were scared of the Persian <span class=\"vocab\">conquest</span>. But King Croesus understood the <span class=\"vocab\">dynamics</span> of war better than most. He decided that it would be a good time to try to beat the Persians while they were weak.</p><p>He <span class=\"vocab\">advocated</span> starting a war, but nobody shared his wishes. Then he asked a wise member of the <span class=\"vocab\">senate</span> who was visiting from Athens. He didn't say whether he should attack the Persians or not. He only <span class=\"vocab\">indicated</span> that the king's good luck wouldn't last.</p><p>Finally, King Croesus sent a messenger to <span class=\"vocab\">communicate</span> with the Oracle, a special lady who could see the future. The messenger gave the Oracle jugs of wine and baskets of <span class=\"vocab\">lentils</span> in order to make her happy. When the messenger came back, he was in a <span class=\"vocab\">festive</span> <span class=\"vocab\">mood</span>.</p><p>\"What was the Oracle's <span class=\"vocab\">prophecy</span>?\" asked King Croesus.</p><p>The messenger responded, \"She said that if you attack Persia, you will destroy a great empire.\"</p><p>The news filled Croesus with happiness. After hearing the Oracle's prophecy, many <span class=\"vocab\">civilians</span> <span class=\"vocab\">enrolled</span> in the Lydian army. The king <span class=\"vocab\">marshaled</span> his troops and prepared them for a war with Persia. Their <span class=\"vocab\">morale</span> was high because they were sure they would win. Soon, King Croesus <span class=\"vocab\">authorized</span> an attack against the Persians.</p><p>However, the Persian army was still very strong. After a few months of fighting, it was obvious that the Oracle's prophecy had come true, <span class=\"vocab\">albeit</span> not in the expected way: by attacking the Persians, King Croesus had destroyed a great empire—his own! King Croesus should have considered the ambiguous advice more carefully.</p>",
+  "questions": [
+   {
+    "q": "True or false: People were envious of King Croesus because he understood the dynamics of war better than anybody else.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The messenger disclosed that the Persians were in a state of unrest.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The wise man from the senate was the only one that shared the king's wish.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The messenger gave the Oracle jugs of wine and baskets of lentils to make her happy.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The Oracle's prophecy was that the Lydian conquest of Persia would be successful.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Destroying a kingdom",
+     "Visiting an oracle",
+     "Creating an empire",
+     "Raising an army"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Why was the messenger in a happy mood when he returned from seeing the Oracle?",
+    "opts": [
+     "The Oracle's prophecy sounded like good news for the king",
+     "The Oracle gave him gold",
+     "He was going home to rest",
+     "The Persians had already lost"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "How did the civilians who joined the Lydian army feel about the war?",
+    "opts": [
+     "Afraid and sad",
+     "Their morale was high because they were sure they would win",
+     "Angry at the king",
+     "They did not care"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'envious' means:",
+    "opts": [
+     "wanting something that another person has",
+     "very rich",
+     "happy for someone",
+     "afraid"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'albeit' means:",
+    "opts": [
+     "although",
+     "because",
+     "never",
+     "quickly"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

@@ -5288,5 +5288,233 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "24": [
+  {
+   "word": "advocate",
+   "part_of_speech": "verb",
+   "definition": "To advocate a plan or idea is to support or suggest it in public.",
+   "example": "The group advocated increased spending on education and schools.",
+   "emoji": "📣",
+   "arabic": "يدعو إلى / يؤيّد علنًا",
+   "derivatives": [
+    "advocate (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "albeit",
+   "part_of_speech": "conjunction",
+   "definition": "Albeit means although. (It is made of three parts - al(though), be, it.)",
+   "example": "She was happy, albeit briefly.",
+   "emoji": "↔️",
+   "arabic": "وإن كان / مع أنّ",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "authorize",
+   "part_of_speech": "verb",
+   "definition": "To authorize something means to give permission for it.",
+   "example": "The mayor authorized the construction of a new statue in the park.",
+   "emoji": "✍️",
+   "arabic": "يأذن / يخوّل",
+   "derivatives": [
+    "authorized (past)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "civilian",
+   "part_of_speech": "noun",
+   "definition": "A civilian is someone who is not in the military.",
+   "example": "It was Todd's job to keep civilians from entering the army facility.",
+   "emoji": "🧑",
+   "arabic": "مدني",
+   "derivatives": [
+    "civilians (pl)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "commodity",
+   "part_of_speech": "noun",
+   "definition": "A commodity is something that can be bought or sold.",
+   "example": "Fran's uncle made most of his money trading commodities.",
+   "emoji": "🛢️",
+   "arabic": "سلعة",
+   "derivatives": [
+    "commodities (pl)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "communicate",
+   "part_of_speech": "verb",
+   "definition": "When we communicate with others, we talk or write to them.",
+   "example": "He was unable to communicate his feelings clearly.",
+   "emoji": "📞",
+   "arabic": "يتواصل",
+   "derivatives": [
+    "communication (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "conquest",
+   "part_of_speech": "noun",
+   "definition": "A conquest is an event by which one country takes over another country.",
+   "example": "After the conquest, the people of the small city had no freedom.",
+   "emoji": "🏰",
+   "arabic": "غزو / فتح",
+   "derivatives": [
+    "conquer (v)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "disclose",
+   "part_of_speech": "verb",
+   "definition": "To disclose something means to tell it to someone else.",
+   "example": "John came home late, so he had to disclose his activities to his wife.",
+   "emoji": "🗝️",
+   "arabic": "يكشف / يُفصح",
+   "derivatives": [
+    "disclosed (past)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "dynamics",
+   "part_of_speech": "noun",
+   "definition": "The dynamics of a situation are the way that parts of it affect each other.",
+   "example": "A good psychologist needs to know a lot about the dynamics of brain disorders.",
+   "emoji": "🔁",
+   "arabic": "ديناميكيات / تفاعلات",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "enroll",
+   "part_of_speech": "verb",
+   "definition": "To enroll in something is to put one's name on a list as a member of a group.",
+   "example": "The students had to enroll in the class one semester in advance.",
+   "emoji": "📝",
+   "arabic": "يسجّل / ينتسب",
+   "derivatives": [
+    "enrolled (past)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "envious",
+   "part_of_speech": "adjective",
+   "definition": "When someone is envious, they want something that another person has.",
+   "example": "They were envious of their neighbor's front yard.",
+   "emoji": "😒",
+   "arabic": "حسود / غيور",
+   "derivatives": [
+    "envy (n)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "festive",
+   "part_of_speech": "adjective",
+   "definition": "When something is festive, it is happy and related to a party or celebration.",
+   "example": "Dean's favorite part of Christmas is the festive clothing that people wear.",
+   "emoji": "🎉",
+   "arabic": "احتفالي / بهيج",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "indicate",
+   "part_of_speech": "verb",
+   "definition": "When we indicate something, we show or point out our thoughts or plans.",
+   "example": "They indicated that things would be likely to improve soon.",
+   "emoji": "👉",
+   "arabic": "يشير إلى / يبيّن",
+   "derivatives": [
+    "indicated (past)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "lentil",
+   "part_of_speech": "noun",
+   "definition": "Lentils are very small beans that people cook and eat.",
+   "example": "Danni made her special soup with lentils when her husband was sick.",
+   "emoji": "🍲",
+   "arabic": "عدس",
+   "derivatives": [
+    "lentils (pl)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "marshal",
+   "part_of_speech": "verb",
+   "definition": "To marshal a group means to assemble them in order.",
+   "example": "The students were marshaled outside and put into groups.",
+   "emoji": "🧑‍🤝‍🧑",
+   "arabic": "يحشد / ينظّم",
+   "derivatives": [
+    "marshaled (past)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "morale",
+   "part_of_speech": "noun",
+   "definition": "Morale is the amount of hope that people have during a difficult situation.",
+   "example": "To improve our family's morale, mom suggested going on a picnic.",
+   "emoji": "💪",
+   "arabic": "الروح المعنوية",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "mood",
+   "part_of_speech": "noun",
+   "definition": "Your mood is the way you are feeling.",
+   "example": "My boss is in a really bad mood today.",
+   "emoji": "🙂",
+   "arabic": "مزاج",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "prophecy",
+   "part_of_speech": "noun",
+   "definition": "A prophecy is a prediction about what will happen in the future.",
+   "example": "Some people believe that prophecies are actually true.",
+   "emoji": "📜",
+   "arabic": "نبوءة",
+   "derivatives": [
+    "prophecies (pl)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "senate",
+   "part_of_speech": "noun",
+   "definition": "A senate is a part of the government in some countries.",
+   "example": "Everybody liked Caroline and chose her to speak for them in the senate.",
+   "emoji": "🏛️",
+   "arabic": "مجلس الشيوخ",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "unrest",
+   "part_of_speech": "noun",
+   "definition": "Unrest is a state of anger about something among the people in a place.",
+   "example": "High taxes caused much of the unrest that led to the Revolutionary War.",
+   "emoji": "✊",
+   "arabic": "اضطرابات / سخط",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

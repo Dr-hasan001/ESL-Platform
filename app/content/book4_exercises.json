@@ -8167,5 +8167,289 @@
     ]
    }
   ]
+ },
+ "24": {
+  "unit": 24,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>Who is a person with the power to authorize a war?</b>",
+      "options": [
+       "A teacher",
+       "A guard",
+       "A chef",
+       "A president"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which of the following might make it difficult for you to communicate with others?</b>",
+      "options": [
+       "Not knowing what to say",
+       "Being well prepared",
+       "Having clear ideas",
+       "Feeling confident"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What best describes a wise person?</b>",
+      "options": [
+       "Alert",
+       "Intelligent",
+       "Heavy",
+       "Unreliable"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which of the following is a valuable commodity?</b>",
+      "options": [
+       "Oil",
+       "Mountains",
+       "Rainwater",
+       "Grass"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What might cause unrest at a school?</b>",
+      "options": [
+       "Students receiving lunch for free",
+       "Students getting rewarded for good grades",
+       "Students having daily tests",
+       "Students being told to go home early"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>authorize</b>",
+      "options": [
+       "make easy",
+       "reinforce",
+       "declare",
+       "reject"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>conquest</b>",
+      "options": [
+       "combination",
+       "liberation",
+       "eliminate",
+       "shortage"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>disclose</b>",
+      "options": [
+       "conceal",
+       "support",
+       "dry out",
+       "show as guilty"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>communicate</b>",
+      "options": [
+       "speak clearly",
+       "suggest a solution",
+       "stay quiet",
+       "agree"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>unrest</b>",
+      "options": [
+       "no planning",
+       "peace",
+       "early stage",
+       "generosity"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>civilian</b>",
+      "options": [
+       "traditionalist",
+       "salesman",
+       "preacher",
+       "soldier"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>festive</b>",
+      "options": [
+       "honest",
+       "penniless",
+       "unhappy",
+       "unchanging"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>enroll</b>",
+      "options": [
+       "quit",
+       "imply",
+       "enlist",
+       "make better"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>advocate</b>",
+      "options": [
+       "fallen",
+       "sinner",
+       "antisocial",
+       "oppose"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>lentil</b>",
+      "options": [
+       "prize",
+       "bean",
+       "nut",
+       "coin"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>envious</b>",
+      "options": [
+       "awkward",
+       "sensible",
+       "jealous",
+       "cowardly"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>commodity</b>",
+      "options": [
+       "a product",
+       "inactivity",
+       "genius",
+       "act of scolding"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>dynamics</b>",
+      "options": [
+       "angry speech",
+       "edge of",
+       "aspects",
+       "enthusiasm"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>prophecy</b>",
+      "options": [
+       "comes before",
+       "prediction",
+       "true story",
+       "large amount"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>morale</b>",
+      "options": [
+       "goodness",
+       "confidence",
+       "sympathy",
+       "temperature"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>marshal</b>",
+      "options": [
+       "assemble",
+       "promise",
+       "attempt",
+       "contain"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>albeit</b>",
+      "options": [
+       "in spite of",
+       "appealing",
+       "but",
+       "rational"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>senate</b>",
+      "options": [
+       "nice feeling",
+       "aspiration",
+       "school",
+       "government"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>indicate</b>",
+      "options": [
+       "agree",
+       "try",
+       "accept",
+       "show"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
  }
 }

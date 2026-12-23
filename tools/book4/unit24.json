@@ -1,0 +1,637 @@
+{
+ "unit": 24,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 24, book pages 146-151. Exercise B item 6 (mood) left out: none of its four choices is an opposite.",
+ "words": [
+  {
+   "word": "advocate",
+   "part_of_speech": "verb",
+   "definition": "To advocate a plan or idea is to support or suggest it in public.",
+   "example": "The group advocated increased spending on education and schools.",
+   "emoji": "📣",
+   "arabic": "يدعو إلى / يؤيّد علنًا",
+   "derivatives": [
+    "advocate (n)"
+   ]
+  },
+  {
+   "word": "albeit",
+   "part_of_speech": "conjunction",
+   "definition": "Albeit means although. (It is made of three parts - al(though), be, it.)",
+   "example": "She was happy, albeit briefly.",
+   "emoji": "↔️",
+   "arabic": "وإن كان / مع أنّ",
+   "derivatives": []
+  },
+  {
+   "word": "authorize",
+   "part_of_speech": "verb",
+   "definition": "To authorize something means to give permission for it.",
+   "example": "The mayor authorized the construction of a new statue in the park.",
+   "emoji": "✍️",
+   "arabic": "يأذن / يخوّل",
+   "derivatives": [
+    "authorized (past)"
+   ]
+  },
+  {
+   "word": "civilian",
+   "part_of_speech": "noun",
+   "definition": "A civilian is someone who is not in the military.",
+   "example": "It was Todd's job to keep civilians from entering the army facility.",
+   "emoji": "🧑",
+   "arabic": "مدني",
+   "derivatives": [
+    "civilians (pl)"
+   ]
+  },
+  {
+   "word": "commodity",
+   "part_of_speech": "noun",
+   "definition": "A commodity is something that can be bought or sold.",
+   "example": "Fran's uncle made most of his money trading commodities.",
+   "emoji": "🛢️",
+   "arabic": "سلعة",
+   "derivatives": [
+    "commodities (pl)"
+   ]
+  },
+  {
+   "word": "communicate",
+   "part_of_speech": "verb",
+   "definition": "When we communicate with others, we talk or write to them.",
+   "example": "He was unable to communicate his feelings clearly.",
+   "emoji": "📞",
+   "arabic": "يتواصل",
+   "derivatives": [
+    "communication (n)"
+   ]
+  },
+  {
+   "word": "conquest",
+   "part_of_speech": "noun",
+   "definition": "A conquest is an event by which one country takes over another country.",
+   "example": "After the conquest, the people of the small city had no freedom.",
+   "emoji": "🏰",
+   "arabic": "غزو / فتح",
+   "derivatives": [
+    "conquer (v)"
+   ]
+  },
+  {
+   "word": "disclose",
+   "part_of_speech": "verb",
+   "definition": "To disclose something means to tell it to someone else.",
+   "example": "John came home late, so he had to disclose his activities to his wife.",
+   "emoji": "🗝️",
+   "arabic": "يكشف / يُفصح",
+   "derivatives": [
+    "disclosed (past)"
+   ]
+  },
+  {
+   "word": "dynamics",
+   "part_of_speech": "noun",
+   "definition": "The dynamics of a situation are the way that parts of it affect each other.",
+   "example": "A good psychologist needs to know a lot about the dynamics of brain disorders.",
+   "emoji": "🔁",
+   "arabic": "ديناميكيات / تفاعلات",
+   "derivatives": []
+  },
+  {
+   "word": "enroll",
+   "part_of_speech": "verb",
+   "definition": "To enroll in something is to put one's name on a list as a member of a group.",
+   "example": "The students had to enroll in the class one semester in advance.",
+   "emoji": "📝",
+   "arabic": "يسجّل / ينتسب",
+   "derivatives": [
+    "enrolled (past)"
+   ]
+  },
+  {
+   "word": "envious",
+   "part_of_speech": "adjective",
+   "definition": "When someone is envious, they want something that another person has.",
+   "example": "They were envious of their neighbor's front yard.",
+   "emoji": "😒",
+   "arabic": "حسود / غيور",
+   "derivatives": [
+    "envy (n)"
+   ]
+  },
+  {
+   "word": "festive",
+   "part_of_speech": "adjective",
+   "definition": "When something is festive, it is happy and related to a party or celebration.",
+   "example": "Dean's favorite part of Christmas is the festive clothing that people wear.",
+   "emoji": "🎉",
+   "arabic": "احتفالي / بهيج",
+   "derivatives": []
+  },
+  {
+   "word": "indicate",
+   "part_of_speech": "verb",
+   "definition": "When we indicate something, we show or point out our thoughts or plans.",
+   "example": "They indicated that things would be likely to improve soon.",
+   "emoji": "👉",
+   "arabic": "يشير إلى / يبيّن",
+   "derivatives": [
+    "indicated (past)"
+   ]
+  },
+  {
+   "word": "lentil",
+   "part_of_speech": "noun",
+   "definition": "Lentils are very small beans that people cook and eat.",
+   "example": "Danni made her special soup with lentils when her husband was sick.",
+   "emoji": "🍲",
+   "arabic": "عدس",
+   "derivatives": [
+    "lentils (pl)"
+   ]
+  },
+  {
+   "word": "marshal",
+   "part_of_speech": "verb",
+   "definition": "To marshal a group means to assemble them in order.",
+   "example": "The students were marshaled outside and put into groups.",
+   "emoji": "🧑‍🤝‍🧑",
+   "arabic": "يحشد / ينظّم",
+   "derivatives": [
+    "marshaled (past)"
+   ]
+  },
+  {
+   "word": "morale",
+   "part_of_speech": "noun",
+   "definition": "Morale is the amount of hope that people have during a difficult situation.",
+   "example": "To improve our family's morale, mom suggested going on a picnic.",
+   "emoji": "💪",
+   "arabic": "الروح المعنوية",
+   "derivatives": []
+  },
+  {
+   "word": "mood",
+   "part_of_speech": "noun",
+   "definition": "Your mood is the way you are feeling.",
+   "example": "My boss is in a really bad mood today.",
+   "emoji": "🙂",
+   "arabic": "مزاج",
+   "derivatives": []
+  },
+  {
+   "word": "prophecy",
+   "part_of_speech": "noun",
+   "definition": "A prophecy is a prediction about what will happen in the future.",
+   "example": "Some people believe that prophecies are actually true.",
+   "emoji": "📜",
+   "arabic": "نبوءة",
+   "derivatives": [
+    "prophecies (pl)"
+   ]
+  },
+  {
+   "word": "senate",
+   "part_of_speech": "noun",
+   "definition": "A senate is a part of the government in some countries.",
+   "example": "Everybody liked Caroline and chose her to speak for them in the senate.",
+   "emoji": "🏛️",
+   "arabic": "مجلس الشيوخ",
+   "derivatives": []
+  },
+  {
+   "word": "unrest",
+   "part_of_speech": "noun",
+   "definition": "Unrest is a state of anger about something among the people in a place.",
+   "example": "High taxes caused much of the unrest that led to the Revolutionary War.",
+   "emoji": "✊",
+   "arabic": "اضطرابات / سخط",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "The Lydian King",
+  "paragraphs": [
+   "King Croesus was once one of the richest kings in the world. He ruled over Lydia, an ancient empire located near modern-day Turkey, and controlled a valuable [commodity]: gold. Many people were very [envious] of him.",
+   "One day, a messenger [disclosed] some interesting news: political [unrest] in Persia had weakened the empire. Before then, the Persians had taken over many countries. Many leaders were scared of the Persian [conquest]. But King Croesus understood the [dynamics] of war better than most. He decided that it would be a good time to try to beat the Persians while they were weak.",
+   "He [advocated] starting a war, but nobody shared his wishes. Then he asked a wise member of the [senate] who was visiting from Athens. He didn't say whether he should attack the Persians or not. He only [indicated] that the king's good luck wouldn't last.",
+   "Finally, King Croesus sent a messenger to [communicate] with the Oracle, a special lady who could see the future. The messenger gave the Oracle jugs of wine and baskets of [lentils] in order to make her happy. When the messenger came back, he was in a [festive] [mood].",
+   "\"What was the Oracle's [prophecy]?\" asked King Croesus.",
+   "The messenger responded, \"She said that if you attack Persia, you will destroy a great empire.\"",
+   "The news filled Croesus with happiness. After hearing the Oracle's prophecy, many [civilians] [enrolled] in the Lydian army. The king [marshaled] his troops and prepared them for a war with Persia. Their [morale] was high because they were sure they would win. Soon, King Croesus [authorized] an attack against the Persians.",
+   "However, the Persian army was still very strong. After a few months of fighting, it was obvious that the Oracle's prophecy had come true, [albeit] not in the expected way: by attacking the Persians, King Croesus had destroyed a great empire—his own! King Croesus should have considered the ambiguous advice more carefully."
+  ],
+  "questions": [
+   {
+    "q": "True or false: People were envious of King Croesus because he understood the dynamics of war better than anybody else.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The messenger disclosed that the Persians were in a state of unrest.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The wise man from the senate was the only one that shared the king's wish.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The messenger gave the Oracle jugs of wine and baskets of lentils to make her happy.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The Oracle's prophecy was that the Lydian conquest of Persia would be successful.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Destroying a kingdom",
+     "Visiting an oracle",
+     "Creating an empire",
+     "Raising an army"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Why was the messenger in a happy mood when he returned from seeing the Oracle?",
+    "opts": [
+     "The Oracle's prophecy sounded like good news for the king",
+     "The Oracle gave him gold",
+     "He was going home to rest",
+     "The Persians had already lost"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "How did the civilians who joined the Lydian army feel about the war?",
+    "opts": [
+     "Afraid and sad",
+     "Their morale was high because they were sure they would win",
+     "Angry at the king",
+     "They did not care"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'envious' means:",
+    "opts": [
+     "wanting something that another person has",
+     "very rich",
+     "happy for someone",
+     "afraid"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'albeit' means:",
+    "opts": [
+     "although",
+     "because",
+     "never",
+     "quickly"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "Who is a person with the power to authorize a war?",
+     [
+      "A teacher",
+      "A guard",
+      "A chef",
+      "A president"
+     ],
+     3
+    ],
+    [
+     "Which of the following might make it difficult for you to communicate with others?",
+     [
+      "Not knowing what to say",
+      "Being well prepared",
+      "Having clear ideas",
+      "Feeling confident"
+     ],
+     0
+    ],
+    [
+     "What best describes a wise person?",
+     [
+      "Alert",
+      "Intelligent",
+      "Heavy",
+      "Unreliable"
+     ],
+     1
+    ],
+    [
+     "Which of the following is a valuable commodity?",
+     [
+      "Oil",
+      "Mountains",
+      "Rainwater",
+      "Grass"
+     ],
+     0
+    ],
+    [
+     "What might cause unrest at a school?",
+     [
+      "Students receiving lunch for free",
+      "Students getting rewarded for good grades",
+      "Students having daily tests",
+      "Students being told to go home early"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "authorize",
+     [
+      "make easy",
+      "reinforce",
+      "declare",
+      "reject"
+     ],
+     3
+    ],
+    [
+     "conquest",
+     [
+      "combination",
+      "liberation",
+      "eliminate",
+      "shortage"
+     ],
+     1
+    ],
+    [
+     "disclose",
+     [
+      "conceal",
+      "support",
+      "dry out",
+      "show as guilty"
+     ],
+     0
+    ],
+    [
+     "communicate",
+     [
+      "speak clearly",
+      "suggest a solution",
+      "stay quiet",
+      "agree"
+     ],
+     2
+    ],
+    [
+     "unrest",
+     [
+      "no planning",
+      "peace",
+      "early stage",
+      "generosity"
+     ],
+     1
+    ],
+    [
+     "civilian",
+     [
+      "traditionalist",
+      "salesman",
+      "preacher",
+      "soldier"
+     ],
+     3
+    ],
+    [
+     "festive",
+     [
+      "honest",
+      "penniless",
+      "unhappy",
+      "unchanging"
+     ],
+     2
+    ],
+    [
+     "enroll",
+     [
+      "quit",
+      "imply",
+      "enlist",
+      "make better"
+     ],
+     0
+    ],
+    [
+     "advocate",
+     [
+      "fallen",
+      "sinner",
+      "antisocial",
+      "oppose"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "lentil",
+     [
+      "prize",
+      "bean",
+      "nut",
+      "coin"
+     ],
+     1
+    ],
+    [
+     "envious",
+     [
+      "awkward",
+      "sensible",
+      "jealous",
+      "cowardly"
+     ],
+     2
+    ],
+    [
+     "commodity",
+     [
+      "a product",
+      "inactivity",
+      "genius",
+      "act of scolding"
+     ],
+     0
+    ],
+    [
+     "dynamics",
+     [
+      "angry speech",
+      "edge of",
+      "aspects",
+      "enthusiasm"
+     ],
+     2
+    ],
+    [
+     "prophecy",
+     [
+      "comes before",
+      "prediction",
+      "true story",
+      "large amount"
+     ],
+     1
+    ],
+    [
+     "morale",
+     [
+      "goodness",
+      "confidence",
+      "sympathy",
+      "temperature"
+     ],
+     1
+    ],
+    [
+     "marshal",
+     [
+      "assemble",
+      "promise",
+      "attempt",
+      "contain"
+     ],
+     0
+    ],
+    [
+     "albeit",
+     [
+      "in spite of",
+      "appealing",
+      "but",
+      "rational"
+     ],
+     2
+    ],
+    [
+     "senate",
+     [
+      "nice feeling",
+      "aspiration",
+      "school",
+      "government"
+     ],
+     3
+    ],
+    [
+     "indicate",
+     [
+      "agree",
+      "try",
+      "accept",
+      "show"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "King Croesus was once one of the richest kings in the world.": "كان الملك كرويسوس يومًا من أغنى ملوك العالم.",
+  "He ruled over Lydia, an ancient empire located near modern-day Turkey, and controlled a valuable commodity: gold.": "حكم ليديا، وهي إمبراطورية قديمة تقع قرب تركيا الحالية، وكان يسيطر على سلعة ثمينة: الذهب.",
+  "Many people were very envious of him.": "وكان كثير من الناس يحسدونه كثيرًا.",
+  "One day, a messenger disclosed some interesting news: political unrest in Persia had weakened the empire.": "في يوم من الأيام، كشف رسول عن خبر مثير: الاضطرابات السياسية في فارس أضعفت الإمبراطورية.",
+  "Before then, the Persians had taken over many countries.": "وكان الفرس قبل ذلك قد استولوا على بلدان كثيرة.",
+  "Many leaders were scared of the Persian conquest.": "وكان كثير من القادة يخشون الغزو الفارسي.",
+  "But King Croesus understood the dynamics of war better than most.": "لكن الملك كرويسوس كان يفهم ديناميكيات الحرب أفضل من معظم الناس.",
+  "He decided that it would be a good time to try to beat the Persians while they were weak.": "فقرّر أن الوقت مناسب لمحاولة هزيمة الفرس وهم ضعفاء.",
+  "He advocated starting a war, but nobody shared his wishes.": "دعا إلى بدء الحرب، لكن أحدًا لم يشاركه رغبته.",
+  "Then he asked a wise member of the senate who was visiting from Athens.": "ثم سأل عضوًا حكيمًا في مجلس الشيوخ كان في زيارة من أثينا.",
+  "He didn't say whether he should attack the Persians or not.": "لم يقل له هل يهاجم الفرس أم لا.",
+  "He only indicated that the king's good luck wouldn't last.": "بل أشار فقط إلى أن حظّ الملك الجيد لن يدوم.",
+  "Finally, King Croesus sent a messenger to communicate with the Oracle, a special lady who could see the future.": "وأخيرًا، أرسل الملك كرويسوس رسولًا ليتواصل مع «العرّافة»، وهي امرأة يُزعم أنها ترى المستقبل.",
+  "The messenger gave the Oracle jugs of wine and baskets of lentils in order to make her happy.": "قدّم الرسول للعرّافة جرارًا من النبيذ وسلالًا من العدس ليُرضيها.",
+  "When the messenger came back, he was in a festive mood.": "وعندما عاد الرسول، كان في مزاج احتفالي بهيج.",
+  "\"What was the Oracle's prophecy?\" asked King Croesus.": "سأل الملك كرويسوس: «ما نبوءة العرّافة؟».",
+  "The messenger responded, \"She said that if you attack Persia, you will destroy a great empire.\"": "أجاب الرسول: «قالت إنك إن هاجمت فارس، فستدمّر إمبراطورية عظيمة».",
+  "The news filled Croesus with happiness.": "ملأ الخبر كرويسوس سعادة.",
+  "After hearing the Oracle's prophecy, many civilians enrolled in the Lydian army.": "وبعد سماع النبوءة، انضمّ كثير من المدنيين إلى الجيش الليدي.",
+  "The king marshaled his troops and prepared them for a war with Persia.": "حشد الملك قوّاته وجهّزها للحرب مع فارس.",
+  "Their morale was high because they were sure they would win.": "وكانت روحهم المعنوية عالية لأنهم كانوا واثقين من النصر.",
+  "Soon, King Croesus authorized an attack against the Persians.": "وسرعان ما أذن الملك كرويسوس بالهجوم على الفرس.",
+  "However, the Persian army was still very strong.": "لكن الجيش الفارسي كان لا يزال قويًا جدًا.",
+  "After a few months of fighting, it was obvious that the Oracle's prophecy had come true, albeit not in the expected way: by attacking the Persians, King Croesus had destroyed a great empire—his own!": "وبعد بضعة أشهر من القتال، اتّضح أن النبوءة تحقّقت، وإن لم يكن بالطريقة المتوقّعة: فبمهاجمة الفرس، دمّر الملك كرويسوس إمبراطورية عظيمة… إمبراطوريته هو!",
+  "King Croesus should have considered the ambiguous advice more carefully.": "كان على الملك كرويسوس أن يتأمّل تلك النصيحة الغامضة بعناية أكبر.",
+  "True or false: People were envious of King Croesus because he understood the dynamics of war better than anybody else.": "صح أم خطأ: حسد الناس الملك كرويسوس لأنه كان يفهم ديناميكيات الحرب أفضل من أيّ أحد.",
+  "True or false: The messenger disclosed that the Persians were in a state of unrest.": "صح أم خطأ: كشف الرسول أن الفرس كانوا في حالة اضطراب.",
+  "True or false: The wise man from the senate was the only one that shared the king's wish.": "صح أم خطأ: كان الرجل الحكيم من مجلس الشيوخ الوحيد الذي شارك الملك رغبته.",
+  "True or false: The messenger gave the Oracle jugs of wine and baskets of lentils to make her happy.": "صح أم خطأ: قدّم الرسول للعرّافة جرارًا من النبيذ وسلالًا من العدس ليُرضيها.",
+  "True or false: The Oracle's prophecy was that the Lydian conquest of Persia would be successful.": "صح أم خطأ: كانت نبوءة العرّافة أن غزو ليديا لفارس سينجح.",
+  "Why was the messenger in a happy mood when he returned from seeing the Oracle?": "لماذا كان الرسول في مزاج سعيد عندما عاد من عند العرّافة؟",
+  "How did the civilians who joined the Lydian army feel about the war?": "بماذا شعر المدنيون الذين انضمّوا إلى الجيش الليدي تجاه الحرب؟",
+  "In the story, the word 'envious' means:": "في القصة، كلمة «envious» تعني:",
+  "In the story, 'albeit' means:": "في القصة، «albeit» تعني:",
+  "Who is a person with the power to authorize a war?": "من الشخص الذي يملك سلطة الإذن بالحرب؟",
+  "Which of the following might make it difficult for you to communicate with others?": "أيّ مما يلي قد يصعّب عليك التواصل مع الآخرين؟",
+  "What best describes a wise person?": "ما أفضل وصف للشخص الحكيم؟",
+  "Which of the following is a valuable commodity?": "أيّ مما يلي سلعة ثمينة؟",
+  "What might cause unrest at a school?": "ما الذي قد يسبّب اضطرابات في المدرسة؟",
+  "authorize": "«authorize»",
+  "conquest": "«conquest»",
+  "disclose": "«disclose»",
+  "communicate": "«communicate»",
+  "unrest": "«unrest»",
+  "civilian": "«civilian»",
+  "festive": "«festive»",
+  "enroll": "«enroll»",
+  "advocate": "«advocate»",
+  "lentil": "«lentil»",
+  "envious": "«envious»",
+  "commodity": "«commodity»",
+  "dynamics": "«dynamics»",
+  "prophecy": "«prophecy»",
+  "morale": "«morale»",
+  "marshal": "«marshal»",
+  "albeit": "«albeit»",
+  "senate": "«senate»",
+  "indicate": "«indicate»"
+ }
+}
