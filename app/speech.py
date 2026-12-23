@@ -41,18 +41,23 @@ WORD_RATE = "-10%"  # single words: a little slower than normal; a second tap pl
 # Keyed by the lower-case word; the part of speech must match (first letter: n / v / a).
 # Teacher spot-check list: these 30 words (listen once on the site after a rebuild).
 WORD_CONTEXT = {
+    # Respellings: the voice says one word that sounds right ("tear" the verb = "tare").
     "tear": ("v", "tare"), "bow": ("n", "beau"), "row": ("n", "roe"), "close": ("v", "cloze"),
-    "lead": ("v", "to lead"),
-    "separate": ("a", "They are separate."), "moderate": ("a", "It is moderate."),
-    "appropriate": ("a", "It is appropriate."), "approximate": ("a", "It is approximate."),
-    "deliberate": ("a", "It was deliberate."), "content": ("a", "I am content."),
-    "estimate": ("v", "to estimate"), "associate": ("v", "to associate"),
-    "refuse": ("v", "to refuse"), "resume": ("v", "to resume"), "produce": ("v", "to produce"),
-    "recall": ("v", "to recall"), "insult": ("v", "to insult"), "suspect": ("v", "to suspect"),
-    "convert": ("v", "to convert"), "increase": ("v", "to increase"), "decrease": ("v", "to decrease"),
-    "desert": ("n", "the desert"), "object": ("n", "an object"), "rebel": ("n", "a rebel"),
-    "contrast": ("n", "a contrast"), "contest": ("n", "a contest"), "contract": ("n", "a contract"),
-    "project": ("n", "a project"), "attribute": ("n", "an attribute"),
+    # Phrases that START with the word, so the right stress is chosen and the clip is
+    # cut from the start of the audio to the pause after the comma: word only, no
+    # "It is ..." before it (Hassan, 2026-12-23: "the pronunciation of the word only").
+    # "produce" and "rebel" are said alone (clearest when checked, 2026-12-23).
+    "lead": ("v", "Lead, the team."),
+    "separate": ("a", "Separate, rooms."), "moderate": ("a", "Moderate, prices."),
+    "appropriate": ("a", "Appropriate, clothes."), "approximate": ("a", "Approximate, numbers."),
+    "deliberate": ("a", "Deliberate, choices."), "content": ("a", "Content, and happy."),
+    "estimate": ("v", "Estimate, the cost."), "associate": ("v", "Associate, with them."),
+    "refuse": ("v", "Refuse, the offer."), "resume": ("v", "Resume, the game."),
+    "recall": ("v", "Recall, the name."), "insult": ("v", "Insult, nobody."), "suspect": ("v", "Suspect, everyone."),
+    "convert": ("v", "Convert, the money."), "increase": ("v", "Increase, the speed."), "decrease": ("v", "Decrease, the speed."),
+    "desert": ("n", "Desert, sand."), "object": ("n", "Object, of the game."),
+    "contrast": ("n", "Contrast, colors."), "contest": ("n", "Contest, winners."), "contract": ("n", "Contract, terms."),
+    "project": ("n", "Project, plans."), "attribute": ("n", "Attribute, values."),
 }
 
 

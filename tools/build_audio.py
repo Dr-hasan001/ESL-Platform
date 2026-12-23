@@ -73,7 +73,8 @@ async def record_plain(text: str, rate: str, out: str) -> None:
 
 
 async def record_in_context(word: str, phrase: str, out: str) -> None:
-    """Say the phrase, then cut out the last occurrence of the word (with short fades)."""
+    """Say the phrase (which starts with the word), then keep only the word: from just
+    before it to where the next word begins, with short fades."""
     import edge_tts
 
     audio, bounds = bytearray(), []
@@ -86,8 +87,8 @@ async def record_in_context(word: str, phrase: str, out: str) -> None:
     hits = [i for i, b in enumerate(bounds) if b[2].strip(".,!?") == target]
     if not hits:
         raise RuntimeError(f"'{target}' not found in '{phrase}'")
-    i = hits[-1]
-    start = max(0.0, bounds[i][0] - 0.03)
+    i = hits[0]
+    start = max(0.0, bounds[i][0] - 0.05)
     end = bounds[i][0] + bounds[i][1] + 0.12
     if i + 1 < len(bounds):
         end = min(end, bounds[i + 1][0])
@@ -96,7 +97,7 @@ async def record_in_context(word: str, phrase: str, out: str) -> None:
         Path(src).write_bytes(bytes(audio))
         dur = end - start
         cmd = [
-            "ffmpeg", "-loglevel", "error", "-y", "-ss", f"{start:.3f}", "-t", f"{dur:.3f}", "-i", src,
+            "ffmpeg", "-loglevel", "error", "-y", "-i", src, "-ss", f"{start:.3f}", "-t", f"{dur:.3f}",
             "-af", f"afade=t=in:d=0.015,afade=t=out:st={max(0.0, dur - 0.04):.3f}:d=0.04",
             "-ac", "1", "-ar", "24000", "-b:a", "48k", out + ".part.mp3",
         ]
