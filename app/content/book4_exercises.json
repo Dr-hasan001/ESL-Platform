@@ -5862,5 +5862,450 @@
     ]
    }
   ]
+ },
+ "18": {
+  "unit": 18,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>What thing is a result of heredity?</b>",
+      "options": [
+       "Eye color",
+       "Clothing style",
+       "A haircut",
+       "A job"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What process is biological?</b>",
+      "options": [
+       "Walking to school",
+       "Taking a test",
+       "Producing tears",
+       "Getting dressed"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is something that is prescribed?</b>",
+      "options": [
+       "A car",
+       "A report card",
+       "A cold medicine",
+       "An illness"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>What might be transplanted?</b>",
+      "options": [
+       "A file",
+       "A liver",
+       "A can",
+       "A shoe"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does a surgeon wear?</b>",
+      "options": [
+       "Gloves",
+       "Thick boots",
+       "A swimming suit",
+       "Goggles"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The child received <u>treatment for his mental condition</u> after he became depressed. → ___",
+      "answers": [
+       "therapy"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The medical students learned which processes were <u>occurring inside living things</u>. → ___",
+      "answers": [
+       "biological"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Unicorns only exist in a <u>situation people think about but will not happen</u>. → ___",
+      "answers": [
+       "fantasy"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When he begins his rule, people will have to <u>change to the new situation</u>. → ___",
+      "answers": [
+       "adapt"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "At the <u>relating to cells</u> level, plants and animals are quite similar. → ___",
+      "answers": [
+       "cellular"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We thought his rules were too <u>severe because they cannot be changed</u>. → ___",
+      "answers": [
+       "rigid"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The <u>lively and creative</u> scientist invented a new formula to help stop aging. → ___",
+      "answers": [
+       "dynamic"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The creative inventor was a <u>first person to discover the process</u> of electricity. → ___",
+      "answers": [
+       "pioneer"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "There is a specific <u>number of events that come in an order</u> in which to use the tools. → ___",
+      "answers": [
+       "sequence"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I <u>sent</u> the money to your account Monday morning. → ___",
+      "answers": [
+       "transferred"
+      ],
+      "bank": [
+       "therapy",
+       "biological",
+       "fantasy",
+       "adapt",
+       "cellular",
+       "rigid",
+       "dynamic",
+       "pioneer",
+       "sequence",
+       "transferred"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words that are opposites in each group.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "similar",
+       "heredity",
+       "minimal",
+       "acquisition"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "transplant",
+       "original",
+       "exchange",
+       "revive"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "fantasy",
+       "prescribe",
+       "plain",
+       "dynamic"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "pioneer",
+       "reject",
+       "adapt",
+       "therapy"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "transfer",
+       "help",
+       "sequence",
+       "keep"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The company performed a(n) ___ investigation into their finance department.",
+      "answers": [
+       "internal"
+      ],
+      "bank": [
+       "internal",
+       "transition"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ from being a line worker to a manager can take some time to get used to.",
+      "answers": [
+       "transition"
+      ],
+      "bank": [
+       "internal",
+       "transition"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man never knew his ___ parents and was never curious about them.",
+      "answers": [
+       "biological"
+      ],
+      "bank": [
+       "biological",
+       "substitute"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Using a sugar ___ is healthier but alters the flavor of the dish.",
+      "answers": [
+       "substitute"
+      ],
+      "bank": [
+       "biological",
+       "substitute"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The police asked the neighbors to go back to their ___ homes.",
+      "answers": [
+       "respective"
+      ],
+      "bank": [
+       "respective",
+       "heredity"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man's baldness was due to his ___.",
+      "answers": [
+       "heredity"
+      ],
+      "bank": [
+       "respective",
+       "heredity"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man provided a ___ amount of information to the journalist.",
+      "answers": [
+       "minimal"
+      ],
+      "bank": [
+       "minimal",
+       "dynamic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The field of advertising is seen as a ___ and ever-changing industry.",
+      "answers": [
+       "dynamic"
+      ],
+      "bank": [
+       "minimal",
+       "dynamic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The doctors rushed to perform the ___ for the dying man.",
+      "answers": [
+       "transplant"
+      ],
+      "bank": [
+       "transplant",
+       "pioneer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man was recognized as a ___ in his field thirty years after his death.",
+      "answers": [
+       "pioneer"
+      ],
+      "bank": [
+       "transplant",
+       "pioneer"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

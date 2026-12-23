@@ -1647,5 +1647,102 @@
     "ans": 0
    }
   ]
+ },
+ "18": {
+  "unit": 18,
+  "title": "The First Organ Transplant",
+  "story_html": "<p>In 1954, a man named Richard was dying of kidney disease. He wouldn't survive for long unless he got a new kidney right away. Richard's twin brother, Ronald, was willing to donate one of his kidneys to his dying brother. At the time, however, no doctor had ever performed a successful <span class=\"vocab\">internal</span> organ <span class=\"vocab\">transplant</span>. The idea of taking an organ out of one person and putting it into another was just a <span class=\"vocab\">fantasy</span>. But the brothers decided to be brave and found a doctor who could make organ transplants a reality.</p><p>Since Richard and Ronald were twins, their <span class=\"vocab\">heredity</span> was identical. They had the exact same <span class=\"vocab\">biological</span> traits. Even their kidneys were identical at the <span class=\"vocab\">cellular</span> level. Therefore, Ronald's working kidney could be <span class=\"vocab\">substituted</span> for Richard's bad one. Richard's body could <span class=\"vocab\">adapt</span> to the new organ if the operation was done correctly.</p><p>The twins went to Dr. Murray, who was a <span class=\"vocab\">pioneer</span> of new surgical methods. His <span class=\"vocab\">dynamic</span> team of <span class=\"vocab\">surgeons</span> performed the transplant. Dr. Murray made sure his surgeons followed a <span class=\"vocab\">rigid</span> <span class=\"vocab\">sequence</span> of directions so that no mistakes were made. First, they made a <span class=\"vocab\">minimal</span> cut in Richard's side and removed the bad kidney. Then, they made another small cut in Ronald's side, removed his kidney, and <span class=\"vocab\">transferred</span> it into Richard's body. Finally, they sewed up the <span class=\"vocab\">respective</span> cuts. The entire operation only took about one hour.</p><p>After the surgery, it was clear that both brothers were going to be OK. The operation was confirmed a success. Richard's new kidney worked great! Doctors <span class=\"vocab\">prescribed</span> medicine for the pain caused by the surgery. Since Richard was still weak, he used physical <span class=\"vocab\">therapy</span> to rebuild his strength. At last, Richard's <span class=\"vocab\">transition</span> into a healthy, happy person was complete.</p><p>Dr. Murray became a hero in the medical world. His success gave other doctors confidence to try organ transplants themselves. Now, doctors perform <span class=\"vocab\">similar</span> life-saving transplants and surgeries every day.</p>",
+  "questions": [
+   {
+    "q": "True or false: Internal organ transplants were a fantasy after 1954.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Ronald was a pioneer of new surgical procedures.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The twins' kidneys were identical on the cellular level because of their heredity.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The dynamic surgeons followed a rigid sequence of directions to avoid mistakes.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Richard's body adapted to the kidney that was transferred from his brother.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Making better medicine",
+     "Treating identical twins",
+     "Adapting to a new organ",
+     "Getting a new kidney"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What was true of the twins' biological traits?",
+    "opts": [
+     "They were completely different",
+     "They were exactly the same",
+     "Only their faces were similar",
+     "Nobody knew"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did Richard use to rebuild his strength after the surgery?",
+    "opts": [
+     "Physical therapy",
+     "A second kidney",
+     "A new heart",
+     "A special diet"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'pioneer' means:",
+    "opts": [
+     "a person who is the first to discover or do something",
+     "a patient",
+     "a nurse",
+     "a twin brother"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'minimal' cut is:",
+    "opts": [
+     "very large",
+     "very small",
+     "very deep",
+     "very painful"
+    ],
+    "ans": 1
+   }
+  ]
  }
 }

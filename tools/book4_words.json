@@ -3956,5 +3956,231 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "18": [
+  {
+   "word": "adapt",
+   "part_of_speech": "verb",
+   "definition": "To adapt means to change in order to deal with a new situation.",
+   "example": "When he went to the new town, he had to adapt to all the weather changes.",
+   "emoji": "🦎",
+   "arabic": "يتكيّف",
+   "derivatives": [
+    "adaptation (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "biological",
+   "part_of_speech": "adjective",
+   "definition": "Biological describes the process of life and living things.",
+   "example": "In science class, we learned about the biological process of bacterial growth.",
+   "emoji": "🧫",
+   "arabic": "حيوي / بيولوجي",
+   "derivatives": [
+    "biology (n)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "cellular",
+   "part_of_speech": "adjective",
+   "definition": "When something is cellular, it relates to the cells of animals or plants.",
+   "example": "She used a microscope to see the activity at a cellular level.",
+   "emoji": "🔬",
+   "arabic": "خلوي",
+   "derivatives": [
+    "cell (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "dynamic",
+   "part_of_speech": "adjective",
+   "definition": "When people are dynamic, they are lively and have creative ideas.",
+   "example": "The new, dynamic employee came up with a good way to juggle his workload.",
+   "emoji": "⚡",
+   "arabic": "نشيط / حيوي",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "fantasy",
+   "part_of_speech": "noun",
+   "definition": "A fantasy is a pleasant situation that people think about but is unlikely to happen.",
+   "example": "Becoming an astronaut is a fantasy shared by many children.",
+   "emoji": "🧑‍🚀",
+   "arabic": "خيال / حلم",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "heredity",
+   "part_of_speech": "noun",
+   "definition": "Heredity is the process of passing on features from parents to children.",
+   "example": "The boy's face is similar to his father's because of heredity.",
+   "emoji": "👨‍👦",
+   "arabic": "الوراثة",
+   "derivatives": [
+    "hereditary (adj)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "internal",
+   "part_of_speech": "adjective",
+   "definition": "When something is internal, it exists or happens inside a person, object, or place.",
+   "example": "We removed the outer case to reveal the computer's internal wires.",
+   "emoji": "🔩",
+   "arabic": "داخلي",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "minimal",
+   "part_of_speech": "adjective",
+   "definition": "When something is minimal, it is very small.",
+   "example": "My lazy husband does a minimal amount of work around the house.",
+   "emoji": "🤏",
+   "arabic": "ضئيل / أدنى",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "pioneer",
+   "part_of_speech": "noun",
+   "definition": "A pioneer is a person who is the first to discover or be involved in something.",
+   "example": "He was a pioneer of computer programming.",
+   "emoji": "🚩",
+   "arabic": "رائد",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "prescribe",
+   "part_of_speech": "verb",
+   "definition": "To prescribe medicine means to tell someone to take it.",
+   "example": "When I was sick, the doctor prescribed flu medicine for me to take.",
+   "emoji": "📋",
+   "arabic": "يصف (دواءً)",
+   "derivatives": [
+    "prescription (n)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "respective",
+   "part_of_speech": "adjective",
+   "definition": "When things are respective, they relate separately to each person just mentioned.",
+   "example": "The boxers were told to return to their respective corners.",
+   "emoji": "🥊",
+   "arabic": "كلٌّ إلى ما يخصّه",
+   "derivatives": [
+    "respectively (adv)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "rigid",
+   "part_of_speech": "adjective",
+   "definition": "When rules or systems are rigid, they are severe because they cannot be changed.",
+   "example": "Societies often have rigid rules about the way that people are supposed to act.",
+   "emoji": "🧱",
+   "arabic": "صارم / جامد",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "sequence",
+   "part_of_speech": "noun",
+   "definition": "A sequence is a number of events or things that come one after another.",
+   "example": "The dominos fell in a sequence of one after another.",
+   "emoji": "🔢",
+   "arabic": "تسلسل / ترتيب",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "similar",
+   "part_of_speech": "adjective",
+   "definition": "Things which are similar are almost the same.",
+   "example": "I have had a similar experience to the one you described.",
+   "emoji": "👯",
+   "arabic": "متشابه",
+   "derivatives": [
+    "similarity (n)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "substitute",
+   "part_of_speech": "verb",
+   "definition": "To substitute something or someone means to have them take the place of another.",
+   "example": "When I ran out of juice, I had to substitute water to drink in the morning.",
+   "emoji": "🔄",
+   "arabic": "يستبدل",
+   "derivatives": [
+    "substitute (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "surgeon",
+   "part_of_speech": "noun",
+   "definition": "A surgeon is a doctor who is trained to do surgery.",
+   "example": "The surgeon operated on the old man's heart.",
+   "emoji": "👨‍⚕️",
+   "arabic": "جرّاح",
+   "derivatives": [
+    "surgery (n)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "therapy",
+   "part_of_speech": "noun",
+   "definition": "Therapy is treatment for a particular physical or mental illness or condition.",
+   "example": "After she broke her legs, she used physical therapy to learn how to walk again.",
+   "emoji": "🩺",
+   "arabic": "علاج",
+   "derivatives": [
+    "therapist (n)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "transfer",
+   "part_of_speech": "verb",
+   "definition": "To transfer something means to move it from one place to another.",
+   "example": "The family transferred the groceries from the shopping cart to the car.",
+   "emoji": "📦",
+   "arabic": "ينقل / يحوّل",
+   "derivatives": [
+    "transferred (past)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "transition",
+   "part_of_speech": "noun",
+   "definition": "A transition is a process where there is a change from one form to another.",
+   "example": "The weather gets colder during the transition from summer to autumn.",
+   "emoji": "🍂",
+   "arabic": "انتقال / تحوّل",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "transplant",
+   "part_of_speech": "noun",
+   "definition": "A transplant is an operation in which a damaged part of one's body is replaced.",
+   "example": "The sick child needed a heart transplant to live.",
+   "emoji": "🫁",
+   "arabic": "زراعة عضو",
+   "derivatives": [
+    "transplant (v)"
+   ],
+   "position": 20
+  }
  ]
 }
