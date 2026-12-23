@@ -2617,5 +2617,102 @@
     "ans": 0
    }
   ]
+ },
+ "28": {
+  "unit": 28,
+  "title": "The Ice House",
+  "story_html": "<p>Last year, Erik constructed one of the world's strangest houses in the icy landscape of northern Sweden. He called it the Ice House: a house made entirely of ice and snow. All of the beds, chairs, tables, and walls are cold, hard sculptures of ice.</p><p>A group of architects and volunteers from all over the world traveled to the site of the Ice House and began its construction. The <span class=\"vocab\">multicultural</span> group journeyed through storms and freezing temperatures to reach the site. Once the builders arrived, there was an <span class=\"vocab\">interchange</span> of ideas, tasks were <span class=\"vocab\">assigned</span>, and tools were <span class=\"vocab\">allocated</span> to each worker. An expert was <span class=\"vocab\">selected</span> to <span class=\"vocab\">oversee</span> the building process to make sure there was no <span class=\"vocab\">discord</span> between the workers. Once a plan was <span class=\"vocab\">generated</span>, the community of volunteers got right to work. The design was very unique; the builders couldn't copy the design of normal houses.</p><p>The first step was to build the walls and ceiling. The builders used a metal frame to help them build the <span class=\"vocab\">structure</span>. After the ice was in place, the frame was removed. The builders then created furniture and art pieces. Designs were carved into each <span class=\"vocab\">item</span>. One worker carved big <span class=\"vocab\">wavy</span> lines, and another made tiny <span class=\"vocab\">clockwise</span>, <span class=\"vocab\">concentric</span> circles. Finally, the workers carved small <span class=\"vocab\">cavities</span> in the roof and inserted colored lights. When the work was finished, the beautiful house was a <span class=\"vocab\">visual</span> masterpiece and was ready for a resident to enjoy.</p><p>Living in the Ice House is an experience like no other. Erik stores his belongings in an ice cupboard and lays out a sleeping bag on his ice bed. At dinner, he dines on a delicious salad with <span class=\"vocab\">crisp</span> toppings. And for the main course, he enjoys <span class=\"vocab\">appetizing</span> fish caught from a nearby river. The fish are <span class=\"vocab\">pierced</span> with icicles and served on ice plates. After dinner, he gets ready for a cold night. The <span class=\"vocab\">omission</span> of heaters can be too much for his visitors sometimes. Luckily, there are warm rooms nearby, as a <span class=\"vocab\">courtesy</span> to people who get too cold.</p>",
+  "questions": [
+   {
+    "q": "True or false: A multicultural group traveled through icy temperatures to reach the site.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Erik dines on crisp, appetizing fish that are pierced with icicles.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The expert who oversaw the process made sure that the community worked well together and got the job done.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: One worker carved big wavy lines, and another made tiny clockwise, concentric circles.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The builders copied the design from normal houses.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Building a home",
+     "Uniting different cultures",
+     "Looking for volunteer work",
+     "Cooking for guests"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is provided as a courtesy when guests get too cold?",
+    "opts": [
+     "Hot soup",
+     "Warm rooms nearby",
+     "Extra blankets made of ice",
+     "Free heaters"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What items did Erik put in his ice cupboard?",
+    "opts": [
+     "His belongings",
+     "Fish and salad",
+     "Colored lights",
+     "Tools"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'discord' means:",
+    "opts": [
+     "disagreement or fighting",
+     "music",
+     "cold weather",
+     "a plan"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'concentric' circles:",
+    "opts": [
+     "have the same center",
+     "are very large",
+     "are square",
+     "are broken"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

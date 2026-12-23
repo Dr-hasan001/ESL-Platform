@@ -9678,5 +9678,287 @@
     ]
    }
   ]
+ },
+ "28": {
+  "unit": 28,
+  "sections": [
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>select</b>",
+      "options": [
+       "fill carefully",
+       "take anyone",
+       "open",
+       "clear"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>wavy</b>",
+      "options": [
+       "straight",
+       "pretty",
+       "likely",
+       "quick"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>crisp</b>",
+      "options": [
+       "more",
+       "slow",
+       "nice",
+       "soft"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>allocate</b>",
+      "options": [
+       "take away",
+       "freeze",
+       "close",
+       "fight"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Choose the better response for each question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>How do I wind this clock up?</b>",
+      "options": [
+       "Turn that knob clockwise a few times.",
+       "It was allocated to my brother."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Why don't Ken and Mark speak to each other anymore?</b>",
+      "options": [
+       "I can't find the last item on the list.",
+       "When did you first notice the discord between them?"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What did the inspector say about the building?</b>",
+      "options": [
+       "There was significant damage to the structure.",
+       "I really like the wavy pattern in the design."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>How does she speak Italian so well?</b>",
+      "options": [
+       "He comes from a multicultural family.",
+       "You can select it from the dropdown menu."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Why is Sally always so mean to me?</b>",
+      "options": [
+       "If you treat her with some courtesy, she might be nicer to you.",
+       "The salad wasn't crisp enough for my taste."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "If we <b>generate</b> enough sales, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 4
+     },
+     {
+      "type": "choice",
+      "text": "Since the class is <b>multicultural</b>, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "When he checked the <b>cavity</b>, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "After you <b>select</b> the burger you eat, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 5
+     },
+     {
+      "type": "choice",
+      "text": "Although your pie looks <b>appetizing</b>, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 6
+     },
+     {
+      "type": "choice",
+      "text": "If he <b>oversees</b> the project, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "My hair is originally <b>wavy</b>, ___.",
+      "options": [
+       "I'm sure it will be a great success",
+       "he found a small box inside",
+       "but I got a perm last year",
+       "we will use English as our language for instruction",
+       "we can meet our target for this quarter",
+       "press the \"Buy\" button at the bottom",
+       "I'm allergic to apples"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Although that looks ___, I just had lunch and am stuffed.",
+      "answers": [
+       "appetizing"
+      ],
+      "bank": [
+       "crisp",
+       "courtesy",
+       "appetizing",
+       "piece",
+       "oversee"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This knife is too dull to cut this ___ of plastic.",
+      "answers": [
+       "piece"
+      ],
+      "bank": [
+       "crisp",
+       "courtesy",
+       "appetizing",
+       "piece",
+       "oversee"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Mr. Olsen will ___ this department from now on.",
+      "answers": [
+       "oversee"
+      ],
+      "bank": [
+       "crisp",
+       "courtesy",
+       "appetizing",
+       "piece",
+       "oversee"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "These books were donated ___ of a few anonymous donors.",
+      "answers": [
+       "courtesy"
+      ],
+      "bank": [
+       "crisp",
+       "courtesy",
+       "appetizing",
+       "piece",
+       "oversee"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Based on how ___ these dollar bills are, I know they are brand new.",
+      "answers": [
+       "crisp"
+      ],
+      "bank": [
+       "crisp",
+       "courtesy",
+       "appetizing",
+       "piece",
+       "oversee"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

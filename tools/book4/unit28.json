@@ -1,0 +1,550 @@
+{
+ "unit": 28,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 28, book pages 170-175. Exercise A item 4 (assign) left out: none of its choices is an opposite.",
+ "words": [
+  {
+   "word": "allocate",
+   "part_of_speech": "verb",
+   "definition": "To allocate something means to put it aside for a certain purpose or person.",
+   "example": "The government allocated $100 million to aid the disaster relief effort.",
+   "emoji": "💵",
+   "arabic": "يخصّص",
+   "derivatives": [
+    "allocated (past)"
+   ]
+  },
+  {
+   "word": "appetizing",
+   "part_of_speech": "adjective",
+   "definition": "When food is appetizing, it looks and smells very good.",
+   "example": "The appetizing plate of cookies was gone in half an hour.",
+   "emoji": "🍪",
+   "arabic": "فاتح للشهية",
+   "derivatives": []
+  },
+  {
+   "word": "assign",
+   "part_of_speech": "verb",
+   "definition": "When you assign work, you give that work to particular people.",
+   "example": "I was assigned the job of making sure everyone had plenty to drink.",
+   "emoji": "📌",
+   "arabic": "يكلّف / يعيّن",
+   "derivatives": [
+    "assigned (past)"
+   ]
+  },
+  {
+   "word": "cavity",
+   "part_of_speech": "noun",
+   "definition": "A cavity is a hole or space in something.",
+   "example": "There was a small cavity in the wall of the cave, where an animal lived.",
+   "emoji": "🕳️",
+   "arabic": "تجويف",
+   "derivatives": [
+    "cavities (pl)"
+   ]
+  },
+  {
+   "word": "clockwise",
+   "part_of_speech": "adverb",
+   "definition": "If something moves clockwise, it moves in a circle in the same direction as a clock.",
+   "example": "Turn the screw clockwise to tighten it.",
+   "emoji": "🔃",
+   "arabic": "باتجاه عقارب الساعة",
+   "derivatives": []
+  },
+  {
+   "word": "concentric",
+   "part_of_speech": "adjective",
+   "definition": "When circles or rings are concentric, they have the same center.",
+   "example": "The target was a series of concentric circles.",
+   "emoji": "🎯",
+   "arabic": "متّحدة المركز",
+   "derivatives": []
+  },
+  {
+   "word": "courtesy",
+   "part_of_speech": "noun",
+   "definition": "Courtesy is the excellence of manners or social conduct.",
+   "example": "Jenna always behaves with great courtesy when people visit her home.",
+   "emoji": "🙇",
+   "arabic": "لُطف / كياسة",
+   "derivatives": []
+  },
+  {
+   "word": "crisp",
+   "part_of_speech": "adjective",
+   "definition": "When food is crisp, it is hard or has a hard surface in a way that is pleasant.",
+   "example": "My favorite snack is a bag of crisp, delicious potato chips.",
+   "emoji": "🥔",
+   "arabic": "مقرمش",
+   "derivatives": []
+  },
+  {
+   "word": "discord",
+   "part_of_speech": "noun",
+   "definition": "Discord is disagreement or fighting.",
+   "example": "There was much discord between the experts on the talk show.",
+   "emoji": "💢",
+   "arabic": "خلاف / شقاق",
+   "derivatives": []
+  },
+  {
+   "word": "generate",
+   "part_of_speech": "verb",
+   "definition": "To generate something means to cause it to develop or begin.",
+   "example": "The mayor promised to generate new jobs and programs to help the poor.",
+   "emoji": "⚙️",
+   "arabic": "يولّد / يوجد",
+   "derivatives": [
+    "generated (past)"
+   ]
+  },
+  {
+   "word": "item",
+   "part_of_speech": "noun",
+   "definition": "An item is a single separate piece.",
+   "example": "There were some items of clothing found at the crime scene.",
+   "emoji": "🧦",
+   "arabic": "قطعة / غرض",
+   "derivatives": [
+    "items (pl)"
+   ]
+  },
+  {
+   "word": "interchange",
+   "part_of_speech": "noun",
+   "definition": "An interchange of ideas between people is a discussion of each person's idea.",
+   "example": "There was an interchange of ideas between the groups.",
+   "emoji": "🔄",
+   "arabic": "تبادل",
+   "derivatives": []
+  },
+  {
+   "word": "multicultural",
+   "part_of_speech": "adjective",
+   "definition": "When something is multicultural, it relates to many different cultures.",
+   "example": "Everyone was welcome to attend the multicultural celebration.",
+   "emoji": "🌍",
+   "arabic": "متعدّد الثقافات",
+   "derivatives": []
+  },
+  {
+   "word": "omission",
+   "part_of_speech": "noun",
+   "definition": "An omission is something that has been left out or not done.",
+   "example": "Mike was upset because of the omission of his name during the ceremony.",
+   "emoji": "➖",
+   "arabic": "إغفال / حذف",
+   "derivatives": [
+    "omit (v)"
+   ]
+  },
+  {
+   "word": "oversee",
+   "part_of_speech": "verb",
+   "definition": "To oversee something means to make sure that it is being done properly.",
+   "example": "His job was to oversee the progress of the construction project.",
+   "emoji": "👷",
+   "arabic": "يشرف على",
+   "derivatives": [
+    "oversaw (past)"
+   ]
+  },
+  {
+   "word": "pierce",
+   "part_of_speech": "verb",
+   "definition": "To pierce something means to make a hole in it using a sharp object.",
+   "example": "The arrow pierced the target in the very center.",
+   "emoji": "🏹",
+   "arabic": "يثقب / يخترق",
+   "derivatives": [
+    "pierced (past)"
+   ]
+  },
+  {
+   "word": "select",
+   "part_of_speech": "verb",
+   "definition": "When you select something, you carefully choose it.",
+   "example": "They had to select textbooks for each class.",
+   "emoji": "☑️",
+   "arabic": "يختار / ينتقي",
+   "derivatives": [
+    "selected (past)"
+   ]
+  },
+  {
+   "word": "structure",
+   "part_of_speech": "noun",
+   "definition": "The structure involves the shape and organization of the parts of a building or group.",
+   "example": "There are big differences in family structure in different cultures.",
+   "emoji": "🏗️",
+   "arabic": "بنية / هيكل",
+   "derivatives": []
+  },
+  {
+   "word": "visual",
+   "part_of_speech": "adjective",
+   "definition": "Visual relates to seeing.",
+   "example": "The visual displays were very attractive.",
+   "emoji": "👀",
+   "arabic": "بصري / مرئي",
+   "derivatives": []
+  },
+  {
+   "word": "wavy",
+   "part_of_speech": "adjective",
+   "definition": "When something is wavy, it is not straight but has a series of curves.",
+   "example": "The child drew wavy lines all over the piece of paper.",
+   "emoji": "〰️",
+   "arabic": "متموّج",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "The Ice House",
+  "paragraphs": [
+   "Last year, Erik constructed one of the world's strangest houses in the icy landscape of northern Sweden. He called it the Ice House: a house made entirely of ice and snow. All of the beds, chairs, tables, and walls are cold, hard sculptures of ice.",
+   "A group of architects and volunteers from all over the world traveled to the site of the Ice House and began its construction. The [multicultural] group journeyed through storms and freezing temperatures to reach the site. Once the builders arrived, there was an [interchange] of ideas, tasks were [assigned], and tools were [allocated] to each worker. An expert was [selected] to [oversee] the building process to make sure there was no [discord] between the workers. Once a plan was [generated], the community of volunteers got right to work. The design was very unique; the builders couldn't copy the design of normal houses.",
+   "The first step was to build the walls and ceiling. The builders used a metal frame to help them build the [structure]. After the ice was in place, the frame was removed. The builders then created furniture and art pieces. Designs were carved into each [item]. One worker carved big [wavy] lines, and another made tiny [clockwise], [concentric] circles. Finally, the workers carved small [cavities] in the roof and inserted colored lights. When the work was finished, the beautiful house was a [visual] masterpiece and was ready for a resident to enjoy.",
+   "Living in the Ice House is an experience like no other. Erik stores his belongings in an ice cupboard and lays out a sleeping bag on his ice bed. At dinner, he dines on a delicious salad with [crisp] toppings. And for the main course, he enjoys [appetizing] fish caught from a nearby river. The fish are [pierced] with icicles and served on ice plates. After dinner, he gets ready for a cold night. The [omission] of heaters can be too much for his visitors sometimes. Luckily, there are warm rooms nearby, as a [courtesy] to people who get too cold."
+  ],
+  "questions": [
+   {
+    "q": "True or false: A multicultural group traveled through icy temperatures to reach the site.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Erik dines on crisp, appetizing fish that are pierced with icicles.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The expert who oversaw the process made sure that the community worked well together and got the job done.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: One worker carved big wavy lines, and another made tiny clockwise, concentric circles.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The builders copied the design from normal houses.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Building a home",
+     "Uniting different cultures",
+     "Looking for volunteer work",
+     "Cooking for guests"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is provided as a courtesy when guests get too cold?",
+    "opts": [
+     "Hot soup",
+     "Warm rooms nearby",
+     "Extra blankets made of ice",
+     "Free heaters"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What items did Erik put in his ice cupboard?",
+    "opts": [
+     "His belongings",
+     "Fish and salad",
+     "Colored lights",
+     "Tools"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'discord' means:",
+    "opts": [
+     "disagreement or fighting",
+     "music",
+     "cold weather",
+     "a plan"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'concentric' circles:",
+    "opts": [
+     "have the same center",
+     "are very large",
+     "are square",
+     "are broken"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "select",
+     [
+      "fill carefully",
+      "take anyone",
+      "open",
+      "clear"
+     ],
+     1
+    ],
+    [
+     "wavy",
+     [
+      "straight",
+      "pretty",
+      "likely",
+      "quick"
+     ],
+     0
+    ],
+    [
+     "crisp",
+     [
+      "more",
+      "slow",
+      "nice",
+      "soft"
+     ],
+     3
+    ],
+    [
+     "allocate",
+     [
+      "take away",
+      "freeze",
+      "close",
+      "fight"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Choose the better response for each question.",
+   "type": "choice",
+   "items": [
+    [
+     "How do I wind this clock up?",
+     [
+      "Turn that knob clockwise a few times.",
+      "It was allocated to my brother."
+     ],
+     0
+    ],
+    [
+     "Why don't Ken and Mark speak to each other anymore?",
+     [
+      "I can't find the last item on the list.",
+      "When did you first notice the discord between them?"
+     ],
+     1
+    ],
+    [
+     "What did the inspector say about the building?",
+     [
+      "There was significant damage to the structure.",
+      "I really like the wavy pattern in the design."
+     ],
+     0
+    ],
+    [
+     "How does she speak Italian so well?",
+     [
+      "He comes from a multicultural family.",
+      "You can select it from the dropdown menu."
+     ],
+     0
+    ],
+    [
+     "Why is Sally always so mean to me?",
+     [
+      "If you treat her with some courtesy, she might be nicer to you.",
+      "The salad wasn't crisp enough for my taste."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Choose the phrase that best fits each sentence.",
+   "type": "choice",
+   "options": [
+    "I'm sure it will be a great success",
+    "he found a small box inside",
+    "but I got a perm last year",
+    "we will use English as our language for instruction",
+    "we can meet our target for this quarter",
+    "press the \"Buy\" button at the bottom",
+    "I'm allergic to apples"
+   ],
+   "items": [
+    [
+     "If we <b>generate</b> enough sales, ___.",
+     4
+    ],
+    [
+     "Since the class is <b>multicultural</b>, ___.",
+     3
+    ],
+    [
+     "When he checked the <b>cavity</b>, ___.",
+     1
+    ],
+    [
+     "After you <b>select</b> the burger you eat, ___.",
+     5
+    ],
+    [
+     "Although your pie looks <b>appetizing</b>, ___.",
+     6
+    ],
+    [
+     "If he <b>oversees</b> the project, ___.",
+     0
+    ],
+    [
+     "My hair is originally <b>wavy</b>, ___.",
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "crisp",
+    "courtesy",
+    "appetizing",
+    "piece",
+    "oversee"
+   ],
+   "items": [
+    [
+     "Although that looks ___, I just had lunch and am stuffed.",
+     "appetizing"
+    ],
+    [
+     "This knife is too dull to cut this ___ of plastic.",
+     "piece"
+    ],
+    [
+     "Mr. Olsen will ___ this department from now on.",
+     "oversee"
+    ],
+    [
+     "These books were donated ___ of a few anonymous donors.",
+     "courtesy"
+    ],
+    [
+     "Based on how ___ these dollar bills are, I know they are brand new.",
+     "crisp"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Last year, Erik constructed one of the world's strangest houses in the icy landscape of northern Sweden.": "في العام الماضي، بنى إريك واحدًا من أغرب بيوت العالم في الطبيعة الجليدية شمال السويد.",
+  "He called it the Ice House: a house made entirely of ice and snow.": "وسمّاه «بيت الجليد»: بيت مصنوع بالكامل من الجليد والثلج.",
+  "All of the beds, chairs, tables, and walls are cold, hard sculptures of ice.": "فكل الأسرّة والكراسي والطاولات والجدران منحوتات جليدية باردة وصلبة.",
+  "A group of architects and volunteers from all over the world traveled to the site of the Ice House and began its construction.": "سافرت مجموعة من المعماريين والمتطوّعين من أنحاء العالم إلى موقع بيت الجليد وبدأت بنائه.",
+  "The multicultural group journeyed through storms and freezing temperatures to reach the site.": "وقطعت المجموعة المتعدّدة الثقافات العواصف ودرجات الحرارة المتجمّدة لتصل إلى الموقع.",
+  "Once the builders arrived, there was an interchange of ideas, tasks were assigned, and tools were allocated to each worker.": "وعندما وصل البنّاؤون، تبادلوا الأفكار، ووُزّعت المهامّ، وخُصّصت الأدوات لكل عامل.",
+  "An expert was selected to oversee the building process to make sure there was no discord between the workers.": "واختير خبير ليشرف على عملية البناء ويتأكّد من عدم وجود خلاف بين العمّال.",
+  "Once a plan was generated, the community of volunteers got right to work.": "وبمجرّد وضع الخطّة، بدأ مجتمع المتطوّعين العمل فورًا.",
+  "The design was very unique; the builders couldn't copy the design of normal houses.": "كان التصميم فريدًا جدًا؛ فلم يستطع البنّاؤون نسخ تصميم البيوت العادية.",
+  "The first step was to build the walls and ceiling.": "كانت الخطوة الأولى بناء الجدران والسقف.",
+  "The builders used a metal frame to help them build the structure.": "استخدم البنّاؤون هيكلًا معدنيًا ليساعدهم في بناء البنية.",
+  "After the ice was in place, the frame was removed.": "وبعد أن استقرّ الجليد في مكانه، أُزيل الهيكل.",
+  "The builders then created furniture and art pieces.": "ثم صنع البنّاؤون الأثاث والقطع الفنية.",
+  "Designs were carved into each item.": "ونُحتت الزخارف في كل قطعة.",
+  "One worker carved big wavy lines, and another made tiny clockwise, concentric circles.": "نحت أحد العمّال خطوطًا متموّجة كبيرة، وصنع آخر دوائر صغيرة متّحدة المركز تدور باتجاه عقارب الساعة.",
+  "Finally, the workers carved small cavities in the roof and inserted colored lights.": "وأخيرًا، نحت العمّال تجاويف صغيرة في السقف ووضعوا فيها أضواء ملوّنة.",
+  "When the work was finished, the beautiful house was a visual masterpiece and was ready for a resident to enjoy.": "وعندما انتهى العمل، أصبح البيت الجميل تحفة بصرية، جاهزًا ليستمتع به ساكنه.",
+  "Living in the Ice House is an experience like no other.": "العيش في بيت الجليد تجربة لا مثيل لها.",
+  "Erik stores his belongings in an ice cupboard and lays out a sleeping bag on his ice bed.": "يحفظ إريك أغراضه في خزانة من الجليد، ويفرش كيس نوم على سريره الجليدي.",
+  "At dinner, he dines on a delicious salad with crisp toppings.": "وفي العشاء، يأكل سلطة لذيذة عليها إضافات مقرمشة.",
+  "And for the main course, he enjoys appetizing fish caught from a nearby river.": "وفي الطبق الرئيسي، يستمتع بسمك شهيّ اصطيد من نهر قريب.",
+  "The fish are pierced with icicles and served on ice plates.": "يُثقب السمك بقطع جليد مدبّبة ويُقدَّم في أطباق من الجليد.",
+  "After dinner, he gets ready for a cold night.": "وبعد العشاء، يستعدّ لليلة باردة.",
+  "The omission of heaters can be too much for his visitors sometimes.": "وقد يكون غياب المدافئ أكثر مما يحتمله زوّاره أحيانًا.",
+  "Luckily, there are warm rooms nearby, as a courtesy to people who get too cold.": "ولحسن الحظ، توجد غرف دافئة قريبة، لطفًا بمن يشعرون ببرد شديد.",
+  "True or false: A multicultural group traveled through icy temperatures to reach the site.": "صح أم خطأ: سافرت مجموعة متعدّدة الثقافات عبر درجات حرارة جليدية لتصل إلى الموقع.",
+  "True or false: Erik dines on crisp, appetizing fish that are pierced with icicles.": "صح أم خطأ: يأكل إريك سمكًا مقرمشًا شهيًا مثقوبًا بقطع الجليد.",
+  "True or false: The expert who oversaw the process made sure that the community worked well together and got the job done.": "صح أم خطأ: تأكّد الخبير الذي أشرف على العملية من أن المجتمع عمل معًا جيدًا وأنجز المهمّة.",
+  "True or false: One worker carved big wavy lines, and another made tiny clockwise, concentric circles.": "صح أم خطأ: نحت أحد العمّال خطوطًا متموّجة كبيرة، وصنع آخر دوائر صغيرة متّحدة المركز باتجاه عقارب الساعة.",
+  "True or false: The builders copied the design from normal houses.": "صح أم خطأ: نسخ البنّاؤون التصميم من البيوت العادية.",
+  "What is provided as a courtesy when guests get too cold?": "ماذا يُوفَّر لطفًا بالضيوف عندما يشعرون ببرد شديد؟",
+  "What items did Erik put in his ice cupboard?": "ماذا وضع إريك في خزانته الجليدية؟",
+  "In the story, the word 'discord' means:": "في القصة، كلمة «discord» تعني:",
+  "In the story, 'concentric' circles:": "في القصة، الدوائر «concentric»:",
+  "select": "«select»",
+  "wavy": "«wavy»",
+  "crisp": "«crisp»",
+  "allocate": "«allocate»",
+  "Choose the better response for each question.": "اختر الردّ الأنسب لكل سؤال.",
+  "How do I wind this clock up?": "كيف أملأ هذه الساعة (أدير زنبركها)؟",
+  "Turn that knob clockwise a few times.": "أدِر ذلك المقبض باتجاه عقارب الساعة بضع مرات.",
+  "It was allocated to my brother.": "لقد خُصّصت لأخي.",
+  "Why don't Ken and Mark speak to each other anymore?": "لماذا لم يعد كين ومارك يتكلّمان؟",
+  "I can't find the last item on the list.": "لا أجد الغرض الأخير في القائمة.",
+  "When did you first notice the discord between them?": "متى لاحظت الخلاف بينهما لأول مرة؟",
+  "What did the inspector say about the building?": "ماذا قال المفتّش عن المبنى؟",
+  "There was significant damage to the structure.": "كان هناك ضرر كبير في البنية.",
+  "I really like the wavy pattern in the design.": "يعجبني حقًا النقش المتموّج في التصميم.",
+  "How does she speak Italian so well?": "كيف تتكلّم الإيطالية بهذه البراعة؟",
+  "He comes from a multicultural family.": "إنه من عائلة متعدّدة الثقافات.",
+  "You can select it from the dropdown menu.": "يمكنك اختياره من القائمة المنسدلة.",
+  "Why is Sally always so mean to me?": "لماذا تعاملني سالي دائمًا بلؤم؟",
+  "If you treat her with some courtesy, she might be nicer to you.": "إذا عاملتها ببعض اللطف، فقد تصبح ألطف معك.",
+  "The salad wasn't crisp enough for my taste.": "لم تكن السلطة مقرمشة بما يكفي لذوقي.",
+  "If we generate enough sales, ....": "إذا حقّقنا مبيعات كافية، ... .",
+  "Since the class is multicultural, ....": "بما أن الصف متعدّد الثقافات، ... .",
+  "When he checked the cavity, ....": "عندما فحص التجويف، ... .",
+  "After you select the burger you eat, ....": "بعد أن تختار البرغر الذي ستأكله، ... .",
+  "Although your pie looks appetizing, ....": "مع أن فطيرتك تبدو شهية، ... .",
+  "If he oversees the project, ....": "إذا أشرف على المشروع، ... .",
+  "My hair is originally wavy, ....": "شعري متموّج في الأصل، ... .",
+  "I'm sure it will be a great success": "أنا متأكّد أنه سيكون نجاحًا كبيرًا",
+  "he found a small box inside": "وجد صندوقًا صغيرًا في داخله",
+  "but I got a perm last year": "لكنني جعّدته العام الماضي",
+  "we will use English as our language for instruction": "سنستخدم الإنجليزية لغةً للتدريس",
+  "we can meet our target for this quarter": "يمكننا بلوغ هدفنا لهذا الربع من السنة",
+  "press the \"Buy\" button at the bottom": "اضغط زر «شراء» في الأسفل",
+  "I'm allergic to apples": "لديّ حساسية من التفاح",
+  "Although that looks ..., I just had lunch and am stuffed.": "مع أن ذلك يبدو ...، فقد تغدّيت للتوّ وأنا شبعان جدًا.",
+  "This knife is too dull to cut this ... of plastic.": "هذه السكين أثلم من أن تقطع هذه ... من البلاستيك.",
+  "Mr. Olsen will ... this department from now on.": "سي... السيد أولسن هذا القسم من الآن فصاعدًا.",
+  "These books were donated ... of a few anonymous donors.": "تُبرّع بهذه الكتب ... من بعض المتبرّعين المجهولين.",
+  "Based on how ... these dollar bills are, I know they are brand new.": "من شدّة ... هذه الأوراق النقدية، أعرف أنها جديدة تمامًا."
+ }
+}

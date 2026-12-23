@@ -6178,5 +6178,225 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "28": [
+  {
+   "word": "allocate",
+   "part_of_speech": "verb",
+   "definition": "To allocate something means to put it aside for a certain purpose or person.",
+   "example": "The government allocated $100 million to aid the disaster relief effort.",
+   "emoji": "💵",
+   "arabic": "يخصّص",
+   "derivatives": [
+    "allocated (past)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "appetizing",
+   "part_of_speech": "adjective",
+   "definition": "When food is appetizing, it looks and smells very good.",
+   "example": "The appetizing plate of cookies was gone in half an hour.",
+   "emoji": "🍪",
+   "arabic": "فاتح للشهية",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "assign",
+   "part_of_speech": "verb",
+   "definition": "When you assign work, you give that work to particular people.",
+   "example": "I was assigned the job of making sure everyone had plenty to drink.",
+   "emoji": "📌",
+   "arabic": "يكلّف / يعيّن",
+   "derivatives": [
+    "assigned (past)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "cavity",
+   "part_of_speech": "noun",
+   "definition": "A cavity is a hole or space in something.",
+   "example": "There was a small cavity in the wall of the cave, where an animal lived.",
+   "emoji": "🕳️",
+   "arabic": "تجويف",
+   "derivatives": [
+    "cavities (pl)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "clockwise",
+   "part_of_speech": "adverb",
+   "definition": "If something moves clockwise, it moves in a circle in the same direction as a clock.",
+   "example": "Turn the screw clockwise to tighten it.",
+   "emoji": "🔃",
+   "arabic": "باتجاه عقارب الساعة",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "concentric",
+   "part_of_speech": "adjective",
+   "definition": "When circles or rings are concentric, they have the same center.",
+   "example": "The target was a series of concentric circles.",
+   "emoji": "🎯",
+   "arabic": "متّحدة المركز",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "courtesy",
+   "part_of_speech": "noun",
+   "definition": "Courtesy is the excellence of manners or social conduct.",
+   "example": "Jenna always behaves with great courtesy when people visit her home.",
+   "emoji": "🙇",
+   "arabic": "لُطف / كياسة",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "crisp",
+   "part_of_speech": "adjective",
+   "definition": "When food is crisp, it is hard or has a hard surface in a way that is pleasant.",
+   "example": "My favorite snack is a bag of crisp, delicious potato chips.",
+   "emoji": "🥔",
+   "arabic": "مقرمش",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "discord",
+   "part_of_speech": "noun",
+   "definition": "Discord is disagreement or fighting.",
+   "example": "There was much discord between the experts on the talk show.",
+   "emoji": "💢",
+   "arabic": "خلاف / شقاق",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "generate",
+   "part_of_speech": "verb",
+   "definition": "To generate something means to cause it to develop or begin.",
+   "example": "The mayor promised to generate new jobs and programs to help the poor.",
+   "emoji": "⚙️",
+   "arabic": "يولّد / يوجد",
+   "derivatives": [
+    "generated (past)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "item",
+   "part_of_speech": "noun",
+   "definition": "An item is a single separate piece.",
+   "example": "There were some items of clothing found at the crime scene.",
+   "emoji": "🧦",
+   "arabic": "قطعة / غرض",
+   "derivatives": [
+    "items (pl)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "interchange",
+   "part_of_speech": "noun",
+   "definition": "An interchange of ideas between people is a discussion of each person's idea.",
+   "example": "There was an interchange of ideas between the groups.",
+   "emoji": "🔄",
+   "arabic": "تبادل",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "multicultural",
+   "part_of_speech": "adjective",
+   "definition": "When something is multicultural, it relates to many different cultures.",
+   "example": "Everyone was welcome to attend the multicultural celebration.",
+   "emoji": "🌍",
+   "arabic": "متعدّد الثقافات",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "omission",
+   "part_of_speech": "noun",
+   "definition": "An omission is something that has been left out or not done.",
+   "example": "Mike was upset because of the omission of his name during the ceremony.",
+   "emoji": "➖",
+   "arabic": "إغفال / حذف",
+   "derivatives": [
+    "omit (v)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "oversee",
+   "part_of_speech": "verb",
+   "definition": "To oversee something means to make sure that it is being done properly.",
+   "example": "His job was to oversee the progress of the construction project.",
+   "emoji": "👷",
+   "arabic": "يشرف على",
+   "derivatives": [
+    "oversaw (past)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "pierce",
+   "part_of_speech": "verb",
+   "definition": "To pierce something means to make a hole in it using a sharp object.",
+   "example": "The arrow pierced the target in the very center.",
+   "emoji": "🏹",
+   "arabic": "يثقب / يخترق",
+   "derivatives": [
+    "pierced (past)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "select",
+   "part_of_speech": "verb",
+   "definition": "When you select something, you carefully choose it.",
+   "example": "They had to select textbooks for each class.",
+   "emoji": "☑️",
+   "arabic": "يختار / ينتقي",
+   "derivatives": [
+    "selected (past)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "structure",
+   "part_of_speech": "noun",
+   "definition": "The structure involves the shape and organization of the parts of a building or group.",
+   "example": "There are big differences in family structure in different cultures.",
+   "emoji": "🏗️",
+   "arabic": "بنية / هيكل",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "visual",
+   "part_of_speech": "adjective",
+   "definition": "Visual relates to seeing.",
+   "example": "The visual displays were very attractive.",
+   "emoji": "👀",
+   "arabic": "بصري / مرئي",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "wavy",
+   "part_of_speech": "adjective",
+   "definition": "When something is wavy, it is not straight but has a series of curves.",
+   "example": "The child drew wavy lines all over the piece of paper.",
+   "emoji": "〰️",
+   "arabic": "متموّج",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }
