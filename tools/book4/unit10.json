@@ -1,0 +1,605 @@
+{
+ "unit": 10,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 10, book pages 62-67",
+ "words": [
+  {
+   "word": "administrator",
+   "part_of_speech": "noun",
+   "definition": "An administrator is a person who controls a business, company, or organization.",
+   "example": "Everyone in the store did whatever the administrator asked them to do.",
+   "emoji": "🧑‍💼",
+   "arabic": "مدير / مسؤول إداري",
+   "derivatives": [
+    "administration (n)"
+   ]
+  },
+  {
+   "word": "affluent",
+   "part_of_speech": "adjective",
+   "definition": "If someone is affluent, they are wealthy.",
+   "example": "People in the city are usually more affluent than people in the country.",
+   "emoji": "💰",
+   "arabic": "ثريّ",
+   "derivatives": [
+    "affluence (n)"
+   ]
+  },
+  {
+   "word": "audit",
+   "part_of_speech": "verb",
+   "definition": "To audit means to inspect financial records from a person or business.",
+   "example": "The government usually audits companies that report lower than usual incomes.",
+   "emoji": "🧾",
+   "arabic": "يدقّق الحسابات",
+   "derivatives": [
+    "audit (n)",
+    "auditor (n)"
+   ]
+  },
+  {
+   "word": "automate",
+   "part_of_speech": "verb",
+   "definition": "To automate something means to have machines or computers do the work.",
+   "example": "When the bank automated, it started installing ATM machines.",
+   "emoji": "🤖",
+   "arabic": "يُؤتمِت (يجعل الآلات تعمل)",
+   "derivatives": [
+    "automation (n)"
+   ]
+  },
+  {
+   "word": "bribe",
+   "part_of_speech": "verb",
+   "definition": "To bribe someone means to illegally persuade them for a favor with money.",
+   "example": "The judge was bribed so that she would set the suspect free.",
+   "emoji": "💵",
+   "arabic": "يرشو",
+   "derivatives": [
+    "bribe (n)",
+    "bribery (n)"
+   ]
+  },
+  {
+   "word": "corrupt",
+   "part_of_speech": "adjective",
+   "definition": "If someone is corrupt, they break the law for money or fame.",
+   "example": "The corrupt policemen didn't arrest the man because he gave them money.",
+   "emoji": "🦹",
+   "arabic": "فاسد",
+   "derivatives": [
+    "corruption (n)"
+   ]
+  },
+  {
+   "word": "dispose",
+   "part_of_speech": "verb",
+   "definition": "To dispose of something means to get rid of it.",
+   "example": "He disposed of the can by throwing it into the recycle bin.",
+   "emoji": "🗑️",
+   "arabic": "يتخلّص من",
+   "derivatives": [
+    "disposal (n)"
+   ]
+  },
+  {
+   "word": "headquarters",
+   "part_of_speech": "noun",
+   "definition": "A headquarters is a building where the bosses of a company work.",
+   "example": "He took the long route to the headquarters because it was a nice day.",
+   "emoji": "🏢",
+   "arabic": "المقرّ الرئيسي",
+   "derivatives": []
+  },
+  {
+   "word": "incentive",
+   "part_of_speech": "noun",
+   "definition": "An incentive is what makes a person want to do something.",
+   "example": "The chance of winning a prize was an incentive to get people to play the game.",
+   "emoji": "🎁",
+   "arabic": "حافز",
+   "derivatives": [
+    "incentives (pl)"
+   ]
+  },
+  {
+   "word": "infrastructure",
+   "part_of_speech": "noun",
+   "definition": "An infrastructure is a collection of services needed to run a society or business.",
+   "example": "Power lines are important parts of a city's infrastructure.",
+   "emoji": "🗼",
+   "arabic": "البنية التحتية",
+   "derivatives": []
+  },
+  {
+   "word": "legislate",
+   "part_of_speech": "verb",
+   "definition": "To legislate means to make laws.",
+   "example": "Senators have to legislate fairly so most people will enjoy the benefits.",
+   "emoji": "⚖️",
+   "arabic": "يُشرِّع (يسنّ القوانين)",
+   "derivatives": [
+    "legislation (n)"
+   ]
+  },
+  {
+   "word": "legitimate",
+   "part_of_speech": "adjective",
+   "definition": "If something is legitimate, then it is acceptable according to the law.",
+   "example": "She found a legitimate plan to raise extra funds for her vacation.",
+   "emoji": "✅",
+   "arabic": "قانوني / مشروع",
+   "derivatives": [
+    "legitimately (adv)"
+   ]
+  },
+  {
+   "word": "manipulate",
+   "part_of_speech": "verb",
+   "definition": "To manipulate something means to skillfully or unfairly control or affect it.",
+   "example": "The doctor manipulated the data to make it look like the cure was working.",
+   "emoji": "🎭",
+   "arabic": "يتلاعب بـ",
+   "derivatives": [
+    "manipulation (n)"
+   ]
+  },
+  {
+   "word": "merchandise",
+   "part_of_speech": "noun",
+   "definition": "Merchandise is goods ready to be purchased or sold.",
+   "example": "The store added more merchandise because there were more shoppers.",
+   "emoji": "📦",
+   "arabic": "بضائع / سلع",
+   "derivatives": []
+  },
+  {
+   "word": "retail",
+   "part_of_speech": "noun",
+   "definition": "Retail is the activity of selling goods to the public, often for personal use.",
+   "example": "Although cheap to make, once a t-shirt reaches retail, it costs ten times as much.",
+   "emoji": "🏪",
+   "arabic": "البيع بالتجزئة",
+   "derivatives": [
+    "retailer (n)"
+   ]
+  },
+  {
+   "word": "revenue",
+   "part_of_speech": "noun",
+   "definition": "Revenue is the income made by a company.",
+   "example": "The new products really increased the business's monthly revenue.",
+   "emoji": "📊",
+   "arabic": "إيرادات / دخل",
+   "derivatives": []
+  },
+  {
+   "word": "rubbish",
+   "part_of_speech": "noun",
+   "definition": "Rubbish is trash or waste.",
+   "example": "The floor around the garbage can was covered with all kinds of rubbish.",
+   "emoji": "🚮",
+   "arabic": "قمامة / نفايات",
+   "derivatives": []
+  },
+  {
+   "word": "subsidy",
+   "part_of_speech": "noun",
+   "definition": "A subsidy is money given by the government to companies to assist them.",
+   "example": "The official gave the company a subsidy so it could open two new factories.",
+   "emoji": "🏭",
+   "arabic": "دعم حكومي / إعانة",
+   "derivatives": [
+    "subsidize (v)"
+   ]
+  },
+  {
+   "word": "transaction",
+   "part_of_speech": "noun",
+   "definition": "A transaction is an act of buying or selling something.",
+   "example": "Because the clerk was new at the job, the simple transaction took a long time.",
+   "emoji": "💳",
+   "arabic": "معاملة (بيع أو شراء)",
+   "derivatives": [
+    "transact (v)"
+   ]
+  },
+  {
+   "word": "violate",
+   "part_of_speech": "verb",
+   "definition": "To violate a law, rule, or agreement means to break it.",
+   "example": "I was given a ticket because the policeman said I violated a traffic law.",
+   "emoji": "🚫",
+   "arabic": "يخالف / ينتهك",
+   "derivatives": [
+    "violation (n)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "The Corrupt Administrator",
+  "paragraphs": [
+   "Mr. Watson is an [administrator] at a big factory that made different kinds of [merchandise]. During a meeting at the company's [headquarters], his bosses said they wanted the factory to make more money.",
+   "\"If the factory makes more money, then you will too,\" his boss, Mr. Johnson, told him. It was a great [incentive]. Mr. Watson had always wanted to be as [affluent] as his bosses.",
+   "Mr. Watson returned to the factory and started making changes. However, most of his changes were not very nice, and some were not [legitimate].",
+   "First, he fired all his employees. Then, he [automated] the entire factory. Machines now made everything, and his employees had no jobs. Next, he [bribed] some [corrupt] senators into [legislating] special [subsidies] for the factory. Finally, instead of paying a company to [dispose] of the factory's [rubbish] properly, he [violated] the law by throwing it into the river to save money.",
+   "At first, all the changes to the factory's [infrastructure] created more [revenue]. But soon many stores could no longer sell the factory's goods at [retail]. It seemed that the machines couldn't make products as well as the workers. The customers were disappointed with the factory's merchandise.",
+   "There were other problems, too. The workers had told their friends and family to stop buying the factory's goods. Officials discovered the factory's rubbish in the river, and when they [audited] the company, they discovered that Mr. Watson had [manipulated] the law in order to get more money.",
+   "All [transactions] with Mr. Watson's factory stopped. The factory lost money, and Mr. Watson lost his job. He realized his mistakes too late. He had tried to become rich by saving money any way possible, but the cheapest way is not always the best."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Mr. Johnson was an administrator at a big factory that made different kinds of merchandise.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Some of the changes made to the factory were legitimate.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Mr. Watson bribed some corrupt senators into legislating special subsidies for his factory.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Mr. Watson violated the law by disposing of the factory's rubbish in the ocean.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: At first, changes to the factory's infrastructure created less revenue.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Getting incentives",
+     "Hiring new employees",
+     "Automating factories",
+     "Changing operational methods"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "According to the officials who audited Mr. Watson's factory, why did he manipulate the law?",
+    "opts": [
+     "To help his workers",
+     "To get more money",
+     "To protect the river",
+     "To make better products"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What happened to Mr. Watson and his factory when all transactions stopped?",
+    "opts": [
+     "The factory became famous",
+     "Mr. Watson got a bigger office",
+     "The factory lost money, and Mr. Watson lost his job",
+     "The workers came back"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'affluent' means:",
+    "opts": [
+     "wealthy",
+     "tired",
+     "honest",
+     "young"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, changes that are not 'legitimate' are:",
+    "opts": [
+     "fast",
+     "not acceptable according to the law",
+     "very expensive",
+     "popular with workers"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "merchandise",
+     [
+      "stores",
+      "money",
+      "goods",
+      "fame"
+     ],
+     2
+    ],
+    [
+     "corrupt",
+     [
+      "healthy",
+      "bad",
+      "angry",
+      "nice"
+     ],
+     1
+    ],
+    [
+     "rubbish",
+     [
+      "trash",
+      "power",
+      "food",
+      "truth"
+     ],
+     0
+    ],
+    [
+     "transaction",
+     [
+      "meeting",
+      "friend",
+      "test",
+      "sale"
+     ],
+     3
+    ],
+    [
+     "revenue",
+     [
+      "concert",
+      "guide",
+      "income",
+      "trade"
+     ],
+     2
+    ],
+    [
+     "manipulate",
+     [
+      "control",
+      "explain",
+      "decrease",
+      "attempt"
+     ],
+     0
+    ],
+    [
+     "infrastructure",
+     [
+      "education",
+      "science",
+      "religion",
+      "roads"
+     ],
+     3
+    ],
+    [
+     "headquarters",
+     [
+      "material",
+      "base",
+      "dream",
+      "section"
+     ],
+     1
+    ],
+    [
+     "audit",
+     [
+      "enjoy",
+      "leave",
+      "inspect",
+      "prepare"
+     ],
+     2
+    ],
+    [
+     "incentive",
+     [
+      "reason",
+      "product",
+      "waste",
+      "idea"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "violate",
+     [
+      "borrow",
+      "respect",
+      "approve",
+      "explain"
+     ],
+     1
+    ],
+    [
+     "affluent",
+     [
+      "smart",
+      "quick",
+      "poor",
+      "evil"
+     ],
+     2
+    ],
+    [
+     "dispose",
+     [
+      "keep",
+      "make",
+      "feed",
+      "speak"
+     ],
+     0
+    ],
+    [
+     "administrator",
+     [
+      "singer",
+      "student",
+      "mother",
+      "worker"
+     ],
+     3
+    ],
+    [
+     "legitimate",
+     [
+      "free",
+      "pretty",
+      "wrong",
+      "alert"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "incentive",
+    "transaction",
+    "legislated",
+    "bribed",
+    "retail",
+    "administrator",
+    "headquarters",
+    "corrupt",
+    "legitimate",
+    "revenue"
+   ],
+   "items": [
+    [
+     "Getting to play with her friends was <u>something to make her want</u> to clean her room. → ___",
+     "incentive"
+    ],
+    [
+     "The <u>act of selling something</u> took place right before the shop closed. → ___",
+     "transaction"
+    ],
+    [
+     "By the end of the meeting, they had <u>made into law</u> the repair of the highways. → ___",
+     "legislated"
+    ],
+    [
+     "She <u>illegally persuaded</u> the guard, so he would let her into the secret meeting. → ___",
+     "bribed"
+    ],
+    [
+     "It was a good year for the banks, but it was a bad year for <u>places that sell things to the public</u>. → ___",
+     "retail"
+    ],
+    [
+     "<u>The person who controls</u> the company is a very efficient manager. → ___",
+     "administrator"
+    ],
+    [
+     "The papers that she needed were at <u>the building where the bosses worked</u>. → ___",
+     "headquarters"
+    ],
+    [
+     "The <u>law-breaking</u> company was stealing money from many of its investors. → ___",
+     "corrupt"
+    ],
+    [
+     "Shawn is working for a <u>law-following</u> organization in a bad part of town. → ___",
+     "legitimate"
+    ],
+    [
+     "<u>The money made by our company</u> was even better than last year's. → ___",
+     "revenue"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Mr. Watson is an administrator at a big factory that made different kinds of merchandise.": "السيد واتسون مدير في مصنع كبير كان يصنع أنواعًا مختلفة من البضائع.",
+  "During a meeting at the company's headquarters, his bosses said they wanted the factory to make more money.": "وفي اجتماع في المقرّ الرئيسي للشركة، قال رؤساؤه إنهم يريدون أن يحقّق المصنع أرباحًا أكثر.",
+  "\"If the factory makes more money, then you will too,\" his boss, Mr. Johnson, told him.": "قال له رئيسه السيد جونسون: «إذا ربح المصنع أكثر، فستربح أنت أيضًا».",
+  "It was a great incentive.": "كان ذلك حافزًا كبيرًا.",
+  "Mr. Watson had always wanted to be as affluent as his bosses.": "فقد كان السيد واتسون يتمنّى دائمًا أن يكون ثريًا مثل رؤسائه.",
+  "Mr. Watson returned to the factory and started making changes.": "عاد السيد واتسون إلى المصنع وبدأ يُجري تغييرات.",
+  "However, most of his changes were not very nice, and some were not legitimate.": "لكن معظم تغييراته لم تكن لطيفة، وبعضها لم يكن قانونيًا.",
+  "First, he fired all his employees.": "أولًا، طرد كل موظّفيه.",
+  "Then, he automated the entire factory.": "ثم جعل المصنع كله يعمل بالآلات.",
+  "Machines now made everything, and his employees had no jobs.": "فصارت الآلات تصنع كل شيء، وبقي موظّفوه بلا عمل.",
+  "Next, he bribed some corrupt senators into legislating special subsidies for the factory.": "بعد ذلك رشا بعض أعضاء مجلس الشيوخ الفاسدين ليسنّوا قوانين تمنح المصنع دعمًا حكوميًا خاصًا.",
+  "Finally, instead of paying a company to dispose of the factory's rubbish properly, he violated the law by throwing it into the river to save money.": "وأخيرًا، بدل أن يدفع لشركة كي تتخلّص من نفايات المصنع بالطريقة الصحيحة، خالف القانون ورماها في النهر ليوفّر المال.",
+  "At first, all the changes to the factory's infrastructure created more revenue.": "في البداية، زادت كل هذه التغييرات في البنية التحتية للمصنع من إيراداته.",
+  "But soon many stores could no longer sell the factory's goods at retail.": "لكن سرعان ما صارت متاجر كثيرة عاجزة عن بيع بضائع المصنع بالتجزئة.",
+  "It seemed that the machines couldn't make products as well as the workers.": "فقد بدا أن الآلات لا تصنع المنتجات بجودة العمّال.",
+  "The customers were disappointed with the factory's merchandise.": "وخاب أمل الزبائن في بضائع المصنع.",
+  "There were other problems, too.": "وكانت هناك مشكلات أخرى أيضًا.",
+  "The workers had told their friends and family to stop buying the factory's goods.": "فقد طلب العمّال من أصدقائهم وعائلاتهم أن يتوقّفوا عن شراء بضائع المصنع.",
+  "Officials discovered the factory's rubbish in the river, and when they audited the company, they discovered that Mr. Watson had manipulated the law in order to get more money.": "واكتشف المسؤولون نفايات المصنع في النهر، وعندما دقّقوا حسابات الشركة اكتشفوا أن السيد واتسون تلاعب بالقانون ليحصل على مال أكثر.",
+  "All transactions with Mr. Watson's factory stopped.": "توقّفت كل المعاملات مع مصنع السيد واتسون.",
+  "The factory lost money, and Mr. Watson lost his job.": "فخسر المصنع أمواله، وخسر السيد واتسون وظيفته.",
+  "He realized his mistakes too late.": "وأدرك أخطاءه بعد فوات الأوان.",
+  "He had tried to become rich by saving money any way possible, but the cheapest way is not always the best.": "لقد حاول أن يصبح غنيًا بتوفير المال بأيّ طريقة، لكن الطريقة الأرخص ليست دائمًا الأفضل.",
+  "True or false: Mr. Johnson was an administrator at a big factory that made different kinds of merchandise.": "صح أم خطأ: كان السيد جونسون مديرًا في مصنع كبير يصنع أنواعًا مختلفة من البضائع.",
+  "True or false: Some of the changes made to the factory were legitimate.": "صح أم خطأ: بعض التغييرات التي أُجريت في المصنع كانت قانونية.",
+  "True or false: Mr. Watson bribed some corrupt senators into legislating special subsidies for his factory.": "صح أم خطأ: رشا السيد واتسون بعض أعضاء مجلس الشيوخ الفاسدين ليسنّوا دعمًا خاصًا لمصنعه.",
+  "True or false: Mr. Watson violated the law by disposing of the factory's rubbish in the ocean.": "صح أم خطأ: خالف السيد واتسون القانون برمي نفايات المصنع في المحيط.",
+  "True or false: At first, changes to the factory's infrastructure created less revenue.": "صح أم خطأ: في البداية، قلّلت التغييرات في البنية التحتية للمصنع من إيراداته.",
+  "According to the officials who audited Mr. Watson's factory, why did he manipulate the law?": "بحسب المسؤولين الذين دقّقوا حسابات مصنع السيد واتسون، لماذا تلاعب بالقانون؟",
+  "What happened to Mr. Watson and his factory when all transactions stopped?": "ماذا حدث للسيد واتسون ومصنعه عندما توقّفت كل المعاملات؟",
+  "In the story, the word 'affluent' means:": "في القصة، كلمة «affluent» تعني:",
+  "In the story, changes that are not 'legitimate' are:": "في القصة، التغييرات غير «legitimate» هي تغييرات:",
+  "merchandise": "«merchandise»",
+  "corrupt": "«corrupt»",
+  "rubbish": "«rubbish»",
+  "transaction": "«transaction»",
+  "revenue": "«revenue»",
+  "manipulate": "«manipulate»",
+  "infrastructure": "«infrastructure»",
+  "headquarters": "«headquarters»",
+  "audit": "«audit»",
+  "incentive": "«incentive»",
+  "violate": "«violate»",
+  "affluent": "«affluent»",
+  "dispose": "«dispose»",
+  "administrator": "«administrator»",
+  "legitimate": "«legitimate»",
+  "Circle the one that is opposite in meaning to the given word.": "اختر الكلمة المعاكسة في المعنى للكلمة المعطاة.",
+  "Write a word that is similar in meaning to the underlined part.": "اكتب كلمة قريبة في المعنى من الجزء الذي تحته خط.",
+  "Getting to play with her friends was something to make her want to clean her room. → ...": "كان اللعب مع صديقاتها شيئًا يجعلها ترغب في تنظيف غرفتها. ← ...",
+  "The act of selling something took place right before the shop closed. → ...": "تمّت عملية البيع قبل إغلاق المحل مباشرة. ← ...",
+  "By the end of the meeting, they had made into law the repair of the highways. → ...": "بنهاية الاجتماع، كانوا قد جعلوا إصلاح الطرق السريعة قانونًا. ← ...",
+  "She illegally persuaded the guard, so he would let her into the secret meeting. → ...": "أقنعت الحارس بطريقة غير قانونية (بالمال) ليسمح لها بدخول الاجتماع السرّي. ← ...",
+  "It was a good year for the banks, but it was a bad year for places that sell things to the public. → ...": "كانت سنة جيدة للبنوك، لكنها كانت سنة سيئة للأماكن التي تبيع للناس. ← ...",
+  "The person who controls the company is a very efficient manager. → ...": "الشخص الذي يدير الشركة مدير كفء جدًا. ← ...",
+  "The papers that she needed were at the building where the bosses worked. → ...": "كانت الأوراق التي تحتاجها في المبنى الذي يعمل فيه الرؤساء. ← ...",
+  "The law-breaking company was stealing money from many of its investors. → ...": "كانت الشركة المخالفة للقانون تسرق المال من كثير من مستثمريها. ← ...",
+  "Shawn is working for a law-following organization in a bad part of town. → ...": "يعمل شون في منظمة ملتزمة بالقانون في حيّ سيئ من المدينة. ← ...",
+  "The money made by our company was even better than last year's. → ...": "المال الذي حقّقته شركتنا كان أفضل حتى من العام الماضي. ← ..."
+ }
+}

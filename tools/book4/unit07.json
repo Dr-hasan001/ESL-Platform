@@ -1,0 +1,525 @@
+{
+ "unit": 7,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 7, book pages 44-49",
+ "words": [
+  {
+   "word": "assimilate",
+   "part_of_speech": "verb",
+   "definition": "To assimilate is to adopt the ways of a new culture and fully become a part of it.",
+   "example": "When the family moves to the US they will assimilate into American culture.",
+   "emoji": "🌍",
+   "arabic": "يندمج (في ثقافة جديدة)",
+   "derivatives": [
+    "assimilation (n)"
+   ]
+  },
+  {
+   "word": "attempt",
+   "part_of_speech": "noun",
+   "definition": "An attempt is an act of trying to do something, especially something difficult.",
+   "example": "This is Ben's second attempt to climb Mt. Everest.",
+   "emoji": "🏔️",
+   "arabic": "محاولة",
+   "derivatives": [
+    "attempt (v)"
+   ]
+  },
+  {
+   "word": "case",
+   "part_of_speech": "noun",
+   "definition": "A case is an example of a particular situation or of something happening.",
+   "example": "A deposit of $1,000 is required, but in this case, we will accept half.",
+   "emoji": "📁",
+   "arabic": "حالة",
+   "derivatives": [
+    "cases (pl)"
+   ]
+  },
+  {
+   "word": "cease",
+   "part_of_speech": "verb",
+   "definition": "To cease is to stop doing something or to stop something happening.",
+   "example": "The rain will cease in the afternoon.",
+   "emoji": "🛑",
+   "arabic": "يتوقّف",
+   "derivatives": [
+    "ceased (past)"
+   ]
+  },
+  {
+   "word": "danger",
+   "part_of_speech": "noun",
+   "definition": "Danger is the possibility that someone or something will be harmed, destroyed, or killed.",
+   "example": "Smoking cigarettes is a danger to health.",
+   "emoji": "⚠️",
+   "arabic": "خطر",
+   "derivatives": [
+    "dangerous (adj)"
+   ]
+  },
+  {
+   "word": "devastating",
+   "part_of_speech": "adjective",
+   "definition": "If something is devastating, it causes great harm or damage to something or someone.",
+   "example": "The tsunami had devastating effects on the seaside village.",
+   "emoji": "🌊",
+   "arabic": "مدمِّر",
+   "derivatives": [
+    "devastate (v)"
+   ]
+  },
+  {
+   "word": "diversity",
+   "part_of_speech": "noun",
+   "definition": "Diversity is the quality or state of having many different forms, types, ideas, etc.",
+   "example": "My company puts an emphasis on the importance of having cultural diversity.",
+   "emoji": "🧑‍🤝‍🧑",
+   "arabic": "تنوّع",
+   "derivatives": [
+    "diverse (adj)"
+   ]
+  },
+  {
+   "word": "earthquake",
+   "part_of_speech": "noun",
+   "definition": "An earthquake is a sudden shaking of a part of the Earth's surface that often causes a lot of damage.",
+   "example": "The earthquake caused the road to crack in multiple places.",
+   "emoji": "🫨",
+   "arabic": "زلزال",
+   "derivatives": [
+    "earthquakes (pl)"
+   ]
+  },
+  {
+   "word": "endangered",
+   "part_of_speech": "adjective",
+   "definition": "If something is endangered, it has become very rare and may eventually die out altogether.",
+   "example": "The whooping crane is an endangered species.",
+   "emoji": "🦩",
+   "arabic": "مهدَّد بالانقراض",
+   "derivatives": [
+    "endanger (v)"
+   ]
+  },
+  {
+   "word": "extinction",
+   "part_of_speech": "noun",
+   "definition": "Extinction is when a particular animal, plant, type of person, custom, skill, etc. stops existing.",
+   "example": "The extinction of the dodo bird occurred in the 1600s.",
+   "emoji": "🦤",
+   "arabic": "انقراض",
+   "derivatives": [
+    "extinct (adj)"
+   ]
+  },
+  {
+   "word": "forever",
+   "part_of_speech": "adverb",
+   "definition": "We use forever in place of \"for all future time\" or \"for a very long time.\"",
+   "example": "Michelle and Tanya want to be best friends forever.",
+   "emoji": "♾️",
+   "arabic": "إلى الأبد",
+   "derivatives": []
+  },
+  {
+   "word": "generally",
+   "part_of_speech": "adverb",
+   "definition": "We use generally in place of \"in most cases\" or \"to most people.\"",
+   "example": "The suburbs are generally viewed as a good place to raise children.",
+   "emoji": "🏡",
+   "arabic": "عمومًا / غالبًا",
+   "derivatives": [
+    "general (adj)"
+   ]
+  },
+  {
+   "word": "genocide",
+   "part_of_speech": "noun",
+   "definition": "Genocide is the deliberate murder of a whole group or race of people.",
+   "example": "As a result of the genocide, many children have been orphaned.",
+   "emoji": "🕯️",
+   "arabic": "إبادة جماعية",
+   "derivatives": []
+  },
+  {
+   "word": "hit",
+   "part_of_speech": "verb",
+   "definition": "To hit is to affect someone or something in a harmful or dangerous way.",
+   "example": "The ship was hit by a violent storm.",
+   "emoji": "⛈️",
+   "arabic": "يضرب / يصيب",
+   "derivatives": [
+    "hit (past)"
+   ]
+  },
+  {
+   "word": "lose",
+   "part_of_speech": "verb",
+   "definition": "To lose is to have something that is important or necessary taken from you or destroyed.",
+   "example": "The family never thought they'd lose everything to fire.",
+   "emoji": "🔥",
+   "arabic": "يخسر / يفقد",
+   "derivatives": [
+    "loss (n)"
+   ]
+  },
+  {
+   "word": "native",
+   "part_of_speech": "adjective",
+   "definition": "If something is native, it refers to the place someone was born and raised.",
+   "example": "Carlos is a hero in his native country of Brazil.",
+   "emoji": "🏠",
+   "arabic": "أصلي / الأم",
+   "derivatives": [
+    "native (n)"
+   ]
+  },
+  {
+   "word": "percent",
+   "part_of_speech": "noun",
+   "definition": "A percent is an amount that is equal to one one-hundredth of something.",
+   "example": "Liz needs to get 80 percent on her test to pass the course.",
+   "emoji": "💯",
+   "arabic": "بالمئة",
+   "derivatives": [
+    "percentage (n)"
+   ]
+  },
+  {
+   "word": "reason",
+   "part_of_speech": "noun",
+   "definition": "A reason is a statement or fact that explains why something is the way it is, or why someone does, thinks, or says something.",
+   "example": "The reason Eric is late for work is that he forgot to set his alarm.",
+   "emoji": "❓",
+   "arabic": "سبب",
+   "derivatives": [
+    "reasons (pl)"
+   ]
+  },
+  {
+   "word": "reference",
+   "part_of_speech": "noun",
+   "definition": "A reference is the act of referring to something or someone.",
+   "example": "My supervisor made a reference to the data I'd collected.",
+   "emoji": "📑",
+   "arabic": "إشارة / مرجع",
+   "derivatives": [
+    "refer (v)"
+   ]
+  },
+  {
+   "word": "urban",
+   "part_of_speech": "adjective",
+   "definition": "If something is urban, it is related to towns and cities.",
+   "example": "It is common to see tall buildings in urban areas.",
+   "emoji": "🏙️",
+   "arabic": "حَضَري / مُدُني",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Endangered Languages",
+  "paragraphs": [
+   "Most people know about [endangered] plants and animals. However, not everyone is aware of the extent to which many languages are in [danger] of [extinction]. Currently, there are almost 500 languages that are officially endangered. According to statistics, 95 [percent] of the world's population only speak six percent of the existing 7,000 languages. This means that only six percent speak all the other languages. Some languages have fewer than a dozen speakers. There are several [reasons] why languages become extinct.",
+   "A key reason is the influence of the dominant languages. [Generally], dominant languages are associated with higher social status and education. People who move to [urban] areas are forced to learn the dominant language. In most [cases], the children do not learn their [native] language. In addition, many rural communities give up their linguistic heritage in an [attempt] to [assimilate] into mainstream culture. For example, India has lost 220 of 780 languages in the last 50 years. Once Hindi was recognized as the official language of India, the number of Hindi speakers increased from 260 million to over 420 million.",
+   "Another reason languages may [cease] to exist is that the people who speak an endangered language may be in physical danger, such as from war or [genocide]. Many languages of the indigenous people in the Americas are either extinct or endangered for this very reason. Natural disasters and disease can also wipe out entire populations. When the people in a village of Papua New Guinea were [hit] by a [devastating] [earthquake], all were wiped out. The language they spoke, Malol, was wiped out with them.",
+   "Languages represent cultures and show [diversity]. [Losing] a language equates to losing all cultural [references] expressed through linguistic means. The broader global community suffers because of the diminishing cultural and linguistic diversity. Therefore, efforts need to be made to preserve and revive endangered languages before they disappear [forever]."
+  ],
+  "questions": [
+   {
+    "q": "True or false: A few languages have fewer than twelve speakers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Dominant languages have minor effects on endangered languages.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The official language of India is an endangered language.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The number of Hindi speakers has decreased in the last fifty years.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: War and genocide can cause a language to become extinct.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is this reading about?",
+    "opts": [
+     "Creating a new language",
+     "Teaching languages",
+     "Studying linguistic traits",
+     "Losing a language"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How many languages are officially endangered?",
+    "opts": [
+     "About 50",
+     "Almost 500",
+     "About 7,000",
+     "Exactly 220"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why do people in rural areas stop using their native language?",
+    "opts": [
+     "Because their language is too difficult",
+     "Because they move abroad",
+     "In an attempt to assimilate into mainstream culture",
+     "Because the government bans it"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'cease' means:",
+    "opts": [
+     "to grow",
+     "to stop",
+     "to begin",
+     "to change"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'devastating' is closest in meaning to:",
+    "opts": [
+     "causing great harm",
+     "very small",
+     "happy",
+     "expected"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the word that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "lose",
+     [
+      "gain",
+      "defeat",
+      "hurt",
+      "disappear"
+     ],
+     0
+    ],
+    [
+     "forever",
+     [
+      "permanent",
+      "always",
+      "long",
+      "temporary"
+     ],
+     3
+    ],
+    [
+     "urban",
+     [
+      "city",
+      "rural",
+      "tower",
+      "street"
+     ],
+     1
+    ],
+    [
+     "danger",
+     [
+      "sign",
+      "warning",
+      "safety",
+      "law"
+     ],
+     2
+    ],
+    [
+     "generally",
+     [
+      "specifically",
+      "additionally",
+      "finally",
+      "mostly"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Choose the phrase that best fits each sentence.",
+   "type": "choice",
+   "options": [
+    "<b>devastating</b> damage to the trees",
+    "<b>hit</b> with overdue bills they could not afford",
+    "on his first <b>attempt</b>",
+    "In the <b>case</b> of a fire",
+    "France is her <b>native</b> country"
+   ],
+   "items": [
+    [
+     "David failed his driving test ___.",
+     2
+    ],
+    [
+     "The family was ___.",
+     1
+    ],
+    [
+     "Julie speaks French because ___.",
+     4
+    ],
+    [
+     "The windstorm caused ___.",
+     0
+    ],
+    [
+     "___, use the stairs to leave the building.",
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "reason",
+    "earthquake",
+    "endangered",
+    "reference",
+    "diversity",
+    "extinction",
+    "genocide",
+    "assimilate",
+    "cease",
+    "percent"
+   ],
+   "items": [
+    [
+     "The news article on the new drug made no ___ to previous research on similar drugs.",
+     "reference"
+    ],
+    [
+     "Matt studied very hard, so he had no ___ to fail the exam.",
+     "reason"
+    ],
+    [
+     "The meeting did not end quickly because there was such a ___ of opinions.",
+     "diversity"
+    ],
+    [
+     "The students were told to hide under their desks during the ___ drill.",
+     "earthquake"
+    ],
+    [
+     "Wildlife conservationists are working hard to protect ___ animals.",
+     "endangered"
+    ],
+    [
+     "The war in the desert will temporarily ___.",
+     "cease"
+    ],
+    [
+     "Dinosaurs faced ___ and no longer roam the planet.",
+     "extinction"
+    ],
+    [
+     "Hitler's army carried out ___ during World War II.",
+     "genocide"
+    ],
+    [
+     "The immigrant found it challenging to ___ into the culture of his new country.",
+     "assimilate"
+    ],
+    [
+     "Studies show that about ten ___ of the world population is left-handed.",
+     "percent"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Most people know about endangered plants and animals.": "يعرف معظم الناس عن النباتات والحيوانات المهدَّدة بالانقراض.",
+  "However, not everyone is aware of the extent to which many languages are in danger of extinction.": "لكن ليس الجميع يدركون إلى أيّ حدّ تواجه لغات كثيرة خطر الانقراض.",
+  "Currently, there are almost 500 languages that are officially endangered.": "يوجد حاليًا قرابة خمسمئة لغة مهدَّدة بالانقراض رسميًا.",
+  "According to statistics, 95 percent of the world's population only speak six percent of the existing 7,000 languages.": "وتقول الإحصاءات إن 95 بالمئة من سكان العالم يتكلّمون ستة بالمئة فقط من اللغات الموجودة، وعددها سبعة آلاف لغة.",
+  "This means that only six percent speak all the other languages.": "وهذا يعني أن ستة بالمئة فقط من الناس يتكلّمون كل اللغات الأخرى.",
+  "Some languages have fewer than a dozen speakers.": "وبعض اللغات لا يتكلّمها إلا أقل من اثني عشر شخصًا.",
+  "There are several reasons why languages become extinct.": "وهناك أسباب عدّة تجعل اللغات تنقرض.",
+  "A key reason is the influence of the dominant languages.": "من الأسباب الرئيسية تأثير اللغات المهيمنة.",
+  "Generally, dominant languages are associated with higher social status and education.": "فاللغات المهيمنة ترتبط عمومًا بمكانة اجتماعية وتعليم أعلى.",
+  "People who move to urban areas are forced to learn the dominant language.": "والناس الذين ينتقلون إلى المدن يُجبَرون على تعلّم اللغة المهيمنة.",
+  "In most cases, the children do not learn their native language.": "وفي معظم الحالات لا يتعلّم الأطفال لغتهم الأم.",
+  "In addition, many rural communities give up their linguistic heritage in an attempt to assimilate into mainstream culture.": "إضافة إلى ذلك، تتخلّى مجتمعات ريفية كثيرة عن تراثها اللغوي في محاولة للاندماج في الثقافة السائدة.",
+  "For example, India has lost 220 of 780 languages in the last 50 years.": "فعلى سبيل المثال، فقدت الهند 220 لغة من أصل 780 خلال الخمسين سنة الماضية.",
+  "Once Hindi was recognized as the official language of India, the number of Hindi speakers increased from 260 million to over 420 million.": "وبعد أن اعتُرف بالهندية لغة رسمية للهند، ارتفع عدد متكلّميها من 260 مليونًا إلى أكثر من 420 مليونًا.",
+  "Another reason languages may cease to exist is that the people who speak an endangered language may be in physical danger, such as from war or genocide.": "وهناك سبب آخر قد يجعل اللغات تتوقّف عن الوجود، وهو أن متكلّمي اللغة المهدَّدة قد يتعرّضون لخطر جسدي، كالحرب أو الإبادة الجماعية.",
+  "Many languages of the indigenous people in the Americas are either extinct or endangered for this very reason.": "فكثير من لغات السكان الأصليين في الأمريكتين انقرضت أو صارت مهدَّدة بالانقراض لهذا السبب نفسه.",
+  "Natural disasters and disease can also wipe out entire populations.": "كما أن الكوارث الطبيعية والأمراض قد تقضي على شعوب بأكملها.",
+  "When the people in a village of Papua New Guinea were hit by a devastating earthquake, all were wiped out.": "فعندما ضرب زلزال مدمِّر سكان قرية في بابوا غينيا الجديدة، هلكوا جميعًا.",
+  "The language they spoke, Malol, was wiped out with them.": "واختفت معهم لغتهم، لغة مالول.",
+  "Languages represent cultures and show diversity.": "اللغات تمثّل الثقافات وتُظهر التنوّع.",
+  "Losing a language equates to losing all cultural references expressed through linguistic means.": "وفقدان لغة يعني فقدان كل الإشارات الثقافية التي كانت تُعبَّر عنها بتلك اللغة.",
+  "The broader global community suffers because of the diminishing cultural and linguistic diversity.": "والمجتمع العالمي كله يتضرّر بسبب تناقص التنوّع الثقافي واللغوي.",
+  "Therefore, efforts need to be made to preserve and revive endangered languages before they disappear forever.": "لذلك يجب بذل الجهود للحفاظ على اللغات المهدَّدة وإحيائها قبل أن تختفي إلى الأبد.",
+  "True or false: A few languages have fewer than twelve speakers.": "صح أم خطأ: بعض اللغات يتكلّمها أقل من اثني عشر شخصًا.",
+  "True or false: Dominant languages have minor effects on endangered languages.": "صح أم خطأ: تأثير اللغات المهيمنة في اللغات المهدَّدة تأثير بسيط.",
+  "True or false: The official language of India is an endangered language.": "صح أم خطأ: اللغة الرسمية للهند لغة مهدَّدة بالانقراض.",
+  "True or false: The number of Hindi speakers has decreased in the last fifty years.": "صح أم خطأ: انخفض عدد متكلّمي الهندية خلال الخمسين سنة الماضية.",
+  "True or false: War and genocide can cause a language to become extinct.": "صح أم خطأ: الحرب والإبادة الجماعية قد تؤدّيان إلى انقراض لغة.",
+  "What is this reading about?": "عمّ يتحدث هذا النص؟",
+  "How many languages are officially endangered?": "كم لغة مهدَّدة بالانقراض رسميًا؟",
+  "Why do people in rural areas stop using their native language?": "لماذا يتوقّف سكان الأرياف عن استخدام لغتهم الأم؟",
+  "In the story, the word 'cease' means:": "في القصة، كلمة «cease» تعني:",
+  "In the story, the word 'devastating' is closest in meaning to:": "في القصة، أقرب معنى لكلمة «devastating» هو:",
+  "lose": "«lose»",
+  "forever": "«forever»",
+  "urban": "«urban»",
+  "danger": "«danger»",
+  "generally": "«generally»",
+  "David failed his driving test ....": "رسب ديفيد في اختبار القيادة ... .",
+  "The family was ....": "العائلة ... .",
+  "Julie speaks French because ....": "تتكلّم جولي الفرنسية لأن ... .",
+  "The windstorm caused ....": "سبّبت العاصفة ... .",
+  "..., use the stairs to leave the building.": "...، استخدم الدرج للخروج من المبنى.",
+  "The news article on the new drug made no ... to previous research on similar drugs.": "لم يذكر المقال عن الدواء الجديد أيّ ... إلى أبحاث سابقة عن أدوية مشابهة.",
+  "Matt studied very hard, so he had no ... to fail the exam.": "درس مات بجدّ كبير، فلم يكن لديه أيّ ... ليرسب في الامتحان.",
+  "The meeting did not end quickly because there was such a ... of opinions.": "لم ينتهِ الاجتماع بسرعة لأنه كان فيه ... كبير في الآراء.",
+  "The students were told to hide under their desks during the ... drill.": "طُلب من الطلاب أن يختبئوا تحت مقاعدهم أثناء تمرين ... .",
+  "Wildlife conservationists are working hard to protect ... animals.": "يعمل المهتمّون بحماية الحياة البرية بجدّ لحماية الحيوانات ... .",
+  "The war in the desert will temporarily ....": "الحرب في الصحراء س... مؤقتًا.",
+  "Dinosaurs faced ... and no longer roam the planet.": "واجهت الديناصورات ... ولم تعد تجوب الأرض.",
+  "Hitler's army carried out ... during World War II.": "نفّذ جيش هتلر ... خلال الحرب العالمية الثانية.",
+  "The immigrant found it challenging to ... into the culture of his new country.": "وجد المهاجر صعوبة في أن ... في ثقافة بلده الجديد.",
+  "Studies show that about ten ... of the world population is left-handed.": "تُظهر الدراسات أن نحو عشرة ... من سكان العالم يستخدمون اليد اليسرى."
+ }
+}

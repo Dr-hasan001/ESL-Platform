@@ -739,5 +739,2308 @@
     ]
    }
   ]
+ },
+ "4": {
+  "unit": 4,
+  "sections": [
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "I received my <b>education</b> ___.",
+      "options": [
+       "a new energy drink",
+       "enjoys teaching",
+       "to make sure the plants are watered",
+       "at a community college",
+       "a Master's degree"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "The boxing champion <b>endorsed</b> ___.",
+      "options": [
+       "a new energy drink",
+       "enjoys teaching",
+       "to make sure the plants are watered",
+       "at a community college",
+       "a Master's degree"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "My sister <b>holds</b> ___.",
+      "options": [
+       "a new energy drink",
+       "enjoys teaching",
+       "to make sure the plants are watered",
+       "at a community college",
+       "a Master's degree"
+      ],
+      "answer": 4
+     },
+     {
+      "type": "choice",
+      "text": "Ellen wants to work in the education <b>field</b> since she ___.",
+      "options": [
+       "a new energy drink",
+       "enjoys teaching",
+       "to make sure the plants are watered",
+       "at a community college",
+       "a Master's degree"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "My <b>responsibility</b> is ___.",
+      "options": [
+       "a new energy drink",
+       "enjoys teaching",
+       "to make sure the plants are watered",
+       "at a community college",
+       "a Master's degree"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "uptight",
+       "comfortable",
+       "stressed",
+       "relaxed"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "reward",
+       "dissuade",
+       "motivate",
+       "inspire"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "mere",
+       "just",
+       "several",
+       "millions"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "advice",
+       "insistence",
+       "guidance",
+       "lazy"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "inclusion",
+       "workplace",
+       "office",
+       "guidance"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Amy is very ___ about women's rights.",
+      "answers": [
+       "vocal"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We are working toward ___ pay for men and women.",
+      "answers": [
+       "equal"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The coach did her best to ___ a sense of unity between the players.",
+      "answers": [
+       "foster"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Dave doesn't like to ___ challenges.",
+      "answers": [
+       "face"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My art piece was chosen for ___ in the school exhibition.",
+      "answers": [
+       "inclusion"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Children need lots of ___ from their parents.",
+      "answers": [
+       "encouragement"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The new law will be an effective ___ to decrease homelessness.",
+      "answers": [
+       "tool"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Housing prices will ___ soon, so I have to buy a house now.",
+      "answers": [
+       "soar"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I will be promoted to a management ___ next month.",
+      "answers": [
+       "position"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have no ___ over my siblings; they do whatever they want.",
+      "answers": [
+       "power"
+      ],
+      "bank": [
+       "face",
+       "position",
+       "vocal",
+       "encouragement",
+       "equal",
+       "power",
+       "soar",
+       "inclusion",
+       "foster",
+       "tool"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "5": {
+  "unit": 5,
+  "sections": [
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The painter splashed black paint on the ___.",
+      "answers": [
+       "canvas"
+      ],
+      "bank": [
+       "practice",
+       "realistic",
+       "width",
+       "distinctive",
+       "canvas"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The sculpture is so ___ that it looks like a living person!",
+      "answers": [
+       "realistic"
+      ],
+      "bank": [
+       "practice",
+       "realistic",
+       "width",
+       "distinctive",
+       "canvas"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I will never forget the woman's face because of her ___ features.",
+      "answers": [
+       "distinctive"
+      ],
+      "bank": [
+       "practice",
+       "realistic",
+       "width",
+       "distinctive",
+       "canvas"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is common ___ to shake hands as a greeting in many countries.",
+      "answers": [
+       "practice"
+      ],
+      "bank": [
+       "practice",
+       "realistic",
+       "width",
+       "distinctive",
+       "canvas"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of the hallway was very narrow.",
+      "answers": [
+       "width"
+      ],
+      "bank": [
+       "practice",
+       "realistic",
+       "width",
+       "distinctive",
+       "canvas"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "unique",
+       "array",
+       "variety",
+       "common"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "modern",
+       "normal",
+       "traditional",
+       "old-fashioned"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "unclear",
+       "sharp",
+       "round",
+       "blur"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "cinema",
+       "theater",
+       "screen",
+       "audio"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "major",
+       "insignificant",
+       "key",
+       "popular"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that best fits the given definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>official instruction</b>",
+      "options": [
+       "rule",
+       "method",
+       "practice",
+       "menu"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>an image seen on a shiny surface</b>",
+      "options": [
+       "painting",
+       "reflection",
+       "sunlight",
+       "mirror"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>when people agree that an idea, explanation, etc. is right</b>",
+      "options": [
+       "argument",
+       "acceptance",
+       "promise",
+       "disagreement"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a single movement of paint or ink on a material</b>",
+      "options": [
+       "liquid",
+       "circle",
+       "letter",
+       "stroke"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a place where people meet for coffee</b>",
+      "options": [
+       "museum",
+       "school",
+       "café",
+       "cinema"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>relating to school or education</b>",
+      "options": [
+       "athletic",
+       "historical",
+       "literary",
+       "academic"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>people working together to achieve something they believe in</b>",
+      "options": [
+       "festival",
+       "debate",
+       "movement",
+       "parade"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>light from the sun</b>",
+      "options": [
+       "laser",
+       "sunlight",
+       "flashlight",
+       "reflection"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>different from something</b>",
+      "options": [
+       "thus",
+       "moreover",
+       "similarly",
+       "unlike"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a social or economic category</b>",
+      "options": [
+       "class",
+       "crowd",
+       "collection",
+       "grade"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "6": {
+  "unit": 6,
+  "sections": [
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "imagine",
+       "hope",
+       "feel",
+       "pray"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "mark",
+       "celebrate",
+       "point",
+       "call"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "army",
+       "document",
+       "anthem",
+       "song"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "battle",
+       "fighting",
+       "bullet",
+       "map"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "capital",
+       "island",
+       "country",
+       "nation"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are opposite in meaning.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "lastly",
+       "traditionally",
+       "originally",
+       "formerly"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "doubt",
+       "determination",
+       "motivation",
+       "energy"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "public",
+       "common",
+       "joint",
+       "single"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "match",
+       "victory",
+       "loss",
+       "score"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "silence",
+       "image",
+       "blank",
+       "noise"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The soldiers were ready to ___ and board the ship.",
+      "answers": [
+       "mobilize"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The warplanes prepared for ___ in enemy territory.",
+      "answers": [
+       "landing"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man was taken as a ___ by enemy soldiers.",
+      "answers": [
+       "prisoner"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The concert paid ___ to a musician who recently died.",
+      "answers": [
+       "tribute"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My job as a chef goes ___ cooking; I want people to appreciate food.",
+      "answers": [
+       "beyond"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The soldier fell and ___ his arm.",
+      "answers": [
+       "wounded"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The flowers grew ___ at the soldier's gravesite.",
+      "answers": [
+       "wild"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I studied hard; ___, I received a good grade.",
+      "answers": [
+       "thus"
+      ],
+      "bank": [
+       "tribute",
+       "beyond",
+       "thus",
+       "wounded",
+       "landing",
+       "wild",
+       "prisoner",
+       "mobilize"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "land + ___",
+      "answers": [
+       "landing",
+       "ing"
+      ],
+      "bank": [
+       "ly",
+       "break",
+       "ize",
+       "er",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "original + ___",
+      "answers": [
+       "originally",
+       "ly"
+      ],
+      "bank": [
+       "ly",
+       "break",
+       "ize",
+       "er",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "out + ___",
+      "answers": [
+       "outbreak",
+       "break"
+      ],
+      "bank": [
+       "ly",
+       "break",
+       "ize",
+       "er",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "prison + ___",
+      "answers": [
+       "prisoner",
+       "er"
+      ],
+      "bank": [
+       "ly",
+       "break",
+       "ize",
+       "er",
+       "ing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "mobil + ___",
+      "answers": [
+       "mobilize",
+       "ize"
+      ],
+      "bank": [
+       "ly",
+       "break",
+       "ize",
+       "er",
+       "ing"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "7": {
+  "unit": 7,
+  "sections": [
+   {
+    "title": "Circle the word that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>lose</b>",
+      "options": [
+       "gain",
+       "defeat",
+       "hurt",
+       "disappear"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>forever</b>",
+      "options": [
+       "permanent",
+       "always",
+       "long",
+       "temporary"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>urban</b>",
+      "options": [
+       "city",
+       "rural",
+       "tower",
+       "street"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>danger</b>",
+      "options": [
+       "sign",
+       "warning",
+       "safety",
+       "law"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>generally</b>",
+      "options": [
+       "specifically",
+       "additionally",
+       "finally",
+       "mostly"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "David failed his driving test ___.",
+      "options": [
+       "<b>devastating</b> damage to the trees",
+       "<b>hit</b> with overdue bills they could not afford",
+       "on his first <b>attempt</b>",
+       "In the <b>case</b> of a fire",
+       "France is her <b>native</b> country"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "The family was ___.",
+      "options": [
+       "<b>devastating</b> damage to the trees",
+       "<b>hit</b> with overdue bills they could not afford",
+       "on his first <b>attempt</b>",
+       "In the <b>case</b> of a fire",
+       "France is her <b>native</b> country"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Julie speaks French because ___.",
+      "options": [
+       "<b>devastating</b> damage to the trees",
+       "<b>hit</b> with overdue bills they could not afford",
+       "on his first <b>attempt</b>",
+       "In the <b>case</b> of a fire",
+       "France is her <b>native</b> country"
+      ],
+      "answer": 4
+     },
+     {
+      "type": "choice",
+      "text": "The windstorm caused ___.",
+      "options": [
+       "<b>devastating</b> damage to the trees",
+       "<b>hit</b> with overdue bills they could not afford",
+       "on his first <b>attempt</b>",
+       "In the <b>case</b> of a fire",
+       "France is her <b>native</b> country"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "___, use the stairs to leave the building.",
+      "options": [
+       "<b>devastating</b> damage to the trees",
+       "<b>hit</b> with overdue bills they could not afford",
+       "on his first <b>attempt</b>",
+       "In the <b>case</b> of a fire",
+       "France is her <b>native</b> country"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The news article on the new drug made no ___ to previous research on similar drugs.",
+      "answers": [
+       "reference"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Matt studied very hard, so he had no ___ to fail the exam.",
+      "answers": [
+       "reason"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The meeting did not end quickly because there was such a ___ of opinions.",
+      "answers": [
+       "diversity"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The students were told to hide under their desks during the ___ drill.",
+      "answers": [
+       "earthquake"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Wildlife conservationists are working hard to protect ___ animals.",
+      "answers": [
+       "endangered"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The war in the desert will temporarily ___.",
+      "answers": [
+       "cease"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Dinosaurs faced ___ and no longer roam the planet.",
+      "answers": [
+       "extinction"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Hitler's army carried out ___ during World War II.",
+      "answers": [
+       "genocide"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The immigrant found it challenging to ___ into the culture of his new country.",
+      "answers": [
+       "assimilate"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Studies show that about ten ___ of the world population is left-handed.",
+      "answers": [
+       "percent"
+      ],
+      "bank": [
+       "reason",
+       "earthquake",
+       "endangered",
+       "reference",
+       "diversity",
+       "extinction",
+       "genocide",
+       "assimilate",
+       "cease",
+       "percent"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "8": {
+  "unit": 8,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a small, oval, green or black fruit</b>",
+      "options": [
+       "pepper",
+       "olive",
+       "spice",
+       "egg"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to get more of</b>",
+      "options": [
+       "remember",
+       "gain",
+       "forget",
+       "lose"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a liquid substance from plants or animals that is used for cooking</b>",
+      "options": [
+       "water",
+       "flour",
+       "salt",
+       "oil"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a large fruit that has a thick shell with white flesh</b>",
+      "options": [
+       "coconut",
+       "orange",
+       "egg",
+       "avocado"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a condition that can cause people to become unconscious or lose control for a short time</b>",
+      "options": [
+       "stress",
+       "tiredness",
+       "epilepsy",
+       "diabetes"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>fat / liver</b>",
+      "options": [
+       "Pizza and hamburgers have a lot of <b>fat</b>.",
+       "The <b>liver</b> is responsible for cleaning the heart."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>summary / performance</b>",
+      "options": [
+       "Mary gave a <b>summary</b> of her book by reading the whole story.",
+       "Zack received an award for his academic <b>performance</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>high / known</b>",
+      "options": [
+       "A <b>high</b> temperature means that it is hot.",
+       "If a person is <b>known</b>, he or she is a stranger."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>glucose / starch</b>",
+      "options": [
+       "Fruit contains <b>glucose</b>.",
+       "<b>Starch</b> is naturally found in water."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>metabolic / burn</b>",
+      "options": [
+       "Animals do not have a <b>metabolic</b> rate.",
+       "Exercise is a great way to <b>burn</b> fat."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "moderate",
+       "powerful",
+       "weak",
+       "strong"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "management",
+       "guidelines",
+       "control",
+       "agenda"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "little",
+       "low",
+       "known",
+       "significant"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "wait",
+       "find out",
+       "check",
+       "wonder"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "keep",
+       "continue",
+       "quit",
+       "pause"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "perform + ___",
+      "answers": [
+       "performance",
+       "ance"
+      ],
+      "bank": [
+       "ment",
+       "lic",
+       "mary",
+       "ance",
+       "ful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "manage + ___",
+      "answers": [
+       "management",
+       "ment"
+      ],
+      "bank": [
+       "ment",
+       "lic",
+       "mary",
+       "ance",
+       "ful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "power + ___",
+      "answers": [
+       "powerful",
+       "ful"
+      ],
+      "bank": [
+       "ment",
+       "lic",
+       "mary",
+       "ance",
+       "ful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "sum + ___",
+      "answers": [
+       "summary",
+       "mary"
+      ],
+      "bank": [
+       "ment",
+       "lic",
+       "mary",
+       "ance",
+       "ful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "metabo + ___",
+      "answers": [
+       "metabolic",
+       "lic"
+      ],
+      "bank": [
+       "ment",
+       "lic",
+       "mary",
+       "ance",
+       "ful"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "9": {
+  "unit": 9,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>What is geology the study of?</b>",
+      "options": [
+       "Earth's life forms",
+       "Earth's structures",
+       "Earth's orbit",
+       "Earth's atmosphere"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>To calculate the area of a circle, you need to know ___.</b>",
+      "options": [
+       "its center",
+       "when it was drawn",
+       "how deep it is",
+       "how wide it is"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does psychology involve?</b>",
+      "options": [
+       "Novels",
+       "The study of the stars",
+       "The study of the mind",
+       "Meteors"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>What else does sociology deal with besides people and their culture?</b>",
+      "options": [
+       "People's problems",
+       "Plant reproduction",
+       "Alien lifeforms",
+       "Ocean currents"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>If you excel at something, then that means you are ___.</b>",
+      "options": [
+       "incompetent",
+       "brave",
+       "literate",
+       "good at something"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>intellect</b>",
+      "options": [
+       "name",
+       "ability",
+       "speed",
+       "growth"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>job</b>",
+      "options": [
+       "work",
+       "hobby",
+       "money",
+       "study"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>cognitive</b>",
+      "options": [
+       "friendly",
+       "expensive",
+       "colorful",
+       "learning"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>diploma</b>",
+      "options": [
+       "money",
+       "mammal",
+       "license",
+       "tower"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>analytic</b>",
+      "options": [
+       "official",
+       "ancient",
+       "logical",
+       "patient"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>minimum</b>",
+      "options": [
+       "smallest",
+       "happiest",
+       "longest",
+       "most difficult"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>competent</b>",
+      "options": [
+       "brave",
+       "capable",
+       "handsome",
+       "broken"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The boy was too ___ to stand.",
+      "answers": [
+       "weak"
+      ],
+      "bank": [
+       "excel",
+       "weak"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Since you really ___ at math, you should consider majoring in it.",
+      "answers": [
+       "excel"
+      ],
+      "bank": [
+       "excel",
+       "weak"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "All of the outcomes are completely ___ and haven't been tested.",
+      "answers": [
+       "theoretical"
+      ],
+      "bank": [
+       "theoretical",
+       "integral"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The coach assured the boy that he was a(n) ___ part of the soccer team.",
+      "answers": [
+       "integral"
+      ],
+      "bank": [
+       "theoretical",
+       "integral"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "None of the drivers were injured during the ___.",
+      "answers": [
+       "collision"
+      ],
+      "bank": [
+       "collision",
+       "competent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This test is to see how ___ you are at logic and reasoning.",
+      "answers": [
+       "competent"
+      ],
+      "bank": [
+       "collision",
+       "competent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My ___ professor showed us various rocks that he found out in the desert.",
+      "answers": [
+       "geology"
+      ],
+      "bank": [
+       "area",
+       "geology"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The scientists surveyed the ___ looking for ancient artifacts.",
+      "answers": [
+       "area"
+      ],
+      "bank": [
+       "area",
+       "geology"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Jake only does the ___ when given a task.",
+      "answers": [
+       "minimum"
+      ],
+      "bank": [
+       "minimum",
+       "job"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I got an interview for the ___ I applied for last week.",
+      "answers": [
+       "job"
+      ],
+      "bank": [
+       "minimum",
+       "job"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In ___ class, we learned about the theories of Sigmund Freud and dream analysis.",
+      "answers": [
+       "psychology"
+      ],
+      "bank": [
+       "psychology",
+       "sociology"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Our ___ professor discussed how society has changed over the past 100 years.",
+      "answers": [
+       "sociology"
+      ],
+      "bank": [
+       "psychology",
+       "sociology"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We were instructed not to touch the ___ substance.",
+      "answers": [
+       "radioactive"
+      ],
+      "bank": [
+       "radioactive",
+       "analytic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ essay discussed why giving reasons for actions is important with children.",
+      "answers": [
+       "analytic"
+      ],
+      "bank": [
+       "radioactive",
+       "analytic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "With no ___ function left, the patient was taken off life support.",
+      "answers": [
+       "cognitive"
+      ],
+      "bank": [
+       "cognitive",
+       "relativity"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The theory of ___ is often taught with magnets and light.",
+      "answers": [
+       "relativity"
+      ],
+      "bank": [
+       "cognitive",
+       "relativity"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Mary was ___ to start working again after five years of raising a child.",
+      "answers": [
+       "keen"
+      ],
+      "bank": [
+       "keen",
+       "intellect"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "With your ___, you could study anything you want.",
+      "answers": [
+       "intellect"
+      ],
+      "bank": [
+       "keen",
+       "intellect"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I enjoy the ___ lifestyle rather than settling down with one particular person.",
+      "answers": [
+       "bachelor"
+      ],
+      "bank": [
+       "bachelor",
+       "diploma"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "At the end of the training program, there is a small ceremony where they award you a ___.",
+      "answers": [
+       "diploma"
+      ],
+      "bank": [
+       "bachelor",
+       "diploma"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "10": {
+  "unit": 10,
+  "sections": [
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>merchandise</b>",
+      "options": [
+       "stores",
+       "money",
+       "goods",
+       "fame"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>corrupt</b>",
+      "options": [
+       "healthy",
+       "bad",
+       "angry",
+       "nice"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>rubbish</b>",
+      "options": [
+       "trash",
+       "power",
+       "food",
+       "truth"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>transaction</b>",
+      "options": [
+       "meeting",
+       "friend",
+       "test",
+       "sale"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>revenue</b>",
+      "options": [
+       "concert",
+       "guide",
+       "income",
+       "trade"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>manipulate</b>",
+      "options": [
+       "control",
+       "explain",
+       "decrease",
+       "attempt"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>infrastructure</b>",
+      "options": [
+       "education",
+       "science",
+       "religion",
+       "roads"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>headquarters</b>",
+      "options": [
+       "material",
+       "base",
+       "dream",
+       "section"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>audit</b>",
+      "options": [
+       "enjoy",
+       "leave",
+       "inspect",
+       "prepare"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>incentive</b>",
+      "options": [
+       "reason",
+       "product",
+       "waste",
+       "idea"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>violate</b>",
+      "options": [
+       "borrow",
+       "respect",
+       "approve",
+       "explain"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>affluent</b>",
+      "options": [
+       "smart",
+       "quick",
+       "poor",
+       "evil"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>dispose</b>",
+      "options": [
+       "keep",
+       "make",
+       "feed",
+       "speak"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>administrator</b>",
+      "options": [
+       "singer",
+       "student",
+       "mother",
+       "worker"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>legitimate</b>",
+      "options": [
+       "free",
+       "pretty",
+       "wrong",
+       "alert"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Getting to play with her friends was <u>something to make her want</u> to clean her room. → ___",
+      "answers": [
+       "incentive"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The <u>act of selling something</u> took place right before the shop closed. → ___",
+      "answers": [
+       "transaction"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "By the end of the meeting, they had <u>made into law</u> the repair of the highways. → ___",
+      "answers": [
+       "legislated"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She <u>illegally persuaded</u> the guard, so he would let her into the secret meeting. → ___",
+      "answers": [
+       "bribed"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was a good year for the banks, but it was a bad year for <u>places that sell things to the public</u>. → ___",
+      "answers": [
+       "retail"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "<u>The person who controls</u> the company is a very efficient manager. → ___",
+      "answers": [
+       "administrator"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The papers that she needed were at <u>the building where the bosses worked</u>. → ___",
+      "answers": [
+       "headquarters"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The <u>law-breaking</u> company was stealing money from many of its investors. → ___",
+      "answers": [
+       "corrupt"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Shawn is working for a <u>law-following</u> organization in a bad part of town. → ___",
+      "answers": [
+       "legitimate"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "<u>The money made by our company</u> was even better than last year's. → ___",
+      "answers": [
+       "revenue"
+      ],
+      "bank": [
+       "incentive",
+       "transaction",
+       "legislated",
+       "bribed",
+       "retail",
+       "administrator",
+       "headquarters",
+       "corrupt",
+       "legitimate",
+       "revenue"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

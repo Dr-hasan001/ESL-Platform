@@ -1,0 +1,585 @@
+{
+ "unit": 5,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 5, book pages 32-37",
+ "words": [
+  {
+   "word": "academic",
+   "part_of_speech": "adjective",
+   "definition": "When something is academic, it relates to schools and education.",
+   "example": "Alex received an award for his academic achievements.",
+   "emoji": "🏅",
+   "arabic": "أكاديمي / دراسي",
+   "derivatives": [
+    "academy (n)"
+   ]
+  },
+  {
+   "word": "acceptance",
+   "part_of_speech": "noun",
+   "definition": "Acceptance is when people agree that an idea, statement, explanation, etc., is right or true.",
+   "example": "Mr. Song celebrated his acceptance into the political party.",
+   "emoji": "🙌",
+   "arabic": "قبول",
+   "derivatives": [
+    "accept (v)"
+   ]
+  },
+  {
+   "word": "array",
+   "part_of_speech": "noun",
+   "definition": "An array is a large group or number of things.",
+   "example": "The toy cars are available in an array of colors.",
+   "emoji": "🌈",
+   "arabic": "مجموعة كبيرة / تشكيلة",
+   "derivatives": [
+    "arrays (pl)"
+   ]
+  },
+  {
+   "word": "blur",
+   "part_of_speech": "verb",
+   "definition": "To blur is to make something unclear or difficult to see or remember.",
+   "example": "The photographer can blur the bright lights into the background.",
+   "emoji": "🌀",
+   "arabic": "يُشوّش / يجعله غير واضح",
+   "derivatives": [
+    "blurry (adj)"
+   ]
+  },
+  {
+   "word": "café",
+   "part_of_speech": "noun",
+   "definition": "A café is a small restaurant where you can buy drinks and simple meals.",
+   "example": "Monica works part-time at a café.",
+   "emoji": "☕",
+   "arabic": "مقهى",
+   "derivatives": [
+    "cafés (pl)"
+   ]
+  },
+  {
+   "word": "canvas",
+   "part_of_speech": "noun",
+   "definition": "A canvas is a thick piece of cloth that artists use to paint on.",
+   "example": "The artist paints bright colors on a canvas.",
+   "emoji": "🖼️",
+   "arabic": "قماش الرسم",
+   "derivatives": [
+    "canvases (pl)"
+   ]
+  },
+  {
+   "word": "cinema",
+   "part_of_speech": "noun",
+   "definition": "A cinema is a building in which films are shown.",
+   "example": "My sister enjoys watching movies at the cinema.",
+   "emoji": "🎬",
+   "arabic": "سينما",
+   "derivatives": [
+    "cinemas (pl)"
+   ]
+  },
+  {
+   "word": "class",
+   "part_of_speech": "noun",
+   "definition": "Class is the way people in society are divided into different social and economic groups.",
+   "example": "This upper-class family travels on a private jet.",
+   "emoji": "🏛️",
+   "arabic": "طبقة اجتماعية",
+   "derivatives": [
+    "classes (pl)"
+   ]
+  },
+  {
+   "word": "distinctive",
+   "part_of_speech": "adjective",
+   "definition": "When something is distinctive, it has a special quality, character, or appearance that is different and easy to recognize.",
+   "example": "Olives have a distinctive flavor.",
+   "emoji": "🫒",
+   "arabic": "مميَّز",
+   "derivatives": [
+    "distinct (adj)"
+   ]
+  },
+  {
+   "word": "key",
+   "part_of_speech": "adjective",
+   "definition": "When something is key, it is extremely important.",
+   "example": "Marco is a key player on the country's national team.",
+   "emoji": "🔑",
+   "arabic": "أساسي / رئيسي",
+   "derivatives": []
+  },
+  {
+   "word": "movement",
+   "part_of_speech": "noun",
+   "definition": "A movement is a series of organized activities in which people work together to do or achieve something.",
+   "example": "Booker T. Washington was a member of the civil rights movement.",
+   "emoji": "✊",
+   "arabic": "حركة",
+   "derivatives": [
+    "movements (pl)"
+   ]
+  },
+  {
+   "word": "practice",
+   "part_of_speech": "noun",
+   "definition": "A practice is something that is done often or regularly.",
+   "example": "Samuel has made it a practice to read the newspaper every morning.",
+   "emoji": "🔁",
+   "arabic": "عادة / ممارسة",
+   "derivatives": [
+    "practise (v, UK)"
+   ]
+  },
+  {
+   "word": "realistic",
+   "part_of_speech": "adjective",
+   "definition": "When something is realistic, it is shown as it is in real life.",
+   "example": "Dorothy is painting realistic images of fish.",
+   "emoji": "🎨",
+   "arabic": "واقعي",
+   "derivatives": [
+    "reality (n)"
+   ]
+  },
+  {
+   "word": "reflection",
+   "part_of_speech": "noun",
+   "definition": "A reflection is an image that is seen in a mirror or other shiny surface.",
+   "example": "The man stared at his reflection in the mirror.",
+   "emoji": "🪞",
+   "arabic": "انعكاس",
+   "derivatives": [
+    "reflect (v)"
+   ]
+  },
+  {
+   "word": "rule",
+   "part_of_speech": "noun",
+   "definition": "A rule is an official instruction that says how things must be done or what is allowed.",
+   "example": "Wearing a helmet while riding a bicycle is a rule in some cities.",
+   "emoji": "📏",
+   "arabic": "قاعدة / قانون",
+   "derivatives": [
+    "rules (pl)"
+   ]
+  },
+  {
+   "word": "stroke",
+   "part_of_speech": "noun",
+   "definition": "A stroke is a single movement of a pen or brush when you are writing or painting.",
+   "example": "The artist began with a yellow stroke on his painting.",
+   "emoji": "🖌️",
+   "arabic": "ضربة فرشاة / خطّ",
+   "derivatives": [
+    "strokes (pl)"
+   ]
+  },
+  {
+   "word": "sunlight",
+   "part_of_speech": "noun",
+   "definition": "Sunlight is the natural light that comes from the sun.",
+   "example": "The sunlight shines through the trees.",
+   "emoji": "☀️",
+   "arabic": "ضوء الشمس",
+   "derivatives": [
+    "sunny (adj)"
+   ]
+  },
+  {
+   "word": "traditional",
+   "part_of_speech": "adjective",
+   "definition": "When something is traditional, it is based on old-fashioned ideas.",
+   "example": "I prefer traditional furniture.",
+   "emoji": "🪑",
+   "arabic": "تقليدي",
+   "derivatives": [
+    "tradition (n)"
+   ]
+  },
+  {
+   "word": "unlike",
+   "part_of_speech": "preposition",
+   "definition": "Unlike is used in place of \"completely different from a particular person or thing.\"",
+   "example": "Unlike his older brother, Jim is short.",
+   "emoji": "↔️",
+   "arabic": "على عكس / بخلاف",
+   "derivatives": []
+  },
+  {
+   "word": "width",
+   "part_of_speech": "noun",
+   "definition": "Width is the distance from one side of something to the other side.",
+   "example": "The man is measuring the width of the box.",
+   "emoji": "📐",
+   "arabic": "عَرض",
+   "derivatives": [
+    "wide (adj)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Impressionism",
+  "paragraphs": [
+   "Impressionism is a [movement] that began in France in the late 19th century. It is considered to be the first modern art movement, as it was seen as a departure from other art. This is because it violated the established [rules] of [academic] painting.",
+   "[Unlike] [realistic] academic paintings, impressionist paintings are characterized by the depiction of light on objects. The artists aim to capture the light rather than the details in order to show an impression of time. This [distinctive] quality is achieved by using two [key] techniques. The first is a technique called \"impasto.\" Impasto is an Italian word that means \"mixture.\" In painting, impasto describes short, thick [strokes]. This technique allows the artist to control the [reflection] and movement of light on the [canvas]. The artist can modify the [width] and direction of the paint strokes to convey texture and give the painting a three-dimensional quality. Also, the speed and strength of the strokes can convey the artist's perception of the subject. The second technique is optical mixing. This involves the use of broken colors. In other words, instead of the [traditional] [practice] of mixing an [array] of colors on a palette, artists paint different colors side by side. Doing this adds texture and plays on light. And it creates the illusion of different colors.",
+   "Another difference between impressionist paintings and traditional paintings is the subject matter. During that time period, the accepted subjects were historical or literary themes. They were often based on religious or mythological subjects. Impressionists, on the other hand, preferred landscapes and contemporary life. They often painted outdoors, using the [sunlight] to depict a brighter style. Even though photography was starting to become popular, impressionists avoided representing reality. They demonstrated their individualism by playing with color and [blurring] the lines between the subject and the background.",
+   "In the mid-19th century, the middle [class] in Paris saw rapid growth. The city saw an increase in [cafés], [cinemas], parks, and boutiques. Impressionists captured the daily lives of the middle class, which appealed to the wider public, and eventually led to the [acceptance] of impressionism into the art world."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Impressionism began in Italy in the late 19th century.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Impressionist painting did not follow the traditional rules of art.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Impressionist painting is different from realistic academic painting.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Impressionists often painted outside.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Impasto means \"mixture\" in French.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is this passage about?",
+    "opts": [
+     "Paris' art scene",
+     "The origin of Impressionism",
+     "An art style's subject matter",
+     "Painting techniques"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did Impressionists like to paint?",
+    "opts": [
+     "Religious and mythological stories",
+     "Landscapes and contemporary life",
+     "Kings and queens",
+     "Photographs of buildings"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What themes did traditional painting focus on?",
+    "opts": [
+     "Historical or literary themes, often religious or mythological",
+     "Cafés and cinemas",
+     "Sunlight and landscapes",
+     "The daily lives of the middle class"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'distinctive' means:",
+    "opts": [
+     "special and easy to recognize",
+     "dark and heavy",
+     "very expensive",
+     "old and broken"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'blurring' is closest in meaning to:",
+    "opts": [
+     "drawing clearly",
+     "making unclear",
+     "cutting",
+     "measuring"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "practice",
+    "realistic",
+    "width",
+    "distinctive",
+    "canvas"
+   ],
+   "items": [
+    [
+     "The painter splashed black paint on the ___.",
+     "canvas"
+    ],
+    [
+     "The sculpture is so ___ that it looks like a living person!",
+     "realistic"
+    ],
+    [
+     "I will never forget the woman's face because of her ___ features.",
+     "distinctive"
+    ],
+    [
+     "It is common ___ to shake hands as a greeting in many countries.",
+     "practice"
+    ],
+    [
+     "The ___ of the hallway was very narrow.",
+     "width"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the two words in each group that are most closely related.",
+   "type": "pick2",
+   "items": [
+    [
+     [
+      "unique",
+      "array",
+      "variety",
+      "common"
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      "modern",
+      "normal",
+      "traditional",
+      "old-fashioned"
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      "unclear",
+      "sharp",
+      "round",
+      "blur"
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      "cinema",
+      "theater",
+      "screen",
+      "audio"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      "major",
+      "insignificant",
+      "key",
+      "popular"
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Circle the word that best fits the given definition.",
+   "type": "choice",
+   "items": [
+    [
+     "official instruction",
+     [
+      "rule",
+      "method",
+      "practice",
+      "menu"
+     ],
+     0
+    ],
+    [
+     "an image seen on a shiny surface",
+     [
+      "painting",
+      "reflection",
+      "sunlight",
+      "mirror"
+     ],
+     1
+    ],
+    [
+     "when people agree that an idea, explanation, etc. is right",
+     [
+      "argument",
+      "acceptance",
+      "promise",
+      "disagreement"
+     ],
+     1
+    ],
+    [
+     "a single movement of paint or ink on a material",
+     [
+      "liquid",
+      "circle",
+      "letter",
+      "stroke"
+     ],
+     3
+    ],
+    [
+     "a place where people meet for coffee",
+     [
+      "museum",
+      "school",
+      "café",
+      "cinema"
+     ],
+     2
+    ],
+    [
+     "relating to school or education",
+     [
+      "athletic",
+      "historical",
+      "literary",
+      "academic"
+     ],
+     3
+    ],
+    [
+     "people working together to achieve something they believe in",
+     [
+      "festival",
+      "debate",
+      "movement",
+      "parade"
+     ],
+     2
+    ],
+    [
+     "light from the sun",
+     [
+      "laser",
+      "sunlight",
+      "flashlight",
+      "reflection"
+     ],
+     1
+    ],
+    [
+     "different from something",
+     [
+      "thus",
+      "moreover",
+      "similarly",
+      "unlike"
+     ],
+     3
+    ],
+    [
+     "a social or economic category",
+     [
+      "class",
+      "crowd",
+      "collection",
+      "grade"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Impressionism is a movement that began in France in the late 19th century.": "الانطباعية حركة فنية بدأت في فرنسا في أواخر القرن التاسع عشر.",
+  "It is considered to be the first modern art movement, as it was seen as a departure from other art.": "وتُعَدّ أول حركة فنية حديثة، لأنها اعتُبرت خروجًا عن الفنون الأخرى.",
+  "This is because it violated the established rules of academic painting.": "والسبب أنها خالفت القواعد الثابتة للرسم الأكاديمي.",
+  "Unlike realistic academic paintings, impressionist paintings are characterized by the depiction of light on objects.": "على عكس اللوحات الأكاديمية الواقعية، تتميّز اللوحات الانطباعية بتصوير الضوء على الأشياء.",
+  "The artists aim to capture the light rather than the details in order to show an impression of time.": "فالفنانون يحاولون التقاط الضوء بدل التفاصيل ليُظهروا انطباعًا عن لحظة من الزمن.",
+  "This distinctive quality is achieved by using two key techniques.": "وتتحقّق هذه الصفة المميَّزة باستخدام تقنيتين أساسيتين.",
+  "The first is a technique called \"impasto.\"": "الأولى تقنية تُسمّى «إمباستو».",
+  "Impasto is an Italian word that means \"mixture.\"": "وإمباستو كلمة إيطالية تعني «خليط».",
+  "In painting, impasto describes short, thick strokes.": "وفي الرسم، تعني الإمباستو ضربات فرشاة قصيرة وسميكة.",
+  "This technique allows the artist to control the reflection and movement of light on the canvas.": "وتسمح هذه التقنية للفنان بالتحكّم في انعكاس الضوء وحركته على قماش اللوحة.",
+  "The artist can modify the width and direction of the paint strokes to convey texture and give the painting a three-dimensional quality.": "ويستطيع الفنان أن يغيّر عرض ضربات الفرشاة واتجاهها ليُظهر الملمس ويعطي اللوحة شكلًا ثلاثي الأبعاد.",
+  "Also, the speed and strength of the strokes can convey the artist's perception of the subject.": "كما أن سرعة الضربات وقوتها تنقل نظرة الفنان إلى موضوعه.",
+  "The second technique is optical mixing.": "أما التقنية الثانية فهي المزج البصري.",
+  "This involves the use of broken colors.": "وتعتمد على استخدام ألوان منفصلة غير ممزوجة.",
+  "In other words, instead of the traditional practice of mixing an array of colors on a palette, artists paint different colors side by side.": "أي أن الفنانين، بدل الطريقة التقليدية في مزج مجموعة كبيرة من الألوان على لوحة الألوان، يرسمون ألوانًا مختلفة متجاورة.",
+  "Doing this adds texture and plays on light.": "وهذا يضيف ملمسًا ويلعب بالضوء.",
+  "And it creates the illusion of different colors.": "ويخلق وهمًا بوجود ألوان مختلفة.",
+  "Another difference between impressionist paintings and traditional paintings is the subject matter.": "ومن الفروق الأخرى بين اللوحات الانطباعية والتقليدية موضوع اللوحة.",
+  "During that time period, the accepted subjects were historical or literary themes.": "ففي تلك الفترة كانت الموضوعات المقبولة تاريخية أو أدبية.",
+  "They were often based on religious or mythological subjects.": "وكانت غالبًا مبنية على موضوعات دينية أو أسطورية.",
+  "Impressionists, on the other hand, preferred landscapes and contemporary life.": "أما الانطباعيون فكانوا يفضّلون المناظر الطبيعية والحياة المعاصرة.",
+  "They often painted outdoors, using the sunlight to depict a brighter style.": "وكانوا يرسمون في الهواء الطلق غالبًا، مستفيدين من ضوء الشمس ليرسموا بأسلوب أكثر إشراقًا.",
+  "Even though photography was starting to become popular, impressionists avoided representing reality.": "ومع أن التصوير الفوتوغرافي بدأ ينتشر، تجنّب الانطباعيون نقل الواقع كما هو.",
+  "They demonstrated their individualism by playing with color and blurring the lines between the subject and the background.": "وأظهروا تميّزهم الفردي باللعب بالألوان وجعل الحدود بين الموضوع والخلفية غير واضحة.",
+  "In the mid-19th century, the middle class in Paris saw rapid growth.": "في منتصف القرن التاسع عشر، نمت الطبقة الوسطى في باريس بسرعة.",
+  "The city saw an increase in cafés, cinemas, parks, and boutiques.": "وازداد في المدينة عدد المقاهي ودور السينما والحدائق والمحلات الصغيرة.",
+  "Impressionists captured the daily lives of the middle class, which appealed to the wider public, and eventually led to the acceptance of impressionism into the art world.": "صوّر الانطباعيون الحياة اليومية للطبقة الوسطى، فأعجب ذلك عامة الناس، وأدّى في النهاية إلى قبول الانطباعية في عالم الفن.",
+  "True or false: Impressionism began in Italy in the late 19th century.": "صح أم خطأ: بدأت الانطباعية في إيطاليا في أواخر القرن التاسع عشر.",
+  "True or false: Impressionist painting did not follow the traditional rules of art.": "صح أم خطأ: لم يتّبع الرسم الانطباعي القواعد التقليدية للفن.",
+  "True or false: Impressionist painting is different from realistic academic painting.": "صح أم خطأ: الرسم الانطباعي يختلف عن الرسم الأكاديمي الواقعي.",
+  "True or false: Impressionists often painted outside.": "صح أم خطأ: كان الانطباعيون يرسمون في الخارج غالبًا.",
+  "True or false: Impasto means \"mixture\" in French.": "صح أم خطأ: كلمة إمباستو تعني «خليط» بالفرنسية.",
+  "What is this passage about?": "عمّ يتحدث هذا النص؟",
+  "What did Impressionists like to paint?": "ماذا كان الانطباعيون يحبّون أن يرسموا؟",
+  "What themes did traditional painting focus on?": "على أيّ موضوعات ركّز الرسم التقليدي؟",
+  "In the story, the word 'distinctive' means:": "في القصة، كلمة «distinctive» تعني:",
+  "In the story, the word 'blurring' is closest in meaning to:": "في القصة، أقرب معنى لكلمة «blurring» هو:",
+  "The painter splashed black paint on the ....": "رشّ الرسّام طلاءً أسود على ... .",
+  "The sculpture is so ... that it looks like a living person!": "التمثال ... جدًا حتى إنه يبدو شخصًا حيًّا!",
+  "I will never forget the woman's face because of her ... features.": "لن أنسى وجه تلك المرأة أبدًا بسبب ملامحها ... .",
+  "It is common ... to shake hands as a greeting in many countries.": "المصافحة للتحية ... شائعة في بلدان كثيرة.",
+  "The ... of the hallway was very narrow.": "كان ... الممرّ ضيّقًا جدًا.",
+  "Circle the word that best fits the given definition.": "اختر الكلمة الأنسب للتعريف المعطى.",
+  "official instruction": "تعليمات رسمية",
+  "an image seen on a shiny surface": "صورة تُرى على سطح لامع",
+  "when people agree that an idea, explanation, etc. is right": "عندما يتّفق الناس على أن فكرة أو تفسيرًا صحيح",
+  "a single movement of paint or ink on a material": "حركة واحدة بالطلاء أو الحبر على مادة ما",
+  "a place where people meet for coffee": "مكان يلتقي فيه الناس لشرب القهوة",
+  "relating to school or education": "متعلّق بالمدرسة أو التعليم",
+  "people working together to achieve something they believe in": "أناس يعملون معًا لتحقيق شيء يؤمنون به",
+  "light from the sun": "الضوء الآتي من الشمس",
+  "different from something": "مختلف عن شيء ما",
+  "a social or economic category": "فئة اجتماعية أو اقتصادية"
+ }
+}

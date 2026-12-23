@@ -1,0 +1,602 @@
+{
+ "unit": 6,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 6, book pages 38-43",
+ "words": [
+  {
+   "word": "anthem",
+   "part_of_speech": "noun",
+   "definition": "An anthem is a formal or religious song.",
+   "example": "Everyone sings the national anthem before the baseball game starts.",
+   "emoji": "🎶",
+   "arabic": "نشيد",
+   "derivatives": [
+    "anthems (pl)"
+   ]
+  },
+  {
+   "word": "beyond",
+   "part_of_speech": "preposition",
+   "definition": "Beyond is used to say that one thing is more than another.",
+   "example": "The job is beyond the man's ability.",
+   "emoji": "🚀",
+   "arabic": "يتجاوز / أبعد من",
+   "derivatives": []
+  },
+  {
+   "word": "determination",
+   "part_of_speech": "noun",
+   "definition": "Determination is what you have when you try to do something even when it is difficult.",
+   "example": "Chris is the youngest competitor, but he has the most determination.",
+   "emoji": "🥊",
+   "arabic": "عزيمة / إصرار",
+   "derivatives": [
+    "determined (adj)"
+   ]
+  },
+  {
+   "word": "fighting",
+   "part_of_speech": "noun",
+   "definition": "Fighting is physical conflict between people or groups in a war, in the street, etc.",
+   "example": "Heavy fighting continued for days.",
+   "emoji": "⚔️",
+   "arabic": "قتال",
+   "derivatives": [
+    "fight (v)"
+   ]
+  },
+  {
+   "word": "joint",
+   "part_of_speech": "adjective",
+   "definition": "When something is joint, it is done by or involves two or more people or groups.",
+   "example": "Mike and Joanna are joint owners of a coffee shop.",
+   "emoji": "🤝",
+   "arabic": "مشترك",
+   "derivatives": [
+    "jointly (adv)"
+   ]
+  },
+  {
+   "word": "landing",
+   "part_of_speech": "noun",
+   "definition": "A landing is when you return to the ground or another surface after a flight or a boat ride.",
+   "example": "The man is in charge of leading the landing in the warzone.",
+   "emoji": "🛬",
+   "arabic": "إنزال / هبوط",
+   "derivatives": [
+    "land (v)"
+   ]
+  },
+  {
+   "word": "mark",
+   "part_of_speech": "verb",
+   "definition": "To mark is to celebrate an important event or time by doing something.",
+   "example": "My grandparents are having a party to mark their 50th anniversary.",
+   "emoji": "🎉",
+   "arabic": "يُحيي ذكرى / يحتفل بـ",
+   "derivatives": [
+    "marked (past)"
+   ]
+  },
+  {
+   "word": "mobilize",
+   "part_of_speech": "verb",
+   "definition": "To mobilize is to prepare an army to fight in a war.",
+   "example": "Thousands of soldiers were ready to mobilize for the fight.",
+   "emoji": "🪖",
+   "arabic": "يحشد (الجيش)",
+   "derivatives": [
+    "mobilization (n)"
+   ]
+  },
+  {
+   "word": "nation",
+   "part_of_speech": "noun",
+   "definition": "A nation is a large area of land that is controlled by its own government.",
+   "example": "India is a nation that is developing rapidly.",
+   "emoji": "🗺️",
+   "arabic": "دولة / أمّة",
+   "derivatives": [
+    "national (adj)"
+   ]
+  },
+  {
+   "word": "originally",
+   "part_of_speech": "adverb",
+   "definition": "Originally is used in place of \"in the beginning\" or \"when something first happened or began.\"",
+   "example": "This building was originally a bank.",
+   "emoji": "🏚️",
+   "arabic": "في الأصل",
+   "derivatives": [
+    "original (adj)"
+   ]
+  },
+  {
+   "word": "outbreak",
+   "part_of_speech": "noun",
+   "definition": "An outbreak is a sudden start or increase of fighting or disease.",
+   "example": "The scientists prepared for an outbreak of a dangerous virus.",
+   "emoji": "🦠",
+   "arabic": "اندلاع / تفشٍّ",
+   "derivatives": [
+    "outbreaks (pl)"
+   ]
+  },
+  {
+   "word": "pray",
+   "part_of_speech": "verb",
+   "definition": "To pray is to speak to God in order to ask for help or to give thanks.",
+   "example": "The girl likes to pray for world peace.",
+   "emoji": "🤲",
+   "arabic": "يدعو / يصلّي",
+   "derivatives": [
+    "prayer (n)"
+   ]
+  },
+  {
+   "word": "prisoner",
+   "part_of_speech": "noun",
+   "definition": "A prisoner is someone who is taken by force and kept somewhere.",
+   "example": "He has been a prisoner for many years.",
+   "emoji": "⛓️",
+   "arabic": "أسير / سجين",
+   "derivatives": [
+    "prison (n)"
+   ]
+  },
+  {
+   "word": "sacrifice",
+   "part_of_speech": "verb",
+   "definition": "To sacrifice is to give up something in order to get something you want or do something else for someone.",
+   "example": "Karen has had to sacrifice a lot for her children.",
+   "emoji": "💝",
+   "arabic": "يضحّي",
+   "derivatives": [
+    "sacrifice (n)"
+   ]
+  },
+  {
+   "word": "silence",
+   "part_of_speech": "noun",
+   "definition": "Silence is the complete absence of sound or noise.",
+   "example": "I can only sleep in complete silence.",
+   "emoji": "🤫",
+   "arabic": "صمت / هدوء تام",
+   "derivatives": [
+    "silent (adj)"
+   ]
+  },
+  {
+   "word": "thus",
+   "part_of_speech": "adverb",
+   "definition": "Thus is used in place of \"as a result of something that was just mentioned.\"",
+   "example": "Victor wants to lose weight; thus, he'll go on a diet and start exercising.",
+   "emoji": "➡️",
+   "arabic": "لذلك / وهكذا",
+   "derivatives": []
+  },
+  {
+   "word": "tribute",
+   "part_of_speech": "noun",
+   "definition": "A tribute is something that you say, do, or give in order to express respect for someone.",
+   "example": "In some countries, people wear poppies as a tribute to veterans.",
+   "emoji": "🌺",
+   "arabic": "تكريم / تحيّة",
+   "derivatives": [
+    "tributes (pl)"
+   ]
+  },
+  {
+   "word": "victory",
+   "part_of_speech": "noun",
+   "definition": "A victory is a situation in which you win a battle, game, election, or dispute.",
+   "example": "The man was thrilled with his victory.",
+   "emoji": "🏆",
+   "arabic": "نصر / فوز",
+   "derivatives": [
+    "victorious (adj)"
+   ]
+  },
+  {
+   "word": "wild",
+   "part_of_speech": "adverb",
+   "definition": "To be wild is to be without control.",
+   "example": "Dandelions grow wild in the cracks of the streets.",
+   "emoji": "🌼",
+   "arabic": "بشكل برّي / بلا رعاية",
+   "derivatives": [
+    "wild (adj)"
+   ]
+  },
+  {
+   "word": "wound",
+   "part_of_speech": "verb",
+   "definition": "To wound is to injure someone or something by cutting or breaking the skin.",
+   "example": "The boy knew he might wound his knees if he didn't wear pads on them.",
+   "emoji": "🩹",
+   "arabic": "يجرح",
+   "derivatives": [
+    "wound (n)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Anzac Day",
+  "paragraphs": [
+   "April 25th is Anzac Day, Australia's national day of commemoration. It is a day to remember the Australian soldiers who served and [sacrificed] their lives for their country.",
+   "Anzac Day [marks] the anniversary of when the Australian and New Zealand Army Corps (ANZAC) [mobilized] and landed on Turkey's Gallipoli Peninsula. It was just nine months after the [outbreak] of World War I. The objective of this [joint] mission was for the troops to capture what is now present-day Istanbul. At the time, Istanbul was the capital of the Ottoman Empire and an ally of Germany. The campaign involved fierce [fighting] for months and ended without [victory] at the end of 1915. Over 8,000 Australian soldiers lost their lives. By the end of the war, 60,000 were killed and over 150,000 were [wounded] or taken [prisoner]. [Thus], April 25th became a day of remembrance. However, Anzac Day now goes [beyond] the day of the Gallipoli [landing]. Now, it is a day to pay [tribute] to all Australians who served and died in any military operation.",
+   "Every year on April 25th at 5:30 AM, formal commemorative services are held across the [nation]. This is usually referred to as the Dawn Service. The service includes [praying], laying wreaths of red poppies, observing a period of [silence], and singing the national [anthem].",
+   "During the day, former servicemen and women march through major cities.",
+   "People wear sprigs of rosemary on their coats to symbolize remembering and remembrance. Rosemary has particular significance because it grows [wild] across the Gallipoli Peninsula.",
+   "Anzac Day was [originally] set to commemorate the anniversary of the landing in Gallipoli. But it is now a day to celebrate the courage, [determination], and perseverance of the Australians who served and died in all wars and peacekeeping operations. Anzac Day is also a day of unity as people share their sorrow for the many lives lost in wars."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The joint mission was to capture Germany.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: ANZAC stands for the Australian and New Zealand Army Corps.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Turkey was an ally of Germany in World War I.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The Australian troops achieved victory at the end of 1915.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Anzac Day starts with the Dawn Service.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "A remembrance holiday",
+     "A military hero",
+     "A creation story",
+     "A spring festival"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "When did the troops arrive on the Gallipoli Peninsula?",
+    "opts": [
+     "On April 25th, nine months after the outbreak of World War I",
+     "At the end of the war",
+     "In the summer of 1918",
+     "On New Year's Day"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What do people sing during the Dawn Service?",
+    "opts": [
+     "A love song",
+     "The national anthem",
+     "A children's song",
+     "Nothing; they stay silent the whole time"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'mobilized' means:",
+    "opts": [
+     "prepared an army to fight",
+     "went on holiday",
+     "built a city",
+     "signed a peace deal"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, to pay 'tribute' means to:",
+    "opts": [
+     "pay a bill",
+     "show respect",
+     "win a battle",
+     "forget"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the two words in each group that are most closely related.",
+   "type": "pick2",
+   "items": [
+    [
+     [
+      "imagine",
+      "hope",
+      "feel",
+      "pray"
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    [
+     [
+      "mark",
+      "celebrate",
+      "point",
+      "call"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      "army",
+      "document",
+      "anthem",
+      "song"
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      "battle",
+      "fighting",
+      "bullet",
+      "map"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      "capital",
+      "island",
+      "country",
+      "nation"
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Circle the two words in each group that are opposite in meaning.",
+   "type": "pick2",
+   "items": [
+    [
+     [
+      "lastly",
+      "traditionally",
+      "originally",
+      "formerly"
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      "doubt",
+      "determination",
+      "motivation",
+      "energy"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      "public",
+      "common",
+      "joint",
+      "single"
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      "match",
+      "victory",
+      "loss",
+      "score"
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      "silence",
+      "image",
+      "blank",
+      "noise"
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "tribute",
+    "beyond",
+    "thus",
+    "wounded",
+    "landing",
+    "wild",
+    "prisoner",
+    "mobilize"
+   ],
+   "items": [
+    [
+     "The soldiers were ready to ___ and board the ship.",
+     "mobilize"
+    ],
+    [
+     "The warplanes prepared for ___ in enemy territory.",
+     "landing"
+    ],
+    [
+     "The man was taken as a ___ by enemy soldiers.",
+     "prisoner"
+    ],
+    [
+     "The concert paid ___ to a musician who recently died.",
+     "tribute"
+    ],
+    [
+     "My job as a chef goes ___ cooking; I want people to appreciate food.",
+     "beyond"
+    ],
+    [
+     "The soldier fell and ___ his arm.",
+     "wounded"
+    ],
+    [
+     "The flowers grew ___ at the soldier's gravesite.",
+     "wild"
+    ],
+    [
+     "I studied hard; ___, I received a good grade.",
+     "thus"
+    ]
+   ]
+  },
+  {
+   "title": "Match the two parts to complete each word. Type the whole word.",
+   "type": "write",
+   "bank": [
+    "ly",
+    "break",
+    "ize",
+    "er",
+    "ing"
+   ],
+   "items": [
+    [
+     "land + ___",
+     [
+      "landing",
+      "ing"
+     ]
+    ],
+    [
+     "original + ___",
+     [
+      "originally",
+      "ly"
+     ]
+    ],
+    [
+     "out + ___",
+     [
+      "outbreak",
+      "break"
+     ]
+    ],
+    [
+     "prison + ___",
+     [
+      "prisoner",
+      "er"
+     ]
+    ],
+    [
+     "mobil + ___",
+     [
+      "mobilize",
+      "ize"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "April 25th is Anzac Day, Australia's national day of commemoration.": "الخامس والعشرون من نيسان هو يوم أنزاك، يوم الذكرى الوطني في أستراليا.",
+  "It is a day to remember the Australian soldiers who served and sacrificed their lives for their country.": "وهو يوم لتذكّر الجنود الأستراليين الذين خدموا وضحّوا بحياتهم من أجل بلدهم.",
+  "Anzac Day marks the anniversary of when the Australian and New Zealand Army Corps (ANZAC) mobilized and landed on Turkey's Gallipoli Peninsula.": "يُحيي يوم أنزاك ذكرى اليوم الذي حُشد فيه فيلق الجيش الأسترالي والنيوزيلندي (أنزاك) ونزل في شبه جزيرة غاليبولي في تركيا.",
+  "It was just nine months after the outbreak of World War I.": "وكان ذلك بعد تسعة أشهر فقط من اندلاع الحرب العالمية الأولى.",
+  "The objective of this joint mission was for the troops to capture what is now present-day Istanbul.": "وكان هدف هذه المهمة المشتركة أن تستولي القوات على ما يُعرف اليوم بإسطنبول.",
+  "At the time, Istanbul was the capital of the Ottoman Empire and an ally of Germany.": "وفي ذلك الوقت كانت إسطنبول عاصمة الدولة العثمانية، حليفة ألمانيا.",
+  "The campaign involved fierce fighting for months and ended without victory at the end of 1915.": "شهدت الحملة قتالًا عنيفًا استمر شهورًا، وانتهت دون نصر في نهاية عام 1915.",
+  "Over 8,000 Australian soldiers lost their lives.": "وفقد أكثر من ثمانية آلاف جندي أسترالي حياتهم.",
+  "By the end of the war, 60,000 were killed and over 150,000 were wounded or taken prisoner.": "وبنهاية الحرب، كان ستون ألفًا قد قُتلوا، وأكثر من مئة وخمسين ألفًا قد جُرحوا أو أُسروا.",
+  "Thus, April 25th became a day of remembrance.": "ولذلك أصبح الخامس والعشرون من نيسان يومًا للذكرى.",
+  "However, Anzac Day now goes beyond the day of the Gallipoli landing.": "لكن يوم أنزاك اليوم يتجاوز ذكرى يوم الإنزال في غاليبولي.",
+  "Now, it is a day to pay tribute to all Australians who served and died in any military operation.": "فهو الآن يوم لتكريم كل الأستراليين الذين خدموا وماتوا في أي عملية عسكرية.",
+  "Every year on April 25th at 5:30 AM, formal commemorative services are held across the nation.": "في كل عام، في الخامس والعشرين من نيسان عند الخامسة والنصف صباحًا، تُقام مراسم رسمية لإحياء الذكرى في أنحاء البلاد.",
+  "This is usually referred to as the Dawn Service.": "وتُسمّى عادةً مراسم الفجر.",
+  "The service includes praying, laying wreaths of red poppies, observing a period of silence, and singing the national anthem.": "وتشمل المراسم الدعاء، ووضع أكاليل من شقائق النعمان الحمراء، والوقوف دقائق صمت، وإنشاد النشيد الوطني.",
+  "During the day, former servicemen and women march through major cities.": "وخلال اليوم، يسير الجنود السابقون، رجالًا ونساءً، في مسيرات عبر المدن الكبرى.",
+  "People wear sprigs of rosemary on their coats to symbolize remembering and remembrance.": "ويضع الناس أغصانًا صغيرة من إكليل الجبل على معاطفهم رمزًا للتذكّر والذكرى.",
+  "Rosemary has particular significance because it grows wild across the Gallipoli Peninsula.": "ولإكليل الجبل أهمية خاصة لأنه ينمو بشكل برّي في أنحاء شبه جزيرة غاليبولي.",
+  "Anzac Day was originally set to commemorate the anniversary of the landing in Gallipoli.": "كان يوم أنزاك في الأصل لإحياء ذكرى الإنزال في غاليبولي.",
+  "But it is now a day to celebrate the courage, determination, and perseverance of the Australians who served and died in all wars and peacekeeping operations.": "لكنه اليوم يوم للاحتفاء بشجاعة الأستراليين وعزيمتهم وصبرهم، ممّن خدموا وماتوا في كل الحروب وعمليات حفظ السلام.",
+  "Anzac Day is also a day of unity as people share their sorrow for the many lives lost in wars.": "ويوم أنزاك أيضًا يوم وحدة، إذ يتشارك الناس حزنهم على الأرواح الكثيرة التي فُقدت في الحروب.",
+  "True or false: The joint mission was to capture Germany.": "صح أم خطأ: كان هدف المهمة المشتركة الاستيلاء على ألمانيا.",
+  "True or false: ANZAC stands for the Australian and New Zealand Army Corps.": "صح أم خطأ: أنزاك اختصار لفيلق الجيش الأسترالي والنيوزيلندي.",
+  "True or false: Turkey was an ally of Germany in World War I.": "صح أم خطأ: كانت تركيا حليفة لألمانيا في الحرب العالمية الأولى.",
+  "True or false: The Australian troops achieved victory at the end of 1915.": "صح أم خطأ: حقّقت القوات الأسترالية النصر في نهاية عام 1915.",
+  "True or false: Anzac Day starts with the Dawn Service.": "صح أم خطأ: يبدأ يوم أنزاك بمراسم الفجر.",
+  "When did the troops arrive on the Gallipoli Peninsula?": "متى وصلت القوات إلى شبه جزيرة غاليبولي؟",
+  "What do people sing during the Dawn Service?": "ماذا ينشد الناس في مراسم الفجر؟",
+  "In the story, the word 'mobilized' means:": "في القصة، كلمة «mobilized» تعني:",
+  "In the story, to pay 'tribute' means to:": "في القصة، عبارة «pay tribute» تعني:",
+  "Circle the two words in each group that are opposite in meaning.": "اختر الكلمتين المتعاكستين في المعنى في كل مجموعة.",
+  "The soldiers were ready to ... and board the ship.": "كان الجنود مستعدّين لـ... وركوب السفينة.",
+  "The warplanes prepared for ... in enemy territory.": "استعدّت الطائرات الحربية لـ... في أرض العدو.",
+  "The man was taken as a ... by enemy soldiers.": "أخذه جنود العدو ... .",
+  "The concert paid ... to a musician who recently died.": "قدّمت الحفلة ... لموسيقيّ توفّي مؤخرًا.",
+  "My job as a chef goes ... cooking; I want people to appreciate food.": "عملي طاهيًا ... الطبخ؛ أريد أن يقدّر الناس الطعام.",
+  "The soldier fell and ... his arm.": "سقط الجندي و... ذراعه.",
+  "The flowers grew ... at the soldier's gravesite.": "نمت الأزهار ... عند قبر الجندي.",
+  "I studied hard; ..., I received a good grade.": "درستُ بجدّ؛ ...، حصلتُ على درجة جيدة.",
+  "Match the two parts to complete each word. Type the whole word.": "صِل الجزأين لتكمل كل كلمة. اكتب الكلمة كاملة.",
+  "land + ...": "أكمل الكلمة: land + ...",
+  "original + ...": "أكمل الكلمة: original + ...",
+  "out + ...": "أكمل الكلمة: out + ...",
+  "prison + ...": "أكمل الكلمة: prison + ...",
+  "mobil + ...": "أكمل الكلمة: mobil + ..."
+ }
+}

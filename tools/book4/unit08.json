@@ -1,0 +1,590 @@
+{
+ "unit": 8,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 8, book pages 50-55",
+ "words": [
+  {
+   "word": "burn",
+   "part_of_speech": "verb",
+   "definition": "To burn is to use something as a source of energy.",
+   "example": "Running is good exercise for people who want to burn fat and lose weight.",
+   "emoji": "🏃",
+   "arabic": "يحرق",
+   "derivatives": [
+    "burned (past)"
+   ]
+  },
+  {
+   "word": "check",
+   "part_of_speech": "verb",
+   "definition": "To check is to ask someone whether something is correct, true, or allowed.",
+   "example": "Peter wants to check with the teacher to see if he is doing the assignment right.",
+   "emoji": "☑️",
+   "arabic": "يتأكّد / يسأل",
+   "derivatives": [
+    "check (n)"
+   ]
+  },
+  {
+   "word": "coconut",
+   "part_of_speech": "noun",
+   "definition": "A coconut is a large brown fruit that has a hard shell and white flesh.",
+   "example": "A coconut produces a healthy oil.",
+   "emoji": "🥥",
+   "arabic": "جوز الهند",
+   "derivatives": [
+    "coconuts (pl)"
+   ]
+  },
+  {
+   "word": "epilepsy",
+   "part_of_speech": "noun",
+   "definition": "Epilepsy is a medical condition that affects the brain and can make someone become unconscious or unable to control their movement for a short time.",
+   "example": "The doctor diagnosed the patient with epilepsy.",
+   "emoji": "🧠",
+   "arabic": "الصَّرَع",
+   "derivatives": [
+    "epileptic (adj)"
+   ]
+  },
+  {
+   "word": "fat",
+   "part_of_speech": "noun",
+   "definition": "Fat is an oily solid or liquid substance in food.",
+   "example": "The fat contained in salmon, avocados, and nuts is healthy.",
+   "emoji": "🥑",
+   "arabic": "دهون",
+   "derivatives": [
+    "fatty (adj)"
+   ]
+  },
+  {
+   "word": "gain",
+   "part_of_speech": "verb",
+   "definition": "To gain is to gradually get more and more of a quality, feeling, etc.",
+   "example": "Winning the award will help Steven gain confidence.",
+   "emoji": "📈",
+   "arabic": "يكتسب",
+   "derivatives": [
+    "gain (n)"
+   ]
+  },
+  {
+   "word": "glucose",
+   "part_of_speech": "noun",
+   "definition": "Glucose is a natural form of sugar that exists in plants and fruit.",
+   "example": "People with diabetes need to check their glucose levels.",
+   "emoji": "🩸",
+   "arabic": "الغلوكوز (سكّر)",
+   "derivatives": []
+  },
+  {
+   "word": "high",
+   "part_of_speech": "adjective",
+   "definition": "When something is high, it is greater than usual in amount, number, or degree.",
+   "example": "The thermometer shows a high body temperature.",
+   "emoji": "🌡️",
+   "arabic": "مرتفع / عالٍ",
+   "derivatives": [
+    "height (n)"
+   ]
+  },
+  {
+   "word": "keep",
+   "part_of_speech": "verb",
+   "definition": "To keep is to stay in a particular state, condition, or position.",
+   "example": "Brian needs to keep working in order to finish his project on time.",
+   "emoji": "🔄",
+   "arabic": "يواصل / يبقى",
+   "derivatives": [
+    "kept (past)"
+   ]
+  },
+  {
+   "word": "known",
+   "part_of_speech": "adjective",
+   "definition": "If something is known, it is something that people are aware of or have discovered.",
+   "example": "Bob is known throughout the neighborhood as a burglar.",
+   "emoji": "🕵️",
+   "arabic": "معروف",
+   "derivatives": [
+    "know (v)"
+   ]
+  },
+  {
+   "word": "liver",
+   "part_of_speech": "noun",
+   "definition": "The liver is a large organ in the body that produces bile and cleans blood.",
+   "example": "The professor showed us what the human liver looks like.",
+   "emoji": "🫀",
+   "arabic": "الكبد",
+   "derivatives": []
+  },
+  {
+   "word": "low",
+   "part_of_speech": "adjective",
+   "definition": "If something is low, it is smaller than usual in amount, number, or degree.",
+   "example": "The temperature gets very low in the winter.",
+   "emoji": "📉",
+   "arabic": "منخفض",
+   "derivatives": [
+    "lower (v)"
+   ]
+  },
+  {
+   "word": "management",
+   "part_of_speech": "noun",
+   "definition": "Management is the act or process of controlling and dealing with something.",
+   "example": "Practicing yoga is good for stress management.",
+   "emoji": "🧘",
+   "arabic": "إدارة / تحكّم",
+   "derivatives": [
+    "manage (v)"
+   ]
+  },
+  {
+   "word": "metabolic",
+   "part_of_speech": "adjective",
+   "definition": "When something is metabolic, it relates to the chemical process in which plants or animals use food and water to make energy.",
+   "example": "Fish have a very high metabolic rate.",
+   "emoji": "⚡",
+   "arabic": "أيضي (متعلّق بالأيض)",
+   "derivatives": [
+    "metabolism (n)"
+   ]
+  },
+  {
+   "word": "oil",
+   "part_of_speech": "noun",
+   "definition": "Oil is a smooth, thick liquid made from plants or some animals, and is especially in cooking.",
+   "example": "The chef put the oil in the pan and heated it up.",
+   "emoji": "🫒",
+   "arabic": "زيت",
+   "derivatives": [
+    "oily (adj)"
+   ]
+  },
+  {
+   "word": "olive",
+   "part_of_speech": "noun",
+   "definition": "An olive is a small egg-shaped black or green fruit.",
+   "example": "I prepared a bowl of olives for my guests.",
+   "emoji": "🫒",
+   "arabic": "زيتون",
+   "derivatives": [
+    "olives (pl)"
+   ]
+  },
+  {
+   "word": "performance",
+   "part_of_speech": "noun",
+   "definition": "Performance is how well someone or something functions, works, etc.",
+   "example": "Liam's performance in the race was not his best.",
+   "emoji": "🏅",
+   "arabic": "أداء",
+   "derivatives": [
+    "perform (v)"
+   ]
+  },
+  {
+   "word": "powerful",
+   "part_of_speech": "adjective",
+   "definition": "If something is powerful, it has a strong effect.",
+   "example": "This perfume has a powerful scent.",
+   "emoji": "💥",
+   "arabic": "قوي",
+   "derivatives": [
+    "power (n)"
+   ]
+  },
+  {
+   "word": "starch",
+   "part_of_speech": "noun",
+   "definition": "Starch is a substance that provides your body with energy and is found in foods such as wheat, potatoes, and rice.",
+   "example": "Pasta is high in starch.",
+   "emoji": "🍝",
+   "arabic": "نشا / نشويات",
+   "derivatives": [
+    "starchy (adj)"
+   ]
+  },
+  {
+   "word": "summary",
+   "part_of_speech": "noun",
+   "definition": "A summary is a short statement that contains the main information about something.",
+   "example": "Cindy concluded the meeting with a summary of the project.",
+   "emoji": "📝",
+   "arabic": "ملخّص",
+   "derivatives": [
+    "summarize (v)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "The Ketogenic Diet",
+  "paragraphs": [
+   "Many diets come and go. One diet that has [gained] a significant following is the ketogenic diet. This diet is a [low]-carbohydrate, moderate-protein, [high]-[fat] diet. Many swear by it, claiming that it has improved their overall health. [Known] health benefits are weight loss, diabetes [management], increased mental focus and energy, and [epilepsy] control.",
+   "An average person's main energy source is [glucose]. When food that is high in carbohydrates is consumed, the body produces glucose. Since glucose is used for energy, fats are not needed and are, therefore, stored. By lowering the intake of carbohydrates and increasing fat intake, the body goes into a [metabolic] state known as ketosis. This is when the [liver] breaks down fats and produces ketones, which then become the main energy source. The body then becomes extremely efficient at [burning] fat for energy. Therefore, the goal of a ketogenic diet is to [keep] your body in this state.",
+   "In a ketogenic diet, carbs are strictly limited and should come from vegetables, nuts, and dairy. Refined carbs, such as wheat, [starch], and fruit, are not allowed. This means pasta, bread, potatoes, and beans as well as all fruit are to be avoided. The majority of meals should include meat, fatty fish, eggs, leafy greens, dairy, and healthy [oils] such as [olive] oil, [coconut] oil, and avocado.",
+   "A ketogenic diet has a lot of positive benefits; however, there are side effects. Some include cramping, constipation, heart palpitations, and reduced physical [performance]. As a precaution, you should always [check] with your doctor before you start any form of dieting.",
+   "In [summary], eating more fat, a moderate amount of protein, and few carbohydrates will put your body into ketosis. Your body will use up the fat as energy. This diet can be a [powerful] tool for good health and weight loss."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The ketogenic diet is a low-fat diet.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The average person gets their energy from fat.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The liver produces ketones by breaking down fat.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The intake of carbohydrates must be very limited on the ketogenic diet.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Anyone can go on the ketogenic diet without a doctor's approval.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is this reading about?",
+    "opts": [
+     "Side effects of dieting",
+     "Rules of a new diet",
+     "Popularity of dieting",
+     "Metabolic diseases"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What are the health benefits of a ketogenic diet?",
+    "opts": [
+     "Better eyesight and stronger bones",
+     "Weight loss, diabetes management, more focus and energy, and epilepsy control",
+     "Taller height and longer hair",
+     "No side effects at all"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What are the side effects of the ketogenic diet?",
+    "opts": [
+     "Cramping, constipation, heart palpitations, and reduced physical performance",
+     "Better sleep and less stress",
+     "More hunger for fruit",
+     "Higher glucose levels"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'gained' means:",
+    "opts": [
+     "lost",
+     "got more of",
+     "sold",
+     "forgot"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, 'In summary' is used to:",
+    "opts": [
+     "start a new story",
+     "give the main points in short",
+     "ask a question",
+     "describe a side effect"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the word that fits the definition.",
+   "type": "choice",
+   "items": [
+    [
+     "a small, oval, green or black fruit",
+     [
+      "pepper",
+      "olive",
+      "spice",
+      "egg"
+     ],
+     1
+    ],
+    [
+     "to get more of",
+     [
+      "remember",
+      "gain",
+      "forget",
+      "lose"
+     ],
+     1
+    ],
+    [
+     "a liquid substance from plants or animals that is used for cooking",
+     [
+      "water",
+      "flour",
+      "salt",
+      "oil"
+     ],
+     3
+    ],
+    [
+     "a large fruit that has a thick shell with white flesh",
+     [
+      "coconut",
+      "orange",
+      "egg",
+      "avocado"
+     ],
+     0
+    ],
+    [
+     "a condition that can cause people to become unconscious or lose control for a short time",
+     [
+      "stress",
+      "tiredness",
+      "epilepsy",
+      "diabetes"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Check the sentence that makes the most sense according to the bold word.",
+   "type": "choice",
+   "items": [
+    [
+     "fat / liver",
+     [
+      "Pizza and hamburgers have a lot of <b>fat</b>.",
+      "The <b>liver</b> is responsible for cleaning the heart."
+     ],
+     0
+    ],
+    [
+     "summary / performance",
+     [
+      "Mary gave a <b>summary</b> of her book by reading the whole story.",
+      "Zack received an award for his academic <b>performance</b>."
+     ],
+     1
+    ],
+    [
+     "high / known",
+     [
+      "A <b>high</b> temperature means that it is hot.",
+      "If a person is <b>known</b>, he or she is a stranger."
+     ],
+     0
+    ],
+    [
+     "glucose / starch",
+     [
+      "Fruit contains <b>glucose</b>.",
+      "<b>Starch</b> is naturally found in water."
+     ],
+     0
+    ],
+    [
+     "metabolic / burn",
+     [
+      "Animals do not have a <b>metabolic</b> rate.",
+      "Exercise is a great way to <b>burn</b> fat."
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Circle the two words in each group that are most closely related.",
+   "type": "pick2",
+   "items": [
+    [
+     [
+      "moderate",
+      "powerful",
+      "weak",
+      "strong"
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    [
+     [
+      "management",
+      "guidelines",
+      "control",
+      "agenda"
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      "little",
+      "low",
+      "known",
+      "significant"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      "wait",
+      "find out",
+      "check",
+      "wonder"
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      "keep",
+      "continue",
+      "quit",
+      "pause"
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Match the two parts to complete each word. Type the whole word.",
+   "type": "write",
+   "bank": [
+    "ment",
+    "lic",
+    "mary",
+    "ance",
+    "ful"
+   ],
+   "items": [
+    [
+     "perform + ___",
+     [
+      "performance",
+      "ance"
+     ]
+    ],
+    [
+     "manage + ___",
+     [
+      "management",
+      "ment"
+     ]
+    ],
+    [
+     "power + ___",
+     [
+      "powerful",
+      "ful"
+     ]
+    ],
+    [
+     "sum + ___",
+     [
+      "summary",
+      "mary"
+     ]
+    ],
+    [
+     "metabo + ___",
+     [
+      "metabolic",
+      "lic"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Many diets come and go.": "تظهر حميات غذائية كثيرة ثم تختفي.",
+  "One diet that has gained a significant following is the ketogenic diet.": "ومن الحميات التي اكتسبت عددًا كبيرًا من المتّبعين حمية الكيتو.",
+  "This diet is a low-carbohydrate, moderate-protein, high-fat diet.": "وهي حمية منخفضة الكربوهيدرات، معتدلة البروتين، عالية الدهون.",
+  "Many swear by it, claiming that it has improved their overall health.": "ويقسم كثيرون بفائدتها، ويقولون إنها حسّنت صحتهم العامة.",
+  "Known health benefits are weight loss, diabetes management, increased mental focus and energy, and epilepsy control.": "ومن فوائدها الصحية المعروفة: إنقاص الوزن، والتحكّم في السكّري، وزيادة التركيز والطاقة، والسيطرة على الصَّرَع.",
+  "An average person's main energy source is glucose.": "مصدر الطاقة الرئيسي عند الشخص العادي هو الغلوكوز.",
+  "When food that is high in carbohydrates is consumed, the body produces glucose.": "فعندما يأكل الإنسان طعامًا غنيًا بالكربوهيدرات، ينتج الجسم الغلوكوز.",
+  "Since glucose is used for energy, fats are not needed and are, therefore, stored.": "ولأن الغلوكوز يُستخدم للطاقة، فلا حاجة إلى الدهون، ولذلك تُخزَّن.",
+  "By lowering the intake of carbohydrates and increasing fat intake, the body goes into a metabolic state known as ketosis.": "وعند تقليل الكربوهيدرات وزيادة الدهون، يدخل الجسم حالة أيضية تُسمّى الكيتوزية.",
+  "This is when the liver breaks down fats and produces ketones, which then become the main energy source.": "وفيها يفكّك الكبد الدهون وينتج الكيتونات، التي تصبح مصدر الطاقة الرئيسي.",
+  "The body then becomes extremely efficient at burning fat for energy.": "فيصبح الجسم فعّالًا جدًا في حرق الدهون للحصول على الطاقة.",
+  "Therefore, the goal of a ketogenic diet is to keep your body in this state.": "ولذلك فإن هدف حمية الكيتو أن يبقى جسمك في هذه الحالة.",
+  "In a ketogenic diet, carbs are strictly limited and should come from vegetables, nuts, and dairy.": "في حمية الكيتو تكون الكربوهيدرات محدودة جدًا، ويجب أن تأتي من الخضروات والمكسّرات ومنتجات الألبان.",
+  "Refined carbs, such as wheat, starch, and fruit, are not allowed.": "ولا يُسمح بالكربوهيدرات المكرّرة مثل القمح والنشويات والفاكهة.",
+  "This means pasta, bread, potatoes, and beans as well as all fruit are to be avoided.": "وهذا يعني تجنّب المعكرونة والخبز والبطاطا والفاصولياء وكل أنواع الفاكهة.",
+  "The majority of meals should include meat, fatty fish, eggs, leafy greens, dairy, and healthy oils such as olive oil, coconut oil, and avocado.": "ويجب أن تحتوي معظم الوجبات على اللحم والسمك الدهني والبيض والخضروات الورقية ومنتجات الألبان والزيوت الصحية مثل زيت الزيتون وزيت جوز الهند والأفوكادو.",
+  "A ketogenic diet has a lot of positive benefits; however, there are side effects.": "لحمية الكيتو فوائد إيجابية كثيرة، لكن لها آثارًا جانبية.",
+  "Some include cramping, constipation, heart palpitations, and reduced physical performance.": "منها التشنّجات، والإمساك، وخفقان القلب، وضعف الأداء البدني.",
+  "As a precaution, you should always check with your doctor before you start any form of dieting.": "ومن باب الاحتياط، يجب أن تستشير طبيبك دائمًا قبل أن تبدأ أيّ حمية.",
+  "In summary, eating more fat, a moderate amount of protein, and few carbohydrates will put your body into ketosis.": "وباختصار، تناول دهون أكثر وكمية معتدلة من البروتين وقليل من الكربوهيدرات سيُدخل جسمك في حالة الكيتوزية.",
+  "Your body will use up the fat as energy.": "وسيستهلك جسمك الدهون مصدرًا للطاقة.",
+  "This diet can be a powerful tool for good health and weight loss.": "ويمكن أن تكون هذه الحمية أداة قوية للصحة الجيدة وإنقاص الوزن.",
+  "True or false: The ketogenic diet is a low-fat diet.": "صح أم خطأ: حمية الكيتو حمية منخفضة الدهون.",
+  "True or false: The average person gets their energy from fat.": "صح أم خطأ: يحصل الشخص العادي على طاقته من الدهون.",
+  "True or false: The liver produces ketones by breaking down fat.": "صح أم خطأ: ينتج الكبد الكيتونات بتفكيك الدهون.",
+  "True or false: The intake of carbohydrates must be very limited on the ketogenic diet.": "صح أم خطأ: يجب أن تكون الكربوهيدرات محدودة جدًا في حمية الكيتو.",
+  "True or false: Anyone can go on the ketogenic diet without a doctor's approval.": "صح أم خطأ: يستطيع أيّ شخص أن يتّبع حمية الكيتو دون موافقة الطبيب.",
+  "What are the health benefits of a ketogenic diet?": "ما الفوائد الصحية لحمية الكيتو؟",
+  "What are the side effects of the ketogenic diet?": "ما الآثار الجانبية لحمية الكيتو؟",
+  "In the story, the word 'gained' means:": "في القصة، كلمة «gained» تعني:",
+  "In the story, 'In summary' is used to:": "في القصة، تُستخدم عبارة «In summary» لـ:",
+  "a small, oval, green or black fruit": "ثمرة صغيرة بيضوية خضراء أو سوداء",
+  "to get more of": "أن تحصل على المزيد من شيء",
+  "a liquid substance from plants or animals that is used for cooking": "مادة سائلة من النباتات أو الحيوانات تُستخدم في الطبخ",
+  "a large fruit that has a thick shell with white flesh": "ثمرة كبيرة لها قشرة سميكة ولبّ أبيض",
+  "a condition that can cause people to become unconscious or lose control for a short time": "حالة قد تجعل الإنسان يفقد وعيه أو السيطرة على حركته لوقت قصير",
+  "fat / liver": "«fat» / «liver»",
+  "summary / performance": "«summary» / «performance»",
+  "high / known": "«high» / «known»",
+  "glucose / starch": "«glucose» / «starch»",
+  "metabolic / burn": "«metabolic» / «burn»",
+  "perform + ...": "أكمل الكلمة: perform + ...",
+  "manage + ...": "أكمل الكلمة: manage + ...",
+  "power + ...": "أكمل الكلمة: power + ...",
+  "sum + ...": "أكمل الكلمة: sum + ...",
+  "metabo + ...": "أكمل الكلمة: metabo + ..."
+ }
+}

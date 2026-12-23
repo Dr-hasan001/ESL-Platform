@@ -1,0 +1,698 @@
+{
+ "unit": 9,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 9, book pages 56-61",
+ "words": [
+  {
+   "word": "analytic",
+   "part_of_speech": "adjective",
+   "definition": "If something is analytic, it is related to logic and reasoning.",
+   "example": "The analytic article criticized the new plan and presented one of its own.",
+   "emoji": "🔍",
+   "arabic": "تحليلي",
+   "derivatives": [
+    "analysis (n)"
+   ]
+  },
+  {
+   "word": "area",
+   "part_of_speech": "noun",
+   "definition": "An area is a reasonably large place.",
+   "example": "He was very familiar with the local area.",
+   "emoji": "📍",
+   "arabic": "منطقة",
+   "derivatives": [
+    "areas (pl)"
+   ]
+  },
+  {
+   "word": "bachelor",
+   "part_of_speech": "noun",
+   "definition": "A bachelor is an unmarried man.",
+   "example": "Since he was a bachelor, Jason did his shopping by himself.",
+   "emoji": "🧑",
+   "arabic": "أعزب",
+   "derivatives": [
+    "bachelors (pl)"
+   ]
+  },
+  {
+   "word": "cognitive",
+   "part_of_speech": "adjective",
+   "definition": "If something is cognitive, it is related to learning and knowing things.",
+   "example": "After her physical examination, her cognitive skills were tested.",
+   "emoji": "🧠",
+   "arabic": "إدراكي / معرفي",
+   "derivatives": [
+    "cognition (n)"
+   ]
+  },
+  {
+   "word": "collision",
+   "part_of_speech": "noun",
+   "definition": "A collision is the act of two things hitting into each other.",
+   "example": "The collision between the two cars created a loud noise.",
+   "emoji": "💥",
+   "arabic": "تصادم",
+   "derivatives": [
+    "collide (v)"
+   ]
+  },
+  {
+   "word": "competent",
+   "part_of_speech": "adjective",
+   "definition": "If someone is competent, they are able to think or act successfully.",
+   "example": "Competent employees are much better than unknowledgeable ones.",
+   "emoji": "👍",
+   "arabic": "كفء",
+   "derivatives": [
+    "competence (n)"
+   ]
+  },
+  {
+   "word": "diploma",
+   "part_of_speech": "noun",
+   "definition": "A diploma is a certificate proving that someone has completed their studies.",
+   "example": "After four years of college, Mary finally had a diploma.",
+   "emoji": "📜",
+   "arabic": "شهادة / دبلوم",
+   "derivatives": [
+    "diplomas (pl)"
+   ]
+  },
+  {
+   "word": "excel",
+   "part_of_speech": "verb",
+   "definition": "To excel at a subject or activity means to be very good at it.",
+   "example": "Jenny excels at playing the piano.",
+   "emoji": "🎹",
+   "arabic": "يتفوّق",
+   "derivatives": [
+    "excellent (adj)"
+   ]
+  },
+  {
+   "word": "geology",
+   "part_of_speech": "noun",
+   "definition": "Geology is the study of the Earth's natural structures and how they change.",
+   "example": "Because he studied geology, he knew how the mountains were formed.",
+   "emoji": "🪨",
+   "arabic": "الجيولوجيا (علم الأرض)",
+   "derivatives": [
+    "geologist (n)"
+   ]
+  },
+  {
+   "word": "integral",
+   "part_of_speech": "adjective",
+   "definition": "Something that is integral is an important part of the whole.",
+   "example": "She is an integral member of our team.",
+   "emoji": "🧩",
+   "arabic": "أساسي / لا يتجزّأ",
+   "derivatives": []
+  },
+  {
+   "word": "intellect",
+   "part_of_speech": "noun",
+   "definition": "An intellect is a person's ability to understand things easily.",
+   "example": "She was known for her quick and strong intellect as well as her beauty.",
+   "emoji": "💡",
+   "arabic": "عقل / ذكاء",
+   "derivatives": [
+    "intellectual (adj)"
+   ]
+  },
+  {
+   "word": "job",
+   "part_of_speech": "noun",
+   "definition": "Your job is the work you do to earn money.",
+   "example": "He now has a high-paying job.",
+   "emoji": "💼",
+   "arabic": "وظيفة / عمل",
+   "derivatives": [
+    "jobs (pl)"
+   ]
+  },
+  {
+   "word": "keen",
+   "part_of_speech": "adjective",
+   "definition": "If someone is keen, they are intelligent.",
+   "example": "Only a keen student could have solved that math problem.",
+   "emoji": "🤓",
+   "arabic": "ذكي / حادّ الذهن",
+   "derivatives": []
+  },
+  {
+   "word": "minimum",
+   "part_of_speech": "adjective",
+   "definition": "The minimum is the smallest amount.",
+   "example": "What is the minimum temperature in winter in this area?",
+   "emoji": "⬇️",
+   "arabic": "الحدّ الأدنى / أقلّ",
+   "derivatives": [
+    "minimum (n)"
+   ]
+  },
+  {
+   "word": "psychology",
+   "part_of_speech": "noun",
+   "definition": "Psychology involves the study of how the brain affects our thought and actions.",
+   "example": "The psychology of seeing is a fascinating subject.",
+   "emoji": "🧑‍⚕️",
+   "arabic": "علم النفس",
+   "derivatives": [
+    "psychologist (n)"
+   ]
+  },
+  {
+   "word": "radioactive",
+   "part_of_speech": "adjective",
+   "definition": "If something is radioactive, then it lets out, or is related to, radiation.",
+   "example": "Radioactive states can be very bad for anyone's health.",
+   "emoji": "☢️",
+   "arabic": "مُشِعّ",
+   "derivatives": [
+    "radiation (n)"
+   ]
+  },
+  {
+   "word": "relativity",
+   "part_of_speech": "noun",
+   "definition": "Relativity is a set of ideas about time and space developed by Albert Einstein.",
+   "example": "Relativity teaches that light travels at the same speed throughout the universe.",
+   "emoji": "🌌",
+   "arabic": "النظرية النسبية",
+   "derivatives": []
+  },
+  {
+   "word": "sociology",
+   "part_of_speech": "noun",
+   "definition": "Sociology is the study of human society, its organizations, and problems.",
+   "example": "Sociology teaches that people's problems are a result of their society.",
+   "emoji": "👥",
+   "arabic": "علم الاجتماع",
+   "derivatives": [
+    "sociologist (n)"
+   ]
+  },
+  {
+   "word": "theoretical",
+   "part_of_speech": "adjective",
+   "definition": "If something is theoretical, it is based on theory rather than experience.",
+   "example": "His conclusion was only theoretical and not meant to be publicized.",
+   "emoji": "📐",
+   "arabic": "نظري",
+   "derivatives": [
+    "theory (n)"
+   ]
+  },
+  {
+   "word": "weak",
+   "part_of_speech": "adjective",
+   "definition": "If someone is weak, they are not strong and healthy.",
+   "example": "She is still weak after the illness.",
+   "emoji": "🤒",
+   "arabic": "ضعيف",
+   "derivatives": [
+    "weakness (n)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "The Bachelor's Lesson",
+  "paragraphs": [
+   "A [keen] young [bachelor] had finished his studies at the university. He had completed his studies in the [minimum] time and was about to start looking for a [job]. As soon as he had received his [diploma], he thought that he was the smartest person in town.",
+   "\"I [excel] at everything I study,\" he said, bragging about his knowledge. \"I've mastered [psychology]. I even understand the great [theoretical] teachings of science, such as [relativity]. There is nothing that I don't know. Whether it's the movements of celestial objects, like planets and stars, or how to use the power of [radioactive] substances, I know everything.\"",
+   "But actually, there was something the bachelor did not know. Although his [analytic] abilities were great, he failed to notice he was missing something very important in his life.",
+   "One day while walking through town, the bachelor witnessed a [collision] between two cars. Both drivers appeared to be injured, but the scholar only stood and watched. He thought to himself, \"Those idiots should have been more alert. They really must not be very [competent].\" He never thought the drivers needed help.",
+   "\"Please help me,\" said the female driver in a [weak] voice. \"Help me, too,\" said the male driver. \"I'm hurt and can't move.\"",
+   "Suddenly, the bachelor realized he was the only person in the [area] near the accident. He quit thinking and ran to help the drivers using his medical knowledge. He carefully helped them out of their vehicles and then called an ambulance.",
+   "The drivers were saved, and furthermore the bachelor felt the best he had in his entire life. Studying [sociology] and [geology] didn't give him this wonderful feeling. It was the act of helping others, not his [cognitive] skills, that gave him this great feeling.",
+   "He had learned an important lesson. He learned that [intellect] isn't everything; being helpful is just as important. \"Having only a brain is not enough,\" he thought. \"An [integral] part of being alive is also having a heart.\""
+  ],
+  "questions": [
+   {
+    "q": "True or false: The bachelor excelled at psychology and theoretical science.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: He knew the movements of radioactive substances and how to use the power of objects like stars.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The bachelor thought the drivers in the collision were not competent.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Studying sociology and geology gave the bachelor a wonderful feeling.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The bachelor's intellect, and not his cognitive talents, had made him feel this great.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Helping others",
+     "Driving safely",
+     "Studying in school",
+     "Getting a degree"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What did the keen bachelor want to do after receiving his diploma?",
+    "opts": [
+     "Travel around the world",
+     "Start looking for a job",
+     "Study medicine",
+     "Buy a car"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What happened while the bachelor was walking through town?",
+    "opts": [
+     "He met an old friend",
+     "He lost his diploma",
+     "He witnessed a collision between two cars",
+     "He found a new job"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'keen' means:",
+    "opts": [
+     "lazy",
+     "intelligent",
+     "rich",
+     "tired"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, an 'integral' part is:",
+    "opts": [
+     "an important part of the whole",
+     "a part that is not needed",
+     "a broken part",
+     "a small extra part"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "What is geology the study of?",
+     [
+      "Earth's life forms",
+      "Earth's structures",
+      "Earth's orbit",
+      "Earth's atmosphere"
+     ],
+     1
+    ],
+    [
+     "To calculate the area of a circle, you need to know ___.",
+     [
+      "its center",
+      "when it was drawn",
+      "how deep it is",
+      "how wide it is"
+     ],
+     3
+    ],
+    [
+     "What does psychology involve?",
+     [
+      "Novels",
+      "The study of the stars",
+      "The study of the mind",
+      "Meteors"
+     ],
+     2
+    ],
+    [
+     "What else does sociology deal with besides people and their culture?",
+     [
+      "People's problems",
+      "Plant reproduction",
+      "Alien lifeforms",
+      "Ocean currents"
+     ],
+     0
+    ],
+    [
+     "If you excel at something, then that means you are ___.",
+     [
+      "incompetent",
+      "brave",
+      "literate",
+      "good at something"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "intellect",
+     [
+      "name",
+      "ability",
+      "speed",
+      "growth"
+     ],
+     1
+    ],
+    [
+     "job",
+     [
+      "work",
+      "hobby",
+      "money",
+      "study"
+     ],
+     0
+    ],
+    [
+     "cognitive",
+     [
+      "friendly",
+      "expensive",
+      "colorful",
+      "learning"
+     ],
+     3
+    ],
+    [
+     "diploma",
+     [
+      "money",
+      "mammal",
+      "license",
+      "tower"
+     ],
+     2
+    ],
+    [
+     "analytic",
+     [
+      "official",
+      "ancient",
+      "logical",
+      "patient"
+     ],
+     2
+    ],
+    [
+     "minimum",
+     [
+      "smallest",
+      "happiest",
+      "longest",
+      "most difficult"
+     ],
+     0
+    ],
+    [
+     "competent",
+     [
+      "brave",
+      "capable",
+      "handsome",
+      "broken"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "items": [
+    [
+     "The boy was too ___ to stand.",
+     "weak",
+     [
+      "excel",
+      "weak"
+     ]
+    ],
+    [
+     "Since you really ___ at math, you should consider majoring in it.",
+     "excel",
+     [
+      "excel",
+      "weak"
+     ]
+    ],
+    [
+     "All of the outcomes are completely ___ and haven't been tested.",
+     "theoretical",
+     [
+      "theoretical",
+      "integral"
+     ]
+    ],
+    [
+     "The coach assured the boy that he was a(n) ___ part of the soccer team.",
+     "integral",
+     [
+      "theoretical",
+      "integral"
+     ]
+    ],
+    [
+     "None of the drivers were injured during the ___.",
+     "collision",
+     [
+      "collision",
+      "competent"
+     ]
+    ],
+    [
+     "This test is to see how ___ you are at logic and reasoning.",
+     "competent",
+     [
+      "collision",
+      "competent"
+     ]
+    ],
+    [
+     "My ___ professor showed us various rocks that he found out in the desert.",
+     "geology",
+     [
+      "area",
+      "geology"
+     ]
+    ],
+    [
+     "The scientists surveyed the ___ looking for ancient artifacts.",
+     "area",
+     [
+      "area",
+      "geology"
+     ]
+    ],
+    [
+     "Jake only does the ___ when given a task.",
+     "minimum",
+     [
+      "minimum",
+      "job"
+     ]
+    ],
+    [
+     "I got an interview for the ___ I applied for last week.",
+     "job",
+     [
+      "minimum",
+      "job"
+     ]
+    ],
+    [
+     "In ___ class, we learned about the theories of Sigmund Freud and dream analysis.",
+     "psychology",
+     [
+      "psychology",
+      "sociology"
+     ]
+    ],
+    [
+     "Our ___ professor discussed how society has changed over the past 100 years.",
+     "sociology",
+     [
+      "psychology",
+      "sociology"
+     ]
+    ],
+    [
+     "We were instructed not to touch the ___ substance.",
+     "radioactive",
+     [
+      "radioactive",
+      "analytic"
+     ]
+    ],
+    [
+     "The ___ essay discussed why giving reasons for actions is important with children.",
+     "analytic",
+     [
+      "radioactive",
+      "analytic"
+     ]
+    ],
+    [
+     "With no ___ function left, the patient was taken off life support.",
+     "cognitive",
+     [
+      "cognitive",
+      "relativity"
+     ]
+    ],
+    [
+     "The theory of ___ is often taught with magnets and light.",
+     "relativity",
+     [
+      "cognitive",
+      "relativity"
+     ]
+    ],
+    [
+     "Mary was ___ to start working again after five years of raising a child.",
+     "keen",
+     [
+      "keen",
+      "intellect"
+     ]
+    ],
+    [
+     "With your ___, you could study anything you want.",
+     "intellect",
+     [
+      "keen",
+      "intellect"
+     ]
+    ],
+    [
+     "I enjoy the ___ lifestyle rather than settling down with one particular person.",
+     "bachelor",
+     [
+      "bachelor",
+      "diploma"
+     ]
+    ],
+    [
+     "At the end of the training program, there is a small ceremony where they award you a ___.",
+     "diploma",
+     [
+      "bachelor",
+      "diploma"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "A keen young bachelor had finished his studies at the university.": "أنهى شابّ أعزب ذكيّ دراسته في الجامعة.",
+  "He had completed his studies in the minimum time and was about to start looking for a job.": "كان قد أكمل دراسته في أقصر وقت ممكن، وكان على وشك أن يبدأ البحث عن وظيفة.",
+  "As soon as he had received his diploma, he thought that he was the smartest person in town.": "وما إن استلم شهادته حتى ظنّ أنه أذكى شخص في المدينة.",
+  "\"I excel at everything I study,\" he said, bragging about his knowledge.": "قال متفاخرًا بمعرفته: «أنا أتفوّق في كل ما أدرسه».",
+  "\"I've mastered psychology.": "«لقد أتقنتُ علم النفس.",
+  "I even understand the great theoretical teachings of science, such as relativity.": "بل إنني أفهم النظريات العلمية الكبرى، مثل النظرية النسبية.",
+  "There is nothing that I don't know.": "لا يوجد شيء لا أعرفه.",
+  "Whether it's the movements of celestial objects, like planets and stars, or how to use the power of radioactive substances, I know everything.\"": "سواء كانت حركة الأجرام السماوية كالكواكب والنجوم، أو كيفية استخدام قوة المواد المشعّة، فأنا أعرف كل شيء».",
+  "But actually, there was something the bachelor did not know.": "لكن في الحقيقة كان هناك شيء لا يعرفه هذا الشابّ الأعزب.",
+  "Although his analytic abilities were great, he failed to notice he was missing something very important in his life.": "فمع أن قدراته التحليلية كانت عظيمة، لم ينتبه إلى أنه يفتقد شيئًا مهمًا جدًا في حياته.",
+  "One day while walking through town, the bachelor witnessed a collision between two cars.": "وفي أحد الأيام، وبينما كان يمشي في المدينة، شاهد تصادمًا بين سيارتين.",
+  "Both drivers appeared to be injured, but the scholar only stood and watched.": "بدا أن السائقَين مصابان، لكن هذا المتعلّم وقف يتفرّج فقط.",
+  "He thought to himself, \"Those idiots should have been more alert.": "وقال في نفسه: «كان على هذين الأحمقين أن ينتبها أكثر.",
+  "They really must not be very competent.\"": "لا بدّ أنهما ليسا كفأين أبدًا».",
+  "He never thought the drivers needed help.": "ولم يخطر بباله أبدًا أن السائقَين يحتاجان إلى المساعدة.",
+  "\"Please help me,\" said the female driver in a weak voice.": "قالت السائقة بصوت ضعيف: «أرجوك ساعدني».",
+  "\"Help me, too,\" said the male driver.": "وقال السائق: «ساعدني أنا أيضًا.",
+  "\"I'm hurt and can't move.\"": "أنا مصاب ولا أستطيع الحركة».",
+  "Suddenly, the bachelor realized he was the only person in the area near the accident.": "وفجأة أدرك الشابّ أنه الشخص الوحيد في المنطقة القريبة من الحادث.",
+  "He quit thinking and ran to help the drivers using his medical knowledge.": "فتوقّف عن التفكير وأسرع يساعد السائقَين مستخدمًا معرفته الطبية.",
+  "He carefully helped them out of their vehicles and then called an ambulance.": "وأخرجهما من سيارتيهما بحذر، ثم اتّصل بالإسعاف.",
+  "The drivers were saved, and furthermore the bachelor felt the best he had in his entire life.": "نجا السائقان، بل إن الشابّ شعر بأجمل إحساس عرفه في حياته كلها.",
+  "Studying sociology and geology didn't give him this wonderful feeling.": "فدراسة علم الاجتماع والجيولوجيا لم تمنحه هذا الشعور الرائع.",
+  "It was the act of helping others, not his cognitive skills, that gave him this great feeling.": "بل مساعدة الآخرين، لا مهاراته الذهنية، هي التي منحته هذا الشعور العظيم.",
+  "He had learned an important lesson.": "لقد تعلّم درسًا مهمًا.",
+  "He learned that intellect isn't everything; being helpful is just as important.": "تعلّم أن الذكاء ليس كل شيء، وأن مساعدة الناس لا تقلّ أهمية عنه.",
+  "\"Having only a brain is not enough,\" he thought.": "وفكّر قائلًا: «لا يكفي أن يكون للإنسان عقل فقط.",
+  "\"An integral part of being alive is also having a heart.\"": "فمن الأجزاء الأساسية في الحياة أن يكون للإنسان قلب أيضًا».",
+  "True or false: The bachelor excelled at psychology and theoretical science.": "صح أم خطأ: تفوّق الشابّ في علم النفس والعلوم النظرية.",
+  "True or false: He knew the movements of radioactive substances and how to use the power of objects like stars.": "صح أم خطأ: كان يعرف حركة المواد المشعّة وكيف يستخدم قوة أجرام مثل النجوم.",
+  "True or false: The bachelor thought the drivers in the collision were not competent.": "صح أم خطأ: ظنّ الشابّ أن السائقَين في التصادم ليسا كفأين.",
+  "True or false: Studying sociology and geology gave the bachelor a wonderful feeling.": "صح أم خطأ: منحت دراسة علم الاجتماع والجيولوجيا الشابَّ شعورًا رائعًا.",
+  "True or false: The bachelor's intellect, and not his cognitive talents, had made him feel this great.": "صح أم خطأ: ذكاء الشابّ، لا مواهبه الذهنية، هو ما جعله يشعر بهذا الشعور الرائع.",
+  "What did the keen bachelor want to do after receiving his diploma?": "ماذا أراد الشابّ الذكي أن يفعل بعد أن استلم شهادته؟",
+  "What happened while the bachelor was walking through town?": "ماذا حدث بينما كان الشابّ يمشي في المدينة؟",
+  "In the story, the word 'keen' means:": "في القصة، كلمة «keen» تعني:",
+  "In the story, an 'integral' part is:": "في القصة، الجزء «integral» هو:",
+  "Circle the answer that best fits the question.": "اختر الجواب الأنسب للسؤال.",
+  "Circle the one that is similar in meaning to the given word.": "اختر الكلمة القريبة في المعنى من الكلمة المعطاة.",
+  "What is geology the study of?": "ماذا يدرس علم الجيولوجيا؟",
+  "To calculate the area of a circle, you need to know ....": "لكي تحسب مساحة دائرة، تحتاج إلى معرفة ... .",
+  "What does psychology involve?": "بماذا يهتمّ علم النفس؟",
+  "What else does sociology deal with besides people and their culture?": "بماذا يهتمّ علم الاجتماع أيضًا غير الناس وثقافتهم؟",
+  "If you excel at something, then that means you are ....": "إذا كنت تتفوّق في شيء، فهذا يعني أنك ... .",
+  "intellect": "«intellect»",
+  "job": "«job»",
+  "cognitive": "«cognitive»",
+  "diploma": "«diploma»",
+  "analytic": "«analytic»",
+  "minimum": "«minimum»",
+  "competent": "«competent»",
+  "The boy was too ... to stand.": "كان الولد ... جدًا فلم يستطع الوقوف.",
+  "Since you really ... at math, you should consider majoring in it.": "بما أنك ... في الرياضيات، يجب أن تفكّر في التخصّص فيها.",
+  "All of the outcomes are completely ... and haven't been tested.": "كل النتائج ... تمامًا ولم تُختبَر.",
+  "None of the drivers were injured during the ....": "لم يُصَب أيّ من السائقين أثناء ... .",
+  "This test is to see how ... you are at logic and reasoning.": "هذا الاختبار ليعرف إلى أيّ حدّ أنت ... في المنطق والتفكير.",
+  "My ... professor showed us various rocks that he found out in the desert.": "أرانا أستاذ ... صخورًا مختلفة وجدها في الصحراء.",
+  "The scientists surveyed the ... looking for ancient artifacts.": "مسح العلماء ... بحثًا عن آثار قديمة.",
+  "Jake only does the ... when given a task.": "جيك لا يفعل إلا ... عندما يُكلَّف بمهمة.",
+  "I got an interview for the ... I applied for last week.": "حصلتُ على مقابلة لـ... التي تقدّمتُ إليها الأسبوع الماضي.",
+  "In ... class, we learned about the theories of Sigmund Freud and dream analysis.": "في درس ...، تعلّمنا عن نظريات سيغموند فرويد وتحليل الأحلام.",
+  "Our ... professor discussed how society has changed over the past 100 years.": "ناقش أستاذ ... كيف تغيّر المجتمع خلال المئة سنة الماضية.",
+  "We were instructed not to touch the ... substance.": "طُلب منّا ألّا نلمس المادة ... .",
+  "The ... essay discussed why giving reasons for actions is important with children.": "ناقش المقال ... أهمية شرح أسباب التصرّفات للأطفال.",
+  "With no ... function left, the patient was taken off life support.": "لم تبقَ لدى المريض أيّ وظائف ...، فأُوقفت عنه أجهزة الإنعاش.",
+  "The theory of ... is often taught with magnets and light.": "تُدرَّس نظرية ... غالبًا باستخدام المغناطيس والضوء.",
+  "Mary was ... to start working again after five years of raising a child.": "كانت ماري ... للعودة إلى العمل بعد خمس سنوات من تربية طفلها.",
+  "I enjoy the ... lifestyle rather than settling down with one particular person.": "أستمتع بحياة ... بدل الاستقرار مع شخص واحد.",
+  "At the end of the training program, there is a small ceremony where they award you a ....": "في نهاية البرنامج التدريبي يُقام حفل صغير يمنحونك فيه ... .",
+  "With your ..., you could study anything you want.": "بما لديك من ...، تستطيع أن تدرس أيّ شيء تريده.",
+  "The coach assured the boy that he was a ... part of the soccer team.": "أكّد المدرّب للولد أنه جزء ... من فريق كرة القدم."
+ }
+}

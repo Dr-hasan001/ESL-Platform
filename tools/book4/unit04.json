@@ -1,0 +1,534 @@
+{
+ "unit": 4,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 4, book pages 26-31",
+ "words": [
+  {
+   "word": "comfortable",
+   "part_of_speech": "adjective",
+   "definition": "When something is comfortable, it makes you feel relaxed, confident, and not worried.",
+   "example": "Will loves his comfortable new sofa.",
+   "emoji": "🛋️",
+   "arabic": "مريح",
+   "derivatives": [
+    "comfort (n)"
+   ]
+  },
+  {
+   "word": "education",
+   "part_of_speech": "noun",
+   "definition": "Education is the process of teaching and learning, usually at a school, college, or university.",
+   "example": "These students are receiving their education at a private school.",
+   "emoji": "🎓",
+   "arabic": "تعليم",
+   "derivatives": [
+    "educate (v)"
+   ]
+  },
+  {
+   "word": "encouragement",
+   "part_of_speech": "noun",
+   "definition": "Encouragement is something that makes someone more determined, hopeful, or confident.",
+   "example": "The mother gives constant encouragement to her son.",
+   "emoji": "👏",
+   "arabic": "تشجيع",
+   "derivatives": [
+    "encourage (v)"
+   ]
+  },
+  {
+   "word": "endorse",
+   "part_of_speech": "verb",
+   "definition": "To endorse is to express formal support or approval for someone or something.",
+   "example": "The committee will endorse their leader for the upcoming election.",
+   "emoji": "✅",
+   "arabic": "يؤيّد / يدعم رسميًا",
+   "derivatives": [
+    "endorsement (n)"
+   ]
+  },
+  {
+   "word": "equal",
+   "part_of_speech": "adjective",
+   "definition": "When something is equal, it is the same in size, number, amount, or value as something else.",
+   "example": "The apple and orange are equal in weight.",
+   "emoji": "🟰",
+   "arabic": "متساوٍ",
+   "derivatives": [
+    "equality (n)"
+   ]
+  },
+  {
+   "word": "face",
+   "part_of_speech": "verb",
+   "definition": "To face is to deal with something in a direct way.",
+   "example": "Justin will face many challenges at work.",
+   "emoji": "🧗",
+   "arabic": "يواجه",
+   "derivatives": [
+    "faced (past)"
+   ]
+  },
+  {
+   "word": "field",
+   "part_of_speech": "noun",
+   "definition": "A field is a subject that people study or an area of activity that they are involved in as part of their work.",
+   "example": "Jane works in the healthcare field.",
+   "emoji": "🏥",
+   "arabic": "مجال",
+   "derivatives": [
+    "fields (pl)"
+   ]
+  },
+  {
+   "word": "foster",
+   "part_of_speech": "verb",
+   "definition": "To foster is to help a skill, feeling, or idea develop over a period of time.",
+   "example": "The afterschool program is designed to foster a sense of community at school.",
+   "emoji": "🌱",
+   "arabic": "يعزّز / ينمّي",
+   "derivatives": [
+    "fostered (past)"
+   ]
+  },
+  {
+   "word": "guidance",
+   "part_of_speech": "noun",
+   "definition": "Guidance is help and advice that is given to someone about their work, education, or personal life.",
+   "example": "Ms. Smith provided valuable guidance to all her students.",
+   "emoji": "🧭",
+   "arabic": "توجيه / إرشاد",
+   "derivatives": [
+    "guide (v)"
+   ]
+  },
+  {
+   "word": "hold",
+   "part_of_speech": "verb",
+   "definition": "To hold is to have a particular degree, title, record, job, or position.",
+   "example": "Damian will soon hold a degree in business administration.",
+   "emoji": "📜",
+   "arabic": "يحمل (شهادة) / يشغل (منصبًا)",
+   "derivatives": [
+    "held (past)"
+   ]
+  },
+  {
+   "word": "inclusion",
+   "part_of_speech": "noun",
+   "definition": "Inclusion is the act of including someone or something in a larger group or set.",
+   "example": "The school promotes the inclusion of parents in their students' education.",
+   "emoji": "🫂",
+   "arabic": "إشراك / ضمّ",
+   "derivatives": [
+    "include (v)"
+   ]
+  },
+  {
+   "word": "inspire",
+   "part_of_speech": "verb",
+   "definition": "To inspire is to encourage someone by making them feel confident and eager to do something.",
+   "example": "Jim's father likes to inspire his son by encouraging him to follow his dream.",
+   "emoji": "💡",
+   "arabic": "يُلهم",
+   "derivatives": [
+    "inspiration (n)"
+   ]
+  },
+  {
+   "word": "mere",
+   "part_of_speech": "adjective",
+   "definition": "Mere is used to emphasize how small or unimportant something or someone is.",
+   "example": "Scott lost the race by a mere two seconds.",
+   "emoji": "🤏",
+   "arabic": "مجرّد / فقط",
+   "derivatives": [
+    "merely (adv)"
+   ]
+  },
+  {
+   "word": "position",
+   "part_of_speech": "noun",
+   "definition": "A position is a rank or role of someone in an organization or company.",
+   "example": "Kyle is interviewing for a marketing position.",
+   "emoji": "💼",
+   "arabic": "منصب / وظيفة",
+   "derivatives": [
+    "positions (pl)"
+   ]
+  },
+  {
+   "word": "power",
+   "part_of_speech": "noun",
+   "definition": "Power is the ability to influence people or give them strong feelings.",
+   "example": "The coach has the power to keep the players from playing if they don't show up to practice.",
+   "emoji": "💪",
+   "arabic": "سلطة / قدرة على التأثير",
+   "derivatives": [
+    "powerful (adj)"
+   ]
+  },
+  {
+   "word": "responsibility",
+   "part_of_speech": "noun",
+   "definition": "Responsibility is a task or duty that you are expected or required to do.",
+   "example": "Parents have the responsibility to raise their children with love.",
+   "emoji": "👨‍👩‍👧",
+   "arabic": "مسؤولية",
+   "derivatives": [
+    "responsible (adj)"
+   ]
+  },
+  {
+   "word": "soar",
+   "part_of_speech": "verb",
+   "definition": "To soar is to increase quickly to a high level.",
+   "example": "The temperature today will soar to a high of 100 degrees Fahrenheit.",
+   "emoji": "🌡️",
+   "arabic": "يرتفع بسرعة",
+   "derivatives": [
+    "soaring (adj)"
+   ]
+  },
+  {
+   "word": "tool",
+   "part_of_speech": "noun",
+   "definition": "A tool is a piece of equipment or a skill that is useful for doing your job.",
+   "example": "Presentation skills are an important tool for communication.",
+   "emoji": "🛠️",
+   "arabic": "أداة",
+   "derivatives": [
+    "tools (pl)"
+   ]
+  },
+  {
+   "word": "vocal",
+   "part_of_speech": "adjective",
+   "definition": "When someone is vocal, he or she expresses a strong opinion publicly.",
+   "example": "Shawn gets vocal when someone disagrees with his opinions.",
+   "emoji": "📢",
+   "arabic": "يجاهر برأيه / صريح",
+   "derivatives": [
+    "vocally (adv)"
+   ]
+  },
+  {
+   "word": "workplace",
+   "part_of_speech": "noun",
+   "definition": "A workplace is the room or building where you work.",
+   "example": "Diversity is important in the workplace.",
+   "emoji": "🏢",
+   "arabic": "مكان العمل",
+   "derivatives": [
+    "workplaces (pl)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Women in Tech",
+  "paragraphs": [
+   "The digital economy is [soaring]. There are over seven million jobs in the computer science and technology industries in the United States alone. Yet there is still a major gender gap when it comes to women in tech. These women [face] many challenges, as seen in a quit rate of 41 percent. So what can be done to close this gender gap? How can we ensure fair pay and [equal] opportunities?",
+   "First, women need to be [inspired] and motivated to enter the [fields] of science, technology, engineering, and mathematics (STEM), as well as computer science. According to statistics, 74 percent of young women express interest in STEM subjects and computer science. However, women [hold] only 18 percent of undergraduate computer science degrees and 26 percent of tech jobs. Early [education] must convey technology as a [tool] that can be applied to real life to solve problems.",
+   "Many young women are put off because they view the technology sector to be too male-dominated. Women lack prominent roles, holding only a [mere] five percent of tech leadership [positions]. Therefore, women who are already in tech positions must act as mentors and [endorse] other women in these fields. They can play a huge role for young women by giving them [encouragement], support, and [guidance]. These women can help attract and retain more women and, therefore, create a level-playing field.",
+   "However, it is not just the women in tech who must be [vocal]. Men working in the tech industry have a [responsibility] to listen to women and [foster] a [comfortable] work culture. The leaders in the industry have the [power] to create new opportunities and promote the [inclusion] of women to close this gender gap.",
+   "There must be a systematic approach from schools to [workplaces], including the motivation of young women to study STEM and computer science. Women must provide support and mentorship, and men must listen to and encourage women. If we continue to empower women in the tech sector, it will be good for everyone."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The US alone has over seven million jobs in the computer science and technology industries.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The quit rate for men is 41 percent.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Many young women are interested in the STEM fields and computer science.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: There is a big gender gap in the computer science and technology industries.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Only men should be mentors for other women in tech.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Mentorship programs",
+     "College admissions",
+     "Tech work culture",
+     "Gender gap in IT"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why are young women discouraged from working in tech industries?",
+    "opts": [
+     "The jobs pay too much",
+     "They view the technology sector as too male-dominated",
+     "There are no jobs in tech",
+     "They do not like computers"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do men need to do?",
+    "opts": [
+     "Leave the tech industry",
+     "Hold more leadership positions",
+     "Listen to women and foster a comfortable work culture",
+     "Study more computer science"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'soaring' means:",
+    "opts": [
+     "falling slowly",
+     "increasing quickly to a high level",
+     "staying the same",
+     "closing down"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'mere' is used to show that the number is:",
+    "opts": [
+     "very large",
+     "exactly right",
+     "small or unimportant",
+     "growing fast"
+    ],
+    "ans": 2
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Choose the phrase that best fits each sentence.",
+   "type": "choice",
+   "options": [
+    "a new energy drink",
+    "enjoys teaching",
+    "to make sure the plants are watered",
+    "at a community college",
+    "a Master's degree"
+   ],
+   "items": [
+    [
+     "I received my <b>education</b> ___.",
+     3
+    ],
+    [
+     "The boxing champion <b>endorsed</b> ___.",
+     0
+    ],
+    [
+     "My sister <b>holds</b> ___.",
+     4
+    ],
+    [
+     "Ellen wants to work in the education <b>field</b> since she ___.",
+     1
+    ],
+    [
+     "My <b>responsibility</b> is ___.",
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Circle the two words in each group that are most closely related.",
+   "type": "pick2",
+   "items": [
+    [
+     [
+      "uptight",
+      "comfortable",
+      "stressed",
+      "relaxed"
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    [
+     [
+      "reward",
+      "dissuade",
+      "motivate",
+      "inspire"
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      "mere",
+      "just",
+      "several",
+      "millions"
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      "advice",
+      "insistence",
+      "guidance",
+      "lazy"
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      "inclusion",
+      "workplace",
+      "office",
+      "guidance"
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "face",
+    "position",
+    "vocal",
+    "encouragement",
+    "equal",
+    "power",
+    "soar",
+    "inclusion",
+    "foster",
+    "tool"
+   ],
+   "items": [
+    [
+     "Amy is very ___ about women's rights.",
+     "vocal"
+    ],
+    [
+     "We are working toward ___ pay for men and women.",
+     "equal"
+    ],
+    [
+     "The coach did her best to ___ a sense of unity between the players.",
+     "foster"
+    ],
+    [
+     "Dave doesn't like to ___ challenges.",
+     "face"
+    ],
+    [
+     "My art piece was chosen for ___ in the school exhibition.",
+     "inclusion"
+    ],
+    [
+     "Children need lots of ___ from their parents.",
+     "encouragement"
+    ],
+    [
+     "The new law will be an effective ___ to decrease homelessness.",
+     "tool"
+    ],
+    [
+     "Housing prices will ___ soon, so I have to buy a house now.",
+     "soar"
+    ],
+    [
+     "I will be promoted to a management ___ next month.",
+     "position"
+    ],
+    [
+     "I have no ___ over my siblings; they do whatever they want.",
+     "power"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "The digital economy is soaring.": "الاقتصاد الرقمي يرتفع بسرعة.",
+  "There are over seven million jobs in the computer science and technology industries in the United States alone.": "ففي الولايات المتحدة وحدها أكثر من سبعة ملايين وظيفة في مجالات علوم الحاسوب والتكنولوجيا.",
+  "Yet there is still a major gender gap when it comes to women in tech.": "ومع ذلك ما زالت هناك فجوة كبيرة بين الجنسين عندما يتعلّق الأمر بالنساء في التكنولوجيا.",
+  "These women face many challenges, as seen in a quit rate of 41 percent.": "تواجه هؤلاء النساء تحدّيات كثيرة، ويظهر ذلك في أن نسبة من يتركن العمل تبلغ 41 بالمئة.",
+  "So what can be done to close this gender gap?": "فما الذي يمكن فعله لسدّ هذه الفجوة بين الجنسين؟",
+  "How can we ensure fair pay and equal opportunities?": "وكيف نضمن أجرًا عادلًا وفرصًا متساوية؟",
+  "First, women need to be inspired and motivated to enter the fields of science, technology, engineering, and mathematics (STEM), as well as computer science.": "أولًا، تحتاج النساء إلى الإلهام والتحفيز لدخول مجالات العلوم والتكنولوجيا والهندسة والرياضيات (STEM)، وكذلك علوم الحاسوب.",
+  "According to statistics, 74 percent of young women express interest in STEM subjects and computer science.": "تقول الإحصاءات إن 74 بالمئة من الشابات يُبدين اهتمامًا بمواد STEM وعلوم الحاسوب.",
+  "However, women hold only 18 percent of undergraduate computer science degrees and 26 percent of tech jobs.": "لكن النساء يحملن 18 بالمئة فقط من شهادات البكالوريوس في علوم الحاسوب، ويشغلن 26 بالمئة فقط من وظائف التكنولوجيا.",
+  "Early education must convey technology as a tool that can be applied to real life to solve problems.": "ويجب أن يقدّم التعليم المبكر التكنولوجيا على أنها أداة تُستخدم في الحياة الحقيقية لحلّ المشكلات.",
+  "Many young women are put off because they view the technology sector to be too male-dominated.": "كثير من الشابات يبتعدن عن هذا القطاع لأنهن يرين أن الرجال يسيطرون عليه أكثر من اللازم.",
+  "Women lack prominent roles, holding only a mere five percent of tech leadership positions.": "فالنساء يفتقرن إلى الأدوار البارزة، إذ لا يشغلن إلا خمسة بالمئة فقط من المناصب القيادية في التكنولوجيا.",
+  "Therefore, women who are already in tech positions must act as mentors and endorse other women in these fields.": "لذلك يجب على النساء اللواتي يعملن في التكنولوجيا أن يكنّ مرشدات ويدعمن النساء الأخريات في هذه المجالات.",
+  "They can play a huge role for young women by giving them encouragement, support, and guidance.": "ويستطعن أن يؤدّين دورًا كبيرًا للشابات بتقديم التشجيع والدعم والتوجيه لهن.",
+  "These women can help attract and retain more women and, therefore, create a level-playing field.": "وتستطيع هؤلاء النساء المساعدة في جذب مزيد من النساء والإبقاء عليهن، وبذلك تتساوى الفرص للجميع.",
+  "However, it is not just the women in tech who must be vocal.": "لكن ليست النساء في التكنولوجيا وحدهن من يجب أن يجاهرن بآرائهن.",
+  "Men working in the tech industry have a responsibility to listen to women and foster a comfortable work culture.": "فعلى الرجال العاملين في صناعة التكنولوجيا مسؤولية الاستماع إلى النساء وتعزيز بيئة عمل مريحة.",
+  "The leaders in the industry have the power to create new opportunities and promote the inclusion of women to close this gender gap.": "ويملك قادة هذه الصناعة القدرة على خلق فرص جديدة وتشجيع إشراك النساء لسدّ هذه الفجوة.",
+  "There must be a systematic approach from schools to workplaces, including the motivation of young women to study STEM and computer science.": "يجب أن تكون هناك خطة منظّمة تمتدّ من المدارس إلى أماكن العمل، تشمل تحفيز الشابات على دراسة STEM وعلوم الحاسوب.",
+  "Women must provide support and mentorship, and men must listen to and encourage women.": "على النساء تقديم الدعم والإرشاد، وعلى الرجال الاستماع إلى النساء وتشجيعهن.",
+  "If we continue to empower women in the tech sector, it will be good for everyone.": "وإذا واصلنا تمكين النساء في قطاع التكنولوجيا، فسيكون ذلك خيرًا للجميع.",
+  "True or false: The US alone has over seven million jobs in the computer science and technology industries.": "صح أم خطأ: في الولايات المتحدة وحدها أكثر من سبعة ملايين وظيفة في علوم الحاسوب والتكنولوجيا.",
+  "True or false: The quit rate for men is 41 percent.": "صح أم خطأ: نسبة الرجال الذين يتركون العمل 41 بالمئة.",
+  "True or false: Many young women are interested in the STEM fields and computer science.": "صح أم خطأ: كثير من الشابات مهتمّات بمجالات STEM وعلوم الحاسوب.",
+  "True or false: There is a big gender gap in the computer science and technology industries.": "صح أم خطأ: هناك فجوة كبيرة بين الجنسين في علوم الحاسوب والتكنولوجيا.",
+  "True or false: Only men should be mentors for other women in tech.": "صح أم خطأ: يجب أن يكون الرجال وحدهم مرشدين للنساء في التكنولوجيا.",
+  "Why are young women discouraged from working in tech industries?": "لماذا تبتعد الشابات عن العمل في صناعات التكنولوجيا؟",
+  "What do men need to do?": "ماذا يجب على الرجال أن يفعلوا؟",
+  "In the story, the word 'soaring' means:": "في القصة، كلمة «soaring» تعني:",
+  "In the story, the word 'mere' is used to show that the number is:": "في القصة، تُستخدم كلمة «mere» لتبيّن أن الرقم:",
+  "I received my education ....": "تلقّيتُ تعليمي ... .",
+  "The boxing champion endorsed ....": "روّج بطل الملاكمة لـ... .",
+  "My sister holds ....": "أختي تحمل ... .",
+  "Ellen wants to work in the education field since she ....": "تريد إيلين أن تعمل في مجال التعليم لأنها ... .",
+  "My responsibility is ....": "مسؤوليتي هي ... .",
+  "Amy is very ... about women's rights.": "إيمي ... جدًا عن حقوق المرأة.",
+  "We are working toward ... pay for men and women.": "نعمل من أجل أجر ... للرجال والنساء.",
+  "The coach did her best to ... a sense of unity between the players.": "بذلت المدرّبة جهدها لكي ... روح الوحدة بين اللاعبات.",
+  "Dave doesn't like to ... challenges.": "ديف لا يحب أن ... التحدّيات.",
+  "My art piece was chosen for ... in the school exhibition.": "اختيرت لوحتي لـ... في معرض المدرسة.",
+  "Children need lots of ... from their parents.": "يحتاج الأطفال إلى كثير من ... من والديهم.",
+  "The new law will be an effective ... to decrease homelessness.": "سيكون القانون الجديد ... فعّالة لتقليل التشرّد.",
+  "Housing prices will ... soon, so I have to buy a house now.": "أسعار البيوت س... قريبًا، لذلك عليّ أن أشتري بيتًا الآن.",
+  "I will be promoted to a management ... next month.": "سأُرقّى إلى ... إداري الشهر القادم.",
+  "I have no ... over my siblings; they do whatever they want.": "ليست لي ... على إخوتي؛ فهم يفعلون ما يريدون."
+ }
+}

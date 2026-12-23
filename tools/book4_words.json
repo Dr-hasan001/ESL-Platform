@@ -724,5 +724,1667 @@
    ],
    "position": 20
   }
+ ],
+ "4": [
+  {
+   "word": "comfortable",
+   "part_of_speech": "adjective",
+   "definition": "When something is comfortable, it makes you feel relaxed, confident, and not worried.",
+   "example": "Will loves his comfortable new sofa.",
+   "emoji": "🛋️",
+   "arabic": "مريح",
+   "derivatives": [
+    "comfort (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "education",
+   "part_of_speech": "noun",
+   "definition": "Education is the process of teaching and learning, usually at a school, college, or university.",
+   "example": "These students are receiving their education at a private school.",
+   "emoji": "🎓",
+   "arabic": "تعليم",
+   "derivatives": [
+    "educate (v)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "encouragement",
+   "part_of_speech": "noun",
+   "definition": "Encouragement is something that makes someone more determined, hopeful, or confident.",
+   "example": "The mother gives constant encouragement to her son.",
+   "emoji": "👏",
+   "arabic": "تشجيع",
+   "derivatives": [
+    "encourage (v)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "endorse",
+   "part_of_speech": "verb",
+   "definition": "To endorse is to express formal support or approval for someone or something.",
+   "example": "The committee will endorse their leader for the upcoming election.",
+   "emoji": "✅",
+   "arabic": "يؤيّد / يدعم رسميًا",
+   "derivatives": [
+    "endorsement (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "equal",
+   "part_of_speech": "adjective",
+   "definition": "When something is equal, it is the same in size, number, amount, or value as something else.",
+   "example": "The apple and orange are equal in weight.",
+   "emoji": "🟰",
+   "arabic": "متساوٍ",
+   "derivatives": [
+    "equality (n)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "face",
+   "part_of_speech": "verb",
+   "definition": "To face is to deal with something in a direct way.",
+   "example": "Justin will face many challenges at work.",
+   "emoji": "🧗",
+   "arabic": "يواجه",
+   "derivatives": [
+    "faced (past)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "field",
+   "part_of_speech": "noun",
+   "definition": "A field is a subject that people study or an area of activity that they are involved in as part of their work.",
+   "example": "Jane works in the healthcare field.",
+   "emoji": "🏥",
+   "arabic": "مجال",
+   "derivatives": [
+    "fields (pl)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "foster",
+   "part_of_speech": "verb",
+   "definition": "To foster is to help a skill, feeling, or idea develop over a period of time.",
+   "example": "The afterschool program is designed to foster a sense of community at school.",
+   "emoji": "🌱",
+   "arabic": "يعزّز / ينمّي",
+   "derivatives": [
+    "fostered (past)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "guidance",
+   "part_of_speech": "noun",
+   "definition": "Guidance is help and advice that is given to someone about their work, education, or personal life.",
+   "example": "Ms. Smith provided valuable guidance to all her students.",
+   "emoji": "🧭",
+   "arabic": "توجيه / إرشاد",
+   "derivatives": [
+    "guide (v)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "hold",
+   "part_of_speech": "verb",
+   "definition": "To hold is to have a particular degree, title, record, job, or position.",
+   "example": "Damian will soon hold a degree in business administration.",
+   "emoji": "📜",
+   "arabic": "يحمل (شهادة) / يشغل (منصبًا)",
+   "derivatives": [
+    "held (past)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "inclusion",
+   "part_of_speech": "noun",
+   "definition": "Inclusion is the act of including someone or something in a larger group or set.",
+   "example": "The school promotes the inclusion of parents in their students' education.",
+   "emoji": "🫂",
+   "arabic": "إشراك / ضمّ",
+   "derivatives": [
+    "include (v)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "inspire",
+   "part_of_speech": "verb",
+   "definition": "To inspire is to encourage someone by making them feel confident and eager to do something.",
+   "example": "Jim's father likes to inspire his son by encouraging him to follow his dream.",
+   "emoji": "💡",
+   "arabic": "يُلهم",
+   "derivatives": [
+    "inspiration (n)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "mere",
+   "part_of_speech": "adjective",
+   "definition": "Mere is used to emphasize how small or unimportant something or someone is.",
+   "example": "Scott lost the race by a mere two seconds.",
+   "emoji": "🤏",
+   "arabic": "مجرّد / فقط",
+   "derivatives": [
+    "merely (adv)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "position",
+   "part_of_speech": "noun",
+   "definition": "A position is a rank or role of someone in an organization or company.",
+   "example": "Kyle is interviewing for a marketing position.",
+   "emoji": "💼",
+   "arabic": "منصب / وظيفة",
+   "derivatives": [
+    "positions (pl)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "power",
+   "part_of_speech": "noun",
+   "definition": "Power is the ability to influence people or give them strong feelings.",
+   "example": "The coach has the power to keep the players from playing if they don't show up to practice.",
+   "emoji": "💪",
+   "arabic": "سلطة / قدرة على التأثير",
+   "derivatives": [
+    "powerful (adj)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "responsibility",
+   "part_of_speech": "noun",
+   "definition": "Responsibility is a task or duty that you are expected or required to do.",
+   "example": "Parents have the responsibility to raise their children with love.",
+   "emoji": "👨‍👩‍👧",
+   "arabic": "مسؤولية",
+   "derivatives": [
+    "responsible (adj)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "soar",
+   "part_of_speech": "verb",
+   "definition": "To soar is to increase quickly to a high level.",
+   "example": "The temperature today will soar to a high of 100 degrees Fahrenheit.",
+   "emoji": "🌡️",
+   "arabic": "يرتفع بسرعة",
+   "derivatives": [
+    "soaring (adj)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "tool",
+   "part_of_speech": "noun",
+   "definition": "A tool is a piece of equipment or a skill that is useful for doing your job.",
+   "example": "Presentation skills are an important tool for communication.",
+   "emoji": "🛠️",
+   "arabic": "أداة",
+   "derivatives": [
+    "tools (pl)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "vocal",
+   "part_of_speech": "adjective",
+   "definition": "When someone is vocal, he or she expresses a strong opinion publicly.",
+   "example": "Shawn gets vocal when someone disagrees with his opinions.",
+   "emoji": "📢",
+   "arabic": "يجاهر برأيه / صريح",
+   "derivatives": [
+    "vocally (adv)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "workplace",
+   "part_of_speech": "noun",
+   "definition": "A workplace is the room or building where you work.",
+   "example": "Diversity is important in the workplace.",
+   "emoji": "🏢",
+   "arabic": "مكان العمل",
+   "derivatives": [
+    "workplaces (pl)"
+   ],
+   "position": 20
+  }
+ ],
+ "5": [
+  {
+   "word": "academic",
+   "part_of_speech": "adjective",
+   "definition": "When something is academic, it relates to schools and education.",
+   "example": "Alex received an award for his academic achievements.",
+   "emoji": "🏅",
+   "arabic": "أكاديمي / دراسي",
+   "derivatives": [
+    "academy (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "acceptance",
+   "part_of_speech": "noun",
+   "definition": "Acceptance is when people agree that an idea, statement, explanation, etc., is right or true.",
+   "example": "Mr. Song celebrated his acceptance into the political party.",
+   "emoji": "🙌",
+   "arabic": "قبول",
+   "derivatives": [
+    "accept (v)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "array",
+   "part_of_speech": "noun",
+   "definition": "An array is a large group or number of things.",
+   "example": "The toy cars are available in an array of colors.",
+   "emoji": "🌈",
+   "arabic": "مجموعة كبيرة / تشكيلة",
+   "derivatives": [
+    "arrays (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "blur",
+   "part_of_speech": "verb",
+   "definition": "To blur is to make something unclear or difficult to see or remember.",
+   "example": "The photographer can blur the bright lights into the background.",
+   "emoji": "🌀",
+   "arabic": "يُشوّش / يجعله غير واضح",
+   "derivatives": [
+    "blurry (adj)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "café",
+   "part_of_speech": "noun",
+   "definition": "A café is a small restaurant where you can buy drinks and simple meals.",
+   "example": "Monica works part-time at a café.",
+   "emoji": "☕",
+   "arabic": "مقهى",
+   "derivatives": [
+    "cafés (pl)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "canvas",
+   "part_of_speech": "noun",
+   "definition": "A canvas is a thick piece of cloth that artists use to paint on.",
+   "example": "The artist paints bright colors on a canvas.",
+   "emoji": "🖼️",
+   "arabic": "قماش الرسم",
+   "derivatives": [
+    "canvases (pl)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "cinema",
+   "part_of_speech": "noun",
+   "definition": "A cinema is a building in which films are shown.",
+   "example": "My sister enjoys watching movies at the cinema.",
+   "emoji": "🎬",
+   "arabic": "سينما",
+   "derivatives": [
+    "cinemas (pl)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "class",
+   "part_of_speech": "noun",
+   "definition": "Class is the way people in society are divided into different social and economic groups.",
+   "example": "This upper-class family travels on a private jet.",
+   "emoji": "🏛️",
+   "arabic": "طبقة اجتماعية",
+   "derivatives": [
+    "classes (pl)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "distinctive",
+   "part_of_speech": "adjective",
+   "definition": "When something is distinctive, it has a special quality, character, or appearance that is different and easy to recognize.",
+   "example": "Olives have a distinctive flavor.",
+   "emoji": "🫒",
+   "arabic": "مميَّز",
+   "derivatives": [
+    "distinct (adj)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "key",
+   "part_of_speech": "adjective",
+   "definition": "When something is key, it is extremely important.",
+   "example": "Marco is a key player on the country's national team.",
+   "emoji": "🔑",
+   "arabic": "أساسي / رئيسي",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "movement",
+   "part_of_speech": "noun",
+   "definition": "A movement is a series of organized activities in which people work together to do or achieve something.",
+   "example": "Booker T. Washington was a member of the civil rights movement.",
+   "emoji": "✊",
+   "arabic": "حركة",
+   "derivatives": [
+    "movements (pl)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "practice",
+   "part_of_speech": "noun",
+   "definition": "A practice is something that is done often or regularly.",
+   "example": "Samuel has made it a practice to read the newspaper every morning.",
+   "emoji": "🔁",
+   "arabic": "عادة / ممارسة",
+   "derivatives": [
+    "practise (v, UK)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "realistic",
+   "part_of_speech": "adjective",
+   "definition": "When something is realistic, it is shown as it is in real life.",
+   "example": "Dorothy is painting realistic images of fish.",
+   "emoji": "🎨",
+   "arabic": "واقعي",
+   "derivatives": [
+    "reality (n)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "reflection",
+   "part_of_speech": "noun",
+   "definition": "A reflection is an image that is seen in a mirror or other shiny surface.",
+   "example": "The man stared at his reflection in the mirror.",
+   "emoji": "🪞",
+   "arabic": "انعكاس",
+   "derivatives": [
+    "reflect (v)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "rule",
+   "part_of_speech": "noun",
+   "definition": "A rule is an official instruction that says how things must be done or what is allowed.",
+   "example": "Wearing a helmet while riding a bicycle is a rule in some cities.",
+   "emoji": "📏",
+   "arabic": "قاعدة / قانون",
+   "derivatives": [
+    "rules (pl)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "stroke",
+   "part_of_speech": "noun",
+   "definition": "A stroke is a single movement of a pen or brush when you are writing or painting.",
+   "example": "The artist began with a yellow stroke on his painting.",
+   "emoji": "🖌️",
+   "arabic": "ضربة فرشاة / خطّ",
+   "derivatives": [
+    "strokes (pl)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "sunlight",
+   "part_of_speech": "noun",
+   "definition": "Sunlight is the natural light that comes from the sun.",
+   "example": "The sunlight shines through the trees.",
+   "emoji": "☀️",
+   "arabic": "ضوء الشمس",
+   "derivatives": [
+    "sunny (adj)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "traditional",
+   "part_of_speech": "adjective",
+   "definition": "When something is traditional, it is based on old-fashioned ideas.",
+   "example": "I prefer traditional furniture.",
+   "emoji": "🪑",
+   "arabic": "تقليدي",
+   "derivatives": [
+    "tradition (n)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "unlike",
+   "part_of_speech": "preposition",
+   "definition": "Unlike is used in place of \"completely different from a particular person or thing.\"",
+   "example": "Unlike his older brother, Jim is short.",
+   "emoji": "↔️",
+   "arabic": "على عكس / بخلاف",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "width",
+   "part_of_speech": "noun",
+   "definition": "Width is the distance from one side of something to the other side.",
+   "example": "The man is measuring the width of the box.",
+   "emoji": "📐",
+   "arabic": "عَرض",
+   "derivatives": [
+    "wide (adj)"
+   ],
+   "position": 20
+  }
+ ],
+ "6": [
+  {
+   "word": "anthem",
+   "part_of_speech": "noun",
+   "definition": "An anthem is a formal or religious song.",
+   "example": "Everyone sings the national anthem before the baseball game starts.",
+   "emoji": "🎶",
+   "arabic": "نشيد",
+   "derivatives": [
+    "anthems (pl)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "beyond",
+   "part_of_speech": "preposition",
+   "definition": "Beyond is used to say that one thing is more than another.",
+   "example": "The job is beyond the man's ability.",
+   "emoji": "🚀",
+   "arabic": "يتجاوز / أبعد من",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "determination",
+   "part_of_speech": "noun",
+   "definition": "Determination is what you have when you try to do something even when it is difficult.",
+   "example": "Chris is the youngest competitor, but he has the most determination.",
+   "emoji": "🥊",
+   "arabic": "عزيمة / إصرار",
+   "derivatives": [
+    "determined (adj)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "fighting",
+   "part_of_speech": "noun",
+   "definition": "Fighting is physical conflict between people or groups in a war, in the street, etc.",
+   "example": "Heavy fighting continued for days.",
+   "emoji": "⚔️",
+   "arabic": "قتال",
+   "derivatives": [
+    "fight (v)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "joint",
+   "part_of_speech": "adjective",
+   "definition": "When something is joint, it is done by or involves two or more people or groups.",
+   "example": "Mike and Joanna are joint owners of a coffee shop.",
+   "emoji": "🤝",
+   "arabic": "مشترك",
+   "derivatives": [
+    "jointly (adv)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "landing",
+   "part_of_speech": "noun",
+   "definition": "A landing is when you return to the ground or another surface after a flight or a boat ride.",
+   "example": "The man is in charge of leading the landing in the warzone.",
+   "emoji": "🛬",
+   "arabic": "إنزال / هبوط",
+   "derivatives": [
+    "land (v)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "mark",
+   "part_of_speech": "verb",
+   "definition": "To mark is to celebrate an important event or time by doing something.",
+   "example": "My grandparents are having a party to mark their 50th anniversary.",
+   "emoji": "🎉",
+   "arabic": "يُحيي ذكرى / يحتفل بـ",
+   "derivatives": [
+    "marked (past)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "mobilize",
+   "part_of_speech": "verb",
+   "definition": "To mobilize is to prepare an army to fight in a war.",
+   "example": "Thousands of soldiers were ready to mobilize for the fight.",
+   "emoji": "🪖",
+   "arabic": "يحشد (الجيش)",
+   "derivatives": [
+    "mobilization (n)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "nation",
+   "part_of_speech": "noun",
+   "definition": "A nation is a large area of land that is controlled by its own government.",
+   "example": "India is a nation that is developing rapidly.",
+   "emoji": "🗺️",
+   "arabic": "دولة / أمّة",
+   "derivatives": [
+    "national (adj)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "originally",
+   "part_of_speech": "adverb",
+   "definition": "Originally is used in place of \"in the beginning\" or \"when something first happened or began.\"",
+   "example": "This building was originally a bank.",
+   "emoji": "🏚️",
+   "arabic": "في الأصل",
+   "derivatives": [
+    "original (adj)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "outbreak",
+   "part_of_speech": "noun",
+   "definition": "An outbreak is a sudden start or increase of fighting or disease.",
+   "example": "The scientists prepared for an outbreak of a dangerous virus.",
+   "emoji": "🦠",
+   "arabic": "اندلاع / تفشٍّ",
+   "derivatives": [
+    "outbreaks (pl)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "pray",
+   "part_of_speech": "verb",
+   "definition": "To pray is to speak to God in order to ask for help or to give thanks.",
+   "example": "The girl likes to pray for world peace.",
+   "emoji": "🤲",
+   "arabic": "يدعو / يصلّي",
+   "derivatives": [
+    "prayer (n)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "prisoner",
+   "part_of_speech": "noun",
+   "definition": "A prisoner is someone who is taken by force and kept somewhere.",
+   "example": "He has been a prisoner for many years.",
+   "emoji": "⛓️",
+   "arabic": "أسير / سجين",
+   "derivatives": [
+    "prison (n)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "sacrifice",
+   "part_of_speech": "verb",
+   "definition": "To sacrifice is to give up something in order to get something you want or do something else for someone.",
+   "example": "Karen has had to sacrifice a lot for her children.",
+   "emoji": "💝",
+   "arabic": "يضحّي",
+   "derivatives": [
+    "sacrifice (n)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "silence",
+   "part_of_speech": "noun",
+   "definition": "Silence is the complete absence of sound or noise.",
+   "example": "I can only sleep in complete silence.",
+   "emoji": "🤫",
+   "arabic": "صمت / هدوء تام",
+   "derivatives": [
+    "silent (adj)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "thus",
+   "part_of_speech": "adverb",
+   "definition": "Thus is used in place of \"as a result of something that was just mentioned.\"",
+   "example": "Victor wants to lose weight; thus, he'll go on a diet and start exercising.",
+   "emoji": "➡️",
+   "arabic": "لذلك / وهكذا",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "tribute",
+   "part_of_speech": "noun",
+   "definition": "A tribute is something that you say, do, or give in order to express respect for someone.",
+   "example": "In some countries, people wear poppies as a tribute to veterans.",
+   "emoji": "🌺",
+   "arabic": "تكريم / تحيّة",
+   "derivatives": [
+    "tributes (pl)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "victory",
+   "part_of_speech": "noun",
+   "definition": "A victory is a situation in which you win a battle, game, election, or dispute.",
+   "example": "The man was thrilled with his victory.",
+   "emoji": "🏆",
+   "arabic": "نصر / فوز",
+   "derivatives": [
+    "victorious (adj)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "wild",
+   "part_of_speech": "adverb",
+   "definition": "To be wild is to be without control.",
+   "example": "Dandelions grow wild in the cracks of the streets.",
+   "emoji": "🌼",
+   "arabic": "بشكل برّي / بلا رعاية",
+   "derivatives": [
+    "wild (adj)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "wound",
+   "part_of_speech": "verb",
+   "definition": "To wound is to injure someone or something by cutting or breaking the skin.",
+   "example": "The boy knew he might wound his knees if he didn't wear pads on them.",
+   "emoji": "🩹",
+   "arabic": "يجرح",
+   "derivatives": [
+    "wound (n)"
+   ],
+   "position": 20
+  }
+ ],
+ "7": [
+  {
+   "word": "assimilate",
+   "part_of_speech": "verb",
+   "definition": "To assimilate is to adopt the ways of a new culture and fully become a part of it.",
+   "example": "When the family moves to the US they will assimilate into American culture.",
+   "emoji": "🌍",
+   "arabic": "يندمج (في ثقافة جديدة)",
+   "derivatives": [
+    "assimilation (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "attempt",
+   "part_of_speech": "noun",
+   "definition": "An attempt is an act of trying to do something, especially something difficult.",
+   "example": "This is Ben's second attempt to climb Mt. Everest.",
+   "emoji": "🏔️",
+   "arabic": "محاولة",
+   "derivatives": [
+    "attempt (v)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "case",
+   "part_of_speech": "noun",
+   "definition": "A case is an example of a particular situation or of something happening.",
+   "example": "A deposit of $1,000 is required, but in this case, we will accept half.",
+   "emoji": "📁",
+   "arabic": "حالة",
+   "derivatives": [
+    "cases (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "cease",
+   "part_of_speech": "verb",
+   "definition": "To cease is to stop doing something or to stop something happening.",
+   "example": "The rain will cease in the afternoon.",
+   "emoji": "🛑",
+   "arabic": "يتوقّف",
+   "derivatives": [
+    "ceased (past)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "danger",
+   "part_of_speech": "noun",
+   "definition": "Danger is the possibility that someone or something will be harmed, destroyed, or killed.",
+   "example": "Smoking cigarettes is a danger to health.",
+   "emoji": "⚠️",
+   "arabic": "خطر",
+   "derivatives": [
+    "dangerous (adj)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "devastating",
+   "part_of_speech": "adjective",
+   "definition": "If something is devastating, it causes great harm or damage to something or someone.",
+   "example": "The tsunami had devastating effects on the seaside village.",
+   "emoji": "🌊",
+   "arabic": "مدمِّر",
+   "derivatives": [
+    "devastate (v)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "diversity",
+   "part_of_speech": "noun",
+   "definition": "Diversity is the quality or state of having many different forms, types, ideas, etc.",
+   "example": "My company puts an emphasis on the importance of having cultural diversity.",
+   "emoji": "🧑‍🤝‍🧑",
+   "arabic": "تنوّع",
+   "derivatives": [
+    "diverse (adj)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "earthquake",
+   "part_of_speech": "noun",
+   "definition": "An earthquake is a sudden shaking of a part of the Earth's surface that often causes a lot of damage.",
+   "example": "The earthquake caused the road to crack in multiple places.",
+   "emoji": "🫨",
+   "arabic": "زلزال",
+   "derivatives": [
+    "earthquakes (pl)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "endangered",
+   "part_of_speech": "adjective",
+   "definition": "If something is endangered, it has become very rare and may eventually die out altogether.",
+   "example": "The whooping crane is an endangered species.",
+   "emoji": "🦩",
+   "arabic": "مهدَّد بالانقراض",
+   "derivatives": [
+    "endanger (v)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "extinction",
+   "part_of_speech": "noun",
+   "definition": "Extinction is when a particular animal, plant, type of person, custom, skill, etc. stops existing.",
+   "example": "The extinction of the dodo bird occurred in the 1600s.",
+   "emoji": "🦤",
+   "arabic": "انقراض",
+   "derivatives": [
+    "extinct (adj)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "forever",
+   "part_of_speech": "adverb",
+   "definition": "We use forever in place of \"for all future time\" or \"for a very long time.\"",
+   "example": "Michelle and Tanya want to be best friends forever.",
+   "emoji": "♾️",
+   "arabic": "إلى الأبد",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "generally",
+   "part_of_speech": "adverb",
+   "definition": "We use generally in place of \"in most cases\" or \"to most people.\"",
+   "example": "The suburbs are generally viewed as a good place to raise children.",
+   "emoji": "🏡",
+   "arabic": "عمومًا / غالبًا",
+   "derivatives": [
+    "general (adj)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "genocide",
+   "part_of_speech": "noun",
+   "definition": "Genocide is the deliberate murder of a whole group or race of people.",
+   "example": "As a result of the genocide, many children have been orphaned.",
+   "emoji": "🕯️",
+   "arabic": "إبادة جماعية",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "hit",
+   "part_of_speech": "verb",
+   "definition": "To hit is to affect someone or something in a harmful or dangerous way.",
+   "example": "The ship was hit by a violent storm.",
+   "emoji": "⛈️",
+   "arabic": "يضرب / يصيب",
+   "derivatives": [
+    "hit (past)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "lose",
+   "part_of_speech": "verb",
+   "definition": "To lose is to have something that is important or necessary taken from you or destroyed.",
+   "example": "The family never thought they'd lose everything to fire.",
+   "emoji": "🔥",
+   "arabic": "يخسر / يفقد",
+   "derivatives": [
+    "loss (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "native",
+   "part_of_speech": "adjective",
+   "definition": "If something is native, it refers to the place someone was born and raised.",
+   "example": "Carlos is a hero in his native country of Brazil.",
+   "emoji": "🏠",
+   "arabic": "أصلي / الأم",
+   "derivatives": [
+    "native (n)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "percent",
+   "part_of_speech": "noun",
+   "definition": "A percent is an amount that is equal to one one-hundredth of something.",
+   "example": "Liz needs to get 80 percent on her test to pass the course.",
+   "emoji": "💯",
+   "arabic": "بالمئة",
+   "derivatives": [
+    "percentage (n)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "reason",
+   "part_of_speech": "noun",
+   "definition": "A reason is a statement or fact that explains why something is the way it is, or why someone does, thinks, or says something.",
+   "example": "The reason Eric is late for work is that he forgot to set his alarm.",
+   "emoji": "❓",
+   "arabic": "سبب",
+   "derivatives": [
+    "reasons (pl)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "reference",
+   "part_of_speech": "noun",
+   "definition": "A reference is the act of referring to something or someone.",
+   "example": "My supervisor made a reference to the data I'd collected.",
+   "emoji": "📑",
+   "arabic": "إشارة / مرجع",
+   "derivatives": [
+    "refer (v)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "urban",
+   "part_of_speech": "adjective",
+   "definition": "If something is urban, it is related to towns and cities.",
+   "example": "It is common to see tall buildings in urban areas.",
+   "emoji": "🏙️",
+   "arabic": "حَضَري / مُدُني",
+   "derivatives": [],
+   "position": 20
+  }
+ ],
+ "8": [
+  {
+   "word": "burn",
+   "part_of_speech": "verb",
+   "definition": "To burn is to use something as a source of energy.",
+   "example": "Running is good exercise for people who want to burn fat and lose weight.",
+   "emoji": "🏃",
+   "arabic": "يحرق",
+   "derivatives": [
+    "burned (past)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "check",
+   "part_of_speech": "verb",
+   "definition": "To check is to ask someone whether something is correct, true, or allowed.",
+   "example": "Peter wants to check with the teacher to see if he is doing the assignment right.",
+   "emoji": "☑️",
+   "arabic": "يتأكّد / يسأل",
+   "derivatives": [
+    "check (n)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "coconut",
+   "part_of_speech": "noun",
+   "definition": "A coconut is a large brown fruit that has a hard shell and white flesh.",
+   "example": "A coconut produces a healthy oil.",
+   "emoji": "🥥",
+   "arabic": "جوز الهند",
+   "derivatives": [
+    "coconuts (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "epilepsy",
+   "part_of_speech": "noun",
+   "definition": "Epilepsy is a medical condition that affects the brain and can make someone become unconscious or unable to control their movement for a short time.",
+   "example": "The doctor diagnosed the patient with epilepsy.",
+   "emoji": "🧠",
+   "arabic": "الصَّرَع",
+   "derivatives": [
+    "epileptic (adj)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "fat",
+   "part_of_speech": "noun",
+   "definition": "Fat is an oily solid or liquid substance in food.",
+   "example": "The fat contained in salmon, avocados, and nuts is healthy.",
+   "emoji": "🥑",
+   "arabic": "دهون",
+   "derivatives": [
+    "fatty (adj)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "gain",
+   "part_of_speech": "verb",
+   "definition": "To gain is to gradually get more and more of a quality, feeling, etc.",
+   "example": "Winning the award will help Steven gain confidence.",
+   "emoji": "📈",
+   "arabic": "يكتسب",
+   "derivatives": [
+    "gain (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "glucose",
+   "part_of_speech": "noun",
+   "definition": "Glucose is a natural form of sugar that exists in plants and fruit.",
+   "example": "People with diabetes need to check their glucose levels.",
+   "emoji": "🩸",
+   "arabic": "الغلوكوز (سكّر)",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "high",
+   "part_of_speech": "adjective",
+   "definition": "When something is high, it is greater than usual in amount, number, or degree.",
+   "example": "The thermometer shows a high body temperature.",
+   "emoji": "🌡️",
+   "arabic": "مرتفع / عالٍ",
+   "derivatives": [
+    "height (n)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "keep",
+   "part_of_speech": "verb",
+   "definition": "To keep is to stay in a particular state, condition, or position.",
+   "example": "Brian needs to keep working in order to finish his project on time.",
+   "emoji": "🔄",
+   "arabic": "يواصل / يبقى",
+   "derivatives": [
+    "kept (past)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "known",
+   "part_of_speech": "adjective",
+   "definition": "If something is known, it is something that people are aware of or have discovered.",
+   "example": "Bob is known throughout the neighborhood as a burglar.",
+   "emoji": "🕵️",
+   "arabic": "معروف",
+   "derivatives": [
+    "know (v)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "liver",
+   "part_of_speech": "noun",
+   "definition": "The liver is a large organ in the body that produces bile and cleans blood.",
+   "example": "The professor showed us what the human liver looks like.",
+   "emoji": "🫀",
+   "arabic": "الكبد",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "low",
+   "part_of_speech": "adjective",
+   "definition": "If something is low, it is smaller than usual in amount, number, or degree.",
+   "example": "The temperature gets very low in the winter.",
+   "emoji": "📉",
+   "arabic": "منخفض",
+   "derivatives": [
+    "lower (v)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "management",
+   "part_of_speech": "noun",
+   "definition": "Management is the act or process of controlling and dealing with something.",
+   "example": "Practicing yoga is good for stress management.",
+   "emoji": "🧘",
+   "arabic": "إدارة / تحكّم",
+   "derivatives": [
+    "manage (v)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "metabolic",
+   "part_of_speech": "adjective",
+   "definition": "When something is metabolic, it relates to the chemical process in which plants or animals use food and water to make energy.",
+   "example": "Fish have a very high metabolic rate.",
+   "emoji": "⚡",
+   "arabic": "أيضي (متعلّق بالأيض)",
+   "derivatives": [
+    "metabolism (n)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "oil",
+   "part_of_speech": "noun",
+   "definition": "Oil is a smooth, thick liquid made from plants or some animals, and is especially in cooking.",
+   "example": "The chef put the oil in the pan and heated it up.",
+   "emoji": "🫒",
+   "arabic": "زيت",
+   "derivatives": [
+    "oily (adj)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "olive",
+   "part_of_speech": "noun",
+   "definition": "An olive is a small egg-shaped black or green fruit.",
+   "example": "I prepared a bowl of olives for my guests.",
+   "emoji": "🫒",
+   "arabic": "زيتون",
+   "derivatives": [
+    "olives (pl)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "performance",
+   "part_of_speech": "noun",
+   "definition": "Performance is how well someone or something functions, works, etc.",
+   "example": "Liam's performance in the race was not his best.",
+   "emoji": "🏅",
+   "arabic": "أداء",
+   "derivatives": [
+    "perform (v)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "powerful",
+   "part_of_speech": "adjective",
+   "definition": "If something is powerful, it has a strong effect.",
+   "example": "This perfume has a powerful scent.",
+   "emoji": "💥",
+   "arabic": "قوي",
+   "derivatives": [
+    "power (n)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "starch",
+   "part_of_speech": "noun",
+   "definition": "Starch is a substance that provides your body with energy and is found in foods such as wheat, potatoes, and rice.",
+   "example": "Pasta is high in starch.",
+   "emoji": "🍝",
+   "arabic": "نشا / نشويات",
+   "derivatives": [
+    "starchy (adj)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "summary",
+   "part_of_speech": "noun",
+   "definition": "A summary is a short statement that contains the main information about something.",
+   "example": "Cindy concluded the meeting with a summary of the project.",
+   "emoji": "📝",
+   "arabic": "ملخّص",
+   "derivatives": [
+    "summarize (v)"
+   ],
+   "position": 20
+  }
+ ],
+ "9": [
+  {
+   "word": "analytic",
+   "part_of_speech": "adjective",
+   "definition": "If something is analytic, it is related to logic and reasoning.",
+   "example": "The analytic article criticized the new plan and presented one of its own.",
+   "emoji": "🔍",
+   "arabic": "تحليلي",
+   "derivatives": [
+    "analysis (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "area",
+   "part_of_speech": "noun",
+   "definition": "An area is a reasonably large place.",
+   "example": "He was very familiar with the local area.",
+   "emoji": "📍",
+   "arabic": "منطقة",
+   "derivatives": [
+    "areas (pl)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "bachelor",
+   "part_of_speech": "noun",
+   "definition": "A bachelor is an unmarried man.",
+   "example": "Since he was a bachelor, Jason did his shopping by himself.",
+   "emoji": "🧑",
+   "arabic": "أعزب",
+   "derivatives": [
+    "bachelors (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "cognitive",
+   "part_of_speech": "adjective",
+   "definition": "If something is cognitive, it is related to learning and knowing things.",
+   "example": "After her physical examination, her cognitive skills were tested.",
+   "emoji": "🧠",
+   "arabic": "إدراكي / معرفي",
+   "derivatives": [
+    "cognition (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "collision",
+   "part_of_speech": "noun",
+   "definition": "A collision is the act of two things hitting into each other.",
+   "example": "The collision between the two cars created a loud noise.",
+   "emoji": "💥",
+   "arabic": "تصادم",
+   "derivatives": [
+    "collide (v)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "competent",
+   "part_of_speech": "adjective",
+   "definition": "If someone is competent, they are able to think or act successfully.",
+   "example": "Competent employees are much better than unknowledgeable ones.",
+   "emoji": "👍",
+   "arabic": "كفء",
+   "derivatives": [
+    "competence (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "diploma",
+   "part_of_speech": "noun",
+   "definition": "A diploma is a certificate proving that someone has completed their studies.",
+   "example": "After four years of college, Mary finally had a diploma.",
+   "emoji": "📜",
+   "arabic": "شهادة / دبلوم",
+   "derivatives": [
+    "diplomas (pl)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "excel",
+   "part_of_speech": "verb",
+   "definition": "To excel at a subject or activity means to be very good at it.",
+   "example": "Jenny excels at playing the piano.",
+   "emoji": "🎹",
+   "arabic": "يتفوّق",
+   "derivatives": [
+    "excellent (adj)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "geology",
+   "part_of_speech": "noun",
+   "definition": "Geology is the study of the Earth's natural structures and how they change.",
+   "example": "Because he studied geology, he knew how the mountains were formed.",
+   "emoji": "🪨",
+   "arabic": "الجيولوجيا (علم الأرض)",
+   "derivatives": [
+    "geologist (n)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "integral",
+   "part_of_speech": "adjective",
+   "definition": "Something that is integral is an important part of the whole.",
+   "example": "She is an integral member of our team.",
+   "emoji": "🧩",
+   "arabic": "أساسي / لا يتجزّأ",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "intellect",
+   "part_of_speech": "noun",
+   "definition": "An intellect is a person's ability to understand things easily.",
+   "example": "She was known for her quick and strong intellect as well as her beauty.",
+   "emoji": "💡",
+   "arabic": "عقل / ذكاء",
+   "derivatives": [
+    "intellectual (adj)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "job",
+   "part_of_speech": "noun",
+   "definition": "Your job is the work you do to earn money.",
+   "example": "He now has a high-paying job.",
+   "emoji": "💼",
+   "arabic": "وظيفة / عمل",
+   "derivatives": [
+    "jobs (pl)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "keen",
+   "part_of_speech": "adjective",
+   "definition": "If someone is keen, they are intelligent.",
+   "example": "Only a keen student could have solved that math problem.",
+   "emoji": "🤓",
+   "arabic": "ذكي / حادّ الذهن",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "minimum",
+   "part_of_speech": "adjective",
+   "definition": "The minimum is the smallest amount.",
+   "example": "What is the minimum temperature in winter in this area?",
+   "emoji": "⬇️",
+   "arabic": "الحدّ الأدنى / أقلّ",
+   "derivatives": [
+    "minimum (n)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "psychology",
+   "part_of_speech": "noun",
+   "definition": "Psychology involves the study of how the brain affects our thought and actions.",
+   "example": "The psychology of seeing is a fascinating subject.",
+   "emoji": "🧑‍⚕️",
+   "arabic": "علم النفس",
+   "derivatives": [
+    "psychologist (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "radioactive",
+   "part_of_speech": "adjective",
+   "definition": "If something is radioactive, then it lets out, or is related to, radiation.",
+   "example": "Radioactive states can be very bad for anyone's health.",
+   "emoji": "☢️",
+   "arabic": "مُشِعّ",
+   "derivatives": [
+    "radiation (n)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "relativity",
+   "part_of_speech": "noun",
+   "definition": "Relativity is a set of ideas about time and space developed by Albert Einstein.",
+   "example": "Relativity teaches that light travels at the same speed throughout the universe.",
+   "emoji": "🌌",
+   "arabic": "النظرية النسبية",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "sociology",
+   "part_of_speech": "noun",
+   "definition": "Sociology is the study of human society, its organizations, and problems.",
+   "example": "Sociology teaches that people's problems are a result of their society.",
+   "emoji": "👥",
+   "arabic": "علم الاجتماع",
+   "derivatives": [
+    "sociologist (n)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "theoretical",
+   "part_of_speech": "adjective",
+   "definition": "If something is theoretical, it is based on theory rather than experience.",
+   "example": "His conclusion was only theoretical and not meant to be publicized.",
+   "emoji": "📐",
+   "arabic": "نظري",
+   "derivatives": [
+    "theory (n)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "weak",
+   "part_of_speech": "adjective",
+   "definition": "If someone is weak, they are not strong and healthy.",
+   "example": "She is still weak after the illness.",
+   "emoji": "🤒",
+   "arabic": "ضعيف",
+   "derivatives": [
+    "weakness (n)"
+   ],
+   "position": 20
+  }
+ ],
+ "10": [
+  {
+   "word": "administrator",
+   "part_of_speech": "noun",
+   "definition": "An administrator is a person who controls a business, company, or organization.",
+   "example": "Everyone in the store did whatever the administrator asked them to do.",
+   "emoji": "🧑‍💼",
+   "arabic": "مدير / مسؤول إداري",
+   "derivatives": [
+    "administration (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "affluent",
+   "part_of_speech": "adjective",
+   "definition": "If someone is affluent, they are wealthy.",
+   "example": "People in the city are usually more affluent than people in the country.",
+   "emoji": "💰",
+   "arabic": "ثريّ",
+   "derivatives": [
+    "affluence (n)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "audit",
+   "part_of_speech": "verb",
+   "definition": "To audit means to inspect financial records from a person or business.",
+   "example": "The government usually audits companies that report lower than usual incomes.",
+   "emoji": "🧾",
+   "arabic": "يدقّق الحسابات",
+   "derivatives": [
+    "audit (n)",
+    "auditor (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "automate",
+   "part_of_speech": "verb",
+   "definition": "To automate something means to have machines or computers do the work.",
+   "example": "When the bank automated, it started installing ATM machines.",
+   "emoji": "🤖",
+   "arabic": "يُؤتمِت (يجعل الآلات تعمل)",
+   "derivatives": [
+    "automation (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "bribe",
+   "part_of_speech": "verb",
+   "definition": "To bribe someone means to illegally persuade them for a favor with money.",
+   "example": "The judge was bribed so that she would set the suspect free.",
+   "emoji": "💵",
+   "arabic": "يرشو",
+   "derivatives": [
+    "bribe (n)",
+    "bribery (n)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "corrupt",
+   "part_of_speech": "adjective",
+   "definition": "If someone is corrupt, they break the law for money or fame.",
+   "example": "The corrupt policemen didn't arrest the man because he gave them money.",
+   "emoji": "🦹",
+   "arabic": "فاسد",
+   "derivatives": [
+    "corruption (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "dispose",
+   "part_of_speech": "verb",
+   "definition": "To dispose of something means to get rid of it.",
+   "example": "He disposed of the can by throwing it into the recycle bin.",
+   "emoji": "🗑️",
+   "arabic": "يتخلّص من",
+   "derivatives": [
+    "disposal (n)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "headquarters",
+   "part_of_speech": "noun",
+   "definition": "A headquarters is a building where the bosses of a company work.",
+   "example": "He took the long route to the headquarters because it was a nice day.",
+   "emoji": "🏢",
+   "arabic": "المقرّ الرئيسي",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "incentive",
+   "part_of_speech": "noun",
+   "definition": "An incentive is what makes a person want to do something.",
+   "example": "The chance of winning a prize was an incentive to get people to play the game.",
+   "emoji": "🎁",
+   "arabic": "حافز",
+   "derivatives": [
+    "incentives (pl)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "infrastructure",
+   "part_of_speech": "noun",
+   "definition": "An infrastructure is a collection of services needed to run a society or business.",
+   "example": "Power lines are important parts of a city's infrastructure.",
+   "emoji": "🗼",
+   "arabic": "البنية التحتية",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "legislate",
+   "part_of_speech": "verb",
+   "definition": "To legislate means to make laws.",
+   "example": "Senators have to legislate fairly so most people will enjoy the benefits.",
+   "emoji": "⚖️",
+   "arabic": "يُشرِّع (يسنّ القوانين)",
+   "derivatives": [
+    "legislation (n)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "legitimate",
+   "part_of_speech": "adjective",
+   "definition": "If something is legitimate, then it is acceptable according to the law.",
+   "example": "She found a legitimate plan to raise extra funds for her vacation.",
+   "emoji": "✅",
+   "arabic": "قانوني / مشروع",
+   "derivatives": [
+    "legitimately (adv)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "manipulate",
+   "part_of_speech": "verb",
+   "definition": "To manipulate something means to skillfully or unfairly control or affect it.",
+   "example": "The doctor manipulated the data to make it look like the cure was working.",
+   "emoji": "🎭",
+   "arabic": "يتلاعب بـ",
+   "derivatives": [
+    "manipulation (n)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "merchandise",
+   "part_of_speech": "noun",
+   "definition": "Merchandise is goods ready to be purchased or sold.",
+   "example": "The store added more merchandise because there were more shoppers.",
+   "emoji": "📦",
+   "arabic": "بضائع / سلع",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "retail",
+   "part_of_speech": "noun",
+   "definition": "Retail is the activity of selling goods to the public, often for personal use.",
+   "example": "Although cheap to make, once a t-shirt reaches retail, it costs ten times as much.",
+   "emoji": "🏪",
+   "arabic": "البيع بالتجزئة",
+   "derivatives": [
+    "retailer (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "revenue",
+   "part_of_speech": "noun",
+   "definition": "Revenue is the income made by a company.",
+   "example": "The new products really increased the business's monthly revenue.",
+   "emoji": "📊",
+   "arabic": "إيرادات / دخل",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "rubbish",
+   "part_of_speech": "noun",
+   "definition": "Rubbish is trash or waste.",
+   "example": "The floor around the garbage can was covered with all kinds of rubbish.",
+   "emoji": "🚮",
+   "arabic": "قمامة / نفايات",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "subsidy",
+   "part_of_speech": "noun",
+   "definition": "A subsidy is money given by the government to companies to assist them.",
+   "example": "The official gave the company a subsidy so it could open two new factories.",
+   "emoji": "🏭",
+   "arabic": "دعم حكومي / إعانة",
+   "derivatives": [
+    "subsidize (v)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "transaction",
+   "part_of_speech": "noun",
+   "definition": "A transaction is an act of buying or selling something.",
+   "example": "Because the clerk was new at the job, the simple transaction took a long time.",
+   "emoji": "💳",
+   "arabic": "معاملة (بيع أو شراء)",
+   "derivatives": [
+    "transact (v)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "violate",
+   "part_of_speech": "verb",
+   "definition": "To violate a law, rule, or agreement means to break it.",
+   "example": "I was given a ticket because the policeman said I violated a traffic law.",
+   "emoji": "🚫",
+   "arabic": "يخالف / ينتهك",
+   "derivatives": [
+    "violation (n)"
+   ],
+   "position": 20
+  }
  ]
 }

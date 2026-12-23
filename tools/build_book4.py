@@ -49,7 +49,8 @@ def exercises(sections: list[dict]) -> list[dict]:
             if sec["type"] == "write":  # [text, answer] or [text, answer, own bank]
                 text, ans = it[0], it[1]
                 bank = it[2] if len(it) > 2 else sec["bank"]
-                items.append({"type": "write", "text": text, "answers": [ans], "bank": bank})
+                answers = ans if isinstance(ans, list) else [ans]  # word parts: [whole word, part]
+                items.append({"type": "write", "text": text, "answers": answers, "bank": bank})
             elif sec["type"] == "pick2":  # [four words, [i, j]]
                 opts, ans = it
                 items.append({"type": "pick2", "options": opts, "answer": ans})
