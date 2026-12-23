@@ -9960,5 +9960,442 @@
     ]
    }
   ]
+ },
+ "29": {
+  "unit": 29,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>What is needed to subsist?</b>",
+      "options": [
+       "Rainy weather",
+       "Clean water",
+       "Fast cars",
+       "The internet"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is someone penalized for?</b>",
+      "options": [
+       "Falling in love",
+       "Winning a race",
+       "An invention",
+       "Breaking the law"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does a business owner justify?</b>",
+      "options": [
+       "Her house",
+       "Her decisions",
+       "Her workers",
+       "Her family"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which one of these uses a product made from petroleum?</b>",
+      "options": [
+       "A sandwich",
+       "A telephone",
+       "An automobile",
+       "A cow"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>What releases fumes?</b>",
+      "options": [
+       "An old truck",
+       "A baby cat",
+       "A tired worker",
+       "A bicycle"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "This will be successful, ___ evidence to the contrary.",
+      "answers": [
+       "notwithstanding"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The inventor of the machine got a(n) ___.",
+      "answers": [
+       "patent"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The dramatic increase of people into the city led to ___.",
+      "answers": [
+       "overpopulation"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It is the most important problem in the human services ___.",
+      "answers": [
+       "sector"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The mother was worried that her child's bad behavior was ___.",
+      "answers": [
+       "habitual"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The volcanic ___ was the most beautiful part of the country.",
+      "answers": [
+       "region"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The factory produced 5000 computers a day as ___.",
+      "answers": [
+       "output"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "But the machines used to make them also let out harmful ___.",
+      "answers": [
+       "fumes"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The country prepared tons of different materials to ___.",
+      "answers": [
+       "export"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "However, some of the materials were just ___.",
+      "answers": [
+       "scraps"
+      ],
+      "bank": [
+       "fumes",
+       "habitual",
+       "scraps",
+       "notwithstanding",
+       "region",
+       "overpopulation",
+       "patent",
+       "export",
+       "output",
+       "sector"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The best theory was the one that was a <u>combination</u> of all the scientist's ideas. → ___",
+      "answers": [
+       "synthesis"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When the power went out, he was forced to <u>stop or delay progress on</u> his project. → ___",
+      "answers": [
+       "suspend"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The brothers <u>believe along with other people</u> to the opinion that socialism is best. → ___",
+      "answers": [
+       "subscribe"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The chemist demonstrated the <u>change into a different form</u> of liquid water into gas. → ___",
+      "answers": [
+       "conversion"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the tornado, it was difficult for the family to <u>have the food and money needed to live</u>. → ___",
+      "answers": [
+       "subsist"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The mechanic yelled when he stepped on the sharp <u>small amount</u> of metal. → ___",
+      "answers": [
+       "scrap"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We'll have to <u>postpone</u> our vacation until next month. → ___",
+      "answers": [
+       "defer"
+      ],
+      "bank": [
+       "synthesis",
+       "suspend",
+       "subscribe",
+       "conversion",
+       "subsist",
+       "scrap",
+       "defer"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to send abroad</b>",
+      "options": [
+       "subscribe",
+       "keep",
+       "export",
+       "extinct"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to delay</b>",
+      "options": [
+       "cram",
+       "defer",
+       "sector",
+       "output"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to punish</b>",
+      "options": [
+       "pollute",
+       "penalize",
+       "push",
+       "patent"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to stop</b>",
+      "options": [
+       "slip",
+       "fume",
+       "propose",
+       "suspend"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to over stuff</b>",
+      "options": [
+       "abide",
+       "cram",
+       "subsist",
+       "grip"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
  }
 }

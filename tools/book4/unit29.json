@@ -1,0 +1,590 @@
+{
+ "unit": 29,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 29, book pages 176-181",
+ "words": [
+  {
+   "word": "conversion",
+   "part_of_speech": "noun",
+   "definition": "Conversion is the act of changing something into a different state or form.",
+   "example": "The city discussed the conversion of the parking lot into a skateboard park.",
+   "emoji": "🔄",
+   "arabic": "تحويل",
+   "derivatives": [
+    "convert (v)"
+   ]
+  },
+  {
+   "word": "cram",
+   "part_of_speech": "verb",
+   "definition": "To cram things means to put them into a place that can barely contain them.",
+   "example": "He crammed all of his shirts into the top drawer of the dresser.",
+   "emoji": "🧳",
+   "arabic": "يحشر / يكدّس",
+   "derivatives": [
+    "crammed (past)"
+   ]
+  },
+  {
+   "word": "defer",
+   "part_of_speech": "verb",
+   "definition": "To defer means to arrange for an action to happen at a later time.",
+   "example": "The girl was very sleepy, so she chose to defer her bath until morning.",
+   "emoji": "⏳",
+   "arabic": "يؤجّل",
+   "derivatives": []
+  },
+  {
+   "word": "export",
+   "part_of_speech": "verb",
+   "definition": "To export products means to sell them to other countries.",
+   "example": "The United States exports many cereals and grains.",
+   "emoji": "🚢",
+   "arabic": "يصدّر",
+   "derivatives": [
+    "exports (n)"
+   ]
+  },
+  {
+   "word": "fume",
+   "part_of_speech": "noun",
+   "definition": "Fumes are unhealthy smoke and gases that are made by fires or chemicals.",
+   "example": "The engine put unpleasant, black fumes into the air.",
+   "emoji": "💨",
+   "arabic": "دخان / أبخرة ضارّة",
+   "derivatives": [
+    "fumes (pl)"
+   ]
+  },
+  {
+   "word": "habitual",
+   "part_of_speech": "adjective",
+   "definition": "When something is habitual, it is a behavior that a person usually does or has.",
+   "example": "The man was a habitual liar who was incapable of being honest with anyone.",
+   "emoji": "🔁",
+   "arabic": "معتاد / متكرّر",
+   "derivatives": [
+    "habit (n)"
+   ]
+  },
+  {
+   "word": "justify",
+   "part_of_speech": "verb",
+   "definition": "To justify something means to show or prove that it is necessary.",
+   "example": "The government tried to justify its decision to bring the country into a war.",
+   "emoji": "⚖️",
+   "arabic": "يبرّر",
+   "derivatives": []
+  },
+  {
+   "word": "notwithstanding",
+   "part_of_speech": "preposition",
+   "definition": "We use notwithstanding when we want to show that, although something has been done, it is not enough. A similar term is \"in spite of\".",
+   "example": "Notwithstanding your objections, we have decided to move forward with the project.",
+   "emoji": "↪️",
+   "arabic": "على الرغم من",
+   "derivatives": []
+  },
+  {
+   "word": "output",
+   "part_of_speech": "noun",
+   "definition": "Output is the amount of something that a person or thing produces.",
+   "example": "The boss hired more workers to increase the factory's output of products.",
+   "emoji": "🏭",
+   "arabic": "إنتاج / ناتج",
+   "derivatives": []
+  },
+  {
+   "word": "overpopulation",
+   "part_of_speech": "noun",
+   "definition": "Overpopulation is the state of having too many people in an area.",
+   "example": "The organization is concerned with the overpopulation of the world.",
+   "emoji": "👥",
+   "arabic": "الاكتظاظ السكاني",
+   "derivatives": []
+  },
+  {
+   "word": "patent",
+   "part_of_speech": "noun",
+   "definition": "A patent is a right to be the only person allowed to make or sell a new product.",
+   "example": "He quickly established a patent for his brilliant invention.",
+   "emoji": "📜",
+   "arabic": "براءة اختراع",
+   "derivatives": [
+    "patents (pl)"
+   ]
+  },
+  {
+   "word": "penalize",
+   "part_of_speech": "verb",
+   "definition": "To penalize someone means to punish him or her.",
+   "example": "The team was penalized when they broke the rules.",
+   "emoji": "🟥",
+   "arabic": "يعاقب",
+   "derivatives": [
+    "penalized (past)"
+   ]
+  },
+  {
+   "word": "petroleum",
+   "part_of_speech": "noun",
+   "definition": "Petroleum is a liquid natural resource from which many fuels are made.",
+   "example": "The petroleum at that factory is used to make gasoline.",
+   "emoji": "🛢️",
+   "arabic": "النفط",
+   "derivatives": []
+  },
+  {
+   "word": "region",
+   "part_of_speech": "noun",
+   "definition": "A region is a large area of land usually based on some common feature.",
+   "example": "This is the wheat-growing region of the country.",
+   "emoji": "🗺️",
+   "arabic": "منطقة / إقليم",
+   "derivatives": []
+  },
+  {
+   "word": "scrap",
+   "part_of_speech": "noun",
+   "definition": "A scrap of something is a small amount of it.",
+   "example": "Chris liked to use many scraps of paper when thinking up ideas.",
+   "emoji": "📄",
+   "arabic": "قصاصة / فُتات",
+   "derivatives": [
+    "scraps (pl)"
+   ]
+  },
+  {
+   "word": "sector",
+   "part_of_speech": "noun",
+   "definition": "A sector is a part of a country's economy in a specific type of industry.",
+   "example": "We learned about just a few of the factories within the manufacturing sector.",
+   "emoji": "🏢",
+   "arabic": "قطاع",
+   "derivatives": [
+    "sectors (pl)"
+   ]
+  },
+  {
+   "word": "subscribe",
+   "part_of_speech": "verb",
+   "definition": "To subscribe to something is to agree with it.",
+   "example": "She subscribed to the view that musical education should be taught in schools.",
+   "emoji": "👍",
+   "arabic": "يؤيّد / يتبنّى (رأيًا)",
+   "derivatives": [
+    "subscribing (v)"
+   ]
+  },
+  {
+   "word": "subsist",
+   "part_of_speech": "verb",
+   "definition": "To subsist means to have the food, water, and money needed to stay alive.",
+   "example": "Some people are forced to subsist on only a few dollars a month.",
+   "emoji": "🍞",
+   "arabic": "يعيش على / يقتات",
+   "derivatives": []
+  },
+  {
+   "word": "suspend",
+   "part_of_speech": "verb",
+   "definition": "To suspend something means to delay or stop it from happening for a while.",
+   "example": "The oil company suspended production until it was sure the factory was safe.",
+   "emoji": "⏸️",
+   "arabic": "يعلّق / يوقف مؤقتًا",
+   "derivatives": [
+    "suspended (past)"
+   ]
+  },
+  {
+   "word": "synthesis",
+   "part_of_speech": "noun",
+   "definition": "A synthesis is a combination of different ideas or styles.",
+   "example": "The band's music was a synthesis of many different musical genres.",
+   "emoji": "🧩",
+   "arabic": "مزيج / تركيب",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Preparing for Future",
+  "paragraphs": [
+   "[Overpopulation] is a big problem in every [region] of the world today. Too many people are [crammed] into cities and towns around the globe. Earth's population is about 6.5 billion people. This number is growing every day. [Notwithstanding] improvements in birth control, in just 50 years, the population will be almost 9 billion.",
+   "Many people worry that the Earth won't have enough resources to support so many people. One major reason for this is that wasting resources and polluting have become [habitual] behaviors. Industrial [output] results in polluting the air with dangerous [fumes]. Also, cars and machines waste important natural resources like oil and water. It's possible that the Earth may become so damaged that it cannot support a large population of humans.",
+   "Another issue is the lack of useful land for cultivating crops. Even today, many people [subsist] on mere [scraps] of food and little water. In 50 years, many experts worry that huge numbers of people will starve to death. So, what is being done to prepare for the future?",
+   "People are realizing they can no longer [justify] their wasteful behavior or [defer] action to fix it. Many car companies already have [patents] for very efficient cars. Such cars waste no resources and produce no pollution. A [conversion] to clean cars means that [petroleum] can be saved for the future. In addition, the environmental [sectors] of many governments are setting strict rules for industries that pollute too much. If companies do not keep to these standards, they are [penalized] with higher taxes. In some cases, their operations might be [suspended] altogether.",
+   "Food is also an issue that is being tackled. Many countries are now [subscribing] to the point of view that immediate action is needed. They are determining ways to [export] goods to people in need, so that no one goes hungry. Experts will continue to come up with ideas for the future, and a [synthesis] of these ideas will help to support the growing population."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Because of overpopulation, too many people are crammed into cities and towns.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The environmental sectors of many governments are deferring strict standards.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Some car companies have patents for clean efficient vehicles.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A conversion to clean cars means petroleum can be used right now for people.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Companies that don't keep to standards are penalized or their operations might be suspended.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Dealing with problems from overpopulation",
+     "Methods to reduce waste and pollution",
+     "Designing new kinds of cars",
+     "Finding ways to grow enough food"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What vehicles do companies have patents for in the passage?",
+    "opts": [
+     "Very efficient cars that waste no resources and produce no pollution",
+     "Fast racing cars",
+     "Large trucks for exporting food",
+     "Cheap cars that use more petroleum"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What point of view are many countries subscribing to?",
+    "opts": [
+     "That immediate action is needed",
+     "That nothing can be done",
+     "That the problem is not real",
+     "That action can wait 50 years"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'defer' means:",
+    "opts": [
+     "to arrange for an action to happen later",
+     "to punish",
+     "to sell abroad",
+     "to agree with"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'scraps' of food are:",
+    "opts": [
+     "small amounts of food",
+     "large meals",
+     "exported goods",
+     "fresh crops"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "What is needed to subsist?",
+     [
+      "Rainy weather",
+      "Clean water",
+      "Fast cars",
+      "The internet"
+     ],
+     1
+    ],
+    [
+     "What is someone penalized for?",
+     [
+      "Falling in love",
+      "Winning a race",
+      "An invention",
+      "Breaking the law"
+     ],
+     3
+    ],
+    [
+     "What does a business owner justify?",
+     [
+      "Her house",
+      "Her decisions",
+      "Her workers",
+      "Her family"
+     ],
+     1
+    ],
+    [
+     "Which one of these uses a product made from petroleum?",
+     [
+      "A sandwich",
+      "A telephone",
+      "An automobile",
+      "A cow"
+     ],
+     2
+    ],
+    [
+     "What releases fumes?",
+     [
+      "An old truck",
+      "A baby cat",
+      "A tired worker",
+      "A bicycle"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "fumes",
+    "habitual",
+    "scraps",
+    "notwithstanding",
+    "region",
+    "overpopulation",
+    "patent",
+    "export",
+    "output",
+    "sector"
+   ],
+   "items": [
+    [
+     "This will be successful, ___ evidence to the contrary.",
+     "notwithstanding"
+    ],
+    [
+     "The inventor of the machine got a(n) ___.",
+     "patent"
+    ],
+    [
+     "The dramatic increase of people into the city led to ___.",
+     "overpopulation"
+    ],
+    [
+     "It is the most important problem in the human services ___.",
+     "sector"
+    ],
+    [
+     "The mother was worried that her child's bad behavior was ___.",
+     "habitual"
+    ],
+    [
+     "The volcanic ___ was the most beautiful part of the country.",
+     "region"
+    ],
+    [
+     "The factory produced 5000 computers a day as ___.",
+     "output"
+    ],
+    [
+     "But the machines used to make them also let out harmful ___.",
+     "fumes"
+    ],
+    [
+     "The country prepared tons of different materials to ___.",
+     "export"
+    ],
+    [
+     "However, some of the materials were just ___.",
+     "scraps"
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "synthesis",
+    "suspend",
+    "subscribe",
+    "conversion",
+    "subsist",
+    "scrap",
+    "defer"
+   ],
+   "items": [
+    [
+     "The best theory was the one that was a <u>combination</u> of all the scientist's ideas. → ___",
+     "synthesis"
+    ],
+    [
+     "When the power went out, he was forced to <u>stop or delay progress on</u> his project. → ___",
+     "suspend"
+    ],
+    [
+     "The brothers <u>believe along with other people</u> to the opinion that socialism is best. → ___",
+     "subscribe"
+    ],
+    [
+     "The chemist demonstrated the <u>change into a different form</u> of liquid water into gas. → ___",
+     "conversion"
+    ],
+    [
+     "After the tornado, it was difficult for the family to <u>have the food and money needed to live</u>. → ___",
+     "subsist"
+    ],
+    [
+     "The mechanic yelled when he stepped on the sharp <u>small amount</u> of metal. → ___",
+     "scrap"
+    ],
+    [
+     "We'll have to <u>postpone</u> our vacation until next month. → ___",
+     "defer"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the word that fits the definition.",
+   "type": "choice",
+   "items": [
+    [
+     "to send abroad",
+     [
+      "subscribe",
+      "keep",
+      "export",
+      "extinct"
+     ],
+     2
+    ],
+    [
+     "to delay",
+     [
+      "cram",
+      "defer",
+      "sector",
+      "output"
+     ],
+     1
+    ],
+    [
+     "to punish",
+     [
+      "pollute",
+      "penalize",
+      "push",
+      "patent"
+     ],
+     1
+    ],
+    [
+     "to stop",
+     [
+      "slip",
+      "fume",
+      "propose",
+      "suspend"
+     ],
+     3
+    ],
+    [
+     "to over stuff",
+     [
+      "abide",
+      "cram",
+      "subsist",
+      "grip"
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Overpopulation is a big problem in every region of the world today.": "الاكتظاظ السكاني مشكلة كبيرة اليوم في كل منطقة من العالم.",
+  "Too many people are crammed into cities and towns around the globe.": "فأعداد هائلة من الناس محشورة في المدن والبلدات حول العالم.",
+  "Earth's population is about 6.5 billion people.": "يبلغ عدد سكان الأرض نحو 6.5 مليار نسمة.",
+  "This number is growing every day.": "وهذا العدد يزداد كل يوم.",
+  "Notwithstanding improvements in birth control, in just 50 years, the population will be almost 9 billion.": "وعلى الرغم من التحسّن في تنظيم النسل، سيصل عدد السكان خلال خمسين عامًا فقط إلى قرابة 9 مليارات.",
+  "Many people worry that the Earth won't have enough resources to support so many people.": "يخشى كثيرون ألّا تملك الأرض موارد كافية لإعالة هذا العدد الكبير من البشر.",
+  "One major reason for this is that wasting resources and polluting have become habitual behaviors.": "ومن الأسباب الرئيسية لذلك أن هدر الموارد والتلويث صارا سلوكين معتادين.",
+  "Industrial output results in polluting the air with dangerous fumes.": "فالإنتاج الصناعي يلوّث الهواء بأبخرة خطيرة.",
+  "Also, cars and machines waste important natural resources like oil and water.": "كما تهدر السيارات والآلات موارد طبيعية مهمّة كالنفط والماء.",
+  "It's possible that the Earth may become so damaged that it cannot support a large population of humans.": "ومن الممكن أن تتضرّر الأرض إلى حدّ لا تستطيع معه إعالة عدد كبير من البشر.",
+  "Another issue is the lack of useful land for cultivating crops.": "وثمّة مشكلة أخرى هي قلّة الأراضي الصالحة لزراعة المحاصيل.",
+  "Even today, many people subsist on mere scraps of food and little water.": "فحتى اليوم يعيش كثيرون على فُتات من الطعام وقليل من الماء.",
+  "In 50 years, many experts worry that huge numbers of people will starve to death.": "ويخشى كثير من الخبراء أن يموت أعداد هائلة من الناس جوعًا بعد خمسين عامًا.",
+  "So, what is being done to prepare for the future?": "فما الذي يُفعل للاستعداد للمستقبل؟",
+  "People are realizing they can no longer justify their wasteful behavior or defer action to fix it.": "بدأ الناس يدركون أنهم لم يعودوا قادرين على تبرير سلوكهم المُسرف أو تأجيل العمل على إصلاحه.",
+  "Many car companies already have patents for very efficient cars.": "فكثير من شركات السيارات تملك بالفعل براءات اختراع لسيارات عالية الكفاءة.",
+  "Such cars waste no resources and produce no pollution.": "وهذه السيارات لا تهدر الموارد ولا تُنتج تلوّثًا.",
+  "A conversion to clean cars means that petroleum can be saved for the future.": "والتحوّل إلى السيارات النظيفة يعني إمكان ادّخار النفط للمستقبل.",
+  "In addition, the environmental sectors of many governments are setting strict rules for industries that pollute too much.": "إضافة إلى ذلك، تضع القطاعات البيئية في حكومات كثيرة قواعد صارمة للصناعات شديدة التلويث.",
+  "If companies do not keep to these standards, they are penalized with higher taxes.": "وإذا لم تلتزم الشركات بهذه المعايير، تُعاقَب بضرائب أعلى.",
+  "In some cases, their operations might be suspended altogether.": "وفي بعض الحالات قد تُوقَف أعمالها كليًا.",
+  "Food is also an issue that is being tackled.": "والغذاء أيضًا مسألة يجري التصدّي لها.",
+  "Many countries are now subscribing to the point of view that immediate action is needed.": "فكثير من الدول تتبنّى الآن الرأي القائل بضرورة التحرّك الفوري.",
+  "They are determining ways to export goods to people in need, so that no one goes hungry.": "وهي تحدّد طرقًا لتصدير البضائع إلى المحتاجين، كي لا يجوع أحد.",
+  "Experts will continue to come up with ideas for the future, and a synthesis of these ideas will help to support the growing population.": "وسيواصل الخبراء طرح الأفكار للمستقبل، ومزيج هذه الأفكار سيساعد على إعالة السكان المتزايدين.",
+  "True or false: Because of overpopulation, too many people are crammed into cities and towns.": "صح أم خطأ: بسبب الاكتظاظ السكاني، أعداد هائلة من الناس محشورة في المدن والبلدات.",
+  "True or false: The environmental sectors of many governments are deferring strict standards.": "صح أم خطأ: القطاعات البيئية في حكومات كثيرة تؤجّل المعايير الصارمة.",
+  "True or false: Some car companies have patents for clean efficient vehicles.": "صح أم خطأ: بعض شركات السيارات تملك براءات اختراع لمركبات نظيفة عالية الكفاءة.",
+  "True or false: A conversion to clean cars means petroleum can be used right now for people.": "صح أم خطأ: التحوّل إلى السيارات النظيفة يعني أن النفط يمكن أن يستخدمه الناس الآن.",
+  "True or false: Companies that don't keep to standards are penalized or their operations might be suspended.": "صح أم خطأ: الشركات التي لا تلتزم بالمعايير تُعاقَب أو قد تُوقَف أعمالها.",
+  "What vehicles do companies have patents for in the passage?": "بحسب النص، لأيّ مركبات تملك الشركات براءات اختراع؟",
+  "What point of view are many countries subscribing to?": "ما الرأي الذي تتبنّاه دول كثيرة؟",
+  "In the story, the word 'defer' means:": "في القصة، كلمة «defer» تعني:",
+  "In the story, 'scraps' of food are:": "في القصة، «scraps» من الطعام هي:",
+  "Circle the answer that best fits the question.": "ضع دائرة حول الجواب الأنسب للسؤال.",
+  "What is needed to subsist?": "ما الذي يلزم للعيش «subsist»؟",
+  "What is someone penalized for?": "على ماذا يُعاقَب «penalized» الشخص؟",
+  "What does a business owner justify?": "ماذا تبرّر «justify» صاحبة العمل؟",
+  "Which one of these uses a product made from petroleum?": "أيّ هذه يستخدم منتجًا مصنوعًا من النفط «petroleum»؟",
+  "What releases fumes?": "ما الذي يُطلق أبخرة «fumes»؟",
+  "This will be successful, ... evidence to the contrary.": "سينجح هذا، ... الأدلّة المخالفة.",
+  "The inventor of the machine got a ....": "حصل مخترع الآلة على ... .",
+  "The dramatic increase of people into the city led to ....": "أدّت الزيادة الكبيرة في عدد القادمين إلى المدينة إلى ... .",
+  "It is the most important problem in the human services ....": "إنها أهمّ مشكلة في ... الخدمات الإنسانية.",
+  "The mother was worried that her child's bad behavior was ....": "كانت الأم قلقة من أن سلوك طفلها السيّئ صار ... .",
+  "The volcanic ... was the most beautiful part of the country.": "كانت ... البركانية أجمل جزء في البلد.",
+  "The factory produced 5000 computers a day as ....": "كان المصنع يُنتج 5000 حاسوب يوميًا ... له.",
+  "But the machines used to make them also let out harmful ....": "لكن الآلات المستخدمة في صنعها كانت تُطلق أيضًا ... ضارّة.",
+  "The country prepared tons of different materials to ....": "جهّزت الدولة أطنانًا من المواد المختلفة لـ... .",
+  "However, some of the materials were just ....": "لكن بعض المواد كانت مجرّد ... .",
+  "The best theory was the one that was a combination of all the scientist's ideas. → ...": "أفضل نظرية كانت تلك التي جمعت كل أفكار العالِم. ← ...",
+  "When the power went out, he was forced to stop or delay progress on his project. → ...": "عندما انقطعت الكهرباء، اضطرّ إلى إيقاف العمل على مشروعه مؤقتًا. ← ...",
+  "The brothers believe along with other people to the opinion that socialism is best. → ...": "يؤمن الأخوان مع غيرهما بالرأي القائل إن الاشتراكية هي الأفضل. ← ...",
+  "The chemist demonstrated the change into a different form of liquid water into gas. → ...": "عرض الكيميائي تحوّل الماء السائل إلى غاز. ← ...",
+  "After the tornado, it was difficult for the family to have the food and money needed to live. → ...": "بعد الإعصار، صعب على العائلة أن تجد ما تحتاجه من طعام ومال لتعيش. ← ...",
+  "The mechanic yelled when he stepped on the sharp small amount of metal. → ...": "صرخ الميكانيكي عندما داس على قطعة معدن صغيرة حادّة. ← ...",
+  "We'll have to postpone our vacation until next month. → ...": "سنضطرّ إلى تأجيل عطلتنا إلى الشهر القادم. ← ...",
+  "Circle the word that fits the definition.": "ضع دائرة حول الكلمة التي تناسب التعريف.",
+  "to send abroad": "أن ترسل إلى الخارج",
+  "to delay": "أن تؤخّر",
+  "to punish": "أن تعاقب",
+  "to stop": "أن توقف",
+  "to over stuff": "أن تحشو أكثر من اللازم"
+ }
+}

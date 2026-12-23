@@ -6398,5 +6398,229 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "29": [
+  {
+   "word": "conversion",
+   "part_of_speech": "noun",
+   "definition": "Conversion is the act of changing something into a different state or form.",
+   "example": "The city discussed the conversion of the parking lot into a skateboard park.",
+   "emoji": "🔄",
+   "arabic": "تحويل",
+   "derivatives": [
+    "convert (v)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "cram",
+   "part_of_speech": "verb",
+   "definition": "To cram things means to put them into a place that can barely contain them.",
+   "example": "He crammed all of his shirts into the top drawer of the dresser.",
+   "emoji": "🧳",
+   "arabic": "يحشر / يكدّس",
+   "derivatives": [
+    "crammed (past)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "defer",
+   "part_of_speech": "verb",
+   "definition": "To defer means to arrange for an action to happen at a later time.",
+   "example": "The girl was very sleepy, so she chose to defer her bath until morning.",
+   "emoji": "⏳",
+   "arabic": "يؤجّل",
+   "derivatives": [],
+   "position": 3
+  },
+  {
+   "word": "export",
+   "part_of_speech": "verb",
+   "definition": "To export products means to sell them to other countries.",
+   "example": "The United States exports many cereals and grains.",
+   "emoji": "🚢",
+   "arabic": "يصدّر",
+   "derivatives": [
+    "exports (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "fume",
+   "part_of_speech": "noun",
+   "definition": "Fumes are unhealthy smoke and gases that are made by fires or chemicals.",
+   "example": "The engine put unpleasant, black fumes into the air.",
+   "emoji": "💨",
+   "arabic": "دخان / أبخرة ضارّة",
+   "derivatives": [
+    "fumes (pl)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "habitual",
+   "part_of_speech": "adjective",
+   "definition": "When something is habitual, it is a behavior that a person usually does or has.",
+   "example": "The man was a habitual liar who was incapable of being honest with anyone.",
+   "emoji": "🔁",
+   "arabic": "معتاد / متكرّر",
+   "derivatives": [
+    "habit (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "justify",
+   "part_of_speech": "verb",
+   "definition": "To justify something means to show or prove that it is necessary.",
+   "example": "The government tried to justify its decision to bring the country into a war.",
+   "emoji": "⚖️",
+   "arabic": "يبرّر",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "notwithstanding",
+   "part_of_speech": "preposition",
+   "definition": "We use notwithstanding when we want to show that, although something has been done, it is not enough. A similar term is \"in spite of\".",
+   "example": "Notwithstanding your objections, we have decided to move forward with the project.",
+   "emoji": "↪️",
+   "arabic": "على الرغم من",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "output",
+   "part_of_speech": "noun",
+   "definition": "Output is the amount of something that a person or thing produces.",
+   "example": "The boss hired more workers to increase the factory's output of products.",
+   "emoji": "🏭",
+   "arabic": "إنتاج / ناتج",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "overpopulation",
+   "part_of_speech": "noun",
+   "definition": "Overpopulation is the state of having too many people in an area.",
+   "example": "The organization is concerned with the overpopulation of the world.",
+   "emoji": "👥",
+   "arabic": "الاكتظاظ السكاني",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "patent",
+   "part_of_speech": "noun",
+   "definition": "A patent is a right to be the only person allowed to make or sell a new product.",
+   "example": "He quickly established a patent for his brilliant invention.",
+   "emoji": "📜",
+   "arabic": "براءة اختراع",
+   "derivatives": [
+    "patents (pl)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "penalize",
+   "part_of_speech": "verb",
+   "definition": "To penalize someone means to punish him or her.",
+   "example": "The team was penalized when they broke the rules.",
+   "emoji": "🟥",
+   "arabic": "يعاقب",
+   "derivatives": [
+    "penalized (past)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "petroleum",
+   "part_of_speech": "noun",
+   "definition": "Petroleum is a liquid natural resource from which many fuels are made.",
+   "example": "The petroleum at that factory is used to make gasoline.",
+   "emoji": "🛢️",
+   "arabic": "النفط",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "region",
+   "part_of_speech": "noun",
+   "definition": "A region is a large area of land usually based on some common feature.",
+   "example": "This is the wheat-growing region of the country.",
+   "emoji": "🗺️",
+   "arabic": "منطقة / إقليم",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "scrap",
+   "part_of_speech": "noun",
+   "definition": "A scrap of something is a small amount of it.",
+   "example": "Chris liked to use many scraps of paper when thinking up ideas.",
+   "emoji": "📄",
+   "arabic": "قصاصة / فُتات",
+   "derivatives": [
+    "scraps (pl)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "sector",
+   "part_of_speech": "noun",
+   "definition": "A sector is a part of a country's economy in a specific type of industry.",
+   "example": "We learned about just a few of the factories within the manufacturing sector.",
+   "emoji": "🏢",
+   "arabic": "قطاع",
+   "derivatives": [
+    "sectors (pl)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "subscribe",
+   "part_of_speech": "verb",
+   "definition": "To subscribe to something is to agree with it.",
+   "example": "She subscribed to the view that musical education should be taught in schools.",
+   "emoji": "👍",
+   "arabic": "يؤيّد / يتبنّى (رأيًا)",
+   "derivatives": [
+    "subscribing (v)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "subsist",
+   "part_of_speech": "verb",
+   "definition": "To subsist means to have the food, water, and money needed to stay alive.",
+   "example": "Some people are forced to subsist on only a few dollars a month.",
+   "emoji": "🍞",
+   "arabic": "يعيش على / يقتات",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "suspend",
+   "part_of_speech": "verb",
+   "definition": "To suspend something means to delay or stop it from happening for a while.",
+   "example": "The oil company suspended production until it was sure the factory was safe.",
+   "emoji": "⏸️",
+   "arabic": "يعلّق / يوقف مؤقتًا",
+   "derivatives": [
+    "suspended (past)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "synthesis",
+   "part_of_speech": "noun",
+   "definition": "A synthesis is a combination of different ideas or styles.",
+   "example": "The band's music was a synthesis of many different musical genres.",
+   "emoji": "🧩",
+   "arabic": "مزيج / تركيب",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

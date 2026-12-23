@@ -2714,5 +2714,102 @@
     "ans": 0
    }
   ]
+ },
+ "29": {
+  "unit": 29,
+  "title": "Preparing for Future",
+  "story_html": "<p><span class=\"vocab\">Overpopulation</span> is a big problem in every <span class=\"vocab\">region</span> of the world today. Too many people are <span class=\"vocab\">crammed</span> into cities and towns around the globe. Earth's population is about 6.5 billion people. This number is growing every day. <span class=\"vocab\">Notwithstanding</span> improvements in birth control, in just 50 years, the population will be almost 9 billion.</p><p>Many people worry that the Earth won't have enough resources to support so many people. One major reason for this is that wasting resources and polluting have become <span class=\"vocab\">habitual</span> behaviors. Industrial <span class=\"vocab\">output</span> results in polluting the air with dangerous <span class=\"vocab\">fumes</span>. Also, cars and machines waste important natural resources like oil and water. It's possible that the Earth may become so damaged that it cannot support a large population of humans.</p><p>Another issue is the lack of useful land for cultivating crops. Even today, many people <span class=\"vocab\">subsist</span> on mere <span class=\"vocab\">scraps</span> of food and little water. In 50 years, many experts worry that huge numbers of people will starve to death. So, what is being done to prepare for the future?</p><p>People are realizing they can no longer <span class=\"vocab\">justify</span> their wasteful behavior or <span class=\"vocab\">defer</span> action to fix it. Many car companies already have <span class=\"vocab\">patents</span> for very efficient cars. Such cars waste no resources and produce no pollution. A <span class=\"vocab\">conversion</span> to clean cars means that <span class=\"vocab\">petroleum</span> can be saved for the future. In addition, the environmental <span class=\"vocab\">sectors</span> of many governments are setting strict rules for industries that pollute too much. If companies do not keep to these standards, they are <span class=\"vocab\">penalized</span> with higher taxes. In some cases, their operations might be <span class=\"vocab\">suspended</span> altogether.</p><p>Food is also an issue that is being tackled. Many countries are now <span class=\"vocab\">subscribing</span> to the point of view that immediate action is needed. They are determining ways to <span class=\"vocab\">export</span> goods to people in need, so that no one goes hungry. Experts will continue to come up with ideas for the future, and a <span class=\"vocab\">synthesis</span> of these ideas will help to support the growing population.</p>",
+  "questions": [
+   {
+    "q": "True or false: Because of overpopulation, too many people are crammed into cities and towns.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The environmental sectors of many governments are deferring strict standards.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Some car companies have patents for clean efficient vehicles.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A conversion to clean cars means petroleum can be used right now for people.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Companies that don't keep to standards are penalized or their operations might be suspended.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Dealing with problems from overpopulation",
+     "Methods to reduce waste and pollution",
+     "Designing new kinds of cars",
+     "Finding ways to grow enough food"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What vehicles do companies have patents for in the passage?",
+    "opts": [
+     "Very efficient cars that waste no resources and produce no pollution",
+     "Fast racing cars",
+     "Large trucks for exporting food",
+     "Cheap cars that use more petroleum"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What point of view are many countries subscribing to?",
+    "opts": [
+     "That immediate action is needed",
+     "That nothing can be done",
+     "That the problem is not real",
+     "That action can wait 50 years"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'defer' means:",
+    "opts": [
+     "to arrange for an action to happen later",
+     "to punish",
+     "to sell abroad",
+     "to agree with"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'scraps' of food are:",
+    "opts": [
+     "small amounts of food",
+     "large meals",
+     "exported goods",
+     "fresh crops"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }
