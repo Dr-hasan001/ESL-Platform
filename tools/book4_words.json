@@ -2846,5 +2846,448 @@
    ],
    "position": 20
   }
+ ],
+ "13": [
+  {
+   "word": "aspect",
+   "part_of_speech": "noun",
+   "definition": "An aspect is one part or feature of something.",
+   "example": "I thought about the different aspects of owning two dogs.",
+   "emoji": "🧩",
+   "arabic": "جانب",
+   "derivatives": [
+    "aspects (pl)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "asset",
+   "part_of_speech": "noun",
+   "definition": "An asset is a skill or quality that is useful or valuable.",
+   "example": "The coach realized the boy's speed was an asset to the team.",
+   "emoji": "💎",
+   "arabic": "ميزة / رصيد قيّم",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "assignment",
+   "part_of_speech": "noun",
+   "definition": "An assignment is a task that is given to you to do.",
+   "example": "He was given a difficult assignment but he felt he could succeed in doing it.",
+   "emoji": "📝",
+   "arabic": "مهمّة / واجب",
+   "derivatives": [
+    "assign (v)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "awareness",
+   "part_of_speech": "noun",
+   "definition": "An awareness is knowledge or perception of a situation or fact.",
+   "example": "She has little awareness of what needs to be done.",
+   "emoji": "💡",
+   "arabic": "وعي / إدراك",
+   "derivatives": [
+    "aware (adj)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "bud",
+   "part_of_speech": "noun",
+   "definition": "A bud is a part of a plant that turns into a flower or a leaf.",
+   "example": "Two weeks after planting the seed, a small bud appeared.",
+   "emoji": "🌱",
+   "arabic": "برعم",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "coordinate",
+   "part_of_speech": "verb",
+   "definition": "To coordinate things is to make different parts work together.",
+   "example": "Each skating team had to coordinate their movements for the show.",
+   "emoji": "⛸️",
+   "arabic": "ينسّق",
+   "derivatives": [
+    "coordination (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "credit",
+   "part_of_speech": "noun",
+   "definition": "Credit is something good in your favour.",
+   "example": "His bank account is in credit, so he has money he can spend.",
+   "emoji": "💳",
+   "arabic": "رصيد / تقدير",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "disprove",
+   "part_of_speech": "verb",
+   "definition": "To disprove something means to show that it is not true.",
+   "example": "The scientist disproved the theory that the sun moved around the Earth.",
+   "emoji": "❌",
+   "arabic": "يدحض / يثبت خطأ",
+   "derivatives": [
+    "disproved (past)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "humanitarian",
+   "part_of_speech": "adjective",
+   "definition": "If something is humanitarian, it is connected to helping people's lives.",
+   "example": "After the flood, several humanitarian organizations offered help.",
+   "emoji": "🤝",
+   "arabic": "إنساني",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "hypothesis",
+   "part_of_speech": "noun",
+   "definition": "A hypothesis is an idea about something that has not been proved yet.",
+   "example": "The teacher did an experiment to prove whether his hypothesis was right.",
+   "emoji": "🔬",
+   "arabic": "فرضية",
+   "derivatives": [
+    "hypotheses (pl)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "informative",
+   "part_of_speech": "adjective",
+   "definition": "When something is informative, it provides a lot of information.",
+   "example": "The travel guide had a lot of informative facts about the region.",
+   "emoji": "ℹ️",
+   "arabic": "مفيد / غني بالمعلومات",
+   "derivatives": [
+    "inform (v)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "optic",
+   "part_of_speech": "adjective",
+   "definition": "When something is optic, it relates to the eyes or light.",
+   "example": "Her blindness was caused by a problem with her optic nerve.",
+   "emoji": "👁️",
+   "arabic": "بصري",
+   "derivatives": [
+    "optical (adj)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "premise",
+   "part_of_speech": "noun",
+   "definition": "A premise is an idea on which something is based.",
+   "example": "The premise of the movie that Bobbi and I watched was unrealistic.",
+   "emoji": "🎬",
+   "arabic": "فكرة أساسية / مُنطلَق",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "rack",
+   "part_of_speech": "noun",
+   "definition": "A rack is an object with shelves that holds things.",
+   "example": "He stored his tools on a rack.",
+   "emoji": "🗄️",
+   "arabic": "رفّ / حامل",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "Renaissance",
+   "part_of_speech": "noun",
+   "definition": "The Renaissance was a period between the 14th and 17th centuries.",
+   "example": "Leonardo da Vinci was a popular artist of the Renaissance.",
+   "emoji": "🎨",
+   "arabic": "عصر النهضة",
+   "derivatives": [],
+   "position": 15
+  },
+  {
+   "word": "spatial",
+   "part_of_speech": "adjective",
+   "definition": "When something is spatial, it relates to the position and size of things.",
+   "example": "He was asked where the books were located to test his spatial awareness.",
+   "emoji": "📐",
+   "arabic": "مكاني",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "specify",
+   "part_of_speech": "verb",
+   "definition": "To specify is to describe something clearly.",
+   "example": "The poster didn't specify where the concert was taking place.",
+   "emoji": "📌",
+   "arabic": "يحدّد بدقّة",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "tie",
+   "part_of_speech": "verb",
+   "definition": "If you tie two things together, you fasten them with rope, string, etc.",
+   "example": "The dog is used to being tied up.",
+   "emoji": "🪢",
+   "arabic": "يربط",
+   "derivatives": [
+    "tied (past)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "undertake",
+   "part_of_speech": "verb",
+   "definition": "To undertake a particular task is to take on the responsibility of doing it.",
+   "example": "We undertook to make sure everybody was well informed of current progress.",
+   "emoji": "💼",
+   "arabic": "يتولّى / يتعهّد",
+   "derivatives": [
+    "undertook (past)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "wax",
+   "part_of_speech": "noun",
+   "definition": "Wax is a substance that is slightly shiny and melts when heated.",
+   "example": "The candles are made of wax.",
+   "emoji": "🕯️",
+   "arabic": "شمع",
+   "derivatives": [],
+   "position": 20
+  }
+ ],
+ "14": [
+  {
+   "word": "addict",
+   "part_of_speech": "noun",
+   "definition": "An addict is a person who cannot stop doing something.",
+   "example": "She was a coffee addict. She had more than three cups each day.",
+   "emoji": "☕",
+   "arabic": "مدمن",
+   "derivatives": [
+    "addiction (n)",
+    "addicted (adj)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "archeological",
+   "part_of_speech": "adjective",
+   "definition": "When something is archeological, it relates to archeology.",
+   "example": "They found archeological evidence of an ancient species of man.",
+   "emoji": "🏺",
+   "arabic": "أثري",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "archeology",
+   "part_of_speech": "noun",
+   "definition": "Archeology is the study of ancient people through their artifacts.",
+   "example": "He studied archeology to learn more about ancient Egyptian culture.",
+   "emoji": "⛏️",
+   "arabic": "علم الآثار",
+   "derivatives": [
+    "archeologist (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "brainstorm",
+   "part_of_speech": "verb",
+   "definition": "To brainstorm is to have a lot of ideas about a certain topic.",
+   "example": "The students met after school to brainstorm ideas for their assignments.",
+   "emoji": "🧠",
+   "arabic": "يتبادل الأفكار / عصف ذهني",
+   "derivatives": [
+    "brainstorming (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "budget",
+   "part_of_speech": "noun",
+   "definition": "A budget is the amount of money available to spend on something.",
+   "example": "His budget for food was very tight.",
+   "emoji": "💰",
+   "arabic": "ميزانية",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "chaotic",
+   "part_of_speech": "adjective",
+   "definition": "When something is chaotic, it is crazy, confused, and hectic.",
+   "example": "The first day of school can be chaotic for a new student.",
+   "emoji": "🌪️",
+   "arabic": "فوضوي",
+   "derivatives": [
+    "chaos (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "cite",
+   "part_of_speech": "verb",
+   "definition": "To cite something is to mention it as an example or as proof of something.",
+   "example": "She cited six reasons that the school needed to build new classrooms.",
+   "emoji": "📑",
+   "arabic": "يستشهد بـ / يذكر",
+   "derivatives": [
+    "citation (n)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "correspond",
+   "part_of_speech": "verb",
+   "definition": "To correspond is to match or to be similar to something.",
+   "example": "The boy's story didn't correspond with his mother's version.",
+   "emoji": "🔗",
+   "arabic": "يتطابق / يتوافق",
+   "derivatives": [
+    "corresponds (v)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "courtyard",
+   "part_of_speech": "noun",
+   "definition": "A courtyard is an outdoor area that is surrounded by the walls of a building.",
+   "example": "During the summer, the courtyard is a nice place to have lunch.",
+   "emoji": "🏡",
+   "arabic": "فِناء / حَوش",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "estate",
+   "part_of_speech": "noun",
+   "definition": "An estate is a large area of land owned by a family or organization.",
+   "example": "He lived on his father's estate in the country.",
+   "emoji": "🏰",
+   "arabic": "ضيعة / أملاك",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "fraud",
+   "part_of_speech": "noun",
+   "definition": "Fraud is the crime of gaining money by lying or by tricking people.",
+   "example": "Experts say that credit card fraud increases around the holidays.",
+   "emoji": "🕵️",
+   "arabic": "احتيال",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "hydrogen",
+   "part_of_speech": "noun",
+   "definition": "Hydrogen is a gas that has no taste, color, or smell.",
+   "example": "Airships used to be filled with hydrogen, but it exploded easily.",
+   "emoji": "🎈",
+   "arabic": "الهيدروجين",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "integrity",
+   "part_of_speech": "noun",
+   "definition": "Integrity is honesty and good morals.",
+   "example": "The principal had a lot of integrity.",
+   "emoji": "🤝",
+   "arabic": "نزاهة",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "outlook",
+   "part_of_speech": "noun",
+   "definition": "An outlook is a person's opinion or way of thinking about something.",
+   "example": "He changed his outlook about rats after he read a book about them.",
+   "emoji": "👓",
+   "arabic": "نظرة / وجهة نظر",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "parachute",
+   "part_of_speech": "noun",
+   "definition": "A parachute is a device that helps people and things fall to the ground safely.",
+   "example": "They used parachutes dropped from airplanes to send supplies to the civilians.",
+   "emoji": "🪂",
+   "arabic": "مظلّة هبوط",
+   "derivatives": [
+    "parachutes (pl)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "prehistoric",
+   "part_of_speech": "adjective",
+   "definition": "When something is prehistoric, it is from a time before written history.",
+   "example": "The scientists found prehistoric pots used by the people in the area.",
+   "emoji": "🦴",
+   "arabic": "ما قبل التاريخ",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "proponent",
+   "part_of_speech": "noun",
+   "definition": "A proponent is a person who supports an idea or a plan.",
+   "example": "He was a proponent of using environmentally-friendly products.",
+   "emoji": "🙋",
+   "arabic": "مؤيّد / داعم",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "refine",
+   "part_of_speech": "verb",
+   "definition": "To refine something is to make it better by making changes.",
+   "example": "The principal refined his method of controlling students over the years.",
+   "emoji": "🛠️",
+   "arabic": "يحسّن / يهذّب",
+   "derivatives": [
+    "refined (past)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "restrict",
+   "part_of_speech": "verb",
+   "definition": "To restrict something is to limit it and prevent it from getting bigger.",
+   "example": "The club restricted the amount of members.",
+   "emoji": "🚫",
+   "arabic": "يقيّد / يحدّ",
+   "derivatives": [
+    "restriction (n)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "team",
+   "part_of_speech": "noun",
+   "definition": "A team is a group of people who work closely together.",
+   "example": "The All Blacks are my favorite sports team.",
+   "emoji": "👥",
+   "arabic": "فريق",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

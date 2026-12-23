@@ -1,0 +1,692 @@
+{
+ "unit": 13,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 13, book pages 80-85",
+ "words": [
+  {
+   "word": "aspect",
+   "part_of_speech": "noun",
+   "definition": "An aspect is one part or feature of something.",
+   "example": "I thought about the different aspects of owning two dogs.",
+   "emoji": "🧩",
+   "arabic": "جانب",
+   "derivatives": [
+    "aspects (pl)"
+   ]
+  },
+  {
+   "word": "asset",
+   "part_of_speech": "noun",
+   "definition": "An asset is a skill or quality that is useful or valuable.",
+   "example": "The coach realized the boy's speed was an asset to the team.",
+   "emoji": "💎",
+   "arabic": "ميزة / رصيد قيّم",
+   "derivatives": []
+  },
+  {
+   "word": "assignment",
+   "part_of_speech": "noun",
+   "definition": "An assignment is a task that is given to you to do.",
+   "example": "He was given a difficult assignment but he felt he could succeed in doing it.",
+   "emoji": "📝",
+   "arabic": "مهمّة / واجب",
+   "derivatives": [
+    "assign (v)"
+   ]
+  },
+  {
+   "word": "awareness",
+   "part_of_speech": "noun",
+   "definition": "An awareness is knowledge or perception of a situation or fact.",
+   "example": "She has little awareness of what needs to be done.",
+   "emoji": "💡",
+   "arabic": "وعي / إدراك",
+   "derivatives": [
+    "aware (adj)"
+   ]
+  },
+  {
+   "word": "bud",
+   "part_of_speech": "noun",
+   "definition": "A bud is a part of a plant that turns into a flower or a leaf.",
+   "example": "Two weeks after planting the seed, a small bud appeared.",
+   "emoji": "🌱",
+   "arabic": "برعم",
+   "derivatives": []
+  },
+  {
+   "word": "coordinate",
+   "part_of_speech": "verb",
+   "definition": "To coordinate things is to make different parts work together.",
+   "example": "Each skating team had to coordinate their movements for the show.",
+   "emoji": "⛸️",
+   "arabic": "ينسّق",
+   "derivatives": [
+    "coordination (n)"
+   ]
+  },
+  {
+   "word": "credit",
+   "part_of_speech": "noun",
+   "definition": "Credit is something good in your favour.",
+   "example": "His bank account is in credit, so he has money he can spend.",
+   "emoji": "💳",
+   "arabic": "رصيد / تقدير",
+   "derivatives": []
+  },
+  {
+   "word": "disprove",
+   "part_of_speech": "verb",
+   "definition": "To disprove something means to show that it is not true.",
+   "example": "The scientist disproved the theory that the sun moved around the Earth.",
+   "emoji": "❌",
+   "arabic": "يدحض / يثبت خطأ",
+   "derivatives": [
+    "disproved (past)"
+   ]
+  },
+  {
+   "word": "humanitarian",
+   "part_of_speech": "adjective",
+   "definition": "If something is humanitarian, it is connected to helping people's lives.",
+   "example": "After the flood, several humanitarian organizations offered help.",
+   "emoji": "🤝",
+   "arabic": "إنساني",
+   "derivatives": []
+  },
+  {
+   "word": "hypothesis",
+   "part_of_speech": "noun",
+   "definition": "A hypothesis is an idea about something that has not been proved yet.",
+   "example": "The teacher did an experiment to prove whether his hypothesis was right.",
+   "emoji": "🔬",
+   "arabic": "فرضية",
+   "derivatives": [
+    "hypotheses (pl)"
+   ]
+  },
+  {
+   "word": "informative",
+   "part_of_speech": "adjective",
+   "definition": "When something is informative, it provides a lot of information.",
+   "example": "The travel guide had a lot of informative facts about the region.",
+   "emoji": "ℹ️",
+   "arabic": "مفيد / غني بالمعلومات",
+   "derivatives": [
+    "inform (v)"
+   ]
+  },
+  {
+   "word": "optic",
+   "part_of_speech": "adjective",
+   "definition": "When something is optic, it relates to the eyes or light.",
+   "example": "Her blindness was caused by a problem with her optic nerve.",
+   "emoji": "👁️",
+   "arabic": "بصري",
+   "derivatives": [
+    "optical (adj)"
+   ]
+  },
+  {
+   "word": "premise",
+   "part_of_speech": "noun",
+   "definition": "A premise is an idea on which something is based.",
+   "example": "The premise of the movie that Bobbi and I watched was unrealistic.",
+   "emoji": "🎬",
+   "arabic": "فكرة أساسية / مُنطلَق",
+   "derivatives": []
+  },
+  {
+   "word": "rack",
+   "part_of_speech": "noun",
+   "definition": "A rack is an object with shelves that holds things.",
+   "example": "He stored his tools on a rack.",
+   "emoji": "🗄️",
+   "arabic": "رفّ / حامل",
+   "derivatives": []
+  },
+  {
+   "word": "Renaissance",
+   "part_of_speech": "noun",
+   "definition": "The Renaissance was a period between the 14th and 17th centuries.",
+   "example": "Leonardo da Vinci was a popular artist of the Renaissance.",
+   "emoji": "🎨",
+   "arabic": "عصر النهضة",
+   "derivatives": []
+  },
+  {
+   "word": "spatial",
+   "part_of_speech": "adjective",
+   "definition": "When something is spatial, it relates to the position and size of things.",
+   "example": "He was asked where the books were located to test his spatial awareness.",
+   "emoji": "📐",
+   "arabic": "مكاني",
+   "derivatives": []
+  },
+  {
+   "word": "specify",
+   "part_of_speech": "verb",
+   "definition": "To specify is to describe something clearly.",
+   "example": "The poster didn't specify where the concert was taking place.",
+   "emoji": "📌",
+   "arabic": "يحدّد بدقّة",
+   "derivatives": []
+  },
+  {
+   "word": "tie",
+   "part_of_speech": "verb",
+   "definition": "If you tie two things together, you fasten them with rope, string, etc.",
+   "example": "The dog is used to being tied up.",
+   "emoji": "🪢",
+   "arabic": "يربط",
+   "derivatives": [
+    "tied (past)"
+   ]
+  },
+  {
+   "word": "undertake",
+   "part_of_speech": "verb",
+   "definition": "To undertake a particular task is to take on the responsibility of doing it.",
+   "example": "We undertook to make sure everybody was well informed of current progress.",
+   "emoji": "💼",
+   "arabic": "يتولّى / يتعهّد",
+   "derivatives": [
+    "undertook (past)"
+   ]
+  },
+  {
+   "word": "wax",
+   "part_of_speech": "noun",
+   "definition": "Wax is a substance that is slightly shiny and melts when heated.",
+   "example": "The candles are made of wax.",
+   "emoji": "🕯️",
+   "arabic": "شمع",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "A Day Without Sight",
+  "paragraphs": [
+   "On Friday afternoon, Sam's teacher had a special [assignment].",
+   "\"Next week, we'll be studying [humanitarian] efforts around the world since the time of the [Renaissance], including those to help the blind,\" she said. \"Over the weekend, I want each of you to [undertake] the difficult task of wearing a blindfold for an entire day. The [premise] of this experiment is that it will help you understand what it's like to be blind,\" she said.",
+   "Sam was a skeptic. He really didn't think the assignment would be too challenging. On Saturday morning, Sam took a piece of cloth and [tied] it around his head to cover his eyes. Then he went into the kitchen for breakfast. He heard the voices of his parents and brothers but couldn't [specify] where each voice was coming from. He thought about how important hearing is for blind people.",
+   "\"Could you pass me the newspaper, please?\" he asked. Just then, he remembered he couldn't see the words on the page. He wondered if newspapers were ever made for the blind.",
+   "After finishing breakfast, his brothers asked him to play soccer. As he followed them, he accidentally walked into the bike [rack]. He also found that he couldn't play soccer. He wouldn't be able to [coordinate] his actions without being able to see. Without his [optic] senses, he had no [spatial] [awareness]. Furthermore, he couldn't easily do normal activities because he had to make sure he was safe first.",
+   "He sat on the lawn. Suddenly, he realized that, although he couldn't see, his other senses worked perfectly fine. In fact, he began to realize new and different [aspects] of common objects. For example, he took a flower [bud] and felt it with his finger. He realized for the first time that it seemed to be covered with [wax].",
+   "His [hypothesis] about being blind was [disproved]. The [informative] experiment had a strong effect on him. It showed him sight was an [asset] that should be appreciated and taught him to appreciate and give [credit] to the talents of blind people."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Sam's class was going to study humanitarian efforts since the time of the Renaissance the following week.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: At first, Sam's hypothesis was that the assignment was going to be difficult.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Sam found it easy to read the newspaper that day.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Sam ran into the baker's rack on his way outside.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Without his sense of sight, Sam had better spatial awareness and could coordinate his movements more easily.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Making a blind friend",
+     "Asking family for help",
+     "Appreciating blind people",
+     "Conducting experiments"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What was the premise of the experiment, according to Sam's teacher?",
+    "opts": [
+     "It would help them understand what it's like to be blind",
+     "It would make them better at soccer",
+     "It would teach them to read faster",
+     "It would show them how to make newspapers"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What aspect of the flower bud did Sam notice after he realized all his other senses worked fine?",
+    "opts": [
+     "It smelled very sweet",
+     "It seemed to be covered with wax",
+     "It was very cold",
+     "It had sharp thorns"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'disproved' means:",
+    "opts": [
+     "shown to be not true",
+     "made stronger",
+     "written down",
+     "forgotten"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, an 'asset' is:",
+    "opts": [
+     "a kind of game",
+     "something useful or valuable",
+     "a piece of cloth",
+     "a newspaper"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "informative",
+     [
+      "thoughtless",
+      "careful",
+      "helpful",
+      "untrue"
+     ],
+     2
+    ],
+    [
+     "coordinate",
+     [
+      "to work together",
+      "to break",
+      "to listen",
+      "to finish"
+     ],
+     0
+    ],
+    [
+     "premise",
+     [
+      "an important part",
+      "a solution",
+      "an idea",
+      "a purpose"
+     ],
+     2
+    ],
+    [
+     "aspect",
+     [
+      "a valued thing",
+      "a feature",
+      "an idea",
+      "a location"
+     ],
+     1
+    ],
+    [
+     "assignment",
+     [
+      "job",
+      "prison",
+      "presence",
+      "amount"
+     ],
+     0
+    ],
+    [
+     "rack",
+     [
+      "a baker",
+      "a holder",
+      "a shelter",
+      "a waiter"
+     ],
+     1
+    ],
+    [
+     "awareness",
+     [
+      "understanding",
+      "thoughtful",
+      "medical",
+      "restful"
+     ],
+     0
+    ],
+    [
+     "credit",
+     [
+      "sign language",
+      "hearing aid",
+      "plant",
+      "reward"
+     ],
+     3
+    ],
+    [
+     "bud",
+     [
+      "tree",
+      "sprout",
+      "bark",
+      "leaves"
+     ],
+     1
+    ],
+    [
+     "wax",
+     [
+      "candle",
+      "light",
+      "fire",
+      "ice"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "disprove",
+     [
+      "to invent",
+      "to validate",
+      "to lie",
+      "to guess"
+     ],
+     1
+    ],
+    [
+     "undertake",
+     [
+      "to ignore",
+      "to go fast",
+      "to keep",
+      "to encourage"
+     ],
+     0
+    ],
+    [
+     "humanitarian",
+     [
+      "inhumane",
+      "parasite",
+      "assistant",
+      "artist"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "___ aid will arrive within the next few days.",
+     "humanitarian",
+     [
+      "humanitarian",
+      "informative"
+     ]
+    ],
+    [
+     "This ___ essay was well received by peers in the field.",
+     "informative",
+     [
+      "humanitarian",
+      "informative"
+     ]
+    ],
+    [
+     "Many moviegoers didn't understand the ___ of the film.",
+     "premise",
+     [
+      "premise",
+      "rack"
+     ]
+    ],
+    [
+     "The man chained his bicycle to the ___ out front.",
+     "rack",
+     [
+      "premise",
+      "rack"
+     ]
+    ],
+    [
+     "She ___ to ensure the program was properly funded.",
+     "undertakes",
+     [
+      "undertakes",
+      "disproves"
+     ]
+    ],
+    [
+     "This experiment ___ your theory on language learning.",
+     "disproves",
+     [
+      "undertakes",
+      "disproves"
+     ]
+    ],
+    [
+     "A ___ emerged from the small plant.",
+     "bud",
+     [
+      "bud",
+      "wax"
+     ]
+    ],
+    [
+     "All of the sculptures in the museum are made from ___.",
+     "wax",
+     [
+      "bud",
+      "wax"
+     ]
+    ],
+    [
+     "I don't know how to ___ a knot properly.",
+     "tie",
+     [
+      "tie",
+      "credit"
+     ]
+    ],
+    [
+     "I must give you ___, you did a fantastic job.",
+     "credit",
+     [
+      "tie",
+      "credit"
+     ]
+    ],
+    [
+     "The ___ you were given for homework must be completed by 9 am.",
+     "assignment",
+     [
+      "assignment",
+      "hypothesis"
+     ]
+    ],
+    [
+     "In order to test out this ___, we will be conducting a small experiment.",
+     "hypothesis",
+     [
+      "assignment",
+      "hypothesis"
+     ]
+    ],
+    [
+     "The documentary focused on the negative ___ of the event.",
+     "aspect",
+     [
+      "aspect",
+      "asset"
+     ]
+    ],
+    [
+     "The boy's parents assured him he was a great ___ to his soccer team.",
+     "asset",
+     [
+      "aspect",
+      "asset"
+     ]
+    ],
+    [
+     "The ___ distribution of the buildings is not even.",
+     "spatial",
+     [
+      "spatial",
+      "awareness"
+     ]
+    ],
+    [
+     "Babies begin having ___ of their limbs after a few months.",
+     "awareness",
+     [
+      "spatial",
+      "awareness"
+     ]
+    ],
+    [
+     "During the ___, many great pieces of art were created.",
+     "Renaissance",
+     [
+      "optic",
+      "Renaissance"
+     ]
+    ],
+    [
+     "The surgery seemed to have created a problem with the ___ nerve.",
+     "optic",
+     [
+      "optic",
+      "Renaissance"
+     ]
+    ],
+    [
+     "It took a lot of effort to ___ all of the teachers' schedules.",
+     "coordinate",
+     [
+      "coordinate",
+      "specify"
+     ]
+    ],
+    [
+     "Please ___ which color you would like the dress in.",
+     "specify",
+     [
+      "coordinate",
+      "specify"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "On Friday afternoon, Sam's teacher had a special assignment.": "بعد ظهر يوم الجمعة، كانت لدى معلّمة سام مهمّة خاصة.",
+  "\"Next week, we'll be studying humanitarian efforts around the world since the time of the Renaissance, including those to help the blind,\" she said.": "قالت: «سندرس الأسبوع القادم الجهود الإنسانية حول العالم منذ عصر النهضة، ومنها جهود مساعدة المكفوفين».",
+  "\"Over the weekend, I want each of you to undertake the difficult task of wearing a blindfold for an entire day.": "«في عطلة نهاية الأسبوع، أريد من كل واحد منكم أن يتولّى مهمّة صعبة: أن يضع عصابة على عينيه يومًا كاملًا.",
+  "The premise of this experiment is that it will help you understand what it's like to be blind,\" she said.": "الفكرة الأساسية لهذه التجربة أنها ستساعدكم على فهم معنى أن يكون الإنسان كفيفًا»، قالت.",
+  "Sam was a skeptic.": "كان سام متشكّكًا.",
+  "He really didn't think the assignment would be too challenging.": "لم يكن يظنّ أبدًا أن المهمّة ستكون صعبة جدًا.",
+  "On Saturday morning, Sam took a piece of cloth and tied it around his head to cover his eyes.": "صباح السبت، أخذ سام قطعة قماش وربطها حول رأسه ليغطّي عينيه.",
+  "Then he went into the kitchen for breakfast.": "ثم دخل المطبخ ليتناول الفطور.",
+  "He heard the voices of his parents and brothers but couldn't specify where each voice was coming from.": "سمع أصوات والديه وإخوته، لكنه لم يستطع أن يحدّد من أين يأتي كل صوت.",
+  "He thought about how important hearing is for blind people.": "وفكّر في مدى أهمية السمع للمكفوفين.",
+  "\"Could you pass me the newspaper, please?\" he asked.": "سأل: «هل يمكنك أن تناولني الجريدة من فضلك؟».",
+  "Just then, he remembered he couldn't see the words on the page.": "وفي تلك اللحظة تذكّر أنه لا يستطيع رؤية الكلمات على الصفحة.",
+  "He wondered if newspapers were ever made for the blind.": "وتساءل هل صُنعت جرائد للمكفوفين يومًا.",
+  "After finishing breakfast, his brothers asked him to play soccer.": "بعد أن أنهى الفطور، طلب منه إخوته أن يلعب كرة القدم معهم.",
+  "As he followed them, he accidentally walked into the bike rack.": "وبينما كان يتبعهم، اصطدم دون قصد بحامل الدرّاجات.",
+  "He also found that he couldn't play soccer.": "ووجد أيضًا أنه لا يستطيع لعب كرة القدم.",
+  "He wouldn't be able to coordinate his actions without being able to see.": "فلن يستطيع أن ينسّق حركاته من دون أن يرى.",
+  "Without his optic senses, he had no spatial awareness.": "ومن دون حاسّة البصر، لم يكن لديه أيّ وعي مكاني.",
+  "Furthermore, he couldn't easily do normal activities because he had to make sure he was safe first.": "وفوق ذلك، لم يكن يستطيع القيام بالأنشطة العادية بسهولة، لأن عليه أن يتأكّد من سلامته أولًا.",
+  "He sat on the lawn.": "جلس على العشب.",
+  "Suddenly, he realized that, although he couldn't see, his other senses worked perfectly fine.": "وفجأة أدرك أنه رغم أنه لا يرى، فإن حواسّه الأخرى تعمل بشكل ممتاز.",
+  "In fact, he began to realize new and different aspects of common objects.": "بل بدأ يلاحظ جوانب جديدة ومختلفة في الأشياء المألوفة.",
+  "For example, he took a flower bud and felt it with his finger.": "فمثلًا، أخذ برعم زهرة وتحسّسه بإصبعه.",
+  "He realized for the first time that it seemed to be covered with wax.": "وأدرك لأول مرة أنه يبدو مغطّى بالشمع.",
+  "His hypothesis about being blind was disproved.": "ثبت خطأ فرضيته عن العمى.",
+  "The informative experiment had a strong effect on him.": "كان للتجربة المفيدة أثر قوي فيه.",
+  "It showed him sight was an asset that should be appreciated and taught him to appreciate and give credit to the talents of blind people.": "فقد أرته أن البصر نعمة قيّمة يجب أن تُقدَّر، وعلّمته أن يقدّر مواهب المكفوفين ويعترف بفضلها.",
+  "True or false: Sam's class was going to study humanitarian efforts since the time of the Renaissance the following week.": "صح أم خطأ: كان صف سام سيدرس في الأسبوع التالي الجهود الإنسانية منذ عصر النهضة.",
+  "True or false: At first, Sam's hypothesis was that the assignment was going to be difficult.": "صح أم خطأ: في البداية، كانت فرضية سام أن المهمّة ستكون صعبة.",
+  "True or false: Sam found it easy to read the newspaper that day.": "صح أم خطأ: وجد سام قراءة الجريدة سهلة ذلك اليوم.",
+  "True or false: Sam ran into the baker's rack on his way outside.": "صح أم خطأ: اصطدم سام برفّ الخبّاز في طريقه إلى الخارج.",
+  "True or false: Without his sense of sight, Sam had better spatial awareness and could coordinate his movements more easily.": "صح أم خطأ: من دون حاسّة البصر، صار وعي سام المكاني أفضل واستطاع تنسيق حركاته بسهولة أكبر.",
+  "What was the premise of the experiment, according to Sam's teacher?": "ما الفكرة الأساسية للتجربة بحسب معلّمة سام؟",
+  "What aspect of the flower bud did Sam notice after he realized all his other senses worked fine?": "أيّ جانب من برعم الزهرة لاحظه سام بعد أن أدرك أن حواسّه الأخرى تعمل جيدًا؟",
+  "In the story, the word 'disproved' means:": "في القصة، كلمة «disproved» تعني:",
+  "In the story, an 'asset' is:": "في القصة، «asset» هي:",
+  "informative": "«informative»",
+  "coordinate": "«coordinate»",
+  "premise": "«premise»",
+  "aspect": "«aspect»",
+  "assignment": "«assignment»",
+  "rack": "«rack»",
+  "awareness": "«awareness»",
+  "credit": "«credit»",
+  "bud": "«bud»",
+  "wax": "«wax»",
+  "disprove": "«disprove»",
+  "undertake": "«undertake»",
+  "humanitarian": "«humanitarian»",
+  "... aid will arrive within the next few days.": "ستصل المساعدات ... خلال الأيام القليلة القادمة.",
+  "This ... essay was well received by peers in the field.": "لاقت هذه المقالة ... استحسان الزملاء في هذا المجال.",
+  "Many moviegoers didn't understand the ... of the film.": "لم يفهم كثير من روّاد السينما ... الفيلم.",
+  "The man chained his bicycle to the ... out front.": "ربط الرجل درّاجته بالسلسلة إلى ... في الخارج.",
+  "She ... to ensure the program was properly funded.": "هي ... بضمان تمويل البرنامج كما يجب.",
+  "This experiment ... your theory on language learning.": "هذه التجربة ... نظريتك عن تعلّم اللغة.",
+  "A ... emerged from the small plant.": "ظهر ... من النبتة الصغيرة.",
+  "All of the sculptures in the museum are made from ....": "كل التماثيل في المتحف مصنوعة من ... .",
+  "I don't know how to ... a knot properly.": "لا أعرف كيف ... عقدة بشكل صحيح.",
+  "I must give you ..., you did a fantastic job.": "يجب أن أمنحك ...، فقد قمت بعمل رائع.",
+  "The ... you were given for homework must be completed by 9 am.": "يجب إكمال ... التي أُعطيت لك واجبًا قبل الساعة التاسعة صباحًا.",
+  "In order to test out this ..., we will be conducting a small experiment.": "لكي نختبر هذه ...، سنُجري تجربة صغيرة.",
+  "The documentary focused on the negative ... of the event.": "ركّز الفيلم الوثائقي على ... السلبي من الحدث.",
+  "The boy's parents assured him he was a great ... to his soccer team.": "أكّد والدا الصبي له أنه ... عظيمة لفريق كرة القدم.",
+  "The ... distribution of the buildings is not even.": "التوزيع ... للمباني غير متساوٍ.",
+  "Babies begin having ... of their limbs after a few months.": "يبدأ الرضّع بامتلاك ... بأطرافهم بعد بضعة أشهر.",
+  "During the ..., many great pieces of art were created.": "خلال ...، أُبدعت أعمال فنية عظيمة كثيرة.",
+  "The surgery seemed to have created a problem with the ... nerve.": "يبدو أن العملية الجراحية سبّبت مشكلة في العصب ... .",
+  "It took a lot of effort to ... all of the teachers' schedules.": "تطلّب الأمر جهدًا كبيرًا لـ... جداول المعلّمين كلها.",
+  "Please ... which color you would like the dress in.": "من فضلك ... اللون الذي تريد الفستان به."
+ }
+}

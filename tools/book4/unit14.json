@@ -1,0 +1,600 @@
+{
+ "unit": 14,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 14, book pages 86-91",
+ "words": [
+  {
+   "word": "addict",
+   "part_of_speech": "noun",
+   "definition": "An addict is a person who cannot stop doing something.",
+   "example": "She was a coffee addict. She had more than three cups each day.",
+   "emoji": "☕",
+   "arabic": "مدمن",
+   "derivatives": [
+    "addiction (n)",
+    "addicted (adj)"
+   ]
+  },
+  {
+   "word": "archeological",
+   "part_of_speech": "adjective",
+   "definition": "When something is archeological, it relates to archeology.",
+   "example": "They found archeological evidence of an ancient species of man.",
+   "emoji": "🏺",
+   "arabic": "أثري",
+   "derivatives": []
+  },
+  {
+   "word": "archeology",
+   "part_of_speech": "noun",
+   "definition": "Archeology is the study of ancient people through their artifacts.",
+   "example": "He studied archeology to learn more about ancient Egyptian culture.",
+   "emoji": "⛏️",
+   "arabic": "علم الآثار",
+   "derivatives": [
+    "archeologist (n)"
+   ]
+  },
+  {
+   "word": "brainstorm",
+   "part_of_speech": "verb",
+   "definition": "To brainstorm is to have a lot of ideas about a certain topic.",
+   "example": "The students met after school to brainstorm ideas for their assignments.",
+   "emoji": "🧠",
+   "arabic": "يتبادل الأفكار / عصف ذهني",
+   "derivatives": [
+    "brainstorming (n)"
+   ]
+  },
+  {
+   "word": "budget",
+   "part_of_speech": "noun",
+   "definition": "A budget is the amount of money available to spend on something.",
+   "example": "His budget for food was very tight.",
+   "emoji": "💰",
+   "arabic": "ميزانية",
+   "derivatives": []
+  },
+  {
+   "word": "chaotic",
+   "part_of_speech": "adjective",
+   "definition": "When something is chaotic, it is crazy, confused, and hectic.",
+   "example": "The first day of school can be chaotic for a new student.",
+   "emoji": "🌪️",
+   "arabic": "فوضوي",
+   "derivatives": [
+    "chaos (n)"
+   ]
+  },
+  {
+   "word": "cite",
+   "part_of_speech": "verb",
+   "definition": "To cite something is to mention it as an example or as proof of something.",
+   "example": "She cited six reasons that the school needed to build new classrooms.",
+   "emoji": "📑",
+   "arabic": "يستشهد بـ / يذكر",
+   "derivatives": [
+    "citation (n)"
+   ]
+  },
+  {
+   "word": "correspond",
+   "part_of_speech": "verb",
+   "definition": "To correspond is to match or to be similar to something.",
+   "example": "The boy's story didn't correspond with his mother's version.",
+   "emoji": "🔗",
+   "arabic": "يتطابق / يتوافق",
+   "derivatives": [
+    "corresponds (v)"
+   ]
+  },
+  {
+   "word": "courtyard",
+   "part_of_speech": "noun",
+   "definition": "A courtyard is an outdoor area that is surrounded by the walls of a building.",
+   "example": "During the summer, the courtyard is a nice place to have lunch.",
+   "emoji": "🏡",
+   "arabic": "فِناء / حَوش",
+   "derivatives": []
+  },
+  {
+   "word": "estate",
+   "part_of_speech": "noun",
+   "definition": "An estate is a large area of land owned by a family or organization.",
+   "example": "He lived on his father's estate in the country.",
+   "emoji": "🏰",
+   "arabic": "ضيعة / أملاك",
+   "derivatives": []
+  },
+  {
+   "word": "fraud",
+   "part_of_speech": "noun",
+   "definition": "Fraud is the crime of gaining money by lying or by tricking people.",
+   "example": "Experts say that credit card fraud increases around the holidays.",
+   "emoji": "🕵️",
+   "arabic": "احتيال",
+   "derivatives": []
+  },
+  {
+   "word": "hydrogen",
+   "part_of_speech": "noun",
+   "definition": "Hydrogen is a gas that has no taste, color, or smell.",
+   "example": "Airships used to be filled with hydrogen, but it exploded easily.",
+   "emoji": "🎈",
+   "arabic": "الهيدروجين",
+   "derivatives": []
+  },
+  {
+   "word": "integrity",
+   "part_of_speech": "noun",
+   "definition": "Integrity is honesty and good morals.",
+   "example": "The principal had a lot of integrity.",
+   "emoji": "🤝",
+   "arabic": "نزاهة",
+   "derivatives": []
+  },
+  {
+   "word": "outlook",
+   "part_of_speech": "noun",
+   "definition": "An outlook is a person's opinion or way of thinking about something.",
+   "example": "He changed his outlook about rats after he read a book about them.",
+   "emoji": "👓",
+   "arabic": "نظرة / وجهة نظر",
+   "derivatives": []
+  },
+  {
+   "word": "parachute",
+   "part_of_speech": "noun",
+   "definition": "A parachute is a device that helps people and things fall to the ground safely.",
+   "example": "They used parachutes dropped from airplanes to send supplies to the civilians.",
+   "emoji": "🪂",
+   "arabic": "مظلّة هبوط",
+   "derivatives": [
+    "parachutes (pl)"
+   ]
+  },
+  {
+   "word": "prehistoric",
+   "part_of_speech": "adjective",
+   "definition": "When something is prehistoric, it is from a time before written history.",
+   "example": "The scientists found prehistoric pots used by the people in the area.",
+   "emoji": "🦴",
+   "arabic": "ما قبل التاريخ",
+   "derivatives": []
+  },
+  {
+   "word": "proponent",
+   "part_of_speech": "noun",
+   "definition": "A proponent is a person who supports an idea or a plan.",
+   "example": "He was a proponent of using environmentally-friendly products.",
+   "emoji": "🙋",
+   "arabic": "مؤيّد / داعم",
+   "derivatives": []
+  },
+  {
+   "word": "refine",
+   "part_of_speech": "verb",
+   "definition": "To refine something is to make it better by making changes.",
+   "example": "The principal refined his method of controlling students over the years.",
+   "emoji": "🛠️",
+   "arabic": "يحسّن / يهذّب",
+   "derivatives": [
+    "refined (past)"
+   ]
+  },
+  {
+   "word": "restrict",
+   "part_of_speech": "verb",
+   "definition": "To restrict something is to limit it and prevent it from getting bigger.",
+   "example": "The club restricted the amount of members.",
+   "emoji": "🚫",
+   "arabic": "يقيّد / يحدّ",
+   "derivatives": [
+    "restriction (n)"
+   ]
+  },
+  {
+   "word": "team",
+   "part_of_speech": "noun",
+   "definition": "A team is a group of people who work closely together.",
+   "example": "The All Blacks are my favorite sports team.",
+   "emoji": "👥",
+   "arabic": "فريق",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "The History of Parachutes",
+  "paragraphs": [
+   "Scientists who study [archeology] say that there may be some evidence of [prehistoric] [parachutes]. But the first written history of the device comes from China about 2,100 years ago. Scientists [cite] an ancient book that describes parachutes. However, there is no [archeological] evidence that proves that an actual parachute was ever made. Later, people from northern Africa and Italy also had ideas about a similar invention. In fact, Leonardo da Vinci's drawing [corresponds] closely with the modern parachute design!",
+   "In 1783, French scientist Sebastian Lenormand invented the first modern parachute. Lenormand [brainstormed] with a [team] of other scientists to come up with a way to help people jump safely out of burning buildings. He thought the solution was to give people an object to [restrict] their speed while they fell toward the ground. Many people thought that he was up to some kind of [fraud], but Lenormand had a lot of [integrity]. His [budget] was limited, so he first tested his theory by using two umbrellas. He jumped out of a tree and found that the umbrellas worked. Next, he [refined] his invention. Rather than using umbrellas, he made a large parachute. Finally, he jumped off a tall building on a French [estate] and landed safely in the [courtyard].",
+   "Lenormand's work gave another man an idea. Jean-Pierre Blanchard had a different [outlook] than Lenormand. He was a hot air balloon [addict]. He was one of the first people to ride in a hot air balloon powered by [hydrogen] gas. He was a [proponent] of using the parachutes to exit from hot air balloons. Starting in 1785, he used his dog to show that animals could land safely from hot air balloons by using parachutes. Then, in 1793, he was faced with a [chaotic] experience. The hot air balloon he was riding in burst and started to fall. He was forced to use a parachute himself. And much to his relief, it saved his life!"
+  ],
+  "questions": [
+   {
+    "q": "True or false: Archeological evidence shows there were prehistoric parachutes in China.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Archeology experts cite an old Chinese book describing a parachute that corresponds with modern parachutes.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Lenormand brainstormed with scientists to invent a device that would allow people to jump from buildings safely.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: On Lenormand's first jump, he used a large blanket to restrict his speed as he fell to the ground.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Jean-Pierre was a hot air balloon addict.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Designing a parachute",
+     "Saving someone's life",
+     "Encouraging fire safety",
+     "Going hot air ballooning"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Why did Lenormand use umbrellas on his first jump?",
+    "opts": [
+     "Because it was raining",
+     "Because his budget was limited",
+     "Because his team told him to",
+     "Because umbrellas were lighter than balloons"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How did Lenormand test his refined parachute design?",
+    "opts": [
+     "He dropped his dog from a balloon",
+     "He jumped out of a tree",
+     "He jumped off a tall building on a French estate",
+     "He jumped from a hot air balloon"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'integrity' means:",
+    "opts": [
+     "honesty and good morals",
+     "a lot of money",
+     "great speed",
+     "fear of heights"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'chaotic' experience is:",
+    "opts": [
+     "calm and quiet",
+     "crazy, confused, and hectic",
+     "planned and safe",
+     "boring"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "Someone with integrity ___.",
+     [
+      "invents new things",
+      "tricks people",
+      "lies",
+      "is honest"
+     ],
+     3
+    ],
+    [
+     "What does a person with a good understanding of a budget take care of?",
+     [
+      "Their safety",
+      "Their possessions",
+      "Their money",
+      "Their pet"
+     ],
+     2
+    ],
+    [
+     "Which of the following might an archeological expert be interested in?",
+     [
+      "Reading about ancient devices",
+      "Studying the effects of height and speed",
+      "Learning how to save lives",
+      "Finding his car keys"
+     ],
+     0
+    ],
+    [
+     "What does it mean to be a parachute addict?",
+     [
+      "To want to be on land",
+      "To want to jump from a plane with a parachute",
+      "To always ride in hot-air balloons",
+      "To want to be at sea"
+     ],
+     1
+    ],
+    [
+     "In order to refine an invention, one has to ___.",
+     [
+      "spend money on it",
+      "make it better",
+      "be ignorant",
+      "know Italian"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "courtyard",
+    "chaotic",
+    "corresponded",
+    "cited",
+    "fraud"
+   ],
+   "items": [
+    [
+     "The teacher held classes in the <u>outdoor area surrounded by walls</u> on warm days. → ___",
+     "courtyard"
+    ],
+    [
+     "The airport is usually <u>hectic</u> on Saturdays because many people are traveling. → ___",
+     "chaotic"
+    ],
+    [
+     "The teacher made sure the correct answers <u>matched</u> with the questions on the test. → ___",
+     "corresponded"
+    ],
+    [
+     "The student <u>gave an example from</u> an interview she heard on the radio. → ___",
+     "cited"
+    ],
+    [
+     "The victim of the <u>crime of tricking</u> told the police about her experience. → ___",
+     "fraud"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "prehistoric",
+     [
+      "large",
+      "old",
+      "upsetting",
+      "under"
+     ],
+     1
+    ],
+    [
+     "outlook",
+     [
+      "outside",
+      "plan",
+      "work",
+      "viewpoint"
+     ],
+     3
+    ],
+    [
+     "proponent",
+     [
+      "supporter",
+      "teacher",
+      "traveler",
+      "scientist"
+     ],
+     0
+    ],
+    [
+     "estate",
+     [
+      "gas",
+      "property",
+      "airplane",
+      "evidence"
+     ],
+     1
+    ],
+    [
+     "brainstorm",
+     [
+      "to come up with",
+      "to read a lot",
+      "to get wet",
+      "to jump"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "The two men were asked to ___ ideas for the upcoming party.",
+     "brainstorm",
+     [
+      "outlook",
+      "brainstorm"
+     ]
+    ],
+    [
+     "The young woman has a positive ___ on life.",
+     "outlook",
+     [
+      "outlook",
+      "brainstorm"
+     ]
+    ],
+    [
+     "The man was convicted of ___ and sent to jail.",
+     "fraud",
+     [
+      "budget",
+      "fraud"
+     ]
+    ],
+    [
+     "Creating a ___ will help you spend less money than you have.",
+     "budget",
+     [
+      "budget",
+      "fraud"
+     ]
+    ],
+    [
+     "You must ___ your sources in your essay if you use any information from them.",
+     "cite",
+     [
+      "cite",
+      "refined"
+     ]
+    ],
+    [
+     "The girl ___ her act by practicing for an hour each day.",
+     "refined",
+     [
+      "cite",
+      "refined"
+     ]
+    ],
+    [
+     "The ___ was sent to a rehabilitation center.",
+     "addict",
+     [
+      "addict",
+      "estate"
+     ]
+    ],
+    [
+     "After the man passed away, his ___ was divided between his surviving children.",
+     "estate",
+     [
+      "addict",
+      "estate"
+     ]
+    ],
+    [
+     "The scientists were unsure why the ___ tribe had migrated to this area.",
+     "prehistoric",
+     [
+      "archeological",
+      "prehistoric"
+     ]
+    ],
+    [
+     "The ___ site is not accessible to the public.",
+     "archeological",
+     [
+      "archeological",
+      "prehistoric"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Scientists who study archeology say that there may be some evidence of prehistoric parachutes.": "يقول العلماء الذين يدرسون علم الآثار إنه قد توجد بعض الأدلّة على مظلّات هبوط من عصور ما قبل التاريخ.",
+  "But the first written history of the device comes from China about 2,100 years ago.": "لكن أول تاريخ مكتوب لهذه الأداة جاء من الصين قبل نحو 2100 سنة.",
+  "Scientists cite an ancient book that describes parachutes.": "ويستشهد العلماء بكتاب قديم يصف مظلّات الهبوط.",
+  "However, there is no archeological evidence that proves that an actual parachute was ever made.": "لكن لا يوجد دليل أثري يثبت أن مظلّة حقيقية صُنعت فعلًا.",
+  "Later, people from northern Africa and Italy also had ideas about a similar invention.": "وفي وقت لاحق، كانت لدى أناس من شمال أفريقيا وإيطاليا أيضًا أفكار عن اختراع مشابه.",
+  "In fact, Leonardo da Vinci's drawing corresponds closely with the modern parachute design!": "بل إن رسم ليوناردو دافنشي يتطابق إلى حدّ كبير مع تصميم المظلّة الحديثة!",
+  "In 1783, French scientist Sebastian Lenormand invented the first modern parachute.": "في عام 1783 اخترع العالم الفرنسي سيباستيان لونورمان أول مظلّة هبوط حديثة.",
+  "Lenormand brainstormed with a team of other scientists to come up with a way to help people jump safely out of burning buildings.": "تبادل لونورمان الأفكار مع فريق من العلماء الآخرين ليجدوا طريقة تساعد الناس على القفز بأمان من المباني المحترقة.",
+  "He thought the solution was to give people an object to restrict their speed while they fell toward the ground.": "ورأى أن الحلّ هو إعطاء الناس شيئًا يحدّ من سرعتهم وهم يسقطون نحو الأرض.",
+  "Many people thought that he was up to some kind of fraud, but Lenormand had a lot of integrity.": "ظنّ كثيرون أنه يدبّر نوعًا من الاحتيال، لكن لونورمان كان شديد النزاهة.",
+  "His budget was limited, so he first tested his theory by using two umbrellas.": "كانت ميزانيته محدودة، فاختبر نظريته أولًا باستخدام مظلّتين للمطر.",
+  "He jumped out of a tree and found that the umbrellas worked.": "قفز من شجرة ووجد أن المظلّتين نجحتا.",
+  "Next, he refined his invention.": "بعد ذلك حسّن اختراعه.",
+  "Rather than using umbrellas, he made a large parachute.": "وبدلًا من مظلّات المطر، صنع مظلّة هبوط كبيرة.",
+  "Finally, he jumped off a tall building on a French estate and landed safely in the courtyard.": "وأخيرًا، قفز من مبنى عالٍ في ضيعة فرنسية وهبط بأمان في الفناء.",
+  "Lenormand's work gave another man an idea.": "أعطى عمل لونورمان رجلًا آخر فكرة.",
+  "Jean-Pierre Blanchard had a different outlook than Lenormand.": "كانت لجان بيير بلانشار نظرة مختلفة عن نظرة لونورمان.",
+  "He was a hot air balloon addict.": "كان مدمنًا على المناطيد الهوائية.",
+  "He was one of the first people to ride in a hot air balloon powered by hydrogen gas.": "وكان من أوائل من ركبوا منطادًا يعمل بغاز الهيدروجين.",
+  "He was a proponent of using the parachutes to exit from hot air balloons.": "وكان من المؤيّدين لاستخدام مظلّات الهبوط للخروج من المناطيد.",
+  "Starting in 1785, he used his dog to show that animals could land safely from hot air balloons by using parachutes.": "وابتداءً من عام 1785، استخدم كلبه ليُثبت أن الحيوانات تستطيع الهبوط بأمان من المناطيد باستخدام المظلّات.",
+  "Then, in 1793, he was faced with a chaotic experience.": "ثم في عام 1793، مرّ بتجربة فوضوية.",
+  "The hot air balloon he was riding in burst and started to fall.": "فقد انفجر المنطاد الذي كان يركبه وبدأ يسقط.",
+  "He was forced to use a parachute himself.": "فاضطرّ إلى استخدام مظلّة الهبوط بنفسه.",
+  "And much to his relief, it saved his life!": "ولشدّة ارتياحه، أنقذت حياته!",
+  "True or false: Archeological evidence shows there were prehistoric parachutes in China.": "صح أم خطأ: تُظهر الأدلّة الأثرية أنه كانت هناك مظلّات هبوط في الصين قبل التاريخ.",
+  "True or false: Archeology experts cite an old Chinese book describing a parachute that corresponds with modern parachutes.": "صح أم خطأ: يستشهد خبراء الآثار بكتاب صيني قديم يصف مظلّة تتطابق مع المظلّات الحديثة.",
+  "True or false: Lenormand brainstormed with scientists to invent a device that would allow people to jump from buildings safely.": "صح أم خطأ: تبادل لونورمان الأفكار مع علماء لاختراع أداة تسمح للناس بالقفز من المباني بأمان.",
+  "True or false: On Lenormand's first jump, he used a large blanket to restrict his speed as he fell to the ground.": "صح أم خطأ: في قفزته الأولى، استخدم لونورمان بطانية كبيرة ليحدّ من سرعته أثناء السقوط.",
+  "True or false: Jean-Pierre was a hot air balloon addict.": "صح أم خطأ: كان جان بيير مدمنًا على المناطيد الهوائية.",
+  "Why did Lenormand use umbrellas on his first jump?": "لماذا استخدم لونورمان مظلّات المطر في قفزته الأولى؟",
+  "How did Lenormand test his refined parachute design?": "كيف اختبر لونورمان تصميم مظلّته بعد تحسينه؟",
+  "In the story, the word 'integrity' means:": "في القصة، كلمة «integrity» تعني:",
+  "In the story, a 'chaotic' experience is:": "في القصة، التجربة «chaotic» هي تجربة:",
+  "Someone with integrity ....": "الشخص الذي لديه نزاهة ... .",
+  "What does a person with a good understanding of a budget take care of?": "بماذا يعتني الشخص الذي يفهم الميزانية جيدًا؟",
+  "Which of the following might an archeological expert be interested in?": "أيّ مما يلي قد يهتمّ به خبير الآثار؟",
+  "What does it mean to be a parachute addict?": "ماذا يعني أن تكون مدمنًا على المظلّات؟",
+  "In order to refine an invention, one has to ....": "لكي تحسّن اختراعًا، عليك أن ... .",
+  "The teacher held classes in the outdoor area surrounded by walls on warm days. → ...": "كان المعلّم يُقيم الدروس في المساحة المكشوفة المحاطة بالجدران في الأيام الدافئة. ← ...",
+  "The airport is usually hectic on Saturdays because many people are traveling. → ...": "يكون المطار عادةً مزدحمًا ومضطربًا أيام السبت لأن كثيرًا من الناس يسافرون. ← ...",
+  "The teacher made sure the correct answers matched with the questions on the test. → ...": "تأكّد المعلّم من أن الإجابات الصحيحة تطابقت مع أسئلة الاختبار. ← ...",
+  "The student gave an example from an interview she heard on the radio. → ...": "ضربت الطالبة مثالًا من مقابلة سمعتها في الراديو. ← ...",
+  "The victim of the crime of tricking told the police about her experience. → ...": "أخبرت ضحية جريمة الخداع الشرطة عن تجربتها. ← ...",
+  "prehistoric": "«prehistoric»",
+  "outlook": "«outlook»",
+  "proponent": "«proponent»",
+  "estate": "«estate»",
+  "brainstorm": "«brainstorm»",
+  "The two men were asked to ... ideas for the upcoming party.": "طُلب من الرجلين أن ... أفكارًا للحفلة القادمة.",
+  "The young woman has a positive ... on life.": "لدى الشابّة ... إيجابية للحياة.",
+  "The man was convicted of ... and sent to jail.": "أُدين الرجل بـ... وأُرسل إلى السجن.",
+  "Creating a ... will help you spend less money than you have.": "إعداد ... سيساعدك على إنفاق مال أقلّ مما تملك.",
+  "You must ... your sources in your essay if you use any information from them.": "يجب أن ... مصادرك في مقالتك إذا استخدمت أيّ معلومات منها.",
+  "The girl ... her act by practicing for an hour each day.": "... الفتاة أداءها بالتدرّب ساعة كل يوم.",
+  "The ... was sent to a rehabilitation center.": "أُرسل ... إلى مركز إعادة تأهيل.",
+  "After the man passed away, his ... was divided between his surviving children.": "بعد وفاة الرجل، قُسّمت ... بين أبنائه الأحياء.",
+  "The scientists were unsure why the ... tribe had migrated to this area.": "لم يكن العلماء متأكّدين لماذا هاجرت القبيلة ... إلى هذه المنطقة.",
+  "The ... site is not accessible to the public.": "الموقع ... غير مفتوح للعامّة."
+ }
+}

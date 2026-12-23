@@ -3954,5 +3954,703 @@
     ]
    }
   ]
+ },
+ "13": {
+  "unit": 13,
+  "sections": [
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>informative</b>",
+      "options": [
+       "thoughtless",
+       "careful",
+       "helpful",
+       "untrue"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>coordinate</b>",
+      "options": [
+       "to work together",
+       "to break",
+       "to listen",
+       "to finish"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>premise</b>",
+      "options": [
+       "an important part",
+       "a solution",
+       "an idea",
+       "a purpose"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>aspect</b>",
+      "options": [
+       "a valued thing",
+       "a feature",
+       "an idea",
+       "a location"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>assignment</b>",
+      "options": [
+       "job",
+       "prison",
+       "presence",
+       "amount"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>rack</b>",
+      "options": [
+       "a baker",
+       "a holder",
+       "a shelter",
+       "a waiter"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>awareness</b>",
+      "options": [
+       "understanding",
+       "thoughtful",
+       "medical",
+       "restful"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>credit</b>",
+      "options": [
+       "sign language",
+       "hearing aid",
+       "plant",
+       "reward"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>bud</b>",
+      "options": [
+       "tree",
+       "sprout",
+       "bark",
+       "leaves"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>wax</b>",
+      "options": [
+       "candle",
+       "light",
+       "fire",
+       "ice"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>disprove</b>",
+      "options": [
+       "to invent",
+       "to validate",
+       "to lie",
+       "to guess"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>undertake</b>",
+      "options": [
+       "to ignore",
+       "to go fast",
+       "to keep",
+       "to encourage"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>humanitarian</b>",
+      "options": [
+       "inhumane",
+       "parasite",
+       "assistant",
+       "artist"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "___ aid will arrive within the next few days.",
+      "answers": [
+       "humanitarian"
+      ],
+      "bank": [
+       "humanitarian",
+       "informative"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This ___ essay was well received by peers in the field.",
+      "answers": [
+       "informative"
+      ],
+      "bank": [
+       "humanitarian",
+       "informative"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Many moviegoers didn't understand the ___ of the film.",
+      "answers": [
+       "premise"
+      ],
+      "bank": [
+       "premise",
+       "rack"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man chained his bicycle to the ___ out front.",
+      "answers": [
+       "rack"
+      ],
+      "bank": [
+       "premise",
+       "rack"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She ___ to ensure the program was properly funded.",
+      "answers": [
+       "undertakes"
+      ],
+      "bank": [
+       "undertakes",
+       "disproves"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This experiment ___ your theory on language learning.",
+      "answers": [
+       "disproves"
+      ],
+      "bank": [
+       "undertakes",
+       "disproves"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A ___ emerged from the small plant.",
+      "answers": [
+       "bud"
+      ],
+      "bank": [
+       "bud",
+       "wax"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "All of the sculptures in the museum are made from ___.",
+      "answers": [
+       "wax"
+      ],
+      "bank": [
+       "bud",
+       "wax"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I don't know how to ___ a knot properly.",
+      "answers": [
+       "tie"
+      ],
+      "bank": [
+       "tie",
+       "credit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I must give you ___, you did a fantastic job.",
+      "answers": [
+       "credit"
+      ],
+      "bank": [
+       "tie",
+       "credit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ you were given for homework must be completed by 9 am.",
+      "answers": [
+       "assignment"
+      ],
+      "bank": [
+       "assignment",
+       "hypothesis"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In order to test out this ___, we will be conducting a small experiment.",
+      "answers": [
+       "hypothesis"
+      ],
+      "bank": [
+       "assignment",
+       "hypothesis"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The documentary focused on the negative ___ of the event.",
+      "answers": [
+       "aspect"
+      ],
+      "bank": [
+       "aspect",
+       "asset"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy's parents assured him he was a great ___ to his soccer team.",
+      "answers": [
+       "asset"
+      ],
+      "bank": [
+       "aspect",
+       "asset"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ distribution of the buildings is not even.",
+      "answers": [
+       "spatial"
+      ],
+      "bank": [
+       "spatial",
+       "awareness"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Babies begin having ___ of their limbs after a few months.",
+      "answers": [
+       "awareness"
+      ],
+      "bank": [
+       "spatial",
+       "awareness"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "During the ___, many great pieces of art were created.",
+      "answers": [
+       "Renaissance"
+      ],
+      "bank": [
+       "optic",
+       "Renaissance"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The surgery seemed to have created a problem with the ___ nerve.",
+      "answers": [
+       "optic"
+      ],
+      "bank": [
+       "optic",
+       "Renaissance"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It took a lot of effort to ___ all of the teachers' schedules.",
+      "answers": [
+       "coordinate"
+      ],
+      "bank": [
+       "coordinate",
+       "specify"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Please ___ which color you would like the dress in.",
+      "answers": [
+       "specify"
+      ],
+      "bank": [
+       "coordinate",
+       "specify"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "14": {
+  "unit": 14,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>Someone with integrity ___.</b>",
+      "options": [
+       "invents new things",
+       "tricks people",
+       "lies",
+       "is honest"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does a person with a good understanding of a budget take care of?</b>",
+      "options": [
+       "Their safety",
+       "Their possessions",
+       "Their money",
+       "Their pet"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which of the following might an archeological expert be interested in?</b>",
+      "options": [
+       "Reading about ancient devices",
+       "Studying the effects of height and speed",
+       "Learning how to save lives",
+       "Finding his car keys"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does it mean to be a parachute addict?</b>",
+      "options": [
+       "To want to be on land",
+       "To want to jump from a plane with a parachute",
+       "To always ride in hot-air balloons",
+       "To want to be at sea"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>In order to refine an invention, one has to ___.</b>",
+      "options": [
+       "spend money on it",
+       "make it better",
+       "be ignorant",
+       "know Italian"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The teacher held classes in the <u>outdoor area surrounded by walls</u> on warm days. → ___",
+      "answers": [
+       "courtyard"
+      ],
+      "bank": [
+       "courtyard",
+       "chaotic",
+       "corresponded",
+       "cited",
+       "fraud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The airport is usually <u>hectic</u> on Saturdays because many people are traveling. → ___",
+      "answers": [
+       "chaotic"
+      ],
+      "bank": [
+       "courtyard",
+       "chaotic",
+       "corresponded",
+       "cited",
+       "fraud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The teacher made sure the correct answers <u>matched</u> with the questions on the test. → ___",
+      "answers": [
+       "corresponded"
+      ],
+      "bank": [
+       "courtyard",
+       "chaotic",
+       "corresponded",
+       "cited",
+       "fraud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The student <u>gave an example from</u> an interview she heard on the radio. → ___",
+      "answers": [
+       "cited"
+      ],
+      "bank": [
+       "courtyard",
+       "chaotic",
+       "corresponded",
+       "cited",
+       "fraud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The victim of the <u>crime of tricking</u> told the police about her experience. → ___",
+      "answers": [
+       "fraud"
+      ],
+      "bank": [
+       "courtyard",
+       "chaotic",
+       "corresponded",
+       "cited",
+       "fraud"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>prehistoric</b>",
+      "options": [
+       "large",
+       "old",
+       "upsetting",
+       "under"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>outlook</b>",
+      "options": [
+       "outside",
+       "plan",
+       "work",
+       "viewpoint"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>proponent</b>",
+      "options": [
+       "supporter",
+       "teacher",
+       "traveler",
+       "scientist"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>estate</b>",
+      "options": [
+       "gas",
+       "property",
+       "airplane",
+       "evidence"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>brainstorm</b>",
+      "options": [
+       "to come up with",
+       "to read a lot",
+       "to get wet",
+       "to jump"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The two men were asked to ___ ideas for the upcoming party.",
+      "answers": [
+       "brainstorm"
+      ],
+      "bank": [
+       "outlook",
+       "brainstorm"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The young woman has a positive ___ on life.",
+      "answers": [
+       "outlook"
+      ],
+      "bank": [
+       "outlook",
+       "brainstorm"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man was convicted of ___ and sent to jail.",
+      "answers": [
+       "fraud"
+      ],
+      "bank": [
+       "budget",
+       "fraud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Creating a ___ will help you spend less money than you have.",
+      "answers": [
+       "budget"
+      ],
+      "bank": [
+       "budget",
+       "fraud"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You must ___ your sources in your essay if you use any information from them.",
+      "answers": [
+       "cite"
+      ],
+      "bank": [
+       "cite",
+       "refined"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The girl ___ her act by practicing for an hour each day.",
+      "answers": [
+       "refined"
+      ],
+      "bank": [
+       "cite",
+       "refined"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ was sent to a rehabilitation center.",
+      "answers": [
+       "addict"
+      ],
+      "bank": [
+       "addict",
+       "estate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the man passed away, his ___ was divided between his surviving children.",
+      "answers": [
+       "estate"
+      ],
+      "bank": [
+       "addict",
+       "estate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The scientists were unsure why the ___ tribe had migrated to this area.",
+      "answers": [
+       "prehistoric"
+      ],
+      "bank": [
+       "archeological",
+       "prehistoric"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ site is not accessible to the public.",
+      "answers": [
+       "archeological"
+      ],
+      "bank": [
+       "archeological",
+       "prehistoric"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
