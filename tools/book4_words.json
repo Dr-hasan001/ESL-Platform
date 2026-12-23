@@ -4408,5 +4408,223 @@
    ],
    "position": 20
   }
+ ],
+ "20": [
+  {
+   "word": "absurd",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is absurd, they are ridiculous.",
+   "example": "That group of people making animal noises sounds completely absurd.",
+   "emoji": "🤪",
+   "arabic": "سخيف / مضحك",
+   "derivatives": [],
+   "position": 1
+  },
+  {
+   "word": "aristocracy",
+   "part_of_speech": "noun",
+   "definition": "The aristocracy is the highest class of people in certain societies.",
+   "example": "Most members of the aristocracy were very well fed.",
+   "emoji": "👑",
+   "arabic": "الطبقة الأرستقراطية",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "aristocrat",
+   "part_of_speech": "noun",
+   "definition": "An aristocrat is a person who is of the highest class in certain societies.",
+   "example": "The aristocrat did not need a job because his family was wealthy.",
+   "emoji": "🎩",
+   "arabic": "أرستقراطي / نبيل",
+   "derivatives": [
+    "aristocratic (adj)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "attire",
+   "part_of_speech": "noun",
+   "definition": "Attire is nice or special clothing.",
+   "example": "Everyone wore their best attire to the president's daughter's wedding.",
+   "emoji": "🤵",
+   "arabic": "ملابس / زيّ",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "craze",
+   "part_of_speech": "noun",
+   "definition": "A craze is a brief and popular activity or object.",
+   "example": "Wearing bright red socks was a craze when I was in high school.",
+   "emoji": "🧦",
+   "arabic": "موضة عابرة / هوس",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "denote",
+   "part_of_speech": "verb",
+   "definition": "When one thing denotes another, it stands as a sign or substitute for that thing.",
+   "example": "Quotation marks are used to denote speech.",
+   "emoji": "❝",
+   "arabic": "يدلّ على / يرمز إلى",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "enlarge",
+   "part_of_speech": "verb",
+   "definition": "To enlarge something means to make it bigger.",
+   "example": "The classrooms were enlarged over the summer to make room for more students.",
+   "emoji": "🔎",
+   "arabic": "يكبّر / يوسّع",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "excess",
+   "part_of_speech": "noun",
+   "definition": "An excess is an amount of something that is more than needed or wanted.",
+   "example": "Because it never got cold that winter, many stores had an excess of coats.",
+   "emoji": "📦",
+   "arabic": "فائض / إفراط",
+   "derivatives": [
+    "excessive (adj)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "feminine",
+   "part_of_speech": "adjective",
+   "definition": "If something is feminine, then it has qualities that are commonly related to women.",
+   "example": "Many of the older people thought his long hair made him look too feminine.",
+   "emoji": "🎀",
+   "arabic": "أنثوي",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "hierarchy",
+   "part_of_speech": "noun",
+   "definition": "A hierarchy is a system of things or people ranked one above the other.",
+   "example": "Everyone knows where they fit in the hierarchy.",
+   "emoji": "🔺",
+   "arabic": "تسلسل هرمي",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "pad",
+   "part_of_speech": "noun",
+   "definition": "A pad is a thick piece of soft material used to protect or clean things.",
+   "example": "Football players wear shoulder pads to keep them safe.",
+   "emoji": "🏈",
+   "arabic": "وسادة / حشوة",
+   "derivatives": [
+    "pads (pl)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "partner",
+   "part_of_speech": "noun",
+   "definition": "Your partner is someone who lives or works with you as an equal.",
+   "example": "Ladies and gentlemen, take your partners for the next dance.",
+   "emoji": "💃",
+   "arabic": "شريك",
+   "derivatives": [
+    "partners (pl)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "predominant",
+   "part_of_speech": "adjective",
+   "definition": "If something is predominant, then it is the most important, common, or strongest.",
+   "example": "Before cars were invented, horses were the predominant method of travel.",
+   "emoji": "🐎",
+   "arabic": "سائد / غالب",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "protocol",
+   "part_of_speech": "noun",
+   "definition": "Protocol is a system of rules and customs that guides how things are done.",
+   "example": "The introduction of the guests followed the normal protocol.",
+   "emoji": "🤝",
+   "arabic": "بروتوكول / أصول وقواعد",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "reputable",
+   "part_of_speech": "adjective",
+   "definition": "If someone or something is reputable, then they have a good reputation.",
+   "example": "The service from the less-than-reputable company made her angry.",
+   "emoji": "⭐",
+   "arabic": "حسن السمعة",
+   "derivatives": [
+    "reputation (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "signify",
+   "part_of_speech": "verb",
+   "definition": "To signify means to be a symbol of something.",
+   "example": "A red octagon is used to signify a place to stop.",
+   "emoji": "🛑",
+   "arabic": "يرمز إلى / يعني",
+   "derivatives": [
+    "signified (past)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "strap",
+   "part_of_speech": "noun",
+   "definition": "A strap is a thin long piece of fabric used to fasten, carry, or hold something.",
+   "example": "She put the strap of her purse over her shoulder and walked out the door.",
+   "emoji": "👜",
+   "arabic": "حزام / شريط",
+   "derivatives": [
+    "straps (pl)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "style",
+   "part_of_speech": "noun",
+   "definition": "Your style is the way you do things.",
+   "example": "Her clothes were all in the latest style.",
+   "emoji": "👗",
+   "arabic": "أسلوب / طراز",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "tangle",
+   "part_of_speech": "noun",
+   "definition": "A tangle is something or many things twisted together.",
+   "example": "The laces of his shoes were in such a tangle that he could not untie them.",
+   "emoji": "🧶",
+   "arabic": "تشابك / عقدة",
+   "derivatives": [
+    "tangled (adj)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "vanity",
+   "part_of_speech": "noun",
+   "definition": "Vanity is excessive pride or love of one's own appearance or things one has done.",
+   "example": "Her vanity won't allow her to pass a mirror without looking at herself.",
+   "emoji": "🪞",
+   "arabic": "غرور / خيلاء",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

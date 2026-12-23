@@ -6578,5 +6578,466 @@
     ]
    }
   ]
+ },
+ "20": {
+  "unit": 20,
+  "sections": [
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>vanity</b>",
+      "options": [
+       "truck",
+       "pride",
+       "dusk",
+       "shelf"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>aristocrat</b>",
+      "options": [
+       "noble",
+       "painting",
+       "weather",
+       "angel"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>pad</b>",
+      "options": [
+       "pocket",
+       "cushion",
+       "alley",
+       "subject"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>denote</b>",
+      "options": [
+       "push",
+       "hide",
+       "cover",
+       "show"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>predominant</b>",
+      "options": [
+       "mysterious",
+       "gradual",
+       "superior",
+       "parallel"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>attire</b>",
+      "options": [
+       "clothing",
+       "wheel",
+       "labor",
+       "smell"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>tangle</b>",
+      "options": [
+       "knot",
+       "tint",
+       "slope",
+       "spice"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>enlarge</b>",
+      "options": [
+       "fight",
+       "rent",
+       "greet",
+       "swell"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>absurd</b>",
+      "options": [
+       "hungry",
+       "round",
+       "funny",
+       "polite"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>signify</b>",
+      "options": [
+       "scribble",
+       "symbolize",
+       "consult",
+       "remove"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I broke the <u>long piece of fabric that goes over my shoulder</u> of my purse. → ___",
+      "answers": [
+       "strap"
+      ],
+      "bank": [
+       "strap",
+       "feminine",
+       "attire",
+       "reputable",
+       "pads"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Matt's <u>female</u> appearance made everyone take notice of him immediately. → ___",
+      "answers": [
+       "feminine"
+      ],
+      "bank": [
+       "strap",
+       "feminine",
+       "attire",
+       "reputable",
+       "pads"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You must wear proper <u>clothing</u> if you plan on attending the formal dance. → ___",
+      "answers": [
+       "attire"
+      ],
+      "bank": [
+       "strap",
+       "feminine",
+       "attire",
+       "reputable",
+       "pads"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He works for a <u>well-respected</u> firm downtown. → ___",
+      "answers": [
+       "reputable"
+      ],
+      "bank": [
+       "strap",
+       "feminine",
+       "attire",
+       "reputable",
+       "pads"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The <u>soft materials</u> in his helmet will protect him if he should fall and strike his head on an object. → ___",
+      "answers": [
+       "pads"
+      ],
+      "bank": [
+       "strap",
+       "feminine",
+       "attire",
+       "reputable",
+       "pads"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "There were too many men at the top of the academic ___.",
+      "answers": [
+       "hierarchy"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She had her own ___ of walking.",
+      "answers": [
+       "style"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "All the girls had to own that style of purse with the yellow ___.",
+      "answers": [
+       "strap"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "But Pam knew that it was just another ___.",
+      "answers": [
+       "craze"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "John was not like the other members of the ___.",
+      "answers": [
+       "aristocracy"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Although he had a(n) ___ of money, he gave it to help people.",
+      "answers": [
+       "excess"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Will was unfamiliar with diplomatic ___, and so was unsure about what to do.",
+      "answers": [
+       "protocol"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "However, once he became a(n) ___ student, he stopped studying.",
+      "answers": [
+       "reputable"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Some people thought the musician's lipstick made him look ___.",
+      "answers": [
+       "feminine"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The law firm took on a new ___ to work with them.",
+      "answers": [
+       "partner"
+      ],
+      "bank": [
+       "strap",
+       "aristocracy",
+       "excess",
+       "protocol",
+       "craze",
+       "feminine",
+       "style",
+       "partner",
+       "reputable",
+       "hierarchy"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Based on the ___ of our company, I will receive the bonus last.",
+      "answers": [
+       "hierarchy"
+      ],
+      "bank": [
+       "hierarchy",
+       "excess"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We will cut out the pattern and then throw out the ___.",
+      "answers": [
+       "excess"
+      ],
+      "bank": [
+       "hierarchy",
+       "excess"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The colors on the flag ___ purity and justice.",
+      "answers": [
+       "signify"
+      ],
+      "bank": [
+       "signify",
+       "tangled"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man got ___ up in the rope and fell.",
+      "answers": [
+       "tangled"
+      ],
+      "bank": [
+       "signify",
+       "tangled"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Those who only focus on ___ will only have shallow relationships.",
+      "answers": [
+       "vanity"
+      ],
+      "bank": [
+       "vanity",
+       "style"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Your ___ should match your personality and show who you are.",
+      "answers": [
+       "style"
+      ],
+      "bank": [
+       "vanity",
+       "style"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

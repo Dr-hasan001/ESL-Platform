@@ -1,0 +1,628 @@
+{
+ "unit": 20,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 20, book pages 122-127",
+ "words": [
+  {
+   "word": "absurd",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is absurd, they are ridiculous.",
+   "example": "That group of people making animal noises sounds completely absurd.",
+   "emoji": "🤪",
+   "arabic": "سخيف / مضحك",
+   "derivatives": []
+  },
+  {
+   "word": "aristocracy",
+   "part_of_speech": "noun",
+   "definition": "The aristocracy is the highest class of people in certain societies.",
+   "example": "Most members of the aristocracy were very well fed.",
+   "emoji": "👑",
+   "arabic": "الطبقة الأرستقراطية",
+   "derivatives": []
+  },
+  {
+   "word": "aristocrat",
+   "part_of_speech": "noun",
+   "definition": "An aristocrat is a person who is of the highest class in certain societies.",
+   "example": "The aristocrat did not need a job because his family was wealthy.",
+   "emoji": "🎩",
+   "arabic": "أرستقراطي / نبيل",
+   "derivatives": [
+    "aristocratic (adj)"
+   ]
+  },
+  {
+   "word": "attire",
+   "part_of_speech": "noun",
+   "definition": "Attire is nice or special clothing.",
+   "example": "Everyone wore their best attire to the president's daughter's wedding.",
+   "emoji": "🤵",
+   "arabic": "ملابس / زيّ",
+   "derivatives": []
+  },
+  {
+   "word": "craze",
+   "part_of_speech": "noun",
+   "definition": "A craze is a brief and popular activity or object.",
+   "example": "Wearing bright red socks was a craze when I was in high school.",
+   "emoji": "🧦",
+   "arabic": "موضة عابرة / هوس",
+   "derivatives": []
+  },
+  {
+   "word": "denote",
+   "part_of_speech": "verb",
+   "definition": "When one thing denotes another, it stands as a sign or substitute for that thing.",
+   "example": "Quotation marks are used to denote speech.",
+   "emoji": "❝",
+   "arabic": "يدلّ على / يرمز إلى",
+   "derivatives": []
+  },
+  {
+   "word": "enlarge",
+   "part_of_speech": "verb",
+   "definition": "To enlarge something means to make it bigger.",
+   "example": "The classrooms were enlarged over the summer to make room for more students.",
+   "emoji": "🔎",
+   "arabic": "يكبّر / يوسّع",
+   "derivatives": []
+  },
+  {
+   "word": "excess",
+   "part_of_speech": "noun",
+   "definition": "An excess is an amount of something that is more than needed or wanted.",
+   "example": "Because it never got cold that winter, many stores had an excess of coats.",
+   "emoji": "📦",
+   "arabic": "فائض / إفراط",
+   "derivatives": [
+    "excessive (adj)"
+   ]
+  },
+  {
+   "word": "feminine",
+   "part_of_speech": "adjective",
+   "definition": "If something is feminine, then it has qualities that are commonly related to women.",
+   "example": "Many of the older people thought his long hair made him look too feminine.",
+   "emoji": "🎀",
+   "arabic": "أنثوي",
+   "derivatives": []
+  },
+  {
+   "word": "hierarchy",
+   "part_of_speech": "noun",
+   "definition": "A hierarchy is a system of things or people ranked one above the other.",
+   "example": "Everyone knows where they fit in the hierarchy.",
+   "emoji": "🔺",
+   "arabic": "تسلسل هرمي",
+   "derivatives": []
+  },
+  {
+   "word": "pad",
+   "part_of_speech": "noun",
+   "definition": "A pad is a thick piece of soft material used to protect or clean things.",
+   "example": "Football players wear shoulder pads to keep them safe.",
+   "emoji": "🏈",
+   "arabic": "وسادة / حشوة",
+   "derivatives": [
+    "pads (pl)"
+   ]
+  },
+  {
+   "word": "partner",
+   "part_of_speech": "noun",
+   "definition": "Your partner is someone who lives or works with you as an equal.",
+   "example": "Ladies and gentlemen, take your partners for the next dance.",
+   "emoji": "💃",
+   "arabic": "شريك",
+   "derivatives": [
+    "partners (pl)"
+   ]
+  },
+  {
+   "word": "predominant",
+   "part_of_speech": "adjective",
+   "definition": "If something is predominant, then it is the most important, common, or strongest.",
+   "example": "Before cars were invented, horses were the predominant method of travel.",
+   "emoji": "🐎",
+   "arabic": "سائد / غالب",
+   "derivatives": []
+  },
+  {
+   "word": "protocol",
+   "part_of_speech": "noun",
+   "definition": "Protocol is a system of rules and customs that guides how things are done.",
+   "example": "The introduction of the guests followed the normal protocol.",
+   "emoji": "🤝",
+   "arabic": "بروتوكول / أصول وقواعد",
+   "derivatives": []
+  },
+  {
+   "word": "reputable",
+   "part_of_speech": "adjective",
+   "definition": "If someone or something is reputable, then they have a good reputation.",
+   "example": "The service from the less-than-reputable company made her angry.",
+   "emoji": "⭐",
+   "arabic": "حسن السمعة",
+   "derivatives": [
+    "reputation (n)"
+   ]
+  },
+  {
+   "word": "signify",
+   "part_of_speech": "verb",
+   "definition": "To signify means to be a symbol of something.",
+   "example": "A red octagon is used to signify a place to stop.",
+   "emoji": "🛑",
+   "arabic": "يرمز إلى / يعني",
+   "derivatives": [
+    "signified (past)"
+   ]
+  },
+  {
+   "word": "strap",
+   "part_of_speech": "noun",
+   "definition": "A strap is a thin long piece of fabric used to fasten, carry, or hold something.",
+   "example": "She put the strap of her purse over her shoulder and walked out the door.",
+   "emoji": "👜",
+   "arabic": "حزام / شريط",
+   "derivatives": [
+    "straps (pl)"
+   ]
+  },
+  {
+   "word": "style",
+   "part_of_speech": "noun",
+   "definition": "Your style is the way you do things.",
+   "example": "Her clothes were all in the latest style.",
+   "emoji": "👗",
+   "arabic": "أسلوب / طراز",
+   "derivatives": []
+  },
+  {
+   "word": "tangle",
+   "part_of_speech": "noun",
+   "definition": "A tangle is something or many things twisted together.",
+   "example": "The laces of his shoes were in such a tangle that he could not untie them.",
+   "emoji": "🧶",
+   "arabic": "تشابك / عقدة",
+   "derivatives": [
+    "tangled (adj)"
+   ]
+  },
+  {
+   "word": "vanity",
+   "part_of_speech": "noun",
+   "definition": "Vanity is excessive pride or love of one's own appearance or things one has done.",
+   "example": "Her vanity won't allow her to pass a mirror without looking at herself.",
+   "emoji": "🪞",
+   "arabic": "غرور / خيلاء",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Dressed to Excess",
+  "paragraphs": [
+   "If you traveled back in time to the 1700s in Europe, you would laugh when you saw how the [aristocracy] dressed. Soon you'd realize, though, that the [aristocrats] of Europe were very serious about their appearance.",
+   "Their appearance was one way of [denoting] their rank in the social [hierarchy]. The [predominant] [style] in women's [attire] was enormous dresses. They were often three times larger than the wearer. Ladies even used [pads] to [enlarge] the appearance of their hips and shoulders. On the other extreme, the aristocratic women made their waists appear extremely thin. It took several maids stretching fabric and pulling [straps] in order to get a lady's waist to the proper thinness. These ladies could barely breathe and often fainted.",
+   "Pale skin was also a [craze], yet this too was done in [excess]. One could not simply be pale. Instead, she needed to look as if she was ill. In order to look paler, ladies actually cut themselves daily so they would bleed.",
+   "The hairstyles, however, were the most striking part of women's fashion. These stood a meter high on the ladies' heads. The columns of hair were a ridiculous [tangle] of wigs, jewels, flowers, and even stuffed birds.",
+   "Their [partners], the men, were similarly [absurd]. Today, they would probably seem very [feminine]. [Reputable] men wore wigs of long curly hair. Their shoes had large soles or high heels so that they could walk high above the filth on the streets. Furthermore, just like the ladies, the men wore lipstick and painted their cheeks red.",
+   "Their clothes were brightly colored, often purple and pink. They were made from the finest of fabrics and decorated with jewels and lace. The men competed with one another to see who wore the more expensive clothes, for the clothing [signified] wealth and status.",
+   "Both men and women spent huge amounts of money and time on how they looked, but it was part of the [protocol] they were expected to follow. Though such [vanity] would seem strange today, three hundred years from now, the fashions of our time might also seem completely ridiculous."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Ladies used pads to enlarge their hips and shoulders.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Only the ladies wore lipstick and face paint.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The aristocracy's vanity would seem strange today.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Women's hair was a tangle of wigs, straps, flowers, and stuffed birds.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Men's fashion was absurd and feminine.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Risks of high fashion",
+     "Social hierarchy",
+     "Aristocratic uniforms",
+     "Historical fashion trends"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What was the predominant style in women's attire?",
+    "opts": [
+     "Short, simple dresses",
+     "Enormous dresses",
+     "Long curly wigs for men",
+     "Brightly colored shoes"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the clothing of an aristocrat signify?",
+    "opts": [
+     "Wealth and status",
+     "Good health",
+     "Poverty",
+     "Love of nature"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'absurd' means:",
+    "opts": [
+     "ridiculous",
+     "beautiful",
+     "expensive",
+     "sensible"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'craze' is:",
+    "opts": [
+     "a brief and popular activity or object",
+     "a kind of wig",
+     "an illness",
+     "a rule of society"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "vanity",
+     [
+      "truck",
+      "pride",
+      "dusk",
+      "shelf"
+     ],
+     1
+    ],
+    [
+     "aristocrat",
+     [
+      "noble",
+      "painting",
+      "weather",
+      "angel"
+     ],
+     0
+    ],
+    [
+     "pad",
+     [
+      "pocket",
+      "cushion",
+      "alley",
+      "subject"
+     ],
+     1
+    ],
+    [
+     "denote",
+     [
+      "push",
+      "hide",
+      "cover",
+      "show"
+     ],
+     3
+    ],
+    [
+     "predominant",
+     [
+      "mysterious",
+      "gradual",
+      "superior",
+      "parallel"
+     ],
+     2
+    ],
+    [
+     "attire",
+     [
+      "clothing",
+      "wheel",
+      "labor",
+      "smell"
+     ],
+     0
+    ],
+    [
+     "tangle",
+     [
+      "knot",
+      "tint",
+      "slope",
+      "spice"
+     ],
+     0
+    ],
+    [
+     "enlarge",
+     [
+      "fight",
+      "rent",
+      "greet",
+      "swell"
+     ],
+     3
+    ],
+    [
+     "absurd",
+     [
+      "hungry",
+      "round",
+      "funny",
+      "polite"
+     ],
+     2
+    ],
+    [
+     "signify",
+     [
+      "scribble",
+      "symbolize",
+      "consult",
+      "remove"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "strap",
+    "feminine",
+    "attire",
+    "reputable",
+    "pads"
+   ],
+   "items": [
+    [
+     "I broke the <u>long piece of fabric that goes over my shoulder</u> of my purse. → ___",
+     "strap"
+    ],
+    [
+     "Matt's <u>female</u> appearance made everyone take notice of him immediately. → ___",
+     "feminine"
+    ],
+    [
+     "You must wear proper <u>clothing</u> if you plan on attending the formal dance. → ___",
+     "attire"
+    ],
+    [
+     "He works for a <u>well-respected</u> firm downtown. → ___",
+     "reputable"
+    ],
+    [
+     "The <u>soft materials</u> in his helmet will protect him if he should fall and strike his head on an object. → ___",
+     "pads"
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "strap",
+    "aristocracy",
+    "excess",
+    "protocol",
+    "craze",
+    "feminine",
+    "style",
+    "partner",
+    "reputable",
+    "hierarchy"
+   ],
+   "items": [
+    [
+     "There were too many men at the top of the academic ___.",
+     "hierarchy"
+    ],
+    [
+     "She had her own ___ of walking.",
+     "style"
+    ],
+    [
+     "All the girls had to own that style of purse with the yellow ___.",
+     "strap"
+    ],
+    [
+     "But Pam knew that it was just another ___.",
+     "craze"
+    ],
+    [
+     "John was not like the other members of the ___.",
+     "aristocracy"
+    ],
+    [
+     "Although he had a(n) ___ of money, he gave it to help people.",
+     "excess"
+    ],
+    [
+     "Will was unfamiliar with diplomatic ___, and so was unsure about what to do.",
+     "protocol"
+    ],
+    [
+     "However, once he became a(n) ___ student, he stopped studying.",
+     "reputable"
+    ],
+    [
+     "Some people thought the musician's lipstick made him look ___.",
+     "feminine"
+    ],
+    [
+     "The law firm took on a new ___ to work with them.",
+     "partner"
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "Based on the ___ of our company, I will receive the bonus last.",
+     "hierarchy",
+     [
+      "hierarchy",
+      "excess"
+     ]
+    ],
+    [
+     "We will cut out the pattern and then throw out the ___.",
+     "excess",
+     [
+      "hierarchy",
+      "excess"
+     ]
+    ],
+    [
+     "The colors on the flag ___ purity and justice.",
+     "signify",
+     [
+      "signify",
+      "tangled"
+     ]
+    ],
+    [
+     "The man got ___ up in the rope and fell.",
+     "tangled",
+     [
+      "signify",
+      "tangled"
+     ]
+    ],
+    [
+     "Those who only focus on ___ will only have shallow relationships.",
+     "vanity",
+     [
+      "vanity",
+      "style"
+     ]
+    ],
+    [
+     "Your ___ should match your personality and show who you are.",
+     "style",
+     [
+      "vanity",
+      "style"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "If you traveled back in time to the 1700s in Europe, you would laugh when you saw how the aristocracy dressed.": "لو عدت بالزمن إلى أوروبا في القرن الثامن عشر، لضحكت عندما ترى كيف كانت الطبقة الأرستقراطية تلبس.",
+  "Soon you'd realize, though, that the aristocrats of Europe were very serious about their appearance.": "لكنك ستدرك سريعًا أن أرستقراطيي أوروبا كانوا يأخذون مظهرهم بجدّية كبيرة.",
+  "Their appearance was one way of denoting their rank in the social hierarchy.": "كان مظهرهم إحدى طرق الدلالة على مرتبتهم في التسلسل الاجتماعي.",
+  "The predominant style in women's attire was enormous dresses.": "كان الطراز السائد في ملابس النساء الفساتين الضخمة.",
+  "They were often three times larger than the wearer.": "وكانت غالبًا أكبر من لابستها بثلاث مرات.",
+  "Ladies even used pads to enlarge the appearance of their hips and shoulders.": "بل كانت السيدات يستخدمن حشوات لتكبير مظهر الوركين والكتفين.",
+  "On the other extreme, the aristocratic women made their waists appear extremely thin.": "وفي الطرف المقابل، كانت النساء الأرستقراطيات يجعلن خصورهنّ تبدو نحيفة جدًا.",
+  "It took several maids stretching fabric and pulling straps in order to get a lady's waist to the proper thinness.": "وكان الأمر يتطلّب عدّة خادمات يشددن القماش ويسحبن الأحزمة حتى يصل خصر السيدة إلى النحافة المطلوبة.",
+  "These ladies could barely breathe and often fainted.": "كانت هؤلاء السيدات بالكاد يتنفّسن، وكثيرًا ما يُغمى عليهنّ.",
+  "Pale skin was also a craze, yet this too was done in excess.": "وكانت البشرة الشاحبة أيضًا موضة رائجة، لكنها هي الأخرى كانت تُبالَغ فيها.",
+  "One could not simply be pale.": "لم يكن يكفي أن تكون المرأة شاحبة فقط.",
+  "Instead, she needed to look as if she was ill.": "بل كان عليها أن تبدو كأنها مريضة.",
+  "In order to look paler, ladies actually cut themselves daily so they would bleed.": "ولكي يبدين أكثر شحوبًا، كانت السيدات فعلًا يجرحن أنفسهنّ يوميًا لينزفن.",
+  "The hairstyles, however, were the most striking part of women's fashion.": "لكن تسريحات الشعر كانت أكثر ما يلفت النظر في أزياء النساء.",
+  "These stood a meter high on the ladies' heads.": "فقد كانت ترتفع مترًا فوق رؤوس السيدات.",
+  "The columns of hair were a ridiculous tangle of wigs, jewels, flowers, and even stuffed birds.": "وكانت أعمدة الشعر تشابكًا مضحكًا من الشعر المستعار والمجوهرات والأزهار، بل والطيور المحنّطة.",
+  "Their partners, the men, were similarly absurd.": "وكان شركاؤهنّ، الرجال، مضحكين بالقدر نفسه.",
+  "Today, they would probably seem very feminine.": "واليوم سيبدون على الأرجح أنثويين جدًا.",
+  "Reputable men wore wigs of long curly hair.": "كان الرجال ذوو المكانة يلبسون شعرًا مستعارًا طويلًا مجعّدًا.",
+  "Their shoes had large soles or high heels so that they could walk high above the filth on the streets.": "وكانت لأحذيتهم نعال سميكة أو كعوب عالية ليمشوا مرتفعين فوق أوساخ الشوارع.",
+  "Furthermore, just like the ladies, the men wore lipstick and painted their cheeks red.": "وفوق ذلك، كان الرجال مثل السيدات يضعون أحمر الشفاه ويلوّنون خدودهم بالأحمر.",
+  "Their clothes were brightly colored, often purple and pink.": "كانت ملابسهم زاهية الألوان، غالبًا بنفسجية ووردية.",
+  "They were made from the finest of fabrics and decorated with jewels and lace.": "وكانت مصنوعة من أفخر الأقمشة ومزيّنة بالمجوهرات والدانتيل.",
+  "The men competed with one another to see who wore the more expensive clothes, for the clothing signified wealth and status.": "وكان الرجال يتنافسون فيما بينهم ليروا من يلبس الثياب الأغلى، لأن الملابس كانت ترمز إلى الثروة والمكانة.",
+  "Both men and women spent huge amounts of money and time on how they looked, but it was part of the protocol they were expected to follow.": "أنفق الرجال والنساء مبالغ ضخمة ووقتًا طويلًا على مظهرهم، لكن ذلك كان جزءًا من الأصول التي يُتوقّع منهم اتّباعها.",
+  "Though such vanity would seem strange today, three hundred years from now, the fashions of our time might also seem completely ridiculous.": "ومع أن هذا الغرور سيبدو غريبًا اليوم، فقد تبدو أزياء عصرنا أيضًا مضحكة تمامًا بعد ثلاثمئة عام.",
+  "True or false: Ladies used pads to enlarge their hips and shoulders.": "صح أم خطأ: استخدمت السيدات حشوات لتكبير الوركين والكتفين.",
+  "True or false: Only the ladies wore lipstick and face paint.": "صح أم خطأ: السيدات فقط كنّ يضعن أحمر الشفاه وألوان الوجه.",
+  "True or false: The aristocracy's vanity would seem strange today.": "صح أم خطأ: غرور الطبقة الأرستقراطية سيبدو غريبًا اليوم.",
+  "True or false: Women's hair was a tangle of wigs, straps, flowers, and stuffed birds.": "صح أم خطأ: كان شعر النساء تشابكًا من الشعر المستعار والأحزمة والأزهار والطيور المحنّطة.",
+  "True or false: Men's fashion was absurd and feminine.": "صح أم خطأ: كانت أزياء الرجال مضحكة وأنثوية.",
+  "What was the predominant style in women's attire?": "ما الطراز السائد في ملابس النساء؟",
+  "What did the clothing of an aristocrat signify?": "إلامَ كانت ترمز ملابس الأرستقراطي؟",
+  "In the story, the word 'absurd' means:": "في القصة، كلمة «absurd» تعني:",
+  "In the story, a 'craze' is:": "في القصة، «craze» هي:",
+  "vanity": "«vanity»",
+  "aristocrat": "«aristocrat»",
+  "pad": "«pad»",
+  "denote": "«denote»",
+  "predominant": "«predominant»",
+  "attire": "«attire»",
+  "tangle": "«tangle»",
+  "enlarge": "«enlarge»",
+  "absurd": "«absurd»",
+  "signify": "«signify»",
+  "I broke the long piece of fabric that goes over my shoulder of my purse. → ...": "كسرت الشريط الطويل من القماش الذي يوضع على الكتف في حقيبتي. ← ...",
+  "Matt's female appearance made everyone take notice of him immediately. → ...": "جعل مظهر مات الأنثوي الجميع ينتبهون إليه فورًا. ← ...",
+  "You must wear proper clothing if you plan on attending the formal dance. → ...": "يجب أن تلبس ملابس مناسبة إذا كنت تنوي حضور الحفل الرسمي. ← ...",
+  "He works for a well-respected firm downtown. → ...": "يعمل في شركة محترمة في وسط المدينة. ← ...",
+  "The soft materials in his helmet will protect him if he should fall and strike his head on an object. → ...": "ستحميه المواد الليّنة في خوذته إذا سقط وارتطم رأسه بشيء. ← ...",
+  "There were too many men at the top of the academic ....": "كان هناك رجال كثيرون جدًا في قمّة ... الأكاديمي.",
+  "She had her own ... of walking.": "كان لها ... خاص في المشي.",
+  "All the girls had to own that style of purse with the yellow ....": "كان على كل الفتيات أن يمتلكن ذلك الطراز من الحقائب ذات ... الأصفر.",
+  "But Pam knew that it was just another ....": "لكن بام كانت تعرف أنها مجرّد ... أخرى.",
+  "John was not like the other members of the ....": "لم يكن جون مثل بقية أفراد ... .",
+  "Although he had a ... of money, he gave it to help people.": "مع أنه كان لديه ... من المال، فقد أعطاه لمساعدة الناس.",
+  "Will was unfamiliar with diplomatic ..., and so was unsure about what to do.": "لم يكن ويل يعرف ... الدبلوماسية، لذلك لم يكن متأكّدًا مما يفعل.",
+  "However, once he became a ... student, he stopped studying.": "لكن بمجرّد أن أصبح طالبًا ...، توقّف عن الدراسة.",
+  "Some people thought the musician's lipstick made him look ....": "ظنّ بعض الناس أن أحمر الشفاه جعل الموسيقيّ يبدو ... .",
+  "The law firm took on a new ... to work with them.": "ضمّت شركة المحاماة ... جديدًا ليعمل معهم.",
+  "Based on the ... of our company, I will receive the bonus last.": "بناءً على ... شركتنا، سأحصل على المكافأة أخيرًا.",
+  "We will cut out the pattern and then throw out the ....": "سنقصّ النقشة ثم نرمي ... .",
+  "The colors on the flag ... purity and justice.": "ألوان العلم ... النقاء والعدالة.",
+  "The man got ... up in the rope and fell.": "... الرجل بالحبل وسقط.",
+  "Those who only focus on ... will only have shallow relationships.": "من يركّزون فقط على ... لن تكون لهم إلا علاقات سطحية.",
+  "Your ... should match your personality and show who you are.": "يجب أن يناسب ... شخصيتك ويُظهر من أنت."
+ }
+}

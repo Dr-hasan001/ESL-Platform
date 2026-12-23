@@ -1841,5 +1841,102 @@
     "ans": 0
    }
   ]
+ },
+ "20": {
+  "unit": 20,
+  "title": "Dressed to Excess",
+  "story_html": "<p>If you traveled back in time to the 1700s in Europe, you would laugh when you saw how the <span class=\"vocab\">aristocracy</span> dressed. Soon you'd realize, though, that the <span class=\"vocab\">aristocrats</span> of Europe were very serious about their appearance.</p><p>Their appearance was one way of <span class=\"vocab\">denoting</span> their rank in the social <span class=\"vocab\">hierarchy</span>. The <span class=\"vocab\">predominant</span> <span class=\"vocab\">style</span> in women's <span class=\"vocab\">attire</span> was enormous dresses. They were often three times larger than the wearer. Ladies even used <span class=\"vocab\">pads</span> to <span class=\"vocab\">enlarge</span> the appearance of their hips and shoulders. On the other extreme, the aristocratic women made their waists appear extremely thin. It took several maids stretching fabric and pulling <span class=\"vocab\">straps</span> in order to get a lady's waist to the proper thinness. These ladies could barely breathe and often fainted.</p><p>Pale skin was also a <span class=\"vocab\">craze</span>, yet this too was done in <span class=\"vocab\">excess</span>. One could not simply be pale. Instead, she needed to look as if she was ill. In order to look paler, ladies actually cut themselves daily so they would bleed.</p><p>The hairstyles, however, were the most striking part of women's fashion. These stood a meter high on the ladies' heads. The columns of hair were a ridiculous <span class=\"vocab\">tangle</span> of wigs, jewels, flowers, and even stuffed birds.</p><p>Their <span class=\"vocab\">partners</span>, the men, were similarly <span class=\"vocab\">absurd</span>. Today, they would probably seem very <span class=\"vocab\">feminine</span>. <span class=\"vocab\">Reputable</span> men wore wigs of long curly hair. Their shoes had large soles or high heels so that they could walk high above the filth on the streets. Furthermore, just like the ladies, the men wore lipstick and painted their cheeks red.</p><p>Their clothes were brightly colored, often purple and pink. They were made from the finest of fabrics and decorated with jewels and lace. The men competed with one another to see who wore the more expensive clothes, for the clothing <span class=\"vocab\">signified</span> wealth and status.</p><p>Both men and women spent huge amounts of money and time on how they looked, but it was part of the <span class=\"vocab\">protocol</span> they were expected to follow. Though such <span class=\"vocab\">vanity</span> would seem strange today, three hundred years from now, the fashions of our time might also seem completely ridiculous.</p>",
+  "questions": [
+   {
+    "q": "True or false: Ladies used pads to enlarge their hips and shoulders.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Only the ladies wore lipstick and face paint.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The aristocracy's vanity would seem strange today.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Women's hair was a tangle of wigs, straps, flowers, and stuffed birds.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Men's fashion was absurd and feminine.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Risks of high fashion",
+     "Social hierarchy",
+     "Aristocratic uniforms",
+     "Historical fashion trends"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What was the predominant style in women's attire?",
+    "opts": [
+     "Short, simple dresses",
+     "Enormous dresses",
+     "Long curly wigs for men",
+     "Brightly colored shoes"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the clothing of an aristocrat signify?",
+    "opts": [
+     "Wealth and status",
+     "Good health",
+     "Poverty",
+     "Love of nature"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'absurd' means:",
+    "opts": [
+     "ridiculous",
+     "beautiful",
+     "expensive",
+     "sensible"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'craze' is:",
+    "opts": [
+     "a brief and popular activity or object",
+     "a kind of wig",
+     "an illness",
+     "a rule of society"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }
