@@ -57,6 +57,8 @@ _PENDING_SEEDERS = [
     ["tools/seed_stories.py", "3"],
     ["tools/seed_stories.py", "1"],
     ["tools/seed_stories.py", "2"],
+    ["tools/seed_book4.py"],
+    ["tools/seed_stories.py", "4"],
 ]
 
 

@@ -1,0 +1,743 @@
+{
+ "1": {
+  "unit": 1,
+  "sections": [
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I grew up in a neighborhood with ___ schools.",
+      "answers": [
+       "poor"
+      ],
+      "bank": [
+       "presence",
+       "poor",
+       "surge",
+       "trend",
+       "addictive"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "People in their 30s living at home to save money is a recent ___.",
+      "answers": [
+       "trend"
+      ],
+      "bank": [
+       "presence",
+       "poor",
+       "surge",
+       "trend",
+       "addictive"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Caffeine is a very ___ substance.",
+      "answers": [
+       "addictive"
+      ],
+      "bank": [
+       "presence",
+       "poor",
+       "surge",
+       "trend",
+       "addictive"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "People ___ toward the doors when the mall opens in the morning.",
+      "answers": [
+       "surge"
+      ],
+      "bank": [
+       "presence",
+       "poor",
+       "surge",
+       "trend",
+       "addictive"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I could feel a strange ___ in the dark room.",
+      "answers": [
+       "presence"
+      ],
+      "bank": [
+       "presence",
+       "poor",
+       "surge",
+       "trend",
+       "addictive"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Harold has been suffering from ___.",
+      "options": [
+       "<b>loneliness</b> after my favorite colleague left the company",
+       "the <b>importance</b> of mutual respect",
+       "<b>targeted</b> by the bullies at school",
+       "<b>depression</b> for a long time",
+       "be held <b>accountable</b> for his mistakes"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "The manager should ___.",
+      "options": [
+       "<b>loneliness</b> after my favorite colleague left the company",
+       "the <b>importance</b> of mutual respect",
+       "<b>targeted</b> by the bullies at school",
+       "<b>depression</b> for a long time",
+       "be held <b>accountable</b> for his mistakes"
+      ],
+      "answer": 4
+     },
+     {
+      "type": "choice",
+      "text": "I experienced a great deal of ___.",
+      "options": [
+       "<b>loneliness</b> after my favorite colleague left the company",
+       "the <b>importance</b> of mutual respect",
+       "<b>targeted</b> by the bullies at school",
+       "<b>depression</b> for a long time",
+       "be held <b>accountable</b> for his mistakes"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The boy was ___.",
+      "options": [
+       "<b>loneliness</b> after my favorite colleague left the company",
+       "the <b>importance</b> of mutual respect",
+       "<b>targeted</b> by the bullies at school",
+       "<b>depression</b> for a long time",
+       "be held <b>accountable</b> for his mistakes"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "The parents want to teach their children ___.",
+      "options": [
+       "<b>loneliness</b> after my favorite colleague left the company",
+       "the <b>importance</b> of mutual respect",
+       "<b>targeted</b> by the bullies at school",
+       "<b>depression</b> for a long time",
+       "be held <b>accountable</b> for his mistakes"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>using computer technology</b>",
+      "options": [
+       "electricity",
+       "digital",
+       "screen",
+       "media"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a plan or goal that affects behavior</b>",
+      "options": [
+       "schedule",
+       "list",
+       "clock",
+       "agenda"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to have a close connection</b>",
+      "options": [
+       "change",
+       "marry",
+       "correlate",
+       "hold"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>something you type on</b>",
+      "options": [
+       "piano",
+       "pencil",
+       "keyboard",
+       "notepad"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to cause or force someone to experience something bad</b>",
+      "options": [
+       "subject",
+       "produce",
+       "affect",
+       "object"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to make someone feel respected</b>",
+      "options": [
+       "promote",
+       "guarantee",
+       "combat",
+       "validate"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to create a new word or phrase</b>",
+      "options": [
+       "coin",
+       "imagine",
+       "develop",
+       "play"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>something that allows people to tell other people about something</b>",
+      "options": [
+       "shelf",
+       "platform",
+       "chair",
+       "step"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a set of questions to find an opinion about something</b>",
+      "options": [
+       "list",
+       "experiment",
+       "survey",
+       "exam"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>the different ways of giving information to the public</b>",
+      "options": [
+       "media",
+       "film",
+       "journal",
+       "newspaper"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "unit": 2,
+  "sections": [
+   {
+    "title": "Circle the word that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>substantially</b>",
+      "options": [
+       "largely",
+       "slightly",
+       "considerably",
+       "really"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>heal</b>",
+      "options": [
+       "injure",
+       "fix",
+       "medicate",
+       "open"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>reject</b>",
+      "options": [
+       "deny",
+       "refuse",
+       "accept",
+       "dismiss"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>object</b>",
+      "options": [
+       "decide",
+       "agree",
+       "fight",
+       "state"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>skeptic</b>",
+      "options": [
+       "doubter",
+       "cynic",
+       "student",
+       "believer"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "oxygen",
+       "heat",
+       "dioxide",
+       "ground"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "telephone",
+       "transport",
+       "train",
+       "tree"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "additionally",
+       "in contrast",
+       "however",
+       "moreover"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "insignificant",
+       "leading",
+       "important",
+       "average"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "wash",
+       "make",
+       "crush",
+       "grind"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The students spent all day practicing a new ___.",
+      "answers": [
+       "technique"
+      ],
+      "bank": [
+       "substance",
+       "technique"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The classroom floor was covered in a sticky green ___.",
+      "answers": [
+       "substance"
+      ],
+      "bank": [
+       "substance",
+       "technique"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The company's goal is to maximize its profit ___ in three months.",
+      "answers": [
+       "substantially"
+      ],
+      "bank": [
+       "integrate",
+       "substantially"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Many newcomers find it hard to ___ into the local community.",
+      "answers": [
+       "integrate"
+      ],
+      "bank": [
+       "integrate",
+       "substantially"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The chimneys ___ thick black smoke all day.",
+      "answers": [
+       "emit"
+      ],
+      "bank": [
+       "emit",
+       "enable"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The new power system is built to ___ the saving of electricity.",
+      "answers": [
+       "enable"
+      ],
+      "bank": [
+       "emit",
+       "enable"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The discovery of a new clue will ___ the police to start an investigation.",
+      "answers": [
+       "prompt"
+      ],
+      "bank": [
+       "prompt",
+       "reject"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My teachers always ___ my excuses for not handing in my assignments on time.",
+      "answers": [
+       "reject"
+      ],
+      "bank": [
+       "prompt",
+       "reject"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "CO is the abbreviated form for ___ monoxide.",
+      "answers": [
+       "carbon"
+      ],
+      "bank": [
+       "powder",
+       "carbon"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The charcoal was crushed into a black ___.",
+      "answers": [
+       "powder"
+      ],
+      "bank": [
+       "powder",
+       "carbon"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The liver can ___ very quickly.",
+      "answers": [
+       "heal"
+      ],
+      "bank": [
+       "heal",
+       "grind"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You ___ the apples and the bananas together.",
+      "answers": [
+       "grind"
+      ],
+      "bank": [
+       "heal",
+       "grind"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My eyes really hurt whenever there is a lot of ___ in the air.",
+      "answers": [
+       "dust"
+      ],
+      "bank": [
+       "skeptic",
+       "dust"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My brother is a genuine ___.",
+      "answers": [
+       "skeptic"
+      ],
+      "bank": [
+       "skeptic",
+       "dust"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "unit": 3,
+  "sections": [
+   {
+    "title": "Check the sentence that makes the most sense according to the bold word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>exceptional / outraged</b>",
+      "options": [
+       "I ran an <b>exceptional</b> marathon because I was the last to cross the finish line.",
+       "My boss was <b>outraged</b> by my colleague's mistake."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Bible / Catholic</b>",
+      "options": [
+       "Micah reads the <b>Bible</b> every night before he goes to sleep.",
+       "Lily does not celebrate Christmas because she is <b>Catholic</b>."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>fleeing / exit</b>",
+      "options": [
+       "The criminals were <b>fleeing</b> from the police.",
+       "If you want to come in, the <b>exit</b> is over there."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Pastors / parish</b>",
+      "options": [
+       "<b>Pastors</b> never go to church.",
+       "They are the welcoming party for all the new people in our <b>parish</b>."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>rail / tunnel</b>",
+      "options": [
+       "Luke is afraid of flying, so he travels by <b>rail</b>.",
+       "The <b>tunnel</b> goes over the river."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>When my friend <b>betrayed</b> me, ___.</b>",
+      "options": [
+       "I was angry",
+       "it made me happy"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>If our visions are <b>aligned</b>, we ___.</b>",
+      "options": [
+       "agree on the same thing",
+       "want different things"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>I am working on a group project, so ___.</b>",
+      "options": [
+       "I need to do everything alone",
+       "I need to <b>cooperate</b> with everyone"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>The suspects were <b>detained</b> so ___.</b>",
+      "options": [
+       "the police could question them",
+       "the public is still afraid"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>I want to help the homeless, so ___.</b>",
+      "options": [
+       "I will contact the volunteer <b>network</b> in the city",
+       "I will buy a bicycle and a helmet"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>barn</b>",
+      "options": [
+       "school building",
+       "government building",
+       "farm building",
+       "hospital building"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>raid</b>",
+      "options": [
+       "to arrest",
+       "to attack",
+       "to protect",
+       "to discover"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>authority</b>",
+      "options": [
+       "a person who breaks the law",
+       "a person who has power",
+       "a person who works at a bank",
+       "a person who pays employees"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>patrol</b>",
+      "options": [
+       "to fill up gas",
+       "to dive into a river",
+       "to take a high-speed train",
+       "to go around checking for trouble"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>passage</b>",
+      "options": [
+       "a way through",
+       "a wide road",
+       "a car door",
+       "a solid ground"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>detain</b>",
+      "options": [
+       "to confine",
+       "to support",
+       "to achieve",
+       "to run"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>tunnel</b>",
+      "options": [
+       "a waterway",
+       "a minister",
+       "a bar",
+       "an underground passage"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
+ }
+}

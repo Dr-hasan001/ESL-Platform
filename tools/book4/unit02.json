@@ -1,0 +1,630 @@
+{
+ "unit": 2,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 2, book pages 14-19",
+ "words": [
+  {
+   "word": "carbon",
+   "part_of_speech": "noun",
+   "definition": "Carbon is a chemical element.",
+   "example": "Carbon is found in coal.",
+   "emoji": "⚫",
+   "arabic": "كربون",
+   "derivatives": [
+    "carbonate (n)"
+   ]
+  },
+  {
+   "word": "carbon dioxide",
+   "part_of_speech": "noun",
+   "definition": "Carbon dioxide is a gas made from one carbon atom and two oxygen atoms.",
+   "example": "There is carbon dioxide in the smoke from coal power plants.",
+   "emoji": "🏭",
+   "arabic": "ثاني أكسيد الكربون",
+   "derivatives": [
+    "CO2 (symbol)"
+   ]
+  },
+  {
+   "word": "dust",
+   "part_of_speech": "noun",
+   "definition": "Dust is very small, dry particles of earth or sand.",
+   "example": "Some people wear medical face masks to avoid breathing in fine dust and germs.",
+   "emoji": "🌫️",
+   "arabic": "غبار",
+   "derivatives": [
+    "dusty (adj)"
+   ]
+  },
+  {
+   "word": "emit",
+   "part_of_speech": "verb",
+   "definition": "To emit is to send out gas, heat, light, sound, etc.",
+   "example": "This iron emits steam.",
+   "emoji": "💨",
+   "arabic": "يُطلق / يبعث",
+   "derivatives": [
+    "emission (n)"
+   ]
+  },
+  {
+   "word": "enable",
+   "part_of_speech": "verb",
+   "definition": "To enable is to make it possible for something to happen.",
+   "example": "Studying hard will enable the girl to get a good job.",
+   "emoji": "🔓",
+   "arabic": "يُمكِّن / يتيح",
+   "derivatives": [
+    "enabled (past)"
+   ]
+  },
+  {
+   "word": "grind",
+   "part_of_speech": "verb",
+   "definition": "To grind is to break something into small pieces or powder.",
+   "example": "We grind wheat to make flour.",
+   "emoji": "🌾",
+   "arabic": "يطحن",
+   "derivatives": [
+    "ground (past)"
+   ]
+  },
+  {
+   "word": "heal",
+   "part_of_speech": "verb",
+   "definition": "To heal is to become healthy or well again.",
+   "example": "This ointment will help heal your wounds.",
+   "emoji": "🩹",
+   "arabic": "يُشفى / يلتئم",
+   "derivatives": [
+    "healing (n)"
+   ]
+  },
+  {
+   "word": "integrate",
+   "part_of_speech": "verb",
+   "definition": "To integrate is to make something a part of another larger thing.",
+   "example": "More women are being integrated into the military.",
+   "emoji": "🧩",
+   "arabic": "يدمج / يندمج",
+   "derivatives": [
+    "integration (n)"
+   ]
+  },
+  {
+   "word": "leading",
+   "part_of_speech": "adjective",
+   "definition": "When something is leading, it is the most advanced or best.",
+   "example": "Teresa is the leading expert on brain surgery for dogs.",
+   "emoji": "🥇",
+   "arabic": "رائد / الأبرز",
+   "derivatives": [
+    "lead (v)"
+   ]
+  },
+  {
+   "word": "moreover",
+   "part_of_speech": "adverb",
+   "definition": "Moreover is used to introduce information that adds to or supports what has previously been said.",
+   "example": "Marianne likes to walk to work to save money; moreover, it is good exercise.",
+   "emoji": "➕",
+   "arabic": "علاوة على ذلك",
+   "derivatives": []
+  },
+  {
+   "word": "object",
+   "part_of_speech": "verb",
+   "definition": "To object is to feel or say that you oppose or disapprove of something.",
+   "example": "The students object to raising the tuition.",
+   "emoji": "✋",
+   "arabic": "يعترض",
+   "derivatives": [
+    "objection (n)"
+   ]
+  },
+  {
+   "word": "pollutant",
+   "part_of_speech": "noun",
+   "definition": "A pollutant is a substance that makes the air or water not safe for use.",
+   "example": "A pollutant in the water killed this fish.",
+   "emoji": "☣️",
+   "arabic": "مادة ملوِّثة",
+   "derivatives": [
+    "pollute (v)",
+    "pollution (n)"
+   ]
+  },
+  {
+   "word": "powder",
+   "part_of_speech": "noun",
+   "definition": "Powder is a dry substance in the form of very small grains.",
+   "example": "Turmeric is a yellow powder used in cooking.",
+   "emoji": "🧂",
+   "arabic": "مسحوق",
+   "derivatives": [
+    "powdered (adj)"
+   ]
+  },
+  {
+   "word": "prompt",
+   "part_of_speech": "verb",
+   "definition": "To prompt is to cause someone to do something.",
+   "example": "The tight deadline will prompt the employee to work very hard.",
+   "emoji": "👉",
+   "arabic": "يدفع إلى / يحثّ",
+   "derivatives": [
+    "prompted (past)"
+   ]
+  },
+  {
+   "word": "reject",
+   "part_of_speech": "verb",
+   "definition": "To reject is to refuse to accept, believe in, or agree with something.",
+   "example": "I'm afraid the teacher will reject my new idea.",
+   "emoji": "❌",
+   "arabic": "يرفض",
+   "derivatives": [
+    "rejection (n)"
+   ]
+  },
+  {
+   "word": "skeptic",
+   "part_of_speech": "noun",
+   "definition": "A skeptic is a person who disagrees with particular claims that are generally thought to be true.",
+   "example": "Kevin is a skeptic because he never believes anyone or anything.",
+   "emoji": "🤨",
+   "arabic": "مُشكِّك",
+   "derivatives": [
+    "skeptical (adj)"
+   ]
+  },
+  {
+   "word": "substance",
+   "part_of_speech": "noun",
+   "definition": "A substance is a particular type of solid, liquid, or gas.",
+   "example": "Arsenic is a poisonous substance.",
+   "emoji": "🧪",
+   "arabic": "مادة",
+   "derivatives": [
+    "substances (pl)"
+   ]
+  },
+  {
+   "word": "substantially",
+   "part_of_speech": "adverb",
+   "definition": "If something changes substantially, it changes a lot.",
+   "example": "The price of the apartment went up substantially.",
+   "emoji": "📊",
+   "arabic": "بشكل كبير",
+   "derivatives": [
+    "substantial (adj)"
+   ]
+  },
+  {
+   "word": "ton",
+   "part_of_speech": "noun",
+   "definition": "A ton is a unit for measuring weight equal to 2000 pounds or 907.2 kilograms.",
+   "example": "This dump truck can carry up to 25 tons.",
+   "emoji": "🚛",
+   "arabic": "طن",
+   "derivatives": [
+    "tons (pl)"
+   ]
+  },
+  {
+   "word": "transport",
+   "part_of_speech": "noun",
+   "definition": "Transport is the system or method of carrying passengers or goods from one place to another.",
+   "example": "Cargo ships are used for the transport of manufactured goods.",
+   "emoji": "🚢",
+   "arabic": "نقل",
+   "derivatives": [
+    "transport (v)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Enhanced Weathering",
+  "paragraphs": [
+   "Air pollution is not only a contributor to global warming but also to poor air quality. It can have negative effects on human health. [Carbon dioxide] is the [leading] [pollutant], with billions of metric [tons] [emitted] annually by the burning of fossil fuels. Burning less fossil fuels is the obvious way to reduce carbon dioxide. Unfortunately, a tremendous number of people rely on fossil fuels for heating, electricity, and [transport]. This has [prompted] scientists to look for different approaches to reducing carbon dioxide.",
+   "Weathering is when chemical compounds in the atmosphere react with chemical compounds on the planet's surface. The weathering of rocks refers to the chemical breakdown of rocks. This occurs when rain, which contains [carbon] from the atmosphere, comes in contact with rocks. The carbon is captured and embedded in the rocks. This is a natural process and can [substantially] remove carbon dioxide from the atmosphere. However, this process is extremely slow.",
+   "Scientists have been studying ways to [integrate] this process. They have discovered a technique to speed up weathering. They call this enhanced weathering. Certain types of rock, such as olivine, are crushed into a fine [powder]. The powder is spread over a large land surface to be rained on. This process decreases the time of natural weathering by maximizing the rocks' exposure to carbon.",
+   "There are [skeptics], however. Some people are uncertain about the effects of enhanced weathering. Some even [object] to this approach. Rocks such as olivine may contain toxic [substances] that can contribute to polluting the planet. Also, [grinding] rocks produces [dust]. The dust can be harmful to human health. [Moreover], the process of crushing and transporting rock may cause additional carbon emissions.",
+   "Although more data needs to be collected, scientists have not completely [rejected] enhanced weathering. They are hopeful that it will [enable] the safe removal of atmospheric carbon dioxide. Scientists are working together to help improve air quality, combat global warming, and [heal] our planet."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The burning of fossil fuels produces carbon dioxide.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Enhanced weathering is a natural process of weathering.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Weathering can remove atmospheric carbon dioxide.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Some people do not believe that enhanced weathering is the best option.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Scientists are trying to promote global warming.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Fossil fuels",
+     "Types of rocks",
+     "Global warming",
+     "Weathering process"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "When does carbon become embedded in rocks?",
+    "opts": [
+     "When rocks are burned as fuel",
+     "When rain that contains carbon comes in contact with rocks",
+     "When rocks are carried by ships",
+     "When the sun heats the rocks"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the disadvantage of grinding rocks?",
+    "opts": [
+     "It makes the rocks heavier",
+     "It produces dust that can be harmful to human health",
+     "It stops the rain",
+     "It makes weathering slower"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'skeptics' means:",
+    "opts": [
+     "people who doubt that something is true",
+     "people who build machines",
+     "people who study rocks",
+     "people who sell fuel"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'emitted' is closest in meaning to:",
+    "opts": [
+     "sent out",
+     "cleaned",
+     "bought",
+     "measured"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the word that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "substantially",
+     [
+      "largely",
+      "slightly",
+      "considerably",
+      "really"
+     ],
+     1
+    ],
+    [
+     "heal",
+     [
+      "injure",
+      "fix",
+      "medicate",
+      "open"
+     ],
+     0
+    ],
+    [
+     "reject",
+     [
+      "deny",
+      "refuse",
+      "accept",
+      "dismiss"
+     ],
+     2
+    ],
+    [
+     "object",
+     [
+      "decide",
+      "agree",
+      "fight",
+      "state"
+     ],
+     1
+    ],
+    [
+     "skeptic",
+     [
+      "doubter",
+      "cynic",
+      "student",
+      "believer"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Circle the two words in each group that are most closely related.",
+   "type": "pick2",
+   "items": [
+    [
+     [
+      "oxygen",
+      "heat",
+      "dioxide",
+      "ground"
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      "telephone",
+      "transport",
+      "train",
+      "tree"
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      "additionally",
+      "in contrast",
+      "however",
+      "moreover"
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      "insignificant",
+      "leading",
+      "important",
+      "average"
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      "wash",
+      "make",
+      "crush",
+      "grind"
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "items": [
+    [
+     "The students spent all day practicing a new ___.",
+     "technique",
+     [
+      "substance",
+      "technique"
+     ]
+    ],
+    [
+     "The classroom floor was covered in a sticky green ___.",
+     "substance",
+     [
+      "substance",
+      "technique"
+     ]
+    ],
+    [
+     "The company's goal is to maximize its profit ___ in three months.",
+     "substantially",
+     [
+      "integrate",
+      "substantially"
+     ]
+    ],
+    [
+     "Many newcomers find it hard to ___ into the local community.",
+     "integrate",
+     [
+      "integrate",
+      "substantially"
+     ]
+    ],
+    [
+     "The chimneys ___ thick black smoke all day.",
+     "emit",
+     [
+      "emit",
+      "enable"
+     ]
+    ],
+    [
+     "The new power system is built to ___ the saving of electricity.",
+     "enable",
+     [
+      "emit",
+      "enable"
+     ]
+    ],
+    [
+     "The discovery of a new clue will ___ the police to start an investigation.",
+     "prompt",
+     [
+      "prompt",
+      "reject"
+     ]
+    ],
+    [
+     "My teachers always ___ my excuses for not handing in my assignments on time.",
+     "reject",
+     [
+      "prompt",
+      "reject"
+     ]
+    ],
+    [
+     "CO is the abbreviated form for ___ monoxide.",
+     "carbon",
+     [
+      "powder",
+      "carbon"
+     ]
+    ],
+    [
+     "The charcoal was crushed into a black ___.",
+     "powder",
+     [
+      "powder",
+      "carbon"
+     ]
+    ],
+    [
+     "The liver can ___ very quickly.",
+     "heal",
+     [
+      "heal",
+      "grind"
+     ]
+    ],
+    [
+     "You ___ the apples and the bananas together.",
+     "grind",
+     [
+      "heal",
+      "grind"
+     ]
+    ],
+    [
+     "My eyes really hurt whenever there is a lot of ___ in the air.",
+     "dust",
+     [
+      "skeptic",
+      "dust"
+     ]
+    ],
+    [
+     "My brother is a genuine ___.",
+     "skeptic",
+     [
+      "skeptic",
+      "dust"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Air pollution is not only a contributor to global warming but also to poor air quality.": "تلوّث الهواء لا يساهم في الاحتباس الحراري فقط، بل يساهم أيضًا في سوء جودة الهواء.",
+  "It can have negative effects on human health.": "ويمكن أن تكون له آثار سلبية على صحة الإنسان.",
+  "Carbon dioxide is the leading pollutant, with billions of metric tons emitted annually by the burning of fossil fuels.": "ثاني أكسيد الكربون هو أبرز مادة ملوِّثة، إذ تُطلَق منه مليارات الأطنان كل عام بسبب حرق الوقود الأحفوري.",
+  "Burning less fossil fuels is the obvious way to reduce carbon dioxide.": "والطريقة الواضحة لتقليل ثاني أكسيد الكربون هي حرق كمية أقل من الوقود الأحفوري.",
+  "Unfortunately, a tremendous number of people rely on fossil fuels for heating, electricity, and transport.": "لكن للأسف، يعتمد عدد هائل من الناس على الوقود الأحفوري في التدفئة والكهرباء والنقل.",
+  "This has prompted scientists to look for different approaches to reducing carbon dioxide.": "وقد دفع هذا العلماءَ إلى البحث عن طرق مختلفة لتقليل ثاني أكسيد الكربون.",
+  "Weathering is when chemical compounds in the atmosphere react with chemical compounds on the planet's surface.": "التجوية هي تفاعل المركّبات الكيميائية في الغلاف الجوي مع المركّبات الكيميائية على سطح الكوكب.",
+  "The weathering of rocks refers to the chemical breakdown of rocks.": "وتجوية الصخور تعني تفتّت الصخور كيميائيًا.",
+  "This occurs when rain, which contains carbon from the atmosphere, comes in contact with rocks.": "ويحدث هذا عندما يلامس المطر، الذي يحمل الكربون من الغلاف الجوي، الصخورَ.",
+  "The carbon is captured and embedded in the rocks.": "فيُحتجَز الكربون ويُثبَّت داخل الصخور.",
+  "This is a natural process and can substantially remove carbon dioxide from the atmosphere.": "وهذه عملية طبيعية تستطيع أن تزيل ثاني أكسيد الكربون من الغلاف الجوي بشكل كبير.",
+  "However, this process is extremely slow.": "لكن هذه العملية بطيئة جدًا.",
+  "Scientists have been studying ways to integrate this process.": "يدرس العلماء طرقًا لدمج هذه العملية في جهودهم.",
+  "They have discovered a technique to speed up weathering.": "وقد اكتشفوا تقنية لتسريع التجوية.",
+  "They call this enhanced weathering.": "ويسمّونها التجوية المعزَّزة.",
+  "Certain types of rock, such as olivine, are crushed into a fine powder.": "تُسحَق أنواع معيّنة من الصخور، مثل الزبرجد الزيتوني (الأوليفين)، حتى تصير مسحوقًا ناعمًا.",
+  "The powder is spread over a large land surface to be rained on.": "ثم يُنثَر المسحوق على مساحة كبيرة من الأرض لينزل عليه المطر.",
+  "This process decreases the time of natural weathering by maximizing the rocks' exposure to carbon.": "وتقلّل هذه العملية وقت التجوية الطبيعية لأنها تزيد تعرّض الصخور للكربون إلى أقصى حدّ.",
+  "There are skeptics, however.": "لكن هناك مُشكِّكين.",
+  "Some people are uncertain about the effects of enhanced weathering.": "فبعض الناس غير متأكدين من آثار التجوية المعزَّزة.",
+  "Some even object to this approach.": "بل إن بعضهم يعترض على هذه الطريقة.",
+  "Rocks such as olivine may contain toxic substances that can contribute to polluting the planet.": "فصخور مثل الأوليفين قد تحتوي على مواد سامّة يمكن أن تساهم في تلويث الكوكب.",
+  "Also, grinding rocks produces dust.": "كما أن طحن الصخور ينتج الغبار.",
+  "The dust can be harmful to human health.": "والغبار قد يضرّ بصحة الإنسان.",
+  "Moreover, the process of crushing and transporting rock may cause additional carbon emissions.": "علاوة على ذلك، قد تسبّب عملية سحق الصخور ونقلها انبعاثات كربون إضافية.",
+  "Although more data needs to be collected, scientists have not completely rejected enhanced weathering.": "ومع أن العلماء ما زالوا بحاجة إلى جمع بيانات أكثر، فإنهم لم يرفضوا التجوية المعزَّزة تمامًا.",
+  "They are hopeful that it will enable the safe removal of atmospheric carbon dioxide.": "فهم يأملون أن تُمكِّن من إزالة ثاني أكسيد الكربون من الغلاف الجوي بأمان.",
+  "Scientists are working together to help improve air quality, combat global warming, and heal our planet.": "ويعمل العلماء معًا للمساعدة في تحسين جودة الهواء ومكافحة الاحتباس الحراري وشفاء كوكبنا.",
+  "True or false: The burning of fossil fuels produces carbon dioxide.": "صح أم خطأ: حرق الوقود الأحفوري ينتج ثاني أكسيد الكربون.",
+  "True or false: Enhanced weathering is a natural process of weathering.": "صح أم خطأ: التجوية المعزَّزة عملية تجوية طبيعية.",
+  "True or false: Weathering can remove atmospheric carbon dioxide.": "صح أم خطأ: التجوية تستطيع إزالة ثاني أكسيد الكربون من الغلاف الجوي.",
+  "True or false: Some people do not believe that enhanced weathering is the best option.": "صح أم خطأ: بعض الناس لا يعتقدون أن التجوية المعزَّزة هي الخيار الأفضل.",
+  "True or false: Scientists are trying to promote global warming.": "صح أم خطأ: يحاول العلماء زيادة الاحتباس الحراري.",
+  "When does carbon become embedded in rocks?": "متى يُثبَّت الكربون داخل الصخور؟",
+  "What is the disadvantage of grinding rocks?": "ما عيب طحن الصخور؟",
+  "In the story, the word 'skeptics' means:": "في القصة، كلمة «skeptics» تعني:",
+  "In the story, the word 'emitted' is closest in meaning to:": "في القصة، أقرب معنى لكلمة «emitted» هو:",
+  "Circle the word that is opposite in meaning to the given word.": "اختر الكلمة التي تعني عكس الكلمة المعطاة.",
+  "Circle the two words in each group that are most closely related.": "اختر الكلمتين الأقرب إلى بعضهما في كل مجموعة.",
+  "Write the word that best fits each sentence.": "اكتب الكلمة الأنسب لكل جملة.",
+  "substantially": "«substantially»",
+  "heal": "«heal»",
+  "reject": "«reject»",
+  "object": "«object»",
+  "skeptic": "«skeptic»",
+  "The students spent all day practicing a new ....": "قضى الطلاب اليوم كله يتدرّبون على ... جديدة.",
+  "The classroom floor was covered in a sticky green ....": "كانت أرض الصف مغطّاة بـ... خضراء لزجة.",
+  "The company's goal is to maximize its profit ... in three months.": "هدف الشركة أن تزيد أرباحها ... خلال ثلاثة أشهر.",
+  "Many newcomers find it hard to ... into the local community.": "يجد كثير من القادمين الجدد صعوبة في أن ... في المجتمع المحلي.",
+  "The chimneys ... thick black smoke all day.": "المداخن ... دخانًا أسود كثيفًا طوال اليوم.",
+  "The new power system is built to ... the saving of electricity.": "صُمّم نظام الطاقة الجديد لكي ... توفير الكهرباء.",
+  "The discovery of a new clue will ... the police to start an investigation.": "اكتشاف دليل جديد س... الشرطة إلى بدء تحقيق.",
+  "My teachers always ... my excuses for not handing in my assignments on time.": "أساتذتي دائمًا ... أعذاري عن عدم تسليم واجباتي في وقتها.",
+  "CO is the abbreviated form for ... monoxide.": "CO هو الاختصار لـ«أول أكسيد ...».",
+  "The charcoal was crushed into a black ....": "سُحق الفحم حتى صار ... أسود.",
+  "The liver can ... very quickly.": "يستطيع الكبد أن ... بسرعة كبيرة.",
+  "You ... the apples and the bananas together.": "أنت ... التفاح والموز معًا.",
+  "My eyes really hurt whenever there is a lot of ... in the air.": "تؤلمني عيناي كثيرًا كلما كان في الهواء ... كثير.",
+  "My brother is a genuine ....": "أخي ... حقيقي."
+ }
+}

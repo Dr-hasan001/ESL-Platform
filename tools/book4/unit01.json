@@ -1,0 +1,562 @@
+{
+ "unit": 1,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 1, book pages 8-13",
+ "words": [
+  {
+   "word": "accountable",
+   "part_of_speech": "adjective",
+   "definition": "When someone is accountable, he or she is responsible for the effects of his or her actions.",
+   "example": "Political leaders are accountable to the people they represent.",
+   "emoji": "⚖️",
+   "arabic": "مسؤول / مُحاسَب",
+   "derivatives": [
+    "accountability (n)"
+   ]
+  },
+  {
+   "word": "addictive",
+   "part_of_speech": "adjective",
+   "definition": "If something is addictive, it is hard to stop doing.",
+   "example": "I think this game is very addictive.",
+   "emoji": "🎮",
+   "arabic": "يسبّب الإدمان",
+   "derivatives": [
+    "addiction (n)",
+    "addict (n)"
+   ]
+  },
+  {
+   "word": "agenda",
+   "part_of_speech": "noun",
+   "definition": "An agenda is a plan or goal that guides someone's behavior.",
+   "example": "The man is pushing his questionable agenda on his colleagues.",
+   "emoji": "🎯",
+   "arabic": "أجندة / هدف",
+   "derivatives": [
+    "agendas (pl)"
+   ]
+  },
+  {
+   "word": "coin",
+   "part_of_speech": "verb",
+   "definition": "To coin is to create a new word or phrase that other people begin to use.",
+   "example": "The coach coined the phrase, \"There is no 'I' in team.\"",
+   "emoji": "💬",
+   "arabic": "يبتكر (كلمة أو عبارة)",
+   "derivatives": [
+    "coined (past)"
+   ]
+  },
+  {
+   "word": "correlate",
+   "part_of_speech": "verb",
+   "definition": "To correlate is to have a close connection to something.",
+   "example": "Scientists believe that brain size might correlate with intelligence.",
+   "emoji": "🔗",
+   "arabic": "يرتبط بـ",
+   "derivatives": [
+    "correlation (n)"
+   ]
+  },
+  {
+   "word": "depression",
+   "part_of_speech": "noun",
+   "definition": "Depression is a medical condition that makes a person very unhappy for long periods of time.",
+   "example": "Ron decided to get help for his depression.",
+   "emoji": "😞",
+   "arabic": "اكتئاب",
+   "derivatives": [
+    "depressed (adj)"
+   ]
+  },
+  {
+   "word": "digital",
+   "part_of_speech": "adjective",
+   "definition": "When something is digital, it is characterized by computer technology.",
+   "example": "Students prefer to take notes on their laptops and other digital devices.",
+   "emoji": "💻",
+   "arabic": "رقمي",
+   "derivatives": [
+    "digitally (adv)"
+   ]
+  },
+  {
+   "word": "importance",
+   "part_of_speech": "noun",
+   "definition": "Importance is the quality or state of being important, valuable, or significant.",
+   "example": "The professor lectured the students on the importance of communication strategies.",
+   "emoji": "⭐",
+   "arabic": "أهمية",
+   "derivatives": [
+    "important (adj)"
+   ]
+  },
+  {
+   "word": "keyboard",
+   "part_of_speech": "noun",
+   "definition": "A keyboard has buttons marked with letters and numbers that are pressed to put information into a computer.",
+   "example": "Paul spilled coffee all over his keyboard.",
+   "emoji": "⌨️",
+   "arabic": "لوحة المفاتيح",
+   "derivatives": [
+    "keyboards (pl)"
+   ]
+  },
+  {
+   "word": "loneliness",
+   "part_of_speech": "noun",
+   "definition": "Loneliness is the unhappiness that is felt by someone if they do not have any friends.",
+   "example": "Many people join social clubs to escape loneliness.",
+   "emoji": "🧍",
+   "arabic": "الوحدة / الشعور بالوحدة",
+   "derivatives": [
+    "lonely (adj)"
+   ]
+  },
+  {
+   "word": "media",
+   "part_of_speech": "noun",
+   "definition": "Media is the different ways of entertaining and giving information to the public.",
+   "example": "Many people like to express their opinions online using social media.",
+   "emoji": "📱",
+   "arabic": "وسائل الإعلام",
+   "derivatives": [
+    "medium (sing)"
+   ]
+  },
+  {
+   "word": "platform",
+   "part_of_speech": "noun",
+   "definition": "A platform is something that allows someone to tell a large number of people about an idea, product, etc.",
+   "example": "The band uses their music as a platform to express their political beliefs.",
+   "emoji": "📣",
+   "arabic": "منبر / منصّة",
+   "derivatives": [
+    "platforms (pl)"
+   ]
+  },
+  {
+   "word": "poor",
+   "part_of_speech": "adjective",
+   "definition": "When something is poor, it is not as good as it could or should be.",
+   "example": "The condition of the sidewalk is very poor.",
+   "emoji": "👎",
+   "arabic": "سيّئ / رديء",
+   "derivatives": [
+    "poorly (adv)"
+   ]
+  },
+  {
+   "word": "presence",
+   "part_of_speech": "noun",
+   "definition": "Presence is when someone or something is present in a particular place.",
+   "example": "The researcher discovered the presence of bacteria in the water sample.",
+   "emoji": "🔬",
+   "arabic": "وجود / حضور",
+   "derivatives": [
+    "present (adj)"
+   ]
+  },
+  {
+   "word": "subject",
+   "part_of_speech": "verb",
+   "definition": "To subject is to cause or force someone or something to experience something harmful or unpleasant.",
+   "example": "The location of the trees will subject them to strong winds from the hurricane.",
+   "emoji": "🌪️",
+   "arabic": "يُعرِّض لـ",
+   "derivatives": [
+    "subjected (past)"
+   ]
+  },
+  {
+   "word": "surge",
+   "part_of_speech": "noun",
+   "definition": "A surge is a sudden, large increase in something.",
+   "example": "All at once, there was a surge of runners at the finish line.",
+   "emoji": "📈",
+   "arabic": "اندفاع / زيادة مفاجئة",
+   "derivatives": [
+    "surge (v)"
+   ]
+  },
+  {
+   "word": "survey",
+   "part_of_speech": "noun",
+   "definition": "A survey is a set of questions that are asked to a large number of people in order to find out about opinions.",
+   "example": "I filled out a survey about my shopping experience at the department store.",
+   "emoji": "📋",
+   "arabic": "استبيان / استطلاع رأي",
+   "derivatives": [
+    "survey (v)"
+   ]
+  },
+  {
+   "word": "target",
+   "part_of_speech": "verb",
+   "definition": "To target is to aim an attack at someone or something.",
+   "example": "Scientists are looking for new drugs to target cancer cells.",
+   "emoji": "🎯",
+   "arabic": "يستهدف",
+   "derivatives": [
+    "target (n)"
+   ]
+  },
+  {
+   "word": "trend",
+   "part_of_speech": "noun",
+   "definition": "A trend is a general tendency in the way a situation is changing or developing.",
+   "example": "Lucy likes to think she started this fashion trend.",
+   "emoji": "👗",
+   "arabic": "اتجاه / موضة رائجة",
+   "derivatives": [
+    "trendy (adj)"
+   ]
+  },
+  {
+   "word": "validate",
+   "part_of_speech": "verb",
+   "definition": "To validate is to make someone feel that his or her ideas and feelings are respected.",
+   "example": "Winning first prize will validate all of Tony's hard work.",
+   "emoji": "🏆",
+   "arabic": "يُشعِر بالتقدير / يُثبت قيمة",
+   "derivatives": [
+    "validation (n)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Social Media",
+  "paragraphs": [
+   "All around the world, people who have mobile devices are likely to have a [presence] on social [media]. However, data reveals a link between social media use and a [surge] in health issues. Anxiety and [depression] are two such issues.",
+   "Research suggests that social media use may be [correlated] to lower self-control. Lower self-control often causes [poor] or [addictive] behavior. Social media has been described to be more addictive than tobacco and alcohol. People may rely on social media as a form of escapism and for mood-modifying effects. These are similar to the reasons people become dependent on addictive substances.",
+   "[Surveys] about social media show that a surprising number of teenagers have been [subjected] to cyberbullying. Cyberbullies can easily remain anonymous. They are [accountable] to no one, so they use social media to [target] victims and spread rumors. This has become so common that the term \"[keyboard] warrior\" has been [coined]. A keyboard warrior's [agenda] is to write abusive posts while staying hidden. The effects of cyberbullying can be traumatic.",
+   "There are other negative effects of social media's popularity. People sometimes use social networking [platforms] to show their best selves. A recent social media [trend] is to upload and broadcast video clips to share a piece of one's life. However, instead of feeling accepted and [validated], people end up comparing their lives with other people. This trap of comparing lives may lead to symptoms of depression.",
+   "Social media use has also been linked to feelings of social isolation. The more people use social media, the more they realize that their [digital] friends may not actually be real friends. This feeling of isolation may cause a person to experience extreme [loneliness].",
+   "We see social media used in the personal and professional lives of those around us. It's apparent that it's here to stay. Therefore, it's necessary to consider the [importance] of educating people on how to use social media effectively and safely."
+  ],
+  "questions": [
+   {
+    "q": "True or false: There is no link between social media use and health issues.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Social media is less addictive than tobacco and alcohol.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: A keyboard warrior is someone who writes negative posts while revealing their identity.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Uploading video clips of one's life is a recent trend.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Using social media can lead to loneliness.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Different types of social media",
+     "Latest improvements in social media",
+     "Negative effects of social media",
+     "Security concerns of social media"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What do cyberbullies use social media for?",
+    "opts": [
+     "To share video clips of their lives",
+     "To target victims and spread rumors",
+     "To find new friends",
+     "To learn about health issues"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why might social media use lead to loneliness?",
+    "opts": [
+     "People stop using their phones",
+     "Social media is more addictive than alcohol",
+     "People realize their digital friends may not be real friends",
+     "People spend too much time at work"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'coined' means:",
+    "opts": [
+     "paid with money",
+     "created a new word or phrase",
+     "hidden from others",
+     "broken into pieces"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'surge' is closest in meaning to:",
+    "opts": [
+     "a slow drop",
+     "a small change",
+     "a sudden, large increase",
+     "a long delay"
+    ],
+    "ans": 2
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "presence",
+    "poor",
+    "surge",
+    "trend",
+    "addictive"
+   ],
+   "items": [
+    [
+     "I grew up in a neighborhood with ___ schools.",
+     "poor"
+    ],
+    [
+     "People in their 30s living at home to save money is a recent ___.",
+     "trend"
+    ],
+    [
+     "Caffeine is a very ___ substance.",
+     "addictive"
+    ],
+    [
+     "People ___ toward the doors when the mall opens in the morning.",
+     "surge"
+    ],
+    [
+     "I could feel a strange ___ in the dark room.",
+     "presence"
+    ]
+   ]
+  },
+  {
+   "title": "Choose the phrase that best fits each sentence.",
+   "type": "choice",
+   "options": [
+    "<b>loneliness</b> after my favorite colleague left the company",
+    "the <b>importance</b> of mutual respect",
+    "<b>targeted</b> by the bullies at school",
+    "<b>depression</b> for a long time",
+    "be held <b>accountable</b> for his mistakes"
+   ],
+   "items": [
+    [
+     "Harold has been suffering from ___.",
+     3
+    ],
+    [
+     "The manager should ___.",
+     4
+    ],
+    [
+     "I experienced a great deal of ___.",
+     0
+    ],
+    [
+     "The boy was ___.",
+     2
+    ],
+    [
+     "The parents want to teach their children ___.",
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Circle the word that fits the definition.",
+   "type": "choice",
+   "items": [
+    [
+     "using computer technology",
+     [
+      "electricity",
+      "digital",
+      "screen",
+      "media"
+     ],
+     1
+    ],
+    [
+     "a plan or goal that affects behavior",
+     [
+      "schedule",
+      "list",
+      "clock",
+      "agenda"
+     ],
+     3
+    ],
+    [
+     "to have a close connection",
+     [
+      "change",
+      "marry",
+      "correlate",
+      "hold"
+     ],
+     2
+    ],
+    [
+     "something you type on",
+     [
+      "piano",
+      "pencil",
+      "keyboard",
+      "notepad"
+     ],
+     2
+    ],
+    [
+     "to cause or force someone to experience something bad",
+     [
+      "subject",
+      "produce",
+      "affect",
+      "object"
+     ],
+     0
+    ],
+    [
+     "to make someone feel respected",
+     [
+      "promote",
+      "guarantee",
+      "combat",
+      "validate"
+     ],
+     3
+    ],
+    [
+     "to create a new word or phrase",
+     [
+      "coin",
+      "imagine",
+      "develop",
+      "play"
+     ],
+     0
+    ],
+    [
+     "something that allows people to tell other people about something",
+     [
+      "shelf",
+      "platform",
+      "chair",
+      "step"
+     ],
+     1
+    ],
+    [
+     "a set of questions to find an opinion about something",
+     [
+      "list",
+      "experiment",
+      "survey",
+      "exam"
+     ],
+     2
+    ],
+    [
+     "the different ways of giving information to the public",
+     [
+      "media",
+      "film",
+      "journal",
+      "newspaper"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "All around the world, people who have mobile devices are likely to have a presence on social media.": "في كل أنحاء العالم، من المرجّح أن يكون لمن يملكون أجهزة محمولة وجودٌ على وسائل التواصل الاجتماعي.",
+  "However, data reveals a link between social media use and a surge in health issues.": "لكن البيانات تكشف عن صلة بين استخدام وسائل التواصل الاجتماعي وزيادة مفاجئة في المشكلات الصحية.",
+  "Anxiety and depression are two such issues.": "والقلق والاكتئاب مثالان على هذه المشكلات.",
+  "Research suggests that social media use may be correlated to lower self-control.": "تشير الأبحاث إلى أن استخدام وسائل التواصل الاجتماعي قد يرتبط بضعف التحكم في النفس.",
+  "Lower self-control often causes poor or addictive behavior.": "وضعف التحكم في النفس يؤدي غالبًا إلى سلوك سيّئ أو سلوك إدماني.",
+  "Social media has been described to be more addictive than tobacco and alcohol.": "وقد وُصفت وسائل التواصل الاجتماعي بأنها تسبّب الإدمان أكثر من التبغ والكحول.",
+  "People may rely on social media as a form of escapism and for mood-modifying effects.": "قد يلجأ الناس إلى وسائل التواصل الاجتماعي للهروب من الواقع ولتحسين مزاجهم.",
+  "These are similar to the reasons people become dependent on addictive substances.": "وهذه الأسباب تشبه الأسباب التي تجعل الناس يدمنون المواد المسبّبة للإدمان.",
+  "Surveys about social media show that a surprising number of teenagers have been subjected to cyberbullying.": "تُظهر استطلاعات الرأي عن وسائل التواصل الاجتماعي أن عددًا مفاجئًا من المراهقين تعرّضوا للتنمّر الإلكتروني.",
+  "Cyberbullies can easily remain anonymous.": "يستطيع المتنمّرون الإلكترونيون أن يبقوا مجهولي الهوية بسهولة.",
+  "They are accountable to no one, so they use social media to target victims and spread rumors.": "فهم لا يُحاسَبون أمام أحد، ولذلك يستخدمون وسائل التواصل الاجتماعي ليستهدفوا ضحاياهم وينشروا الإشاعات.",
+  "This has become so common that the term \"keyboard warrior\" has been coined.": "وقد انتشر هذا كثيرًا حتى ابتُكر مصطلح «محارب لوحة المفاتيح».",
+  "A keyboard warrior's agenda is to write abusive posts while staying hidden.": "هدف محارب لوحة المفاتيح أن يكتب منشورات مسيئة وهو مختبئ.",
+  "The effects of cyberbullying can be traumatic.": "وقد تترك آثار التنمّر الإلكتروني صدمة نفسية.",
+  "There are other negative effects of social media's popularity.": "ولانتشار وسائل التواصل الاجتماعي آثار سلبية أخرى.",
+  "People sometimes use social networking platforms to show their best selves.": "يستخدم الناس أحيانًا منصّات التواصل الاجتماعي ليُظهروا أفضل صورة عن أنفسهم.",
+  "A recent social media trend is to upload and broadcast video clips to share a piece of one's life.": "ومن الموضات الرائجة حديثًا على وسائل التواصل رفع مقاطع فيديو وبثّها لمشاركة جزء من حياة الشخص.",
+  "However, instead of feeling accepted and validated, people end up comparing their lives with other people.": "لكن بدلًا من أن يشعر الناس بالقبول والتقدير، ينتهي بهم الأمر إلى مقارنة حياتهم بحياة الآخرين.",
+  "This trap of comparing lives may lead to symptoms of depression.": "وفخّ المقارنة هذا قد يؤدي إلى أعراض الاكتئاب.",
+  "Social media use has also been linked to feelings of social isolation.": "كما رُبط استخدام وسائل التواصل الاجتماعي بالشعور بالعزلة الاجتماعية.",
+  "The more people use social media, the more they realize that their digital friends may not actually be real friends.": "فكلما زاد استخدام الناس لوسائل التواصل الاجتماعي، أدركوا أكثر أن أصدقاءهم الرقميين قد لا يكونون أصدقاء حقيقيين.",
+  "This feeling of isolation may cause a person to experience extreme loneliness.": "وهذا الشعور بالعزلة قد يجعل الشخص يعاني من وحدة شديدة.",
+  "We see social media used in the personal and professional lives of those around us.": "نرى وسائل التواصل الاجتماعي حاضرة في الحياة الشخصية والمهنية لمن حولنا.",
+  "It's apparent that it's here to stay.": "ومن الواضح أنها باقية.",
+  "Therefore, it's necessary to consider the importance of educating people on how to use social media effectively and safely.": "لذلك من الضروري أن ننتبه إلى أهمية تعليم الناس كيف يستخدمون وسائل التواصل الاجتماعي بفعالية وأمان.",
+  "True or false: There is no link between social media use and health issues.": "صح أم خطأ: لا توجد صلة بين استخدام وسائل التواصل الاجتماعي والمشكلات الصحية.",
+  "True or false: Social media is less addictive than tobacco and alcohol.": "صح أم خطأ: وسائل التواصل الاجتماعي تسبّب الإدمان أقل من التبغ والكحول.",
+  "True or false: A keyboard warrior is someone who writes negative posts while revealing their identity.": "صح أم خطأ: محارب لوحة المفاتيح هو شخص يكتب منشورات سلبية ويكشف هويته.",
+  "True or false: Uploading video clips of one's life is a recent trend.": "صح أم خطأ: رفع مقاطع فيديو من حياة الشخص موضة رائجة حديثًا.",
+  "True or false: Using social media can lead to loneliness.": "صح أم خطأ: استخدام وسائل التواصل الاجتماعي قد يؤدي إلى الشعور بالوحدة.",
+  "What is the passage about?": "عمّ يتحدث النص؟",
+  "What do cyberbullies use social media for?": "لماذا يستخدم المتنمّرون الإلكترونيون وسائل التواصل الاجتماعي؟",
+  "Why might social media use lead to loneliness?": "لماذا قد يؤدي استخدام وسائل التواصل الاجتماعي إلى الشعور بالوحدة؟",
+  "In the story, the word 'coined' means:": "في القصة، كلمة «coined» تعني:",
+  "In the story, the word 'surge' is closest in meaning to:": "في القصة، أقرب معنى لكلمة «surge» هو:",
+  "I grew up in a neighborhood with ... schools.": "نشأتُ في حيّ مدارسه ... .",
+  "People in their 30s living at home to save money is a recent ....": "بقاء الناس في الثلاثينات من عمرهم في بيت أهلهم لتوفير المال ... حديث.",
+  "Caffeine is a very ... substance.": "الكافيين مادة ... جدًا.",
+  "People ... toward the doors when the mall opens in the morning.": "الناس ... نحو الأبواب عندما يفتح المول في الصباح.",
+  "I could feel a strange ... in the dark room.": "شعرتُ بـ... غريب في الغرفة المظلمة.",
+  "Harold has been suffering from ....": "هارولد يعاني من ... .",
+  "The manager should ....": "يجب على المدير أن ... .",
+  "I experienced a great deal of ....": "عانيتُ كثيرًا من ... .",
+  "The boy was ....": "كان الولد ... .",
+  "The parents want to teach their children ....": "يريد الوالدان أن يعلّما أطفالهما ... .",
+  "using computer technology": "يستخدم تكنولوجيا الكمبيوتر",
+  "a plan or goal that affects behavior": "خطة أو هدف يؤثّر في السلوك",
+  "to have a close connection": "أن تكون بينه وبين شيء صلة وثيقة",
+  "something you type on": "شيء تكتب عليه",
+  "to cause or force someone to experience something bad": "أن تجعل شخصًا يمرّ بشيء سيّئ أو تُجبره عليه",
+  "to make someone feel respected": "أن تجعل شخصًا يشعر بأنه محترم",
+  "to create a new word or phrase": "أن تبتكر كلمة أو عبارة جديدة",
+  "something that allows people to tell other people about something": "شيء يتيح للناس أن يخبروا الآخرين عن أمر ما",
+  "a set of questions to find an opinion about something": "مجموعة أسئلة لمعرفة الرأي في أمر ما",
+  "the different ways of giving information to the public": "الطرق المختلفة لإيصال المعلومات إلى الناس",
+  "Write the phrase that best fits each sentence.": "اكتب العبارة الأنسب لكل جملة."
+ }
+}

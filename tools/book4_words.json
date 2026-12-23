@@ -1,0 +1,728 @@
+{
+ "1": [
+  {
+   "word": "accountable",
+   "part_of_speech": "adjective",
+   "definition": "When someone is accountable, he or she is responsible for the effects of his or her actions.",
+   "example": "Political leaders are accountable to the people they represent.",
+   "emoji": "⚖️",
+   "arabic": "مسؤول / مُحاسَب",
+   "derivatives": [
+    "accountability (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "addictive",
+   "part_of_speech": "adjective",
+   "definition": "If something is addictive, it is hard to stop doing.",
+   "example": "I think this game is very addictive.",
+   "emoji": "🎮",
+   "arabic": "يسبّب الإدمان",
+   "derivatives": [
+    "addiction (n)",
+    "addict (n)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "agenda",
+   "part_of_speech": "noun",
+   "definition": "An agenda is a plan or goal that guides someone's behavior.",
+   "example": "The man is pushing his questionable agenda on his colleagues.",
+   "emoji": "🎯",
+   "arabic": "أجندة / هدف",
+   "derivatives": [
+    "agendas (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "coin",
+   "part_of_speech": "verb",
+   "definition": "To coin is to create a new word or phrase that other people begin to use.",
+   "example": "The coach coined the phrase, \"There is no 'I' in team.\"",
+   "emoji": "💬",
+   "arabic": "يبتكر (كلمة أو عبارة)",
+   "derivatives": [
+    "coined (past)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "correlate",
+   "part_of_speech": "verb",
+   "definition": "To correlate is to have a close connection to something.",
+   "example": "Scientists believe that brain size might correlate with intelligence.",
+   "emoji": "🔗",
+   "arabic": "يرتبط بـ",
+   "derivatives": [
+    "correlation (n)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "depression",
+   "part_of_speech": "noun",
+   "definition": "Depression is a medical condition that makes a person very unhappy for long periods of time.",
+   "example": "Ron decided to get help for his depression.",
+   "emoji": "😞",
+   "arabic": "اكتئاب",
+   "derivatives": [
+    "depressed (adj)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "digital",
+   "part_of_speech": "adjective",
+   "definition": "When something is digital, it is characterized by computer technology.",
+   "example": "Students prefer to take notes on their laptops and other digital devices.",
+   "emoji": "💻",
+   "arabic": "رقمي",
+   "derivatives": [
+    "digitally (adv)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "importance",
+   "part_of_speech": "noun",
+   "definition": "Importance is the quality or state of being important, valuable, or significant.",
+   "example": "The professor lectured the students on the importance of communication strategies.",
+   "emoji": "⭐",
+   "arabic": "أهمية",
+   "derivatives": [
+    "important (adj)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "keyboard",
+   "part_of_speech": "noun",
+   "definition": "A keyboard has buttons marked with letters and numbers that are pressed to put information into a computer.",
+   "example": "Paul spilled coffee all over his keyboard.",
+   "emoji": "⌨️",
+   "arabic": "لوحة المفاتيح",
+   "derivatives": [
+    "keyboards (pl)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "loneliness",
+   "part_of_speech": "noun",
+   "definition": "Loneliness is the unhappiness that is felt by someone if they do not have any friends.",
+   "example": "Many people join social clubs to escape loneliness.",
+   "emoji": "🧍",
+   "arabic": "الوحدة / الشعور بالوحدة",
+   "derivatives": [
+    "lonely (adj)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "media",
+   "part_of_speech": "noun",
+   "definition": "Media is the different ways of entertaining and giving information to the public.",
+   "example": "Many people like to express their opinions online using social media.",
+   "emoji": "📱",
+   "arabic": "وسائل الإعلام",
+   "derivatives": [
+    "medium (sing)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "platform",
+   "part_of_speech": "noun",
+   "definition": "A platform is something that allows someone to tell a large number of people about an idea, product, etc.",
+   "example": "The band uses their music as a platform to express their political beliefs.",
+   "emoji": "📣",
+   "arabic": "منبر / منصّة",
+   "derivatives": [
+    "platforms (pl)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "poor",
+   "part_of_speech": "adjective",
+   "definition": "When something is poor, it is not as good as it could or should be.",
+   "example": "The condition of the sidewalk is very poor.",
+   "emoji": "👎",
+   "arabic": "سيّئ / رديء",
+   "derivatives": [
+    "poorly (adv)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "presence",
+   "part_of_speech": "noun",
+   "definition": "Presence is when someone or something is present in a particular place.",
+   "example": "The researcher discovered the presence of bacteria in the water sample.",
+   "emoji": "🔬",
+   "arabic": "وجود / حضور",
+   "derivatives": [
+    "present (adj)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "subject",
+   "part_of_speech": "verb",
+   "definition": "To subject is to cause or force someone or something to experience something harmful or unpleasant.",
+   "example": "The location of the trees will subject them to strong winds from the hurricane.",
+   "emoji": "🌪️",
+   "arabic": "يُعرِّض لـ",
+   "derivatives": [
+    "subjected (past)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "surge",
+   "part_of_speech": "noun",
+   "definition": "A surge is a sudden, large increase in something.",
+   "example": "All at once, there was a surge of runners at the finish line.",
+   "emoji": "📈",
+   "arabic": "اندفاع / زيادة مفاجئة",
+   "derivatives": [
+    "surge (v)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "survey",
+   "part_of_speech": "noun",
+   "definition": "A survey is a set of questions that are asked to a large number of people in order to find out about opinions.",
+   "example": "I filled out a survey about my shopping experience at the department store.",
+   "emoji": "📋",
+   "arabic": "استبيان / استطلاع رأي",
+   "derivatives": [
+    "survey (v)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "target",
+   "part_of_speech": "verb",
+   "definition": "To target is to aim an attack at someone or something.",
+   "example": "Scientists are looking for new drugs to target cancer cells.",
+   "emoji": "🎯",
+   "arabic": "يستهدف",
+   "derivatives": [
+    "target (n)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "trend",
+   "part_of_speech": "noun",
+   "definition": "A trend is a general tendency in the way a situation is changing or developing.",
+   "example": "Lucy likes to think she started this fashion trend.",
+   "emoji": "👗",
+   "arabic": "اتجاه / موضة رائجة",
+   "derivatives": [
+    "trendy (adj)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "validate",
+   "part_of_speech": "verb",
+   "definition": "To validate is to make someone feel that his or her ideas and feelings are respected.",
+   "example": "Winning first prize will validate all of Tony's hard work.",
+   "emoji": "🏆",
+   "arabic": "يُشعِر بالتقدير / يُثبت قيمة",
+   "derivatives": [
+    "validation (n)"
+   ],
+   "position": 20
+  }
+ ],
+ "2": [
+  {
+   "word": "carbon",
+   "part_of_speech": "noun",
+   "definition": "Carbon is a chemical element.",
+   "example": "Carbon is found in coal.",
+   "emoji": "⚫",
+   "arabic": "كربون",
+   "derivatives": [
+    "carbonate (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "carbon dioxide",
+   "part_of_speech": "noun",
+   "definition": "Carbon dioxide is a gas made from one carbon atom and two oxygen atoms.",
+   "example": "There is carbon dioxide in the smoke from coal power plants.",
+   "emoji": "🏭",
+   "arabic": "ثاني أكسيد الكربون",
+   "derivatives": [
+    "CO2 (symbol)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "dust",
+   "part_of_speech": "noun",
+   "definition": "Dust is very small, dry particles of earth or sand.",
+   "example": "Some people wear medical face masks to avoid breathing in fine dust and germs.",
+   "emoji": "🌫️",
+   "arabic": "غبار",
+   "derivatives": [
+    "dusty (adj)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "emit",
+   "part_of_speech": "verb",
+   "definition": "To emit is to send out gas, heat, light, sound, etc.",
+   "example": "This iron emits steam.",
+   "emoji": "💨",
+   "arabic": "يُطلق / يبعث",
+   "derivatives": [
+    "emission (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "enable",
+   "part_of_speech": "verb",
+   "definition": "To enable is to make it possible for something to happen.",
+   "example": "Studying hard will enable the girl to get a good job.",
+   "emoji": "🔓",
+   "arabic": "يُمكِّن / يتيح",
+   "derivatives": [
+    "enabled (past)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "grind",
+   "part_of_speech": "verb",
+   "definition": "To grind is to break something into small pieces or powder.",
+   "example": "We grind wheat to make flour.",
+   "emoji": "🌾",
+   "arabic": "يطحن",
+   "derivatives": [
+    "ground (past)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "heal",
+   "part_of_speech": "verb",
+   "definition": "To heal is to become healthy or well again.",
+   "example": "This ointment will help heal your wounds.",
+   "emoji": "🩹",
+   "arabic": "يُشفى / يلتئم",
+   "derivatives": [
+    "healing (n)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "integrate",
+   "part_of_speech": "verb",
+   "definition": "To integrate is to make something a part of another larger thing.",
+   "example": "More women are being integrated into the military.",
+   "emoji": "🧩",
+   "arabic": "يدمج / يندمج",
+   "derivatives": [
+    "integration (n)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "leading",
+   "part_of_speech": "adjective",
+   "definition": "When something is leading, it is the most advanced or best.",
+   "example": "Teresa is the leading expert on brain surgery for dogs.",
+   "emoji": "🥇",
+   "arabic": "رائد / الأبرز",
+   "derivatives": [
+    "lead (v)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "moreover",
+   "part_of_speech": "adverb",
+   "definition": "Moreover is used to introduce information that adds to or supports what has previously been said.",
+   "example": "Marianne likes to walk to work to save money; moreover, it is good exercise.",
+   "emoji": "➕",
+   "arabic": "علاوة على ذلك",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "object",
+   "part_of_speech": "verb",
+   "definition": "To object is to feel or say that you oppose or disapprove of something.",
+   "example": "The students object to raising the tuition.",
+   "emoji": "✋",
+   "arabic": "يعترض",
+   "derivatives": [
+    "objection (n)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "pollutant",
+   "part_of_speech": "noun",
+   "definition": "A pollutant is a substance that makes the air or water not safe for use.",
+   "example": "A pollutant in the water killed this fish.",
+   "emoji": "☣️",
+   "arabic": "مادة ملوِّثة",
+   "derivatives": [
+    "pollute (v)",
+    "pollution (n)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "powder",
+   "part_of_speech": "noun",
+   "definition": "Powder is a dry substance in the form of very small grains.",
+   "example": "Turmeric is a yellow powder used in cooking.",
+   "emoji": "🧂",
+   "arabic": "مسحوق",
+   "derivatives": [
+    "powdered (adj)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "prompt",
+   "part_of_speech": "verb",
+   "definition": "To prompt is to cause someone to do something.",
+   "example": "The tight deadline will prompt the employee to work very hard.",
+   "emoji": "👉",
+   "arabic": "يدفع إلى / يحثّ",
+   "derivatives": [
+    "prompted (past)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "reject",
+   "part_of_speech": "verb",
+   "definition": "To reject is to refuse to accept, believe in, or agree with something.",
+   "example": "I'm afraid the teacher will reject my new idea.",
+   "emoji": "❌",
+   "arabic": "يرفض",
+   "derivatives": [
+    "rejection (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "skeptic",
+   "part_of_speech": "noun",
+   "definition": "A skeptic is a person who disagrees with particular claims that are generally thought to be true.",
+   "example": "Kevin is a skeptic because he never believes anyone or anything.",
+   "emoji": "🤨",
+   "arabic": "مُشكِّك",
+   "derivatives": [
+    "skeptical (adj)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "substance",
+   "part_of_speech": "noun",
+   "definition": "A substance is a particular type of solid, liquid, or gas.",
+   "example": "Arsenic is a poisonous substance.",
+   "emoji": "🧪",
+   "arabic": "مادة",
+   "derivatives": [
+    "substances (pl)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "substantially",
+   "part_of_speech": "adverb",
+   "definition": "If something changes substantially, it changes a lot.",
+   "example": "The price of the apartment went up substantially.",
+   "emoji": "📊",
+   "arabic": "بشكل كبير",
+   "derivatives": [
+    "substantial (adj)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "ton",
+   "part_of_speech": "noun",
+   "definition": "A ton is a unit for measuring weight equal to 2000 pounds or 907.2 kilograms.",
+   "example": "This dump truck can carry up to 25 tons.",
+   "emoji": "🚛",
+   "arabic": "طن",
+   "derivatives": [
+    "tons (pl)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "transport",
+   "part_of_speech": "noun",
+   "definition": "Transport is the system or method of carrying passengers or goods from one place to another.",
+   "example": "Cargo ships are used for the transport of manufactured goods.",
+   "emoji": "🚢",
+   "arabic": "نقل",
+   "derivatives": [
+    "transport (v)"
+   ],
+   "position": 20
+  }
+ ],
+ "3": [
+  {
+   "word": "align",
+   "part_of_speech": "verb",
+   "definition": "To align is to support a political group, country, or person that you agree with.",
+   "example": "The crowd seemed to align themselves with the protestors.",
+   "emoji": "🤝",
+   "arabic": "يقف إلى جانب / يناصر",
+   "derivatives": [
+    "alignment (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "authority",
+   "part_of_speech": "noun",
+   "definition": "An authority is someone who has the power to make decisions and enforce rules and laws.",
+   "example": "The local police department is the authority whenever large crowds gather.",
+   "emoji": "👮",
+   "arabic": "السلطة / جهة مسؤولة",
+   "derivatives": [
+    "authorities (pl)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "barn",
+   "part_of_speech": "noun",
+   "definition": "A barn is a large farm building that houses crops, equipment, and animals.",
+   "example": "My grandparents keep hay in their red barn.",
+   "emoji": "🛖",
+   "arabic": "حظيرة / مخزن المزرعة",
+   "derivatives": [
+    "barns (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "betray",
+   "part_of_speech": "verb",
+   "definition": "To betray is to be disloyal to someone who trusts you.",
+   "example": "The four friends would never betray each other's trust.",
+   "emoji": "🗡️",
+   "arabic": "يخون",
+   "derivatives": [
+    "betrayal (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "Bible",
+   "part_of_speech": "noun",
+   "definition": "The Bible is the book of sacred writing in the Christian religion.",
+   "example": "I read the Bible every night before I go to sleep.",
+   "emoji": "📖",
+   "arabic": "الكتاب المقدّس (عند المسيحيين)",
+   "derivatives": [
+    "biblical (adj)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "Catholic",
+   "part_of_speech": "adjective",
+   "definition": "A Catholic thing or person is one that is connected with the Roman Catholic Church.",
+   "example": "Rosanne is Catholic, so she goes to church every Sunday.",
+   "emoji": "⛪",
+   "arabic": "كاثوليكي",
+   "derivatives": [
+    "Catholicism (n)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "cooperate",
+   "part_of_speech": "verb",
+   "definition": "To cooperate is to work with someone to achieve something that you both want.",
+   "example": "The members of the team agreed to cooperate in order to get the project done.",
+   "emoji": "🤜",
+   "arabic": "يتعاون",
+   "derivatives": [
+    "cooperation (n)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "detain",
+   "part_of_speech": "verb",
+   "definition": "To detain is to officially prevent someone from leaving a place.",
+   "example": "The police had to detain the thief for shoplifting.",
+   "emoji": "🚔",
+   "arabic": "يحتجز",
+   "derivatives": [
+    "detention (n)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "exit",
+   "part_of_speech": "noun",
+   "definition": "An exit is something that is used as a way to get out of a place.",
+   "example": "The green sign shows where the exit is located.",
+   "emoji": "🚪",
+   "arabic": "مخرج",
+   "derivatives": [
+    "exit (v)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "exceptional",
+   "part_of_speech": "adjective",
+   "definition": "An exceptional thing or person is one that is outstanding.",
+   "example": "Holly is an exceptional student.",
+   "emoji": "🌟",
+   "arabic": "استثنائي / متميّز",
+   "derivatives": [
+    "exception (n)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "flee",
+   "part_of_speech": "verb",
+   "definition": "To flee is to leave somewhere very quickly in order to escape from danger.",
+   "example": "When a predator approaches a deer, the deer will flee.",
+   "emoji": "🏃",
+   "arabic": "يفرّ / يهرب",
+   "derivatives": [
+    "fled (past)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "network",
+   "part_of_speech": "noun",
+   "definition": "A network is a group of people or organizations that are in some way connected to each other.",
+   "example": "Lesley is part of a volunteer network that plants trees in the city.",
+   "emoji": "🕸️",
+   "arabic": "شبكة",
+   "derivatives": [
+    "networking (n)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "outrage",
+   "part_of_speech": "verb",
+   "definition": "To outrage is to make someone feel very angry or shocked.",
+   "example": "He was outraged when his proposal was turned down.",
+   "emoji": "😡",
+   "arabic": "يُغضب بشدّة / يصدم",
+   "derivatives": [
+    "outrageous (adj)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "parish",
+   "part_of_speech": "noun",
+   "definition": "A parish is the area for which a priest in some Christian churches is responsible.",
+   "example": "Greg's parish has grown over the past year.",
+   "emoji": "🏘️",
+   "arabic": "أبرشية / رعية كنسية",
+   "derivatives": [
+    "parishes (pl)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "passage",
+   "part_of_speech": "noun",
+   "definition": "A passage is a narrow space that people can move through.",
+   "example": "Follow the passage down the stairs.",
+   "emoji": "🚶",
+   "arabic": "ممرّ",
+   "derivatives": [
+    "passages (pl)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "pastor",
+   "part_of_speech": "noun",
+   "definition": "A pastor is a minister in charge of a parish or church.",
+   "example": "The pastor speaks to the members of the church.",
+   "emoji": "🧑‍💼",
+   "arabic": "قسّ / راعي الكنيسة",
+   "derivatives": [
+    "pastors (pl)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "patrol",
+   "part_of_speech": "noun",
+   "definition": "A patrol is a group of people or vehicles that go through an area to make sure that it is free of trouble or danger.",
+   "example": "The military patrol is responsible for keeping the area safe.",
+   "emoji": "🪖",
+   "arabic": "دورية",
+   "derivatives": [
+    "patrol (v)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "raid",
+   "part_of_speech": "verb",
+   "definition": "To raid is to attack a place in a short time in order to cause damage.",
+   "example": "The soldiers are looking for the people who continue to raid the jungle villages.",
+   "emoji": "⚔️",
+   "arabic": "يُغير على / يداهم",
+   "derivatives": [
+    "raid (n)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "rail",
+   "part_of_speech": "noun",
+   "definition": "A rail is a system of tracks on which trains travel.",
+   "example": "I prefer traveling by rail because it's more convenient than driving through traffic.",
+   "emoji": "🚆",
+   "arabic": "سكة الحديد / القطار",
+   "derivatives": [
+    "railway (n)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "tunnel",
+   "part_of_speech": "noun",
+   "definition": "A tunnel is an underground passage for cars, trains, etc. to go through.",
+   "example": "The tunnel will lead you to the next city.",
+   "emoji": "🚇",
+   "arabic": "نفق",
+   "derivatives": [
+    "tunnels (pl)"
+   ],
+   "position": 20
+  }
+ ]
+}

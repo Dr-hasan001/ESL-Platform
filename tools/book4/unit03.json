@@ -1,0 +1,550 @@
+{
+ "unit": 3,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 3, book pages 20-25",
+ "words": [
+  {
+   "word": "align",
+   "part_of_speech": "verb",
+   "definition": "To align is to support a political group, country, or person that you agree with.",
+   "example": "The crowd seemed to align themselves with the protestors.",
+   "emoji": "🤝",
+   "arabic": "يقف إلى جانب / يناصر",
+   "derivatives": [
+    "alignment (n)"
+   ]
+  },
+  {
+   "word": "authority",
+   "part_of_speech": "noun",
+   "definition": "An authority is someone who has the power to make decisions and enforce rules and laws.",
+   "example": "The local police department is the authority whenever large crowds gather.",
+   "emoji": "👮",
+   "arabic": "السلطة / جهة مسؤولة",
+   "derivatives": [
+    "authorities (pl)"
+   ]
+  },
+  {
+   "word": "barn",
+   "part_of_speech": "noun",
+   "definition": "A barn is a large farm building that houses crops, equipment, and animals.",
+   "example": "My grandparents keep hay in their red barn.",
+   "emoji": "🛖",
+   "arabic": "حظيرة / مخزن المزرعة",
+   "derivatives": [
+    "barns (pl)"
+   ]
+  },
+  {
+   "word": "betray",
+   "part_of_speech": "verb",
+   "definition": "To betray is to be disloyal to someone who trusts you.",
+   "example": "The four friends would never betray each other's trust.",
+   "emoji": "🗡️",
+   "arabic": "يخون",
+   "derivatives": [
+    "betrayal (n)"
+   ]
+  },
+  {
+   "word": "Bible",
+   "part_of_speech": "noun",
+   "definition": "The Bible is the book of sacred writing in the Christian religion.",
+   "example": "I read the Bible every night before I go to sleep.",
+   "emoji": "📖",
+   "arabic": "الكتاب المقدّس (عند المسيحيين)",
+   "derivatives": [
+    "biblical (adj)"
+   ]
+  },
+  {
+   "word": "Catholic",
+   "part_of_speech": "adjective",
+   "definition": "A Catholic thing or person is one that is connected with the Roman Catholic Church.",
+   "example": "Rosanne is Catholic, so she goes to church every Sunday.",
+   "emoji": "⛪",
+   "arabic": "كاثوليكي",
+   "derivatives": [
+    "Catholicism (n)"
+   ]
+  },
+  {
+   "word": "cooperate",
+   "part_of_speech": "verb",
+   "definition": "To cooperate is to work with someone to achieve something that you both want.",
+   "example": "The members of the team agreed to cooperate in order to get the project done.",
+   "emoji": "🤜",
+   "arabic": "يتعاون",
+   "derivatives": [
+    "cooperation (n)"
+   ]
+  },
+  {
+   "word": "detain",
+   "part_of_speech": "verb",
+   "definition": "To detain is to officially prevent someone from leaving a place.",
+   "example": "The police had to detain the thief for shoplifting.",
+   "emoji": "🚔",
+   "arabic": "يحتجز",
+   "derivatives": [
+    "detention (n)"
+   ]
+  },
+  {
+   "word": "exit",
+   "part_of_speech": "noun",
+   "definition": "An exit is something that is used as a way to get out of a place.",
+   "example": "The green sign shows where the exit is located.",
+   "emoji": "🚪",
+   "arabic": "مخرج",
+   "derivatives": [
+    "exit (v)"
+   ]
+  },
+  {
+   "word": "exceptional",
+   "part_of_speech": "adjective",
+   "definition": "An exceptional thing or person is one that is outstanding.",
+   "example": "Holly is an exceptional student.",
+   "emoji": "🌟",
+   "arabic": "استثنائي / متميّز",
+   "derivatives": [
+    "exception (n)"
+   ]
+  },
+  {
+   "word": "flee",
+   "part_of_speech": "verb",
+   "definition": "To flee is to leave somewhere very quickly in order to escape from danger.",
+   "example": "When a predator approaches a deer, the deer will flee.",
+   "emoji": "🏃",
+   "arabic": "يفرّ / يهرب",
+   "derivatives": [
+    "fled (past)"
+   ]
+  },
+  {
+   "word": "network",
+   "part_of_speech": "noun",
+   "definition": "A network is a group of people or organizations that are in some way connected to each other.",
+   "example": "Lesley is part of a volunteer network that plants trees in the city.",
+   "emoji": "🕸️",
+   "arabic": "شبكة",
+   "derivatives": [
+    "networking (n)"
+   ]
+  },
+  {
+   "word": "outrage",
+   "part_of_speech": "verb",
+   "definition": "To outrage is to make someone feel very angry or shocked.",
+   "example": "He was outraged when his proposal was turned down.",
+   "emoji": "😡",
+   "arabic": "يُغضب بشدّة / يصدم",
+   "derivatives": [
+    "outrageous (adj)"
+   ]
+  },
+  {
+   "word": "parish",
+   "part_of_speech": "noun",
+   "definition": "A parish is the area for which a priest in some Christian churches is responsible.",
+   "example": "Greg's parish has grown over the past year.",
+   "emoji": "🏘️",
+   "arabic": "أبرشية / رعية كنسية",
+   "derivatives": [
+    "parishes (pl)"
+   ]
+  },
+  {
+   "word": "passage",
+   "part_of_speech": "noun",
+   "definition": "A passage is a narrow space that people can move through.",
+   "example": "Follow the passage down the stairs.",
+   "emoji": "🚶",
+   "arabic": "ممرّ",
+   "derivatives": [
+    "passages (pl)"
+   ]
+  },
+  {
+   "word": "pastor",
+   "part_of_speech": "noun",
+   "definition": "A pastor is a minister in charge of a parish or church.",
+   "example": "The pastor speaks to the members of the church.",
+   "emoji": "🧑‍💼",
+   "arabic": "قسّ / راعي الكنيسة",
+   "derivatives": [
+    "pastors (pl)"
+   ]
+  },
+  {
+   "word": "patrol",
+   "part_of_speech": "noun",
+   "definition": "A patrol is a group of people or vehicles that go through an area to make sure that it is free of trouble or danger.",
+   "example": "The military patrol is responsible for keeping the area safe.",
+   "emoji": "🪖",
+   "arabic": "دورية",
+   "derivatives": [
+    "patrol (v)"
+   ]
+  },
+  {
+   "word": "raid",
+   "part_of_speech": "verb",
+   "definition": "To raid is to attack a place in a short time in order to cause damage.",
+   "example": "The soldiers are looking for the people who continue to raid the jungle villages.",
+   "emoji": "⚔️",
+   "arabic": "يُغير على / يداهم",
+   "derivatives": [
+    "raid (n)"
+   ]
+  },
+  {
+   "word": "rail",
+   "part_of_speech": "noun",
+   "definition": "A rail is a system of tracks on which trains travel.",
+   "example": "I prefer traveling by rail because it's more convenient than driving through traffic.",
+   "emoji": "🚆",
+   "arabic": "سكة الحديد / القطار",
+   "derivatives": [
+    "railway (n)"
+   ]
+  },
+  {
+   "word": "tunnel",
+   "part_of_speech": "noun",
+   "definition": "A tunnel is an underground passage for cars, trains, etc. to go through.",
+   "example": "The tunnel will lead you to the next city.",
+   "emoji": "🚇",
+   "arabic": "نفق",
+   "derivatives": [
+    "tunnels (pl)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Le Chambon-sur-Lignon",
+  "paragraphs": [
+   "During World War II, thousands of foreign-born and French Jews had to [flee] from the Nazis, who were capturing them and taking them to the death camps. A small number of individuals throughout Europe were involved in saving the Jews, but in Le Chambon-sur-Lignon, a small remote village in south central France, the entire community joined in the rescue efforts.",
+   "Most of the villagers of Le Chambon-sur-Lignon were descendants of the Huguenots. The Huguenots were Protestants who once endured persecution in [Catholic] France. They never wanted to forget their own history. A [pastor] named André Trocmé saw the Jews as the [Bible]'s people. He began hiding them. Hundreds of families [aligned] themselves with his [parish] and agreed to help.",
+   "The residents [cooperated] in several ways. They risked their lives by hiding the Jews from Nazi [patrols]. They offered shelter in their own homes, [barns], and public buildings such as orphanages and schools. They forged identification papers to enable Jews to escape. They guided a number of refugees across the border by [rail] and on foot. The refugees had to travel through underground [tunnels] and mountain [passages] to the safety of Switzerland, which was a neutral country during the war.",
+   "The village received support from people in other places as well. There was an extensive underground [network] of individuals throughout the region who helped along the way. Even when the Germans were [outraged] and [raided] the village and [detained] people thought to be helping the Jews, the villagers defied [authorities]. They did not [betray] each other, either. They continued to protect the refugees and, by doing so, were able to continue to provide an [exit] to safety.",
+   "The inhabitants provided refuge for an estimated 3,000 to 5,000 Jews. Today, the village of Le Chambon-sur-Lignon is seen as an [exceptional] example of a collective rescue effort during a truly dark time."
+  ],
+  "questions": [
+   {
+    "q": "True or false: No one in Europe helped save the Jews during World War II.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Le Chambon-sur-Lignon is a remote village in France.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The residents helped the Jews by creating false identification papers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The villagers obeyed the Germans.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: At least 3,000 Jews were provided refuge in Le Chambon-sur-Lignon.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Helping other people",
+     "Honoring a pastor",
+     "Remodeling a town",
+     "Starting a war"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Who were the Huguenots?",
+    "opts": [
+     "German soldiers",
+     "Protestants who once endured persecution in Catholic France",
+     "Swiss bankers",
+     "Refugees from Switzerland"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Where did the residents of Le Chambon-sur-Lignon hide the Jews?",
+    "opts": [
+     "Only in the church",
+     "In caves far from the village",
+     "In their own homes, barns, and public buildings such as orphanages and schools",
+     "On ships in the river"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'flee' means:",
+    "opts": [
+     "to leave very quickly to escape from danger",
+     "to fight back",
+     "to stay hidden at home",
+     "to travel for fun"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'detained' is closest in meaning to:",
+    "opts": [
+     "paid",
+     "officially kept from leaving",
+     "helped",
+     "welcomed"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Check the sentence that makes the most sense according to the bold word.",
+   "type": "choice",
+   "items": [
+    [
+     "exceptional / outraged",
+     [
+      "I ran an <b>exceptional</b> marathon because I was the last to cross the finish line.",
+      "My boss was <b>outraged</b> by my colleague's mistake."
+     ],
+     1
+    ],
+    [
+     "Bible / Catholic",
+     [
+      "Micah reads the <b>Bible</b> every night before he goes to sleep.",
+      "Lily does not celebrate Christmas because she is <b>Catholic</b>."
+     ],
+     0
+    ],
+    [
+     "fleeing / exit",
+     [
+      "The criminals were <b>fleeing</b> from the police.",
+      "If you want to come in, the <b>exit</b> is over there."
+     ],
+     0
+    ],
+    [
+     "Pastors / parish",
+     [
+      "<b>Pastors</b> never go to church.",
+      "They are the welcoming party for all the new people in our <b>parish</b>."
+     ],
+     1
+    ],
+    [
+     "rail / tunnel",
+     [
+      "Luke is afraid of flying, so he travels by <b>rail</b>.",
+      "The <b>tunnel</b> goes over the river."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Check the one that best fits the blank.",
+   "type": "choice",
+   "items": [
+    [
+     "When my friend <b>betrayed</b> me, ___.",
+     [
+      "I was angry",
+      "it made me happy"
+     ],
+     0
+    ],
+    [
+     "If our visions are <b>aligned</b>, we ___.",
+     [
+      "agree on the same thing",
+      "want different things"
+     ],
+     0
+    ],
+    [
+     "I am working on a group project, so ___.",
+     [
+      "I need to do everything alone",
+      "I need to <b>cooperate</b> with everyone"
+     ],
+     1
+    ],
+    [
+     "The suspects were <b>detained</b> so ___.",
+     [
+      "the police could question them",
+      "the public is still afraid"
+     ],
+     0
+    ],
+    [
+     "I want to help the homeless, so ___.",
+     [
+      "I will contact the volunteer <b>network</b> in the city",
+      "I will buy a bicycle and a helmet"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Circle the right definition for the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "barn",
+     [
+      "school building",
+      "government building",
+      "farm building",
+      "hospital building"
+     ],
+     2
+    ],
+    [
+     "raid",
+     [
+      "to arrest",
+      "to attack",
+      "to protect",
+      "to discover"
+     ],
+     1
+    ],
+    [
+     "authority",
+     [
+      "a person who breaks the law",
+      "a person who has power",
+      "a person who works at a bank",
+      "a person who pays employees"
+     ],
+     1
+    ],
+    [
+     "patrol",
+     [
+      "to fill up gas",
+      "to dive into a river",
+      "to take a high-speed train",
+      "to go around checking for trouble"
+     ],
+     3
+    ],
+    [
+     "passage",
+     [
+      "a way through",
+      "a wide road",
+      "a car door",
+      "a solid ground"
+     ],
+     0
+    ],
+    [
+     "detain",
+     [
+      "to confine",
+      "to support",
+      "to achieve",
+      "to run"
+     ],
+     0
+    ],
+    [
+     "tunnel",
+     [
+      "a waterway",
+      "a minister",
+      "a bar",
+      "an underground passage"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "During World War II, thousands of foreign-born and French Jews had to flee from the Nazis, who were capturing them and taking them to the death camps.": "خلال الحرب العالمية الثانية، اضطرّ آلاف اليهود الفرنسيين والمولودين خارج فرنسا إلى الفرار من النازيين، الذين كانوا يقبضون عليهم ويأخذونهم إلى معسكرات الموت.",
+  "A small number of individuals throughout Europe were involved in saving the Jews, but in Le Chambon-sur-Lignon, a small remote village in south central France, the entire community joined in the rescue efforts.": "شارك عدد قليل من الأفراد في أنحاء أوروبا في إنقاذ اليهود، لكن في لو شامبون سور لينيون، وهي قرية صغيرة نائية في جنوب وسط فرنسا، شارك المجتمع كله في جهود الإنقاذ.",
+  "Most of the villagers of Le Chambon-sur-Lignon were descendants of the Huguenots.": "كان معظم سكان لو شامبون سور لينيون من أحفاد الهوغونوتيين.",
+  "The Huguenots were Protestants who once endured persecution in Catholic France.": "والهوغونوتيون بروتستانت تحمّلوا الاضطهاد في فرنسا الكاثوليكية في الماضي.",
+  "They never wanted to forget their own history.": "ولم يريدوا أبدًا أن ينسوا تاريخهم.",
+  "A pastor named André Trocmé saw the Jews as the Bible's people.": "كان قسّ اسمه أندريه تروكميه يرى اليهود شعبَ الكتاب المقدّس.",
+  "He began hiding them.": "فبدأ يخبّئهم.",
+  "Hundreds of families aligned themselves with his parish and agreed to help.": "ووقفت مئات العائلات إلى جانب رعيّته ووافقت على المساعدة.",
+  "The residents cooperated in several ways.": "تعاون السكان بطرق عدّة.",
+  "They risked their lives by hiding the Jews from Nazi patrols.": "فقد خاطروا بحياتهم وهم يخبّئون اليهود عن الدوريات النازية.",
+  "They offered shelter in their own homes, barns, and public buildings such as orphanages and schools.": "وقدّموا لهم المأوى في بيوتهم وحظائرهم وفي مبانٍ عامة مثل دور الأيتام والمدارس.",
+  "They forged identification papers to enable Jews to escape.": "وزوّروا أوراق هوية ليتمكّن اليهود من الهروب.",
+  "They guided a number of refugees across the border by rail and on foot.": "وأرشدوا عددًا من اللاجئين عبر الحدود بالقطار وسيرًا على الأقدام.",
+  "The refugees had to travel through underground tunnels and mountain passages to the safety of Switzerland, which was a neutral country during the war.": "كان على اللاجئين أن يعبروا أنفاقًا تحت الأرض وممرّات جبلية حتى يصلوا إلى أمان سويسرا، التي كانت بلدًا محايدًا في الحرب.",
+  "The village received support from people in other places as well.": "وتلقّت القرية دعمًا من أناس في أماكن أخرى أيضًا.",
+  "There was an extensive underground network of individuals throughout the region who helped along the way.": "فقد كانت هناك شبكة سرّية واسعة من الأفراد في أنحاء المنطقة ساعدت على طول الطريق.",
+  "Even when the Germans were outraged and raided the village and detained people thought to be helping the Jews, the villagers defied authorities.": "وحتى عندما غضب الألمان بشدّة وداهموا القرية واحتجزوا أشخاصًا ظنّوا أنهم يساعدون اليهود، تحدّى القرويون السلطات.",
+  "They did not betray each other, either.": "ولم يخن بعضهم بعضًا كذلك.",
+  "They continued to protect the refugees and, by doing so, were able to continue to provide an exit to safety.": "واستمرّوا في حماية اللاجئين، وبذلك استطاعوا أن يبقوا مخرجًا إلى الأمان.",
+  "The inhabitants provided refuge for an estimated 3,000 to 5,000 Jews.": "وفّر السكان الملجأ لما يُقدَّر بثلاثة آلاف إلى خمسة آلاف يهودي.",
+  "Today, the village of Le Chambon-sur-Lignon is seen as an exceptional example of a collective rescue effort during a truly dark time.": "واليوم تُعَدّ قرية لو شامبون سور لينيون مثالًا استثنائيًا على جهد إنقاذ جماعي في زمن مظلم حقًا.",
+  "True or false: No one in Europe helped save the Jews during World War II.": "صح أم خطأ: لم يساعد أحد في أوروبا على إنقاذ اليهود خلال الحرب العالمية الثانية.",
+  "True or false: Le Chambon-sur-Lignon is a remote village in France.": "صح أم خطأ: لو شامبون سور لينيون قرية نائية في فرنسا.",
+  "True or false: The residents helped the Jews by creating false identification papers.": "صح أم خطأ: ساعد السكان اليهود بصنع أوراق هوية مزوّرة.",
+  "True or false: The villagers obeyed the Germans.": "صح أم خطأ: أطاع القرويون الألمان.",
+  "True or false: At least 3,000 Jews were provided refuge in Le Chambon-sur-Lignon.": "صح أم خطأ: وُفّر الملجأ لثلاثة آلاف يهودي على الأقل في لو شامبون سور لينيون.",
+  "Who were the Huguenots?": "من هم الهوغونوتيون؟",
+  "Where did the residents of Le Chambon-sur-Lignon hide the Jews?": "أين خبّأ سكان لو شامبون سور لينيون اليهود؟",
+  "In the story, the word 'flee' means:": "في القصة، كلمة «flee» تعني:",
+  "In the story, the word 'detained' is closest in meaning to:": "في القصة، أقرب معنى لكلمة «detained» هو:",
+  "Check the sentence that makes the most sense according to the bold word.": "اختر الجملة الأكثر منطقية حسب الكلمة المكتوبة بخط عريض.",
+  "Check the one that best fits the blank.": "اختر ما يناسب الفراغ.",
+  "Circle the right definition for the given word.": "اختر التعريف الصحيح للكلمة المعطاة.",
+  "exceptional / outraged": "«exceptional» / «outraged»",
+  "Bible / Catholic": "«Bible» / «Catholic»",
+  "fleeing / exit": "«fleeing» / «exit»",
+  "Pastors / parish": "«Pastors» / «parish»",
+  "rail / tunnel": "«rail» / «tunnel»",
+  "When my friend betrayed me, ....": "عندما خانني صديقي، ... .",
+  "If our visions are aligned, we ....": "إذا كانت رؤيتنا متّفقة، فنحن ... .",
+  "I am working on a group project, so ....": "أعمل على مشروع جماعي، لذلك ... .",
+  "The suspects were detained so ....": "احتُجز المشتبه بهم لكي ... .",
+  "I want to help the homeless, so ....": "أريد أن أساعد المشرّدين، لذلك ... .",
+  "barn": "«barn»",
+  "raid": "«raid»",
+  "authority": "«authority»",
+  "patrol": "«patrol»",
+  "passage": "«passage»",
+  "detain": "«detain»",
+  "tunnel": "«tunnel»"
+ }
+}
