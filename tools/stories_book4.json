@@ -968,5 +968,199 @@
     "ans": 1
    }
   ]
+ },
+ "11": {
+  "unit": 11,
+  "title": "A Famous Accident",
+  "story_html": "<p>One of the greatest medical discoveries happened by accident. In his <span class=\"vocab\">haste</span> to go on vacation, Alexander Fleming had left his laboratory in a mess. The <span class=\"vocab\">essence</span> of his <span class=\"vocab\">ongoing</span> work involved a type of bacteria. An infection caused by the bacteria was often <span class=\"vocab\">terminal</span>, and he was looking for a <span class=\"vocab\">remedy</span>. He had left the bacteria out while he was away.</p><p>When he returned from vacation, he found that his lab was covered in fungus. He started cleaning up the mess. While he was cleaning, he had an <span class=\"vocab\">impulse</span> to examine the fungus. He saw that whenever the fungus was in close <span class=\"vocab\">proximity</span> to the bacteria, the bacteria died.</p><p>Although he was a messy scientist, his experiments were <span class=\"vocab\">precise</span>. He thought that there might be some <span class=\"vocab\">significance</span> to the fungus. He immediately <span class=\"vocab\">commenced</span> an experiment to <span class=\"vocab\">assess</span> what had happened to the bacteria. It had either died by accident or the fungus had killed it. The <span class=\"vocab\">subsequent</span> tests proved it was the <span class=\"vocab\">latter</span> reason.</p><p>What he found <span class=\"vocab\">astonished</span> him. The fungus actually <span class=\"vocab\">inhibited</span> the growth of the bad bacteria. All this time, he had been looking for a <span class=\"vocab\">synthetic</span> material to kill the bacteria. Instead, a common fungus did the job.</p><p>He knew that something in the fungus had killed the bacteria. His next step was to find those <span class=\"vocab\">molecules</span> that had done it. When he found them, he <span class=\"vocab\">extracted</span> them and put them into a pill. The drug proved to be very effective. It also worked against other types of harmful bacteria.</p><p>The discovery received a lot of <span class=\"vocab\">publicity</span>. Soon after, the new drug was being used all over the world. Because of the success, the scientist was able to develop even more <span class=\"vocab\">fabulous</span> drugs to help people. His accidental discovery changed the world and helped save many people's lives.</p>",
+  "questions": [
+   {
+    "q": "True or false: One of the most useful medical discoveries was an accident.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The essence of the scientist's ongoing work was to find a remedy for a terminal infection.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The infection caused by the bacteria he was working on was not terminal.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Fleming examined the fungus on an impulse.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Whenever the synthetic material was far from the bacteria, the bacteria died.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "A deadly sickness",
+     "A personal vacation",
+     "The discovery of a drug",
+     "A new type of fungus"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What was the significance of the fungus?",
+    "opts": [
+     "It made the lab smell bad",
+     "It killed the harmful bacteria",
+     "It made the bacteria grow faster",
+     "It was a new kind of food"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the scientist extract molecules from?",
+    "opts": [
+     "From the bacteria",
+     "From the fungus",
+     "From his pills",
+     "From the water"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'haste' means:",
+    "opts": [
+     "speed",
+     "fear",
+     "anger",
+     "sleep"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the 'subsequent' tests were the tests that:",
+    "opts": [
+     "came before",
+     "came after",
+     "never happened",
+     "failed"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "12": {
+  "unit": 12,
+  "title": "Beethoven's Gift",
+  "story_html": "<p>Beethoven was a great composer of <span class=\"vocab\">classical</span> music in the 1800s. Many <span class=\"vocab\">biographies</span> have been written that <span class=\"vocab\">narrate</span> his <span class=\"vocab\">dominance</span> in the music world. But do you know what really makes him special? Even though millions of people got to hear his <span class=\"vocab\">multiple</span> <span class=\"vocab\">masterpieces</span>, he never did. Beethoven wrote his best pieces after he had gone completely deaf!</p><p>His <span class=\"vocab\">partiality</span> toward classical music developed when he was very young. He wasn't interested in anything else as a child. When he was five, he learned how to play the piano. From then on, nothing could stop his passion for writing and playing music.</p><p>When Beethoven was twenty, he began to lose his hearing. He got <span class=\"vocab\">acute</span>, <span class=\"vocab\">spontaneous</span> pains in his ears. His hearing kept getting worse over time. It was <span class=\"vocab\">inevitable</span> that he would eventually lose it altogether. It was very hard for him to keep writing music. He lost the <span class=\"vocab\">virtue</span> of patience, and he became <span class=\"vocab\">notorious</span> for his <span class=\"vocab\">aggression</span>. Still, he never stopped trying. His passion for music <span class=\"vocab\">compelled</span> him to keep performing even after he was deaf. He couldn't hear himself play, but he knew that his <span class=\"vocab\">creations</span> sounded <span class=\"vocab\">gorgeous</span>.</p><p>His final concert was held and was to be his finest. He gave the musicians a cue, and they began to play. He directed the concert with all his heart. He couldn't hear the music, but he said that he could feel it. <span class=\"vocab\">Overall</span>, the performance was one of the finest in history. When it was over, he turned to the crowd. They <span class=\"vocab\">clapped</span> and cheered wildly. In that beautiful moment, the applause <span class=\"vocab\">boosted</span> his emotions, and he began to cry.</p><p>In 1827, he suffered from lead poisoning. He didn't survive the sickness, but his music did because great music never dies. Even though Beethoven is gone, his <span class=\"vocab\">legacy</span> will live on forever.</p>",
+  "questions": [
+   {
+    "q": "True or false: People have narrated biographies about Beethoven's dominance.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Beethoven created multiple masterpieces that sounded gorgeous.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: It was inevitable that Beethoven would lose his virtue altogether.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Beethoven became notorious for his aggression.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Beethoven did not write classical music.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Beethoven's most famous work",
+     "Beethoven's love for music",
+     "Beethoven's final days",
+     "Beethoven's composing style"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the young Beethoven love doing?",
+    "opts": [
+     "Playing sports",
+     "Writing and playing music",
+     "Painting pictures",
+     "Reading biographies"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How old was Beethoven when he first learned to play the piano?",
+    "opts": [
+     "Five",
+     "Ten",
+     "Twenty",
+     "Thirty"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'notorious' means:",
+    "opts": [
+     "well known because of something bad",
+     "very quiet",
+     "loved by everyone",
+     "unknown"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, Beethoven's 'legacy' is:",
+    "opts": [
+     "his piano",
+     "an effect that still exists because of him",
+     "his final concert",
+     "his sickness"
+    ],
+    "ans": 1
+   }
+  ]
  }
 }

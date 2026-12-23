@@ -1,0 +1,576 @@
+{
+ "unit": 11,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 11, book pages 68-73",
+ "words": [
+  {
+   "word": "assess",
+   "part_of_speech": "verb",
+   "definition": "To assess something means to judge the structure, purpose, or quality of it.",
+   "example": "She assessed the condition of the toy car before buying it.",
+   "emoji": "🧐",
+   "arabic": "يقيّم",
+   "derivatives": [
+    "assessment (n)"
+   ]
+  },
+  {
+   "word": "astonish",
+   "part_of_speech": "verb",
+   "definition": "To astonish someone means to greatly surprise them.",
+   "example": "The number of people that came to her party astonished her.",
+   "emoji": "😲",
+   "arabic": "يُدهش",
+   "derivatives": [
+    "astonishment (n)"
+   ]
+  },
+  {
+   "word": "commence",
+   "part_of_speech": "verb",
+   "definition": "To commence something means to begin it.",
+   "example": "His speech commenced with a \"thank you\" to all who had helped him succeed.",
+   "emoji": "🎤",
+   "arabic": "يبدأ",
+   "derivatives": [
+    "commencement (n)"
+   ]
+  },
+  {
+   "word": "essence",
+   "part_of_speech": "noun",
+   "definition": "The essence of something is its important qualities or basic characteristics.",
+   "example": "The essence of the argument was that both sides felt they had lost money.",
+   "emoji": "💎",
+   "arabic": "جوهر",
+   "derivatives": [
+    "essential (adj)"
+   ]
+  },
+  {
+   "word": "extract",
+   "part_of_speech": "verb",
+   "definition": "To extract something means to remove it.",
+   "example": "The dentist extracted the woman's damaged tooth and put in a fake one.",
+   "emoji": "🦷",
+   "arabic": "يستخرج / يخلع",
+   "derivatives": [
+    "extraction (n)"
+   ]
+  },
+  {
+   "word": "fabulous",
+   "part_of_speech": "adjective",
+   "definition": "If something is fabulous, it is extremely good.",
+   "example": "This strawberry is the best I've ever had. It's fabulous.",
+   "emoji": "🍓",
+   "arabic": "رائع",
+   "derivatives": []
+  },
+  {
+   "word": "haste",
+   "part_of_speech": "noun",
+   "definition": "Haste is speed in movement or action.",
+   "example": "In order to get to the meeting in time, he proceeded with haste.",
+   "emoji": "⏩",
+   "arabic": "عَجَلة / سرعة",
+   "derivatives": [
+    "hasty (adj)"
+   ]
+  },
+  {
+   "word": "impulse",
+   "part_of_speech": "noun",
+   "definition": "An impulse is a sudden thoughtless urge to do something.",
+   "example": "Because of the scary noise, she had an impulse to run somewhere and hide.",
+   "emoji": "⚡",
+   "arabic": "دافع مفاجئ",
+   "derivatives": [
+    "impulsive (adj)"
+   ]
+  },
+  {
+   "word": "inhibit",
+   "part_of_speech": "verb",
+   "definition": "When you inhibit something, you stop it from developing.",
+   "example": "Poor reading skills will inhibit learning in a wide range of subject areas.",
+   "emoji": "⛔",
+   "arabic": "يُعيق / يمنع",
+   "derivatives": [
+    "inhibition (n)"
+   ]
+  },
+  {
+   "word": "latter",
+   "part_of_speech": "adjective",
+   "definition": "Latter describes something last in a series or the second choice of two things.",
+   "example": "In the latter minutes of the game, the visitors scored the winning goal.",
+   "emoji": "⚽",
+   "arabic": "الأخير (من اثنين)",
+   "derivatives": []
+  },
+  {
+   "word": "molecule",
+   "part_of_speech": "noun",
+   "definition": "A molecule is the smallest basic unit that makes up a physical substance.",
+   "example": "A tiny drop of water is made up of many billions of molecules of water.",
+   "emoji": "⚛️",
+   "arabic": "جُزَيء",
+   "derivatives": [
+    "molecular (adj)"
+   ]
+  },
+  {
+   "word": "ongoing",
+   "part_of_speech": "adjective",
+   "definition": "If something is ongoing, then it is still happening or still growing.",
+   "example": "The development of plants is ongoing because it takes time for them to mature.",
+   "emoji": "🌱",
+   "arabic": "مستمرّ / جارٍ",
+   "derivatives": []
+  },
+  {
+   "word": "precise",
+   "part_of_speech": "adjective",
+   "definition": "If someone is precise, then they are exact and careful about their work.",
+   "example": "The builder was very precise about where he placed the nails.",
+   "emoji": "📏",
+   "arabic": "دقيق",
+   "derivatives": [
+    "precisely (adv)"
+   ]
+  },
+  {
+   "word": "proximity",
+   "part_of_speech": "noun",
+   "definition": "Proximity is closeness in time, space, or relationships.",
+   "example": "All the trees in the proximity of the beach had been cut down.",
+   "emoji": "📍",
+   "arabic": "قُرب",
+   "derivatives": []
+  },
+  {
+   "word": "publicity",
+   "part_of_speech": "noun",
+   "definition": "Publicity is public attention given to someone or something by the media.",
+   "example": "She received a lot of publicity after her performance in the film.",
+   "emoji": "📸",
+   "arabic": "اهتمام إعلامي / شهرة",
+   "derivatives": [
+    "publicize (v)"
+   ]
+  },
+  {
+   "word": "remedy",
+   "part_of_speech": "noun",
+   "definition": "A remedy is a cure for a disease, argument, or problem.",
+   "example": "A good remedy for a headache is an aspirin and a glass of water.",
+   "emoji": "💊",
+   "arabic": "علاج",
+   "derivatives": [
+    "remedies (pl)"
+   ]
+  },
+  {
+   "word": "significance",
+   "part_of_speech": "noun",
+   "definition": "The significance of something is the quality that makes it important.",
+   "example": "The significance of the snowy weather was that we didn't have to go to school.",
+   "emoji": "❗",
+   "arabic": "أهمية",
+   "derivatives": [
+    "significant (adj)"
+   ]
+  },
+  {
+   "word": "subsequent",
+   "part_of_speech": "adjective",
+   "definition": "If something is subsequent, then it comes after something else in time.",
+   "example": "The flood and the subsequent rescue of those caught in the flood were on TV.",
+   "emoji": "⏭️",
+   "arabic": "لاحق / تالٍ",
+   "derivatives": [
+    "subsequently (adv)"
+   ]
+  },
+  {
+   "word": "synthetic",
+   "part_of_speech": "adjective",
+   "definition": "If something is synthetic, then it is made to be like something natural.",
+   "example": "Clothing made out of synthetic fabrics is very effective at keeping people warm.",
+   "emoji": "🧥",
+   "arabic": "صناعي",
+   "derivatives": []
+  },
+  {
+   "word": "terminal",
+   "part_of_speech": "adjective",
+   "definition": "If something is terminal, then it causes or results in death.",
+   "example": "Since his condition was not terminal, he felt a great sense of relief.",
+   "emoji": "🏥",
+   "arabic": "مميت (قاتل)",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "A Famous Accident",
+  "paragraphs": [
+   "One of the greatest medical discoveries happened by accident. In his [haste] to go on vacation, Alexander Fleming had left his laboratory in a mess. The [essence] of his [ongoing] work involved a type of bacteria. An infection caused by the bacteria was often [terminal], and he was looking for a [remedy]. He had left the bacteria out while he was away.",
+   "When he returned from vacation, he found that his lab was covered in fungus. He started cleaning up the mess. While he was cleaning, he had an [impulse] to examine the fungus. He saw that whenever the fungus was in close [proximity] to the bacteria, the bacteria died.",
+   "Although he was a messy scientist, his experiments were [precise]. He thought that there might be some [significance] to the fungus. He immediately [commenced] an experiment to [assess] what had happened to the bacteria. It had either died by accident or the fungus had killed it. The [subsequent] tests proved it was the [latter] reason.",
+   "What he found [astonished] him. The fungus actually [inhibited] the growth of the bad bacteria. All this time, he had been looking for a [synthetic] material to kill the bacteria. Instead, a common fungus did the job.",
+   "He knew that something in the fungus had killed the bacteria. His next step was to find those [molecules] that had done it. When he found them, he [extracted] them and put them into a pill. The drug proved to be very effective. It also worked against other types of harmful bacteria.",
+   "The discovery received a lot of [publicity]. Soon after, the new drug was being used all over the world. Because of the success, the scientist was able to develop even more [fabulous] drugs to help people. His accidental discovery changed the world and helped save many people's lives."
+  ],
+  "questions": [
+   {
+    "q": "True or false: One of the most useful medical discoveries was an accident.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The essence of the scientist's ongoing work was to find a remedy for a terminal infection.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The infection caused by the bacteria he was working on was not terminal.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Fleming examined the fungus on an impulse.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Whenever the synthetic material was far from the bacteria, the bacteria died.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "A deadly sickness",
+     "A personal vacation",
+     "The discovery of a drug",
+     "A new type of fungus"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What was the significance of the fungus?",
+    "opts": [
+     "It made the lab smell bad",
+     "It killed the harmful bacteria",
+     "It made the bacteria grow faster",
+     "It was a new kind of food"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the scientist extract molecules from?",
+    "opts": [
+     "From the bacteria",
+     "From the fungus",
+     "From his pills",
+     "From the water"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'haste' means:",
+    "opts": [
+     "speed",
+     "fear",
+     "anger",
+     "sleep"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the 'subsequent' tests were the tests that:",
+    "opts": [
+     "came before",
+     "came after",
+     "never happened",
+     "failed"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "remedy",
+     [
+      "island",
+      "instance",
+      "movie",
+      "poison"
+     ],
+     3
+    ],
+    [
+     "latter",
+     [
+      "first",
+      "rough",
+      "temporary",
+      "trivial"
+     ],
+     0
+    ],
+    [
+     "terminal",
+     [
+      "brief",
+      "chilly",
+      "pleasant",
+      "curable"
+     ],
+     3
+    ],
+    [
+     "synthetic",
+     [
+      "natural",
+      "rhythmic",
+      "shiny",
+      "harmless"
+     ],
+     0
+    ],
+    [
+     "extract",
+     [
+      "manage",
+      "anger",
+      "insert",
+      "explode"
+     ],
+     2
+    ],
+    [
+     "impulse",
+     [
+      "truck",
+      "music",
+      "revenge",
+      "plan"
+     ],
+     3
+    ],
+    [
+     "fabulous",
+     [
+      "rude",
+      "noisy",
+      "fertile",
+      "awful"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "subsequent",
+    "fabulous",
+    "impulse",
+    "publicity",
+    "extract",
+    "astonished",
+    "assess",
+    "terminal",
+    "essence",
+    "ongoing"
+   ],
+   "items": [
+    [
+     "The patient's illness seemed like it might be ___.",
+     "terminal"
+    ],
+    [
+     "To save him, doctors had to ___ the infected tissue.",
+     "extract"
+    ],
+    [
+     "On an ___, he kicked the wall and it revealed a secret passage.",
+     "impulse"
+    ],
+    [
+     "It led to his ___ escape from the prison.",
+     "subsequent"
+    ],
+    [
+     "It was difficult to ___ in which direction the forest fire would go.",
+     "assess"
+    ],
+    [
+     "One reason was that anything could happen while the fire was ___.",
+     "ongoing"
+    ],
+    [
+     "The ___ of the mayor's speech was about building the new library.",
+     "essence"
+    ],
+    [
+     "The building would be a(n) ___ addition to the scenery downtown.",
+     "fabulous"
+    ],
+    [
+     "His amazing skills during the last half of the game ___ the crowd.",
+     "astonished"
+    ],
+    [
+     "Then that night, he received a lot of ___ from all the news shows.",
+     "publicity"
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "haste",
+    "significance",
+    "molecules",
+    "commenced",
+    "proximity",
+    "latter",
+    "synthetic",
+    "assess",
+    "remedy",
+    "inhibited"
+   ],
+   "items": [
+    [
+     "Because she took the test with such <u>speed</u>, she made several silly mistakes. → ___",
+     "haste"
+    ],
+    [
+     "Her anniversary had <u>a quality that made it important</u> because it was also her birthday. → ___",
+     "significance"
+    ],
+    [
+     "Although the <u>smallest basic units</u> of ice and steam are the same, their characteristics are different. → ___",
+     "molecules"
+    ],
+    [
+     "They <u>began</u> the ceremony at 9:00 in the evening. → ___",
+     "commenced"
+    ],
+    [
+     "The <u>closeness in space</u> of her office is only a short distance from mine. → ___",
+     "proximity"
+    ],
+    [
+     "He could sleep late that day or get up early and start his work. He chose the <u>second</u> option. → ___",
+     "latter"
+    ],
+    [
+     "The noises on the computer sounded like they were <u>made to sound like real ones</u>. → ___",
+     "synthetic"
+    ],
+    [
+     "Please <u>judge the quality of</u> his proposal before we decide to meet with him. → ___",
+     "assess"
+    ],
+    [
+     "The best <u>cure</u> for a slightly injured foot is putting ice on it. → ___",
+     "remedy"
+    ],
+    [
+     "The snowstorm <u>prevented</u> us from going up the mountain. → ___",
+     "inhibited"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "One of the greatest medical discoveries happened by accident.": "حدث واحد من أعظم الاكتشافات الطبية بالصدفة.",
+  "In his haste to go on vacation, Alexander Fleming had left his laboratory in a mess.": "ففي عجلته للذهاب في إجازة، ترك ألكسندر فلمنغ مختبره في فوضى.",
+  "The essence of his ongoing work involved a type of bacteria.": "كان جوهر عمله المستمرّ يدور حول نوع من البكتيريا.",
+  "An infection caused by the bacteria was often terminal, and he was looking for a remedy.": "وكانت العدوى التي تسبّبها هذه البكتيريا مميتة في الغالب، وكان يبحث عن علاج لها.",
+  "He had left the bacteria out while he was away.": "وكان قد ترك البكتيريا مكشوفة أثناء غيابه.",
+  "When he returned from vacation, he found that his lab was covered in fungus.": "وعندما عاد من الإجازة، وجد مختبره مغطّى بالفطريات.",
+  "He started cleaning up the mess.": "فبدأ ينظّف الفوضى.",
+  "While he was cleaning, he had an impulse to examine the fungus.": "وبينما كان ينظّف، شعر برغبة مفاجئة في فحص الفطريات.",
+  "He saw that whenever the fungus was in close proximity to the bacteria, the bacteria died.": "فلاحظ أن البكتيريا كانت تموت كلما كانت الفطريات قريبة منها.",
+  "Although he was a messy scientist, his experiments were precise.": "ومع أنه كان عالمًا غير مرتّب، كانت تجاربه دقيقة.",
+  "He thought that there might be some significance to the fungus.": "وظنّ أن للفطريات أهمية ما.",
+  "He immediately commenced an experiment to assess what had happened to the bacteria.": "فبدأ فورًا تجربة ليقيّم ما حدث للبكتيريا.",
+  "It had either died by accident or the fungus had killed it.": "فإمّا أنها ماتت بالصدفة، وإمّا أن الفطريات قتلتها.",
+  "The subsequent tests proved it was the latter reason.": "وأثبتت الاختبارات اللاحقة أن السبب هو الأخير.",
+  "What he found astonished him.": "وأدهشه ما وجده.",
+  "The fungus actually inhibited the growth of the bad bacteria.": "فالفطريات في الحقيقة كانت تمنع نموّ البكتيريا الضارّة.",
+  "All this time, he had been looking for a synthetic material to kill the bacteria.": "وطوال ذلك الوقت كان يبحث عن مادة صناعية تقتل البكتيريا.",
+  "Instead, a common fungus did the job.": "لكن فطرًا عاديًا قام بالمهمة بدلًا منها.",
+  "He knew that something in the fungus had killed the bacteria.": "عرف أن شيئًا ما في الفطر قتل البكتيريا.",
+  "His next step was to find those molecules that had done it.": "فكانت خطوته التالية أن يجد الجُزيئات التي فعلت ذلك.",
+  "When he found them, he extracted them and put them into a pill.": "وعندما وجدها، استخرجها ووضعها في حبّة دواء.",
+  "The drug proved to be very effective.": "وأثبت الدواء أنه فعّال جدًا.",
+  "It also worked against other types of harmful bacteria.": "ونجح أيضًا ضدّ أنواع أخرى من البكتيريا الضارّة.",
+  "The discovery received a lot of publicity.": "نال الاكتشاف اهتمامًا إعلاميًا كبيرًا.",
+  "Soon after, the new drug was being used all over the world.": "وسرعان ما صار الدواء الجديد يُستخدم في أنحاء العالم.",
+  "Because of the success, the scientist was able to develop even more fabulous drugs to help people.": "وبفضل هذا النجاح، استطاع العالِم أن يطوّر أدوية أروع لمساعدة الناس.",
+  "His accidental discovery changed the world and helped save many people's lives.": "لقد غيّر اكتشافه الذي جاء بالصدفة العالم، وساعد على إنقاذ حياة كثير من الناس.",
+  "True or false: One of the most useful medical discoveries was an accident.": "صح أم خطأ: كان واحد من أنفع الاكتشافات الطبية بالصدفة.",
+  "True or false: The essence of the scientist's ongoing work was to find a remedy for a terminal infection.": "صح أم خطأ: كان جوهر عمل العالِم المستمرّ إيجاد علاج لعدوى مميتة.",
+  "True or false: The infection caused by the bacteria he was working on was not terminal.": "صح أم خطأ: العدوى التي تسبّبها البكتيريا التي كان يدرسها لم تكن مميتة.",
+  "True or false: Fleming examined the fungus on an impulse.": "صح أم خطأ: فحص فلمنغ الفطريات برغبة مفاجئة.",
+  "True or false: Whenever the synthetic material was far from the bacteria, the bacteria died.": "صح أم خطأ: كانت البكتيريا تموت كلما كانت المادة الصناعية بعيدة عنها.",
+  "What was the significance of the fungus?": "ما أهمية الفطر؟",
+  "What did the scientist extract molecules from?": "من ماذا استخرج العالِم الجُزيئات؟",
+  "In the story, the word 'haste' means:": "في القصة، كلمة «haste» تعني:",
+  "In the story, the 'subsequent' tests were the tests that:": "في القصة، الاختبارات «subsequent» هي الاختبارات التي:",
+  "remedy": "«remedy»",
+  "latter": "«latter»",
+  "terminal": "«terminal»",
+  "synthetic": "«synthetic»",
+  "extract": "«extract»",
+  "impulse": "«impulse»",
+  "fabulous": "«fabulous»",
+  "The patient's illness seemed like it might be ....": "بدا أن مرض المريض قد يكون ... .",
+  "To save him, doctors had to ... the infected tissue.": "لإنقاذه، كان على الأطباء أن ... النسيج المصاب.",
+  "On an ..., he kicked the wall and it revealed a secret passage.": "بـ...، ركل الجدار فكشف عن ممرّ سرّي.",
+  "It led to his ... escape from the prison.": "وأدّى ذلك إلى هروبه ... من السجن.",
+  "It was difficult to ... in which direction the forest fire would go.": "كان من الصعب أن ... الاتجاه الذي سيسير فيه حريق الغابة.",
+  "One reason was that anything could happen while the fire was ....": "وكان أحد الأسباب أن أيّ شيء قد يحدث ما دام الحريق ... .",
+  "The ... of the mayor's speech was about building the new library.": "كان ... خطاب رئيس البلدية عن بناء المكتبة الجديدة.",
+  "The building would be a ... addition to the scenery downtown.": "سيكون المبنى إضافة ... إلى منظر وسط المدينة.",
+  "His amazing skills during the last half of the game ... the crowd.": "مهاراته المذهلة في الشوط الثاني من المباراة ... الجمهور.",
+  "Then that night, he received a lot of ... from all the news shows.": "وفي تلك الليلة نال كثيرًا من ... في كل البرامج الإخبارية.",
+  "Because she took the test with such speed, she made several silly mistakes. → ...": "لأنها أجابت عن الاختبار بسرعة كبيرة، ارتكبت أخطاء سخيفة عدّة. ← ...",
+  "Her anniversary had a quality that made it important because it was also her birthday. → ...": "كانت لذكرى زواجها صفة جعلتها مهمة، لأنها كانت أيضًا يوم ميلادها. ← ...",
+  "Although the smallest basic units of ice and steam are the same, their characteristics are different. → ...": "مع أن أصغر الوحدات الأساسية في الثلج والبخار واحدة، فإن خصائصهما مختلفة. ← ...",
+  "They began the ceremony at 9:00 in the evening. → ...": "بدأوا الحفل في التاسعة مساءً. ← ...",
+  "The closeness in space of her office is only a short distance from mine. → ...": "قرب مكتبها من مكتبي مسافة قصيرة فقط. ← ...",
+  "He could sleep late that day or get up early and start his work. He chose the second option. → ...": "كان يستطيع أن ينام متأخرًا ذلك اليوم أو يستيقظ مبكرًا ويبدأ عمله. فاختار الخيار الثاني. ← ...",
+  "The noises on the computer sounded like they were made to sound like real ones. → ...": "بدت الأصوات في الكمبيوتر وكأنها صُنعت لتشبه الأصوات الحقيقية. ← ...",
+  "Please judge the quality of his proposal before we decide to meet with him. → ...": "من فضلك قيّم جودة اقتراحه قبل أن نقرّر مقابلته. ← ...",
+  "The best cure for a slightly injured foot is putting ice on it. → ...": "أفضل علاج لقدم مصابة إصابة خفيفة هو وضع الثلج عليها. ← ...",
+  "The snowstorm prevented us from going up the mountain. → ...": "منعتنا العاصفة الثلجية من صعود الجبل. ← ..."
+ }
+}

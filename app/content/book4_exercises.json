@@ -3042,5 +3042,917 @@
     ]
    }
   ]
+ },
+ "11": {
+  "unit": 11,
+  "sections": [
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>remedy</b>",
+      "options": [
+       "island",
+       "instance",
+       "movie",
+       "poison"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>latter</b>",
+      "options": [
+       "first",
+       "rough",
+       "temporary",
+       "trivial"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>terminal</b>",
+      "options": [
+       "brief",
+       "chilly",
+       "pleasant",
+       "curable"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>synthetic</b>",
+      "options": [
+       "natural",
+       "rhythmic",
+       "shiny",
+       "harmless"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>extract</b>",
+      "options": [
+       "manage",
+       "anger",
+       "insert",
+       "explode"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>impulse</b>",
+      "options": [
+       "truck",
+       "music",
+       "revenge",
+       "plan"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>fabulous</b>",
+      "options": [
+       "rude",
+       "noisy",
+       "fertile",
+       "awful"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The patient's illness seemed like it might be ___.",
+      "answers": [
+       "terminal"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "To save him, doctors had to ___ the infected tissue.",
+      "answers": [
+       "extract"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "On an ___, he kicked the wall and it revealed a secret passage.",
+      "answers": [
+       "impulse"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It led to his ___ escape from the prison.",
+      "answers": [
+       "subsequent"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was difficult to ___ in which direction the forest fire would go.",
+      "answers": [
+       "assess"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "One reason was that anything could happen while the fire was ___.",
+      "answers": [
+       "ongoing"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of the mayor's speech was about building the new library.",
+      "answers": [
+       "essence"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The building would be a(n) ___ addition to the scenery downtown.",
+      "answers": [
+       "fabulous"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "His amazing skills during the last half of the game ___ the crowd.",
+      "answers": [
+       "astonished"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Then that night, he received a lot of ___ from all the news shows.",
+      "answers": [
+       "publicity"
+      ],
+      "bank": [
+       "subsequent",
+       "fabulous",
+       "impulse",
+       "publicity",
+       "extract",
+       "astonished",
+       "assess",
+       "terminal",
+       "essence",
+       "ongoing"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Because she took the test with such <u>speed</u>, she made several silly mistakes. → ___",
+      "answers": [
+       "haste"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her anniversary had <u>a quality that made it important</u> because it was also her birthday. → ___",
+      "answers": [
+       "significance"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Although the <u>smallest basic units</u> of ice and steam are the same, their characteristics are different. → ___",
+      "answers": [
+       "molecules"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They <u>began</u> the ceremony at 9:00 in the evening. → ___",
+      "answers": [
+       "commenced"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The <u>closeness in space</u> of her office is only a short distance from mine. → ___",
+      "answers": [
+       "proximity"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He could sleep late that day or get up early and start his work. He chose the <u>second</u> option. → ___",
+      "answers": [
+       "latter"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The noises on the computer sounded like they were <u>made to sound like real ones</u>. → ___",
+      "answers": [
+       "synthetic"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Please <u>judge the quality of</u> his proposal before we decide to meet with him. → ___",
+      "answers": [
+       "assess"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The best <u>cure</u> for a slightly injured foot is putting ice on it. → ___",
+      "answers": [
+       "remedy"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The snowstorm <u>prevented</u> us from going up the mountain. → ___",
+      "answers": [
+       "inhibited"
+      ],
+      "bank": [
+       "haste",
+       "significance",
+       "molecules",
+       "commenced",
+       "proximity",
+       "latter",
+       "synthetic",
+       "assess",
+       "remedy",
+       "inhibited"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "12": {
+  "unit": 12,
+  "sections": [
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>gorgeous</b>",
+      "options": [
+       "stiff",
+       "unpleasant",
+       "colorful",
+       "cold"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>boost</b>",
+      "options": [
+       "to lower",
+       "to feel",
+       "to increase",
+       "to sleep"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>spontaneous</b>",
+      "options": [
+       "short",
+       "crowded",
+       "planned",
+       "faked"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>multiple</b>",
+      "options": [
+       "one",
+       "lousy",
+       "grand",
+       "free"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>inevitable</b>",
+      "options": [
+       "heavy",
+       "pretty",
+       "silly",
+       "avoidable"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I would like to write <u>a story about his life</u> for my father someday. → ___",
+      "answers": [
+       "biography"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My little brother has an <u>awful, intense</u> case of chicken pox. → ___",
+      "answers": [
+       "acute"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The entire family decided to talk to our father about his constant <u>violent behavior</u>. → ___",
+      "answers": [
+       "aggression"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The preacher strongly believed that kindness was the most important <u>good quality</u>. → ___",
+      "answers": [
+       "virtue"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The action in the play was <u>read aloud</u> by the teacher. The students read the rest. → ___",
+      "answers": [
+       "narrated"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The girl had a strong <u>preference over another flavor</u> for chocolate ice cream. → ___",
+      "answers": [
+       "partiality"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I like to listen to <u>formal and serious</u> music. → ___",
+      "answers": [
+       "classical"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The great actor left behind a great <u>result of his actions that continues to exist</u>. → ___",
+      "answers": [
+       "legacy"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She is <u>known for bad things</u> because she likes to hang around the wrong people. → ___",
+      "answers": [
+       "notorious"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have no idea what would <u>force</u> Dan to act in such a mean way. → ___",
+      "answers": [
+       "compel"
+      ],
+      "bank": [
+       "biography",
+       "acute",
+       "aggression",
+       "virtue",
+       "narrated",
+       "partiality",
+       "classical",
+       "legacy",
+       "notorious",
+       "compel"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Please do not feel <b>compelled</b> ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 7
+     },
+     {
+      "type": "choice",
+      "text": "The <b>spontaneous</b> applause from the audience ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 6
+     },
+     {
+      "type": "choice",
+      "text": "The <b>overall</b> review of the film ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The woman's <b>partiality</b> to flowers was ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 9
+     },
+     {
+      "type": "choice",
+      "text": "Listening to <b>classical</b> music ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "The <b>gorgeous</b> dress ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "The <b>creation</b> of 5,000 jobs in the area ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 8
+     },
+     {
+      "type": "choice",
+      "text": "The <b>inevitable</b> retirement of the CEO ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "The painter completed the <b>masterpiece</b> ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 4
+     },
+     {
+      "type": "choice",
+      "text": "The <b>dominance</b> of pop music ___.",
+      "options": [
+       "was generally positive",
+       "puts me to sleep quite quickly",
+       "fetched a high price",
+       "came sooner than the company expected",
+       "in only a few months' time",
+       "can be seen in all parts of the world",
+       "interrupted the actor's acceptance speech",
+       "to come to the ceremony",
+       "will help the local economy",
+       "evident in her art collection"
+      ],
+      "answer": 5
+     }
+    ]
+   }
+  ]
  }
 }

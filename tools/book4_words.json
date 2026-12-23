@@ -2386,5 +2386,465 @@
    ],
    "position": 20
   }
+ ],
+ "11": [
+  {
+   "word": "assess",
+   "part_of_speech": "verb",
+   "definition": "To assess something means to judge the structure, purpose, or quality of it.",
+   "example": "She assessed the condition of the toy car before buying it.",
+   "emoji": "🧐",
+   "arabic": "يقيّم",
+   "derivatives": [
+    "assessment (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "astonish",
+   "part_of_speech": "verb",
+   "definition": "To astonish someone means to greatly surprise them.",
+   "example": "The number of people that came to her party astonished her.",
+   "emoji": "😲",
+   "arabic": "يُدهش",
+   "derivatives": [
+    "astonishment (n)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "commence",
+   "part_of_speech": "verb",
+   "definition": "To commence something means to begin it.",
+   "example": "His speech commenced with a \"thank you\" to all who had helped him succeed.",
+   "emoji": "🎤",
+   "arabic": "يبدأ",
+   "derivatives": [
+    "commencement (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "essence",
+   "part_of_speech": "noun",
+   "definition": "The essence of something is its important qualities or basic characteristics.",
+   "example": "The essence of the argument was that both sides felt they had lost money.",
+   "emoji": "💎",
+   "arabic": "جوهر",
+   "derivatives": [
+    "essential (adj)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "extract",
+   "part_of_speech": "verb",
+   "definition": "To extract something means to remove it.",
+   "example": "The dentist extracted the woman's damaged tooth and put in a fake one.",
+   "emoji": "🦷",
+   "arabic": "يستخرج / يخلع",
+   "derivatives": [
+    "extraction (n)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "fabulous",
+   "part_of_speech": "adjective",
+   "definition": "If something is fabulous, it is extremely good.",
+   "example": "This strawberry is the best I've ever had. It's fabulous.",
+   "emoji": "🍓",
+   "arabic": "رائع",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "haste",
+   "part_of_speech": "noun",
+   "definition": "Haste is speed in movement or action.",
+   "example": "In order to get to the meeting in time, he proceeded with haste.",
+   "emoji": "⏩",
+   "arabic": "عَجَلة / سرعة",
+   "derivatives": [
+    "hasty (adj)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "impulse",
+   "part_of_speech": "noun",
+   "definition": "An impulse is a sudden thoughtless urge to do something.",
+   "example": "Because of the scary noise, she had an impulse to run somewhere and hide.",
+   "emoji": "⚡",
+   "arabic": "دافع مفاجئ",
+   "derivatives": [
+    "impulsive (adj)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "inhibit",
+   "part_of_speech": "verb",
+   "definition": "When you inhibit something, you stop it from developing.",
+   "example": "Poor reading skills will inhibit learning in a wide range of subject areas.",
+   "emoji": "⛔",
+   "arabic": "يُعيق / يمنع",
+   "derivatives": [
+    "inhibition (n)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "latter",
+   "part_of_speech": "adjective",
+   "definition": "Latter describes something last in a series or the second choice of two things.",
+   "example": "In the latter minutes of the game, the visitors scored the winning goal.",
+   "emoji": "⚽",
+   "arabic": "الأخير (من اثنين)",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "molecule",
+   "part_of_speech": "noun",
+   "definition": "A molecule is the smallest basic unit that makes up a physical substance.",
+   "example": "A tiny drop of water is made up of many billions of molecules of water.",
+   "emoji": "⚛️",
+   "arabic": "جُزَيء",
+   "derivatives": [
+    "molecular (adj)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "ongoing",
+   "part_of_speech": "adjective",
+   "definition": "If something is ongoing, then it is still happening or still growing.",
+   "example": "The development of plants is ongoing because it takes time for them to mature.",
+   "emoji": "🌱",
+   "arabic": "مستمرّ / جارٍ",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "precise",
+   "part_of_speech": "adjective",
+   "definition": "If someone is precise, then they are exact and careful about their work.",
+   "example": "The builder was very precise about where he placed the nails.",
+   "emoji": "📏",
+   "arabic": "دقيق",
+   "derivatives": [
+    "precisely (adv)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "proximity",
+   "part_of_speech": "noun",
+   "definition": "Proximity is closeness in time, space, or relationships.",
+   "example": "All the trees in the proximity of the beach had been cut down.",
+   "emoji": "📍",
+   "arabic": "قُرب",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "publicity",
+   "part_of_speech": "noun",
+   "definition": "Publicity is public attention given to someone or something by the media.",
+   "example": "She received a lot of publicity after her performance in the film.",
+   "emoji": "📸",
+   "arabic": "اهتمام إعلامي / شهرة",
+   "derivatives": [
+    "publicize (v)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "remedy",
+   "part_of_speech": "noun",
+   "definition": "A remedy is a cure for a disease, argument, or problem.",
+   "example": "A good remedy for a headache is an aspirin and a glass of water.",
+   "emoji": "💊",
+   "arabic": "علاج",
+   "derivatives": [
+    "remedies (pl)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "significance",
+   "part_of_speech": "noun",
+   "definition": "The significance of something is the quality that makes it important.",
+   "example": "The significance of the snowy weather was that we didn't have to go to school.",
+   "emoji": "❗",
+   "arabic": "أهمية",
+   "derivatives": [
+    "significant (adj)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "subsequent",
+   "part_of_speech": "adjective",
+   "definition": "If something is subsequent, then it comes after something else in time.",
+   "example": "The flood and the subsequent rescue of those caught in the flood were on TV.",
+   "emoji": "⏭️",
+   "arabic": "لاحق / تالٍ",
+   "derivatives": [
+    "subsequently (adv)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "synthetic",
+   "part_of_speech": "adjective",
+   "definition": "If something is synthetic, then it is made to be like something natural.",
+   "example": "Clothing made out of synthetic fabrics is very effective at keeping people warm.",
+   "emoji": "🧥",
+   "arabic": "صناعي",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "terminal",
+   "part_of_speech": "adjective",
+   "definition": "If something is terminal, then it causes or results in death.",
+   "example": "Since his condition was not terminal, he felt a great sense of relief.",
+   "emoji": "🏥",
+   "arabic": "مميت (قاتل)",
+   "derivatives": [],
+   "position": 20
+  }
+ ],
+ "12": [
+  {
+   "word": "acute",
+   "part_of_speech": "adjective",
+   "definition": "When a bad thing is acute, it is very severe and intense.",
+   "example": "When she fell out of the tree, the girl felt an acute pain in her arm.",
+   "emoji": "🤕",
+   "arabic": "حادّ / شديد",
+   "derivatives": [],
+   "position": 1
+  },
+  {
+   "word": "aggression",
+   "part_of_speech": "noun",
+   "definition": "Aggression is behavior that is mean or violent to others.",
+   "example": "The problem was only made worse by Mark's aggression.",
+   "emoji": "😠",
+   "arabic": "عدوانية",
+   "derivatives": [
+    "aggressive (adj)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "biography",
+   "part_of_speech": "noun",
+   "definition": "A biography is an account of someone's life that is written by someone else.",
+   "example": "We read a biography about Charles Darwin in science class.",
+   "emoji": "📕",
+   "arabic": "سيرة حياة",
+   "derivatives": [
+    "biographer (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "boost",
+   "part_of_speech": "verb",
+   "definition": "To boost something means to increase or improve it.",
+   "example": "Lowering prices boosts customers' interest in shopping.",
+   "emoji": "🚀",
+   "arabic": "يعزّز / يرفع",
+   "derivatives": [
+    "boost (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "clap",
+   "part_of_speech": "verb",
+   "definition": "To clap means to hit one's hands together to express pleasure or get attention.",
+   "example": "After the speech, everyone in the crowd clapped their hands for the speaker.",
+   "emoji": "👏",
+   "arabic": "يصفّق",
+   "derivatives": [
+    "clapped (past)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "classical",
+   "part_of_speech": "adjective",
+   "definition": "Classical music is more formal and serious than popular music.",
+   "example": "Beethoven is a composer of classical music.",
+   "emoji": "🎻",
+   "arabic": "كلاسيكي",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "compel",
+   "part_of_speech": "verb",
+   "definition": "To compel someone to do something means to force them to do it.",
+   "example": "Traffic signs compel drivers to drive safely.",
+   "emoji": "🚦",
+   "arabic": "يُجبر",
+   "derivatives": [
+    "compelled (past)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "creation",
+   "part_of_speech": "noun",
+   "definition": "A creation is something original that is made.",
+   "example": "We saw the creation of a new political party.",
+   "emoji": "✨",
+   "arabic": "إنشاء / شيء مُبتكَر",
+   "derivatives": [
+    "create (v)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "dominance",
+   "part_of_speech": "noun",
+   "definition": "The dominance of a person is their state of being more powerful than others.",
+   "example": "Large gorillas hit their chests to express their dominance over others.",
+   "emoji": "🦍",
+   "arabic": "هيمنة / تفوّق",
+   "derivatives": [
+    "dominant (adj)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "gorgeous",
+   "part_of_speech": "adjective",
+   "definition": "When something is gorgeous, it is very pleasing and attractive.",
+   "example": "The girl picked out a gorgeous dress to wear to the dance.",
+   "emoji": "👗",
+   "arabic": "فاتن / رائع",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "inevitable",
+   "part_of_speech": "adjective",
+   "definition": "When something is inevitable, it is certain to happen or cannot be avoided.",
+   "example": "It is inevitable that the days will get longer in the summer.",
+   "emoji": "⏳",
+   "arabic": "حتمي",
+   "derivatives": [
+    "inevitably (adv)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "legacy",
+   "part_of_speech": "noun",
+   "definition": "A legacy is an effect that exists because of a person or thing in the past.",
+   "example": "The legacy of the ancient Egyptians can be seen in their monuments.",
+   "emoji": "🏛️",
+   "arabic": "إرث",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "masterpiece",
+   "part_of_speech": "noun",
+   "definition": "A masterpiece is a very good painting, novel, movie, or other work of art.",
+   "example": "The Arc de Triomphe is considered a masterpiece in the world of architecture.",
+   "emoji": "🖼️",
+   "arabic": "تحفة فنية",
+   "derivatives": [
+    "masterpieces (pl)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "multiple",
+   "part_of_speech": "adjective",
+   "definition": "If there are multiple things, there are many of them.",
+   "example": "When the stunt went wrong, the man suffered multiple injuries.",
+   "emoji": "🔢",
+   "arabic": "متعدّد",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "narrate",
+   "part_of_speech": "verb",
+   "definition": "To narrate a story means to write about it or read it aloud.",
+   "example": "This story was written by John, but Aaron is narrating it to the crowd.",
+   "emoji": "🎙️",
+   "arabic": "يروي / يسرد",
+   "derivatives": [
+    "narrator (n)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "notorious",
+   "part_of_speech": "adjective",
+   "definition": "When something is notorious, it is well known because of something bad.",
+   "example": "This area of town is notorious for gang activity.",
+   "emoji": "🕶️",
+   "arabic": "سيّئ السمعة",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "overall",
+   "part_of_speech": "adverb",
+   "definition": "When a thing is talked about overall, the whole thing is considered.",
+   "example": "Overall, the party was a huge success.",
+   "emoji": "🎊",
+   "arabic": "إجمالًا / بشكل عام",
+   "derivatives": [
+    "overall (adj)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "partiality",
+   "part_of_speech": "noun",
+   "definition": "A partiality is a tendency to prefer one thing to another.",
+   "example": "She has a partiality for walking to school instead of driving.",
+   "emoji": "❤️",
+   "arabic": "ميل / تفضيل",
+   "derivatives": [
+    "partial (adj)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "spontaneous",
+   "part_of_speech": "adjective",
+   "definition": "When an act is spontaneous, it is not planned. It happens suddenly.",
+   "example": "My wife made a spontaneous decision to buy a new sofa while I was at work.",
+   "emoji": "🎲",
+   "arabic": "عفوي / مفاجئ",
+   "derivatives": [
+    "spontaneously (adv)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "virtue",
+   "part_of_speech": "noun",
+   "definition": "A virtue is a good quality or way of behaving.",
+   "example": "My best virtue is forgiveness.",
+   "emoji": "😇",
+   "arabic": "فضيلة",
+   "derivatives": [
+    "virtuous (adj)"
+   ],
+   "position": 20
+  }
  ]
 }

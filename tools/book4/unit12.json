@@ -1,0 +1,555 @@
+{
+ "unit": 12,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 12, book pages 74-79",
+ "words": [
+  {
+   "word": "acute",
+   "part_of_speech": "adjective",
+   "definition": "When a bad thing is acute, it is very severe and intense.",
+   "example": "When she fell out of the tree, the girl felt an acute pain in her arm.",
+   "emoji": "🤕",
+   "arabic": "حادّ / شديد",
+   "derivatives": []
+  },
+  {
+   "word": "aggression",
+   "part_of_speech": "noun",
+   "definition": "Aggression is behavior that is mean or violent to others.",
+   "example": "The problem was only made worse by Mark's aggression.",
+   "emoji": "😠",
+   "arabic": "عدوانية",
+   "derivatives": [
+    "aggressive (adj)"
+   ]
+  },
+  {
+   "word": "biography",
+   "part_of_speech": "noun",
+   "definition": "A biography is an account of someone's life that is written by someone else.",
+   "example": "We read a biography about Charles Darwin in science class.",
+   "emoji": "📕",
+   "arabic": "سيرة حياة",
+   "derivatives": [
+    "biographer (n)"
+   ]
+  },
+  {
+   "word": "boost",
+   "part_of_speech": "verb",
+   "definition": "To boost something means to increase or improve it.",
+   "example": "Lowering prices boosts customers' interest in shopping.",
+   "emoji": "🚀",
+   "arabic": "يعزّز / يرفع",
+   "derivatives": [
+    "boost (n)"
+   ]
+  },
+  {
+   "word": "clap",
+   "part_of_speech": "verb",
+   "definition": "To clap means to hit one's hands together to express pleasure or get attention.",
+   "example": "After the speech, everyone in the crowd clapped their hands for the speaker.",
+   "emoji": "👏",
+   "arabic": "يصفّق",
+   "derivatives": [
+    "clapped (past)"
+   ]
+  },
+  {
+   "word": "classical",
+   "part_of_speech": "adjective",
+   "definition": "Classical music is more formal and serious than popular music.",
+   "example": "Beethoven is a composer of classical music.",
+   "emoji": "🎻",
+   "arabic": "كلاسيكي",
+   "derivatives": []
+  },
+  {
+   "word": "compel",
+   "part_of_speech": "verb",
+   "definition": "To compel someone to do something means to force them to do it.",
+   "example": "Traffic signs compel drivers to drive safely.",
+   "emoji": "🚦",
+   "arabic": "يُجبر",
+   "derivatives": [
+    "compelled (past)"
+   ]
+  },
+  {
+   "word": "creation",
+   "part_of_speech": "noun",
+   "definition": "A creation is something original that is made.",
+   "example": "We saw the creation of a new political party.",
+   "emoji": "✨",
+   "arabic": "إنشاء / شيء مُبتكَر",
+   "derivatives": [
+    "create (v)"
+   ]
+  },
+  {
+   "word": "dominance",
+   "part_of_speech": "noun",
+   "definition": "The dominance of a person is their state of being more powerful than others.",
+   "example": "Large gorillas hit their chests to express their dominance over others.",
+   "emoji": "🦍",
+   "arabic": "هيمنة / تفوّق",
+   "derivatives": [
+    "dominant (adj)"
+   ]
+  },
+  {
+   "word": "gorgeous",
+   "part_of_speech": "adjective",
+   "definition": "When something is gorgeous, it is very pleasing and attractive.",
+   "example": "The girl picked out a gorgeous dress to wear to the dance.",
+   "emoji": "👗",
+   "arabic": "فاتن / رائع",
+   "derivatives": []
+  },
+  {
+   "word": "inevitable",
+   "part_of_speech": "adjective",
+   "definition": "When something is inevitable, it is certain to happen or cannot be avoided.",
+   "example": "It is inevitable that the days will get longer in the summer.",
+   "emoji": "⏳",
+   "arabic": "حتمي",
+   "derivatives": [
+    "inevitably (adv)"
+   ]
+  },
+  {
+   "word": "legacy",
+   "part_of_speech": "noun",
+   "definition": "A legacy is an effect that exists because of a person or thing in the past.",
+   "example": "The legacy of the ancient Egyptians can be seen in their monuments.",
+   "emoji": "🏛️",
+   "arabic": "إرث",
+   "derivatives": []
+  },
+  {
+   "word": "masterpiece",
+   "part_of_speech": "noun",
+   "definition": "A masterpiece is a very good painting, novel, movie, or other work of art.",
+   "example": "The Arc de Triomphe is considered a masterpiece in the world of architecture.",
+   "emoji": "🖼️",
+   "arabic": "تحفة فنية",
+   "derivatives": [
+    "masterpieces (pl)"
+   ]
+  },
+  {
+   "word": "multiple",
+   "part_of_speech": "adjective",
+   "definition": "If there are multiple things, there are many of them.",
+   "example": "When the stunt went wrong, the man suffered multiple injuries.",
+   "emoji": "🔢",
+   "arabic": "متعدّد",
+   "derivatives": []
+  },
+  {
+   "word": "narrate",
+   "part_of_speech": "verb",
+   "definition": "To narrate a story means to write about it or read it aloud.",
+   "example": "This story was written by John, but Aaron is narrating it to the crowd.",
+   "emoji": "🎙️",
+   "arabic": "يروي / يسرد",
+   "derivatives": [
+    "narrator (n)"
+   ]
+  },
+  {
+   "word": "notorious",
+   "part_of_speech": "adjective",
+   "definition": "When something is notorious, it is well known because of something bad.",
+   "example": "This area of town is notorious for gang activity.",
+   "emoji": "🕶️",
+   "arabic": "سيّئ السمعة",
+   "derivatives": []
+  },
+  {
+   "word": "overall",
+   "part_of_speech": "adverb",
+   "definition": "When a thing is talked about overall, the whole thing is considered.",
+   "example": "Overall, the party was a huge success.",
+   "emoji": "🎊",
+   "arabic": "إجمالًا / بشكل عام",
+   "derivatives": [
+    "overall (adj)"
+   ]
+  },
+  {
+   "word": "partiality",
+   "part_of_speech": "noun",
+   "definition": "A partiality is a tendency to prefer one thing to another.",
+   "example": "She has a partiality for walking to school instead of driving.",
+   "emoji": "❤️",
+   "arabic": "ميل / تفضيل",
+   "derivatives": [
+    "partial (adj)"
+   ]
+  },
+  {
+   "word": "spontaneous",
+   "part_of_speech": "adjective",
+   "definition": "When an act is spontaneous, it is not planned. It happens suddenly.",
+   "example": "My wife made a spontaneous decision to buy a new sofa while I was at work.",
+   "emoji": "🎲",
+   "arabic": "عفوي / مفاجئ",
+   "derivatives": [
+    "spontaneously (adv)"
+   ]
+  },
+  {
+   "word": "virtue",
+   "part_of_speech": "noun",
+   "definition": "A virtue is a good quality or way of behaving.",
+   "example": "My best virtue is forgiveness.",
+   "emoji": "😇",
+   "arabic": "فضيلة",
+   "derivatives": [
+    "virtuous (adj)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Beethoven's Gift",
+  "paragraphs": [
+   "Beethoven was a great composer of [classical] music in the 1800s. Many [biographies] have been written that [narrate] his [dominance] in the music world. But do you know what really makes him special? Even though millions of people got to hear his [multiple] [masterpieces], he never did. Beethoven wrote his best pieces after he had gone completely deaf!",
+   "His [partiality] toward classical music developed when he was very young. He wasn't interested in anything else as a child. When he was five, he learned how to play the piano. From then on, nothing could stop his passion for writing and playing music.",
+   "When Beethoven was twenty, he began to lose his hearing. He got [acute], [spontaneous] pains in his ears. His hearing kept getting worse over time. It was [inevitable] that he would eventually lose it altogether. It was very hard for him to keep writing music. He lost the [virtue] of patience, and he became [notorious] for his [aggression]. Still, he never stopped trying. His passion for music [compelled] him to keep performing even after he was deaf. He couldn't hear himself play, but he knew that his [creations] sounded [gorgeous].",
+   "His final concert was held and was to be his finest. He gave the musicians a cue, and they began to play. He directed the concert with all his heart. He couldn't hear the music, but he said that he could feel it. [Overall], the performance was one of the finest in history. When it was over, he turned to the crowd. They [clapped] and cheered wildly. In that beautiful moment, the applause [boosted] his emotions, and he began to cry.",
+   "In 1827, he suffered from lead poisoning. He didn't survive the sickness, but his music did because great music never dies. Even though Beethoven is gone, his [legacy] will live on forever."
+  ],
+  "questions": [
+   {
+    "q": "True or false: People have narrated biographies about Beethoven's dominance.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Beethoven created multiple masterpieces that sounded gorgeous.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: It was inevitable that Beethoven would lose his virtue altogether.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Beethoven became notorious for his aggression.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Beethoven did not write classical music.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Beethoven's most famous work",
+     "Beethoven's love for music",
+     "Beethoven's final days",
+     "Beethoven's composing style"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the young Beethoven love doing?",
+    "opts": [
+     "Playing sports",
+     "Writing and playing music",
+     "Painting pictures",
+     "Reading biographies"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How old was Beethoven when he first learned to play the piano?",
+    "opts": [
+     "Five",
+     "Ten",
+     "Twenty",
+     "Thirty"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'notorious' means:",
+    "opts": [
+     "well known because of something bad",
+     "very quiet",
+     "loved by everyone",
+     "unknown"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, Beethoven's 'legacy' is:",
+    "opts": [
+     "his piano",
+     "an effect that still exists because of him",
+     "his final concert",
+     "his sickness"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "gorgeous",
+     [
+      "stiff",
+      "unpleasant",
+      "colorful",
+      "cold"
+     ],
+     1
+    ],
+    [
+     "boost",
+     [
+      "to lower",
+      "to feel",
+      "to increase",
+      "to sleep"
+     ],
+     0
+    ],
+    [
+     "spontaneous",
+     [
+      "short",
+      "crowded",
+      "planned",
+      "faked"
+     ],
+     2
+    ],
+    [
+     "multiple",
+     [
+      "one",
+      "lousy",
+      "grand",
+      "free"
+     ],
+     0
+    ],
+    [
+     "inevitable",
+     [
+      "heavy",
+      "pretty",
+      "silly",
+      "avoidable"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "biography",
+    "acute",
+    "aggression",
+    "virtue",
+    "narrated",
+    "partiality",
+    "classical",
+    "legacy",
+    "notorious",
+    "compel"
+   ],
+   "items": [
+    [
+     "I would like to write <u>a story about his life</u> for my father someday. → ___",
+     "biography"
+    ],
+    [
+     "My little brother has an <u>awful, intense</u> case of chicken pox. → ___",
+     "acute"
+    ],
+    [
+     "The entire family decided to talk to our father about his constant <u>violent behavior</u>. → ___",
+     "aggression"
+    ],
+    [
+     "The preacher strongly believed that kindness was the most important <u>good quality</u>. → ___",
+     "virtue"
+    ],
+    [
+     "The action in the play was <u>read aloud</u> by the teacher. The students read the rest. → ___",
+     "narrated"
+    ],
+    [
+     "The girl had a strong <u>preference over another flavor</u> for chocolate ice cream. → ___",
+     "partiality"
+    ],
+    [
+     "I like to listen to <u>formal and serious</u> music. → ___",
+     "classical"
+    ],
+    [
+     "The great actor left behind a great <u>result of his actions that continues to exist</u>. → ___",
+     "legacy"
+    ],
+    [
+     "She is <u>known for bad things</u> because she likes to hang around the wrong people. → ___",
+     "notorious"
+    ],
+    [
+     "I have no idea what would <u>force</u> Dan to act in such a mean way. → ___",
+     "compel"
+    ]
+   ]
+  },
+  {
+   "title": "Choose the phrase that best fits each sentence.",
+   "type": "choice",
+   "options": [
+    "was generally positive",
+    "puts me to sleep quite quickly",
+    "fetched a high price",
+    "came sooner than the company expected",
+    "in only a few months' time",
+    "can be seen in all parts of the world",
+    "interrupted the actor's acceptance speech",
+    "to come to the ceremony",
+    "will help the local economy",
+    "evident in her art collection"
+   ],
+   "items": [
+    [
+     "Please do not feel <b>compelled</b> ___.",
+     7
+    ],
+    [
+     "The <b>spontaneous</b> applause from the audience ___.",
+     6
+    ],
+    [
+     "The <b>overall</b> review of the film ___.",
+     0
+    ],
+    [
+     "The woman's <b>partiality</b> to flowers was ___.",
+     9
+    ],
+    [
+     "Listening to <b>classical</b> music ___.",
+     1
+    ],
+    [
+     "The <b>gorgeous</b> dress ___.",
+     2
+    ],
+    [
+     "The <b>creation</b> of 5,000 jobs in the area ___.",
+     8
+    ],
+    [
+     "The <b>inevitable</b> retirement of the CEO ___.",
+     3
+    ],
+    [
+     "The painter completed the <b>masterpiece</b> ___.",
+     4
+    ],
+    [
+     "The <b>dominance</b> of pop music ___.",
+     5
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Beethoven was a great composer of classical music in the 1800s.": "كان بيتهوفن مؤلّفًا عظيمًا للموسيقى الكلاسيكية في القرن التاسع عشر.",
+  "Many biographies have been written that narrate his dominance in the music world.": "وقد كُتبت سِيَر كثيرة تروي تفوّقه في عالم الموسيقى.",
+  "But do you know what really makes him special?": "لكن هل تعرف ما الذي يجعله مميّزًا حقًا؟",
+  "Even though millions of people got to hear his multiple masterpieces, he never did.": "مع أن ملايين الناس سمعوا تحفه الفنية الكثيرة، لم يسمعها هو أبدًا.",
+  "Beethoven wrote his best pieces after he had gone completely deaf!": "فقد كتب بيتهوفن أفضل مقطوعاته بعد أن فقد السمع تمامًا!",
+  "His partiality toward classical music developed when he was very young.": "نشأ ميله إلى الموسيقى الكلاسيكية وهو صغير جدًا.",
+  "He wasn't interested in anything else as a child.": "ولم يكن يهتمّ بأيّ شيء آخر في طفولته.",
+  "When he was five, he learned how to play the piano.": "وعندما كان في الخامسة، تعلّم العزف على البيانو.",
+  "From then on, nothing could stop his passion for writing and playing music.": "ومنذ ذلك الحين لم يستطع شيء أن يوقف شغفه بتأليف الموسيقى وعزفها.",
+  "When Beethoven was twenty, he began to lose his hearing.": "عندما كان بيتهوفن في العشرين، بدأ يفقد سمعه.",
+  "He got acute, spontaneous pains in his ears.": "فصار يشعر بآلام حادّة مفاجئة في أذنيه.",
+  "His hearing kept getting worse over time.": "واستمرّ سمعه يسوء مع الوقت.",
+  "It was inevitable that he would eventually lose it altogether.": "وكان من المحتّم أن يفقده كله في النهاية.",
+  "It was very hard for him to keep writing music.": "كان من الصعب جدًا عليه أن يستمرّ في تأليف الموسيقى.",
+  "He lost the virtue of patience, and he became notorious for his aggression.": "ففقد فضيلة الصبر، واشتهر بعدوانيته.",
+  "Still, he never stopped trying.": "ومع ذلك لم يتوقّف أبدًا عن المحاولة.",
+  "His passion for music compelled him to keep performing even after he was deaf.": "فقد أجبره شغفه بالموسيقى على مواصلة العزف حتى بعد أن صار أصمّ.",
+  "He couldn't hear himself play, but he knew that his creations sounded gorgeous.": "لم يكن يسمع نفسه وهو يعزف، لكنه كان يعرف أن أعماله رائعة.",
+  "His final concert was held and was to be his finest.": "أُقيمت حفلته الأخيرة، وكانت ستكون أروع حفلاته.",
+  "He gave the musicians a cue, and they began to play.": "أعطى الموسيقيين إشارة البدء، فبدأوا يعزفون.",
+  "He directed the concert with all his heart.": "وقاد الحفل من كل قلبه.",
+  "He couldn't hear the music, but he said that he could feel it.": "لم يكن يسمع الموسيقى، لكنه قال إنه يشعر بها.",
+  "Overall, the performance was one of the finest in history.": "وإجمالًا، كان ذلك الأداء من أروع ما شهده التاريخ.",
+  "When it was over, he turned to the crowd.": "وعندما انتهى، التفت إلى الجمهور.",
+  "They clapped and cheered wildly.": "فصفّقوا وهتفوا بحماس شديد.",
+  "In that beautiful moment, the applause boosted his emotions, and he began to cry.": "وفي تلك اللحظة الجميلة، أثار التصفيق مشاعره فبدأ يبكي.",
+  "In 1827, he suffered from lead poisoning.": "في عام 1827 أُصيب بالتسمّم بالرصاص.",
+  "He didn't survive the sickness, but his music did because great music never dies.": "لم ينجُ من المرض، لكن موسيقاه نجت، لأن الموسيقى العظيمة لا تموت أبدًا.",
+  "Even though Beethoven is gone, his legacy will live on forever.": "ومع أن بيتهوفن رحل، فإن إرثه سيبقى إلى الأبد.",
+  "True or false: People have narrated biographies about Beethoven's dominance.": "صح أم خطأ: روى الناس سِيَرًا عن تفوّق بيتهوفن.",
+  "True or false: Beethoven created multiple masterpieces that sounded gorgeous.": "صح أم خطأ: ألّف بيتهوفن تحفًا فنية كثيرة رائعة.",
+  "True or false: It was inevitable that Beethoven would lose his virtue altogether.": "صح أم خطأ: كان من المحتّم أن يفقد بيتهوفن فضيلته كلها.",
+  "True or false: Beethoven became notorious for his aggression.": "صح أم خطأ: اشتهر بيتهوفن بعدوانيته.",
+  "True or false: Beethoven did not write classical music.": "صح أم خطأ: لم يؤلّف بيتهوفن موسيقى كلاسيكية.",
+  "What did the young Beethoven love doing?": "ماذا كان بيتهوفن يحبّ أن يفعل وهو صغير؟",
+  "How old was Beethoven when he first learned to play the piano?": "كم كان عمر بيتهوفن عندما تعلّم العزف على البيانو أول مرة؟",
+  "In the story, the word 'notorious' means:": "في القصة، كلمة «notorious» تعني:",
+  "In the story, Beethoven's 'legacy' is:": "في القصة، «legacy» بيتهوفن هو:",
+  "gorgeous": "«gorgeous»",
+  "boost": "«boost»",
+  "spontaneous": "«spontaneous»",
+  "multiple": "«multiple»",
+  "inevitable": "«inevitable»",
+  "I would like to write a story about his life for my father someday. → ...": "أودّ أن أكتب قصة حياته لأبي يومًا ما. ← ...",
+  "My little brother has an awful, intense case of chicken pox. → ...": "أخي الصغير مصاب بجدري الماء بحالة سيئة وشديدة. ← ...",
+  "The entire family decided to talk to our father about his constant violent behavior. → ...": "قرّرت العائلة كلها أن تتحدّث مع أبينا عن سلوكه العنيف الدائم. ← ...",
+  "The preacher strongly believed that kindness was the most important good quality. → ...": "كان الواعظ مؤمنًا بشدّة بأن اللطف أهمّ صفة حسنة. ← ...",
+  "The action in the play was read aloud by the teacher. The students read the rest. → ...": "قرأ المعلّم أحداث المسرحية بصوت عالٍ، وقرأ الطلاب الباقي. ← ...",
+  "The girl had a strong preference over another flavor for chocolate ice cream. → ...": "كانت الفتاة تفضّل آيس كريم الشوكولاتة على أيّ نكهة أخرى تفضيلًا شديدًا. ← ...",
+  "I like to listen to formal and serious music. → ...": "أحبّ أن أستمع إلى الموسيقى الرسمية الجادّة. ← ...",
+  "The great actor left behind a great result of his actions that continues to exist. → ...": "ترك الممثّل العظيم وراءه أثرًا عظيمًا لأعماله ما زال باقيًا. ← ...",
+  "She is known for bad things because she likes to hang around the wrong people. → ...": "هي معروفة بالأشياء السيئة لأنها تحبّ مرافقة الأشخاص الخطأ. ← ...",
+  "I have no idea what would force Dan to act in such a mean way. → ...": "لا أعرف ما الذي قد يجبر دان على التصرّف بهذا اللؤم. ← ...",
+  "Please do not feel compelled ....": "من فضلك لا تشعر بأنك مُجبَر ... .",
+  "The spontaneous applause from the audience ....": "التصفيق العفوي من الجمهور ... .",
+  "The overall review of the film ....": "التقييم العام للفيلم ... .",
+  "The woman's partiality to flowers was ....": "ميل المرأة إلى الزهور كان ... .",
+  "Listening to classical music ....": "الاستماع إلى الموسيقى الكلاسيكية ... .",
+  "The gorgeous dress ....": "الفستان الفاتن ... .",
+  "The creation of 5,000 jobs in the area ....": "إيجاد خمسة آلاف وظيفة في المنطقة ... .",
+  "The inevitable retirement of the CEO ....": "التقاعد المحتوم للمدير التنفيذي ... .",
+  "The painter completed the masterpiece ....": "أكمل الرسّام التحفة الفنية ... .",
+  "The dominance of pop music ....": "هيمنة موسيقى البوب ... ."
+ }
+}
