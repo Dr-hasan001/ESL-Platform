@@ -1,0 +1,8842 @@
+{
+ "1": {
+  "unit": 1,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>The study of ancient societies by examining their buildings, tools, and other things</b>",
+      "options": [
+       "archaeology",
+       "surface",
+       "stairs",
+       "corridor"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>A large animal from the cat family</b>",
+      "options": [
+       "sole",
+       "distinct",
+       "sphinx",
+       "lion"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>Another life that some people believe begins after death</b>",
+      "options": [
+       "king",
+       "pyramid",
+       "chamber",
+       "afterlife"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>A unit for measuring area</b>",
+      "options": [
+       "royal",
+       "limestone",
+       "acre",
+       "soul"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>The inside of something</b>",
+      "options": [
+       "interior",
+       "sphinx",
+       "glory",
+       "elite"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Members of the ___ group were allowed to enter without a problem.",
+      "answers": [
+       "elite"
+      ],
+      "bank": [
+       "glory",
+       "distinct",
+       "interior",
+       "role",
+       "elite"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She had a(n) ___ birthmark on her forearm.",
+      "answers": [
+       "distinct"
+      ],
+      "bank": [
+       "glory",
+       "distinct",
+       "interior",
+       "role",
+       "elite"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The Statue of Liberty was displayed in all its ___.",
+      "answers": [
+       "glory"
+      ],
+      "bank": [
+       "glory",
+       "distinct",
+       "interior",
+       "role",
+       "elite"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of the royal chamber was beautifully designed.",
+      "answers": [
+       "interior"
+      ],
+      "bank": [
+       "glory",
+       "distinct",
+       "interior",
+       "role",
+       "elite"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Thomas Jefferson played an important ___ in the history of the United States.",
+      "answers": [
+       "role"
+      ],
+      "bank": [
+       "glory",
+       "distinct",
+       "interior",
+       "role",
+       "elite"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "He wanted to <b>engineer</b> the machine, so he ___.",
+      "options": [
+       "there was a huge gap under the door",
+       "planned the design carefully",
+       "she is a queen",
+       "he is an only child",
+       "differs by religion"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Queen Elizabeth can be considered a member of the <b>elite</b> class because ___.",
+      "options": [
+       "there was a huge gap under the door",
+       "planned the design carefully",
+       "she is a queen",
+       "he is an only child",
+       "differs by religion"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "He is the <b>sole</b> heir of the family fortune because ___.",
+      "options": [
+       "there was a huge gap under the door",
+       "planned the design carefully",
+       "she is a queen",
+       "he is an only child",
+       "differs by religion"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "A <b>lion</b> was able to come into the house because ___.",
+      "options": [
+       "there was a huge gap under the door",
+       "planned the design carefully",
+       "she is a queen",
+       "he is an only child",
+       "differs by religion"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The idea of an <b>afterlife</b> and what happens after death ___.",
+      "options": [
+       "there was a huge gap under the door",
+       "planned the design carefully",
+       "she is a queen",
+       "he is an only child",
+       "differs by religion"
+      ],
+      "answer": 4
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "archaeo + ___",
+      "answers": [
+       "archaeology",
+       "logy"
+      ],
+      "bank": [
+       "terior",
+       "life",
+       "face",
+       "ber",
+       "logy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "in + ___",
+      "answers": [
+       "interior",
+       "terior"
+      ],
+      "bank": [
+       "terior",
+       "life",
+       "face",
+       "ber",
+       "logy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "sur + ___",
+      "answers": [
+       "surface",
+       "face"
+      ],
+      "bank": [
+       "terior",
+       "life",
+       "face",
+       "ber",
+       "logy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "cham + ___",
+      "answers": [
+       "chamber",
+       "ber"
+      ],
+      "bank": [
+       "terior",
+       "life",
+       "face",
+       "ber",
+       "logy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "after + ___",
+      "answers": [
+       "afterlife",
+       "life"
+      ],
+      "bank": [
+       "terior",
+       "life",
+       "face",
+       "ber",
+       "logy"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "unit": 2,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to make or produce with difficulty</b>",
+      "options": [
+       "prosper",
+       "arise",
+       "penny",
+       "forge"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a person who works with metal</b>",
+      "options": [
+       "iron",
+       "blacksmith",
+       "agreement",
+       "benefactor"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to keep something going</b>",
+      "options": [
+       "exceed",
+       "sustain",
+       "preach",
+       "occupy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>an area that is part of a country</b>",
+      "options": [
+       "ladder",
+       "province",
+       "encounter",
+       "compensate"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>thinking of oneself as not being too important</b>",
+      "options": [
+       "penny",
+       "satisfaction",
+       "chimney",
+       "modest"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>benefactor</b>",
+      "options": [
+       "a giver",
+       "an area",
+       "money",
+       "too much"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>compensate</b>",
+      "options": [
+       "where smoke goes",
+       "to shape metal",
+       "a tool used to climb",
+       "to pay someone"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>occupy</b>",
+      "options": [
+       "to be rich",
+       "to happen",
+       "to see someone you know",
+       "to be in a place"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>iron</b>",
+      "options": [
+       "a small coin",
+       "a type of metal",
+       "a good feeling",
+       "a person who makes things with metal"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>exceed</b>",
+      "options": [
+       "to keep something going",
+       "to not talk about yourself too much",
+       "to be kind to others",
+       "to go past a certain limit"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Which of the following is a form of money?",
+      "options": [
+       "A province",
+       "A penny",
+       "A blacksmith",
+       "A ladder"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "If you meet a boy on the street, you ___ him.",
+      "options": [
+       "exceed",
+       "occupy",
+       "encounter",
+       "sustain"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is a good feeling?",
+      "options": [
+       "Modest",
+       "Humble",
+       "Satisfaction",
+       "Charitable"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Which one is part of a house?",
+      "options": [
+       "Forge",
+       "Compensate",
+       "Arise",
+       "Chimney"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which word relates to religion?",
+      "options": [
+       "Iron",
+       "Preach",
+       "Benefactor",
+       "Prosper"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following means <b>to happen</b>?",
+      "options": [
+       "Sustain",
+       "Arise",
+       "Province",
+       "Prosper"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following do people use to reach high places?",
+      "options": [
+       "A chimney",
+       "A blacksmith",
+       "A benefactor",
+       "A ladder"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "If you are smart with your money, then what will happen to you?",
+      "options": [
+       "You will occupy a jail cell.",
+       "You will forge a strong relationship.",
+       "You will prosper.",
+       "You will become humble."
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "What do we require from everyone before beginning something in a group?",
+      "options": [
+       "Laughter",
+       "Agreement",
+       "Home",
+       "Ladder"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following describes people who think they are not better than others?",
+      "options": [
+       "Benefactor",
+       "Satisfaction",
+       "Humble",
+       "Compensate"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "unit": 3,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a strong feeling of not liking someone or something</b>",
+      "options": [
+       "deceive",
+       "repay",
+       "offense",
+       "hatred"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>not as good as</b>",
+      "options": [
+       "inferior",
+       "hatred",
+       "satisfactory",
+       "venture"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to get something</b>",
+      "options": [
+       "overlook",
+       "discourage",
+       "lodge",
+       "acquire"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to go to a dangerous place</b>",
+      "options": [
+       "wheat",
+       "venture",
+       "newcomer",
+       "caretaker"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a plant from which we get flour</b>",
+      "options": [
+       "fake",
+       "wheat",
+       "shepherd",
+       "hut"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>satisfactory</b>",
+      "options": [
+       "to pretend",
+       "to care for",
+       "good enough",
+       "project"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>newcomer</b>",
+      "options": [
+       "not comfortable",
+       "someone new to a place",
+       "not as good as",
+       "a glass lamp"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>repay</b>",
+      "options": [
+       "to give back",
+       "to not pay attention to",
+       "a house for hunting",
+       "a bad thing that someone does"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>fake</b>",
+      "options": [
+       "to fail to notice",
+       "not real",
+       "to get",
+       "to protect"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>discourage</b>",
+      "options": [
+       "to go to a high place",
+       "to dislike a lot",
+       "to make not real",
+       "to make less excited"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "discourage",
+       "lodge",
+       "venture",
+       "hut"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "shepherd",
+       "caretaker",
+       "repay",
+       "wheat"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "offense",
+       "fake",
+       "hatred",
+       "deceive"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "acquire",
+       "awkward",
+       "newcomer",
+       "ridiculous"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "overlook",
+       "inferior",
+       "neglect",
+       "satisfactory"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The girl didn't like the ___, so she played a joke on them. She put …… bugs in their drinks.",
+      "answers": [
+       "newcomers"
+      ],
+      "bank": [
+       "fake",
+       "newcomers"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The girl didn't like the ……, so she played a joke on them. She put ___ bugs in their drinks.",
+      "answers": [
+       "fake"
+      ],
+      "bank": [
+       "fake",
+       "newcomers"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She was eager to ___ the boy who had helped repair her bike. While others had simply …… her, he was happy to help.",
+      "answers": [
+       "repay"
+      ],
+      "bank": [
+       "repay",
+       "neglected"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She was eager to …… the boy who had helped repair her bike. While others had simply ___ her, he was happy to help.",
+      "answers": [
+       "neglected"
+      ],
+      "bank": [
+       "repay",
+       "neglected"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Going to jail ___ the man from any …… in the future.",
+      "answers": [
+       "discouraged"
+      ],
+      "bank": [
+       "offenses",
+       "discouraged"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Going to jail …… the man from any ___ in the future.",
+      "answers": [
+       "offenses"
+      ],
+      "bank": [
+       "offenses",
+       "discouraged"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In the middle of the storm, the ___ looked for his lost sheep by …… up the mountain.",
+      "answers": [
+       "shepherd"
+      ],
+      "bank": [
+       "shepherd",
+       "venturing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In the middle of the storm, the …… looked for his lost sheep by ___ up the mountain.",
+      "answers": [
+       "venturing"
+      ],
+      "bank": [
+       "shepherd",
+       "venturing"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My little brother tried to ___ us by dressing in my dad's clothes, but he just looked …….",
+      "answers": [
+       "deceive"
+      ],
+      "bank": [
+       "deceive",
+       "ridiculous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My little brother tried to …… us by dressing in my dad's clothes, but he just looked ___.",
+      "answers": [
+       "ridiculous"
+      ],
+      "bank": [
+       "deceive",
+       "ridiculous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The farmer built his ___ close to the …… field so he could constantly watch it.",
+      "answers": [
+       "hut"
+      ],
+      "bank": [
+       "wheat",
+       "hut"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The farmer built his …… close to the ___ field so he could constantly watch it.",
+      "answers": [
+       "wheat"
+      ],
+      "bank": [
+       "wheat",
+       "hut"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the ___ started a small fire in the kitchen, he felt very …….",
+      "answers": [
+       "caretaker"
+      ],
+      "bank": [
+       "awkward",
+       "caretaker"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the …… started a small fire in the kitchen, he felt very ___.",
+      "answers": [
+       "awkward"
+      ],
+      "bank": [
+       "awkward",
+       "caretaker"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "4": {
+  "unit": 4,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>not strongly put in place</b>",
+      "options": [
+       "kid",
+       "loose",
+       "disgraceful",
+       "sensation"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>thankful</b>",
+      "options": [
+       "decent",
+       "irritate",
+       "grateful",
+       "offend"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a job or task</b>",
+      "options": [
+       "sled",
+       "chore",
+       "alley",
+       "ax"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>someone you love or admire</b>",
+      "options": [
+       "valentine",
+       "pine",
+       "bunch",
+       "elbow"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to make angry</b>",
+      "options": [
+       "offend",
+       "scar",
+       "persist",
+       "overnight"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>bunch</b>",
+      "options": [
+       "a group of things",
+       "a tool",
+       "a narrow road",
+       "wood from a tree"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>elbow</b>",
+      "options": [
+       "a picture",
+       "a mark on the skin",
+       "a part of the arm",
+       "a vehicle for snow"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>disgraceful</b>",
+      "options": [
+       "very bad",
+       "amusing",
+       "during the night",
+       "not strongly attached"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>overnight</b>",
+      "options": [
+       "happening during the night",
+       "to make fun of someone",
+       "not held in place",
+       "a feeling one gets from senses"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>ax</b>",
+      "options": [
+       "a tall tree",
+       "a tool used for cutting",
+       "a part of the arm",
+       "a feeling of shame"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The man bought a big ___. He needed it to cut down a(n) …… tree in his yard.",
+      "answers": [
+       "ax"
+      ],
+      "bank": [
+       "ax",
+       "pine"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man bought a big ……. He needed it to cut down a(n) ___ tree in his yard.",
+      "answers": [
+       "pine"
+      ],
+      "bank": [
+       "ax",
+       "pine"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The bully likes to ___ the smaller children. He does not know that his actions …… them.",
+      "answers": [
+       "tease"
+      ],
+      "bank": [
+       "offend",
+       "tease"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The bully likes to …… the smaller children. He does not know that his actions ___ them.",
+      "answers": [
+       "offend"
+      ],
+      "bank": [
+       "offend",
+       "tease"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The door to the shed is ___. It will be windy tomorrow, so I must work …… to fix it so it does not blow away.",
+      "answers": [
+       "loose"
+      ],
+      "bank": [
+       "overnight",
+       "loose"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The door to the shed is ……. It will be windy tomorrow, so I must work ___ to fix it so it does not blow away.",
+      "answers": [
+       "overnight"
+      ],
+      "bank": [
+       "overnight",
+       "loose"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of cutting the grass was difficult. However, the boy was …… when he was paid for his hard work.",
+      "answers": [
+       "chore"
+      ],
+      "bank": [
+       "chore",
+       "grateful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… of cutting the grass was difficult. However, the boy was ___ when he was paid for his hard work.",
+      "answers": [
+       "grateful"
+      ],
+      "bank": [
+       "chore",
+       "grateful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the snowstorm, the ___ was covered with snow and ice. It was fun to ride our …… down the path.",
+      "answers": [
+       "alley"
+      ],
+      "bank": [
+       "alley",
+       "sled"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the snowstorm, the …… was covered with snow and ice. It was fun to ride our ___ down the path.",
+      "answers": [
+       "sled"
+      ],
+      "bank": [
+       "alley",
+       "sled"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She hurt her ___ and had to go to the doctor. There is a large …… where the cut healed.",
+      "answers": [
+       "elbow"
+      ],
+      "bank": [
+       "elbow",
+       "scar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She hurt her …… and had to go to the doctor. There is a large ___ where the cut healed.",
+      "answers": [
+       "scar"
+      ],
+      "bank": [
+       "elbow",
+       "scar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She must put all of the leaves into a ___. It will not be easy, but she must …… to get the job done.",
+      "answers": [
+       "bunch"
+      ],
+      "bank": [
+       "persist",
+       "bunch"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She must put all of the leaves into a ……. It will not be easy, but she must ___ to get the job done.",
+      "answers": [
+       "persist"
+      ],
+      "bank": [
+       "persist",
+       "bunch"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy always ___ his friend about things that aren't true. But he will …… his friend if he continues this action.",
+      "answers": [
+       "kids"
+      ],
+      "bank": [
+       "kids",
+       "irritate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy always …… his friend about things that aren't true. But he will ___ his friend if he continues this action.",
+      "answers": [
+       "irritate"
+      ],
+      "bank": [
+       "kids",
+       "irritate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He thought that until he got a ___ haircut, Elena would never be his …….",
+      "answers": [
+       "decent"
+      ],
+      "bank": [
+       "valentine",
+       "decent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He thought that until he got a …… haircut, Elena would never be his ___.",
+      "answers": [
+       "valentine"
+      ],
+      "bank": [
+       "valentine",
+       "decent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This is a ___ waste of time. He had a terrible …… in his stomach.",
+      "answers": [
+       "disgraceful"
+      ],
+      "bank": [
+       "sensation",
+       "disgraceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This is a …… waste of time. He had a terrible ___ in his stomach.",
+      "answers": [
+       "sensation"
+      ],
+      "bank": [
+       "sensation",
+       "disgraceful"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "5": {
+  "unit": 5,
+  "sections": [
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The faceless ___ moved towards the man and …… him.",
+      "answers": [
+       "creature"
+      ],
+      "bank": [
+       "creature",
+       "cursed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The faceless …… moved towards the man and ___ him.",
+      "answers": [
+       "cursed"
+      ],
+      "bank": [
+       "creature",
+       "cursed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I don't like to walk in the ___. I always think about the …… that are under the ground there.",
+      "answers": [
+       "cemetery"
+      ],
+      "bank": [
+       "skeletons",
+       "cemetery"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I don't like to walk in the ……. I always think about the ___ that are under the ground there.",
+      "answers": [
+       "skeletons"
+      ],
+      "bank": [
+       "skeletons",
+       "cemetery"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My mother bought me a ___ new coat. My favorite part is the warm …….",
+      "answers": [
+       "fancy"
+      ],
+      "bank": [
+       "fancy",
+       "hood"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My mother bought me a …… new coat. My favorite part is the warm ___.",
+      "answers": [
+       "hood"
+      ],
+      "bank": [
+       "fancy",
+       "hood"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When my friend stayed at my house, we sat with a ___. Instead of sleeping, we stayed up and told …… for an hour!",
+      "answers": [
+       "flashlight"
+      ],
+      "bank": [
+       "riddles",
+       "flashlight"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When my friend stayed at my house, we sat with a ……. Instead of sleeping, we stayed up and told ___ for an hour!",
+      "answers": [
+       "riddles"
+      ],
+      "bank": [
+       "riddles",
+       "flashlight"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Judy wanted to find a ___ that was scary. Finally, she decided to dress like a …… witch.",
+      "answers": [
+       "disguise"
+      ],
+      "bank": [
+       "disguise",
+       "wicked"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Judy wanted to find a …… that was scary. Finally, she decided to dress like a ___ witch.",
+      "answers": [
+       "wicked"
+      ],
+      "bank": [
+       "disguise",
+       "wicked"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We planted a vegetable garden to help ___ our family. But many of the plants …… before we could eat them.",
+      "answers": [
+       "nourish"
+      ],
+      "bank": [
+       "rotted",
+       "nourish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We planted a vegetable garden to help …… our family. But many of the plants ___ before we could eat them.",
+      "answers": [
+       "rotted"
+      ],
+      "bank": [
+       "rotted",
+       "nourish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The poor family was ___ after all of their food …….",
+      "answers": [
+       "starving"
+      ],
+      "bank": [
+       "spoiled",
+       "starving"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The poor family was …… after all of their food ___.",
+      "answers": [
+       "spoiled"
+      ],
+      "bank": [
+       "spoiled",
+       "starving"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Tim loves being a(n) ___ of that town. …… after he moved there, he made many friends.",
+      "answers": [
+       "inhabitant"
+      ],
+      "bank": [
+       "inhabitant",
+       "shortly"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Tim loves being a(n) …… of that town. ___ after he moved there, he made many friends.",
+      "answers": [
+       "shortly"
+      ],
+      "bank": [
+       "inhabitant",
+       "shortly"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I entered a contest that was in my favorite ___. Imagine the …… when I won!",
+      "answers": [
+       "publication"
+      ],
+      "bank": [
+       "publication",
+       "thrill"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I entered a contest that was in my favorite ……. Imagine the ___ when I won!",
+      "answers": [
+       "thrill"
+      ],
+      "bank": [
+       "publication",
+       "thrill"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Christie ___ me with the city library. Since then, I have read every book they have about …….",
+      "answers": [
+       "acquainted"
+      ],
+      "bank": [
+       "acquainted",
+       "pirates"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Christie …… me with the city library. Since then, I have read every book they have about ___.",
+      "answers": [
+       "pirates"
+      ],
+      "bank": [
+       "acquainted",
+       "pirates"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Which of the following best describes an evil person?",
+      "options": [
+       "Shortly",
+       "Curse",
+       "Fancy",
+       "Wicked"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which one is a feeling?",
+      "options": [
+       "A thrill",
+       "A hood",
+       "A flashlight",
+       "An inhabitant"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Which one can you wear?",
+      "options": [
+       "A cemetery",
+       "A disguise",
+       "A publication",
+       "A riddle"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is most related to death?",
+      "options": [
+       "Spoil",
+       "Acquaint",
+       "Starve",
+       "Nourish"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is most commonly related to the ocean?",
+      "options": [
+       "Rot",
+       "Starve",
+       "Skeleton",
+       "Pirate"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Mom says we need to hurry because the game will start <u>very soon</u>.",
+      "answers": [
+       "shortly"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "It's a good idea to <u>get to know</u> your co-workers.",
+      "answers": [
+       "acquaint",
+       "become acquainted with",
+       "get acquainted with"
+      ],
+      "hint": "a… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "My little brother bothered me all day by asking me to solve his <u>difficult questions</u>.",
+      "answers": [
+       "riddles"
+      ],
+      "hint": "r… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "A reporter at that <u>newspaper</u> won a prize.",
+      "answers": [
+       "publication"
+      ],
+      "hint": "p… (11 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I am an <u>individual who lives</u> in the central part of town.",
+      "answers": [
+       "inhabitant"
+      ],
+      "hint": "i… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I want to buy that <u>really nice</u> dress I saw in the store.",
+      "answers": [
+       "fancy"
+      ],
+      "hint": "f… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The children were afraid that the witch would <u>hope bad things would happen to</u> them.",
+      "answers": [
+       "curse"
+      ],
+      "hint": "c… (5 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "6": {
+  "unit": 6,
+  "sections": [
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The ___ lived in one of the poorest …… in the country.",
+      "answers": [
+       "senator"
+      ],
+      "bank": [
+       "districts",
+       "senator"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… lived in one of the poorest ___ in the country.",
+      "answers": [
+       "districts"
+      ],
+      "bank": [
+       "districts",
+       "senator"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When he ___ his fist on the top of his ……, it made a funny sound.",
+      "answers": [
+       "tapped"
+      ],
+      "bank": [
+       "skull",
+       "tapped"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When he …… his fist on the top of his ___, it made a funny sound.",
+      "answers": [
+       "skull"
+      ],
+      "bank": [
+       "skull",
+       "tapped"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If you want to find a ___, try looking …… rocks or pieces of wood.",
+      "answers": [
+       "worm"
+      ],
+      "bank": [
+       "underneath",
+       "worm"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If you want to find a ……, try looking ___ rocks or pieces of wood.",
+      "answers": [
+       "underneath"
+      ],
+      "bank": [
+       "underneath",
+       "worm"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She ___ her children by watching a humorous …… with them after school.",
+      "answers": [
+       "consoled"
+      ],
+      "bank": [
+       "consoled",
+       "broadcast"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She …… her children by watching a humorous ___ with them after school.",
+      "answers": [
+       "broadcast"
+      ],
+      "bank": [
+       "consoled",
+       "broadcast"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She felt ___ sorrow after her husband was …… for his crime.",
+      "answers": [
+       "tremendous"
+      ],
+      "bank": [
+       "executed",
+       "tremendous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She felt …… sorrow after her husband was ___ for his crime.",
+      "answers": [
+       "executed"
+      ],
+      "bank": [
+       "executed",
+       "tremendous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He decided to listen to the news ___ because he could no longer …… the boredom of being home alone.",
+      "answers": [
+       "bulletin"
+      ],
+      "bank": [
+       "endure",
+       "bulletin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He decided to listen to the news …… because he could no longer ___ the boredom of being home alone.",
+      "answers": [
+       "endure"
+      ],
+      "bank": [
+       "endure",
+       "bulletin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The soup was very thick. He had to ___ the spoon with both hands in order to …… it.",
+      "answers": [
+       "grasp"
+      ],
+      "bank": [
+       "grasp",
+       "stir"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The soup was very thick. He had to …… the spoon with both hands in order to ___ it.",
+      "answers": [
+       "stir"
+      ],
+      "bank": [
+       "grasp",
+       "stir"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The television news ___ us of the storm. We put the car in the …… of the house where it would be protected.",
+      "answers": [
+       "alerted"
+      ],
+      "bank": [
+       "alerted",
+       "rear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The television news …… us of the storm. We put the car in the ___ of the house where it would be protected.",
+      "answers": [
+       "rear"
+      ],
+      "bank": [
+       "alerted",
+       "rear"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She looked at all the tools in the ___ but could not find anything to use to …… the meat.",
+      "answers": [
+       "drawer"
+      ],
+      "bank": [
+       "chop",
+       "drawer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She looked at all the tools in the …… but could not find anything to use to ___ the meat.",
+      "answers": [
+       "chop"
+      ],
+      "bank": [
+       "chop",
+       "drawer"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ I got from hitting my head on the …… door was painful.",
+      "answers": [
+       "bump"
+      ],
+      "bank": [
+       "bump",
+       "closet"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… I got from hitting my head on the ___ door was painful.",
+      "answers": [
+       "closet"
+      ],
+      "bank": [
+       "bump",
+       "closet"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The mother <u>comforted</u> her crying child.",
+      "answers": [
+       "consoled"
+      ],
+      "hint": "c… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Every Sunday, the family watched <u>a television show</u> about animals.",
+      "answers": [
+       "broadcast",
+       "a broadcast",
+       "bulletin",
+       "a bulletin"
+      ],
+      "hint": "b… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I couldn't find my coat in the <u>small room</u>.",
+      "answers": [
+       "closet"
+      ],
+      "hint": "c… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "John left his paper <u>lower than</u> his school books.",
+      "answers": [
+       "underneath"
+      ],
+      "hint": "u… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>person who makes laws</u> sat behind a large desk.",
+      "answers": [
+       "senator"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "In order to get over the wall, the cat had to make a <u>very large</u> jump.",
+      "answers": [
+       "tremendous"
+      ],
+      "hint": "t… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Harold slowed the car down as he drove over the <u>small raised part</u>.",
+      "answers": [
+       "bump"
+      ],
+      "hint": "b… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "There is very little rain in my <u>part of the state</u>.",
+      "answers": [
+       "district"
+      ],
+      "hint": "d… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Because he committed such a horrible crime, he was <u>killed</u> by the legal system.",
+      "answers": [
+       "executed"
+      ],
+      "hint": "e… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The cook <u>cut into pieces</u> the vegetables for his soup.",
+      "answers": [
+       "chopped"
+      ],
+      "hint": "c… (7 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "7": {
+  "unit": 7,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a doctor for animals</b>",
+      "options": [
+       "ambitious",
+       "veterinarian",
+       "mayor",
+       "mutual"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to leave something</b>",
+      "options": [
+       "rub",
+       "bark",
+       "abandon",
+       "restore"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>very smart</b>",
+      "options": [
+       "loyal",
+       "enthusiastic",
+       "deaf",
+       "brilliant"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a safe place</b>",
+      "options": [
+       "refuge",
+       "horizon",
+       "bay",
+       "expedition"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the bottom part of a face</b>",
+      "options": [
+       "complaint",
+       "chin",
+       "senses",
+       "overweight"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>complaint</b>",
+      "options": [
+       "a trip",
+       "a statement of unhappiness",
+       "a safe place",
+       "where the land curves in"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>bark</b>",
+      "options": [
+       "a part of the face",
+       "a doctor for animals",
+       "a sound made by a dog",
+       "the bottom of the sky"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>mayor</b>",
+      "options": [
+       "a town leader",
+       "to press back and forth",
+       "to put back",
+       "the ability to see and touch"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>horizon</b>",
+      "options": [
+       "very smart",
+       "to want to be successful",
+       "where the sky and earth meet",
+       "hard working"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>restore</b>",
+      "options": [
+       "to change to the way it used to be",
+       "to leave behind",
+       "to agree to do the job",
+       "unable to hear"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Where could you put a boat?",
+      "options": [
+       "On the horizon",
+       "In a refuge",
+       "In the bay",
+       "In an expedition"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "What would happen if you ate too much?",
+      "options": [
+       "You might become overweight.",
+       "You would be brilliant.",
+       "You could become a veterinarian.",
+       "You might be loyal."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What helps you smell things?",
+      "options": [
+       "The mayor",
+       "Your complaints",
+       "Being deaf",
+       "Your senses"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following can you feel about a holiday?",
+      "options": [
+       "Mutual",
+       "Ambitious",
+       "Enthusiastic",
+       "Abandon"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "What do you do to improve an old house?",
+      "options": [
+       "Restore it",
+       "Bark at it",
+       "Rub it",
+       "Point your chin at it"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What does it mean to be deaf?",
+      "options": [
+       "You can't smell.",
+       "You are dead.",
+       "You can't hear.",
+       "You can't feel."
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Which of these people goes on expeditions as part of their job?",
+      "options": [
+       "An airplane pilot",
+       "A school teacher",
+       "A police officer",
+       "A veterinarian"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following words is most likely to be related to the horizon?",
+      "options": [
+       "Computer",
+       "School",
+       "Newspaper",
+       "Sun"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following means to try to be rich and successful?",
+      "options": [
+       "Mayor",
+       "Ambitious",
+       "Overweight",
+       "Loyal"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following means having the same feelings as someone else?",
+      "options": [
+       "Ambitious",
+       "Enthusiastic",
+       "Overweight",
+       "Mutual"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
+ },
+ "8": {
+  "unit": 8,
+  "sections": [
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Because it was their ___, my father bought my mother a gift. It was an …… coat.",
+      "answers": [
+       "anniversary"
+      ],
+      "bank": [
+       "anniversary",
+       "elegant"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Because it was their ……, my father bought my mother a gift. It was an ___ coat.",
+      "answers": [
+       "elegant"
+      ],
+      "bank": [
+       "anniversary",
+       "elegant"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It takes a lot of ___ to design new airplanes. You have to know how to make them go …… in the easiest way.",
+      "answers": [
+       "arithmetic"
+      ],
+      "bank": [
+       "arithmetic",
+       "upwards"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It takes a lot of …… to design new airplanes. You have to know how to make them go ___ in the easiest way.",
+      "answers": [
+       "upwards"
+      ],
+      "bank": [
+       "arithmetic",
+       "upwards"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You should be ___ of yourself! You know you're not supposed to eat on the ……!",
+      "answers": [
+       "ashamed"
+      ],
+      "bank": [
+       "couch",
+       "ashamed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You should be …… of yourself! You know you're not supposed to eat on the ___!",
+      "answers": [
+       "couch"
+      ],
+      "bank": [
+       "couch",
+       "ashamed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When the wind blew, the door ___ open. And since it was raining, water …… into the room.",
+      "answers": [
+       "burst"
+      ],
+      "bank": [
+       "burst",
+       "dripped"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When the wind blew, the door …… open. And since it was raining, water ___ into the room.",
+      "answers": [
+       "dripped"
+      ],
+      "bank": [
+       "burst",
+       "dripped"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My brother is a ___, so he knows about construction. However, he doesn't know how to …….",
+      "answers": [
+       "carpenter"
+      ],
+      "bank": [
+       "sew",
+       "carpenter"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My brother is a ……, so he knows about construction. However, he doesn't know how to ___.",
+      "answers": [
+       "sew"
+      ],
+      "bank": [
+       "sew",
+       "carpenter"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I heard a news story about something in the ___. I guess they found …… under the ground.",
+      "answers": [
+       "highlands"
+      ],
+      "bank": [
+       "coal",
+       "highlands"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I heard a news story about something in the ……. I guess they found ___ under the ground.",
+      "answers": [
+       "coal"
+      ],
+      "bank": [
+       "coal",
+       "highlands"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Archaeologists found ___ made from …… in Africa.",
+      "answers": [
+       "needles"
+      ],
+      "bank": [
+       "ivory",
+       "needles"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Archaeologists found …… made from ___ in Africa.",
+      "answers": [
+       "ivory"
+      ],
+      "bank": [
+       "ivory",
+       "needles"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "People who work at the ___ do many things to stay safe. For example, they do not have …… hanging from their clothing because they can get caught in the machinery.",
+      "answers": [
+       "mill"
+      ],
+      "bank": [
+       "threads",
+       "mill"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "People who work at the …… do many things to stay safe. For example, they do not have ___ hanging from their clothing because they can get caught in the machinery.",
+      "answers": [
+       "threads"
+      ],
+      "bank": [
+       "threads",
+       "mill"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Bruce worked hard to ___ the wood floor. Afterwards, he wiped the floor with a soft …….",
+      "answers": [
+       "polish"
+      ],
+      "bank": [
+       "fabric",
+       "polish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Bruce worked hard to …… the wood floor. Afterwards, he wiped the floor with a soft ___.",
+      "answers": [
+       "fabric"
+      ],
+      "bank": [
+       "fabric",
+       "polish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "On Saturday, my dad made me clean out the ___. I also had to …… the bushes.",
+      "answers": [
+       "shed"
+      ],
+      "bank": [
+       "shed",
+       "trim"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "On Saturday, my dad made me clean out the ……. I also had to ___ the bushes.",
+      "answers": [
+       "trim"
+      ],
+      "bank": [
+       "shed",
+       "trim"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "How good are you at <u>math</u>?",
+      "answers": [
+       "arithmetic"
+      ],
+      "hint": "a… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I wanted to get a <u>little hair cut off</u> today, but I had no time to go to the salon.",
+      "answers": [
+       "trim"
+      ],
+      "hint": "t… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>cloth</u> was dirty from being outside.",
+      "answers": [
+       "fabric"
+      ],
+      "hint": "f… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Smoke from the fire rose <u>high into the air</u>.",
+      "answers": [
+       "upwards"
+      ],
+      "hint": "u… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I live in the <u>mountainous area</u> of the country.",
+      "answers": [
+       "highlands"
+      ],
+      "hint": "h… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The old <u>place where they made flour</u> was interesting to visit.",
+      "answers": [
+       "mill"
+      ],
+      "hint": "m… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I used to <u>put cloth together</u> with my grandmother.",
+      "answers": [
+       "sew"
+      ],
+      "hint": "s… (3 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "What kind of material does a carpenter work with?",
+      "options": [
+       "Plastic",
+       "Iron",
+       "Brick",
+       "Wood"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of these things could drip?",
+      "options": [
+       "A dog",
+       "Water",
+       "A ball",
+       "Dirt"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What could you make with a needle?",
+      "options": [
+       "A shirt",
+       "A car",
+       "A computer",
+       "A chair"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What does it mean if your water pipes burst?",
+      "options": [
+       "They are new.",
+       "They've been cleaned.",
+       "They are frozen.",
+       "They've exploded."
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which is the same color as ivory?",
+      "options": [
+       "A needle",
+       "A tooth",
+       "Coal",
+       "Wood"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "9": {
+  "unit": 9,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>someone who helps you</b>",
+      "options": [
+       "bully",
+       "ally",
+       "bounce",
+       "quarrel"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to move your head up and down</b>",
+      "options": [
+       "wrestle",
+       "strain",
+       "nod",
+       "defeat"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to move on your hands and knees</b>",
+      "options": [
+       "crawl",
+       "boast",
+       "torture",
+       "mercy"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to move something up and away after hitting it</b>",
+      "options": [
+       "sore",
+       "sting",
+       "defeat",
+       "bounce"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to cause difficulty or pain</b>",
+      "options": [
+       "rival",
+       "entire",
+       "torture",
+       "carbohydrate"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>dominant</b>",
+      "options": [
+       "to be hurt",
+       "a friend",
+       "stronger",
+       "a fight"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>defeat</b>",
+      "options": [
+       "to feel tired",
+       "to try hard",
+       "to beat",
+       "a face"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>mercy</b>",
+      "options": [
+       "someone on the other side",
+       "to push to the ground",
+       "an act of kindness",
+       "to feel terrible"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>quarrel</b>",
+      "options": [
+       "an argument",
+       "a face of a clock",
+       "to move your head",
+       "to talk about yourself"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>wrestle</b>",
+      "options": [
+       "someone on the other side",
+       "to push to the ground",
+       "to be hurt",
+       "to feel terrible"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Carol is always <u>talking about how good she is</u> to other people.",
+      "answers": [
+       "boasting"
+      ],
+      "hint": "b… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Jerry is a <u>person who enjoys being mean</u> to classmates.",
+      "answers": [
+       "bully"
+      ],
+      "hint": "b… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "<u>Foods like bread and rice</u> give you a lot of energy for an active lifestyle.",
+      "answers": [
+       "carbohydrates"
+      ],
+      "hint": "c… (13 letters)"
+     },
+     {
+      "type": "write",
+      "text": "We were all sad after our team was <u>beaten in the game</u>.",
+      "answers": [
+       "defeated"
+      ],
+      "hint": "d… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I was <u>caused pain by a sharp point</u> as I was walking through the grass barefoot.",
+      "answers": [
+       "stung"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Look at the numbers on the <u>clock face</u> to see what time it is.",
+      "answers": [
+       "dial"
+      ],
+      "hint": "d… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "If you can't speak, then <u>move your head up and down</u> for yes.",
+      "answers": [
+       "nod"
+      ],
+      "hint": "n… (3 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>person who was fighting against me</u> tried to catch me off guard.",
+      "answers": [
+       "opponent",
+       "rival"
+      ],
+      "hint": "o… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I <u>tried very hard</u> to lift the heavy boxes from the desk.",
+      "answers": [
+       "strained"
+      ],
+      "hint": "s… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Sitting through his long, boring speech was <u>horrible mental pain</u>.",
+      "answers": [
+       "torture"
+      ],
+      "hint": "t… (7 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "10": {
+  "unit": 10,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>not having any hair</b>",
+      "options": [
+       "bald",
+       "urgent",
+       "absence",
+       "nowhere"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a good feeling when something bad goes away</b>",
+      "options": [
+       "divorce",
+       "pat",
+       "roar",
+       "relief"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to put something in your mouth and get something from it</b>",
+      "options": [
+       "wrinkle",
+       "suck",
+       "rhyme",
+       "nap"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to act like someone else</b>",
+      "options": [
+       "suck",
+       "aloud",
+       "creep",
+       "imitate"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to go away suddenly</b>",
+      "options": [
+       "blanket",
+       "kidnap",
+       "vanish",
+       "reproduce"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "What is it called when you don't have something?",
+      "options": [
+       "A nap",
+       "An absence",
+       "A divorce",
+       "A pat"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What is a very young person called?",
+      "options": [
+       "Vanish",
+       "Suck",
+       "Creep",
+       "Infant"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What could you use to carry wood?",
+      "options": [
+       "A wagon",
+       "An infant",
+       "A wrinkle",
+       "A blanket"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following actions is a crime?",
+      "options": [
+       "To rhyme",
+       "To kidnap",
+       "To reproduce",
+       "To pat"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What is the following an example of: \"The cat and bat sat in a hat\"?",
+      "options": [
+       "Bald",
+       "Urgent",
+       "Aloud",
+       "Rhyme"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "How would you creep?",
+      "options": [
+       "Angrily",
+       "Loudly",
+       "Quickly",
+       "Slowly"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following would you pat?",
+      "options": [
+       "A fish",
+       "A sock",
+       "A dog",
+       "A table"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I asked my mom ___ where she was going. She told me she was going …….",
+      "answers": [
+       "aloud"
+      ],
+      "bank": [
+       "aloud",
+       "nowhere"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I asked my mom …… where she was going. She told me she was going ___.",
+      "answers": [
+       "nowhere"
+      ],
+      "bank": [
+       "aloud",
+       "nowhere"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ has perfect skin without any scars or …….",
+      "answers": [
+       "infant"
+      ],
+      "bank": [
+       "infant",
+       "wrinkles"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… has perfect skin without any scars or ___.",
+      "answers": [
+       "wrinkles"
+      ],
+      "bank": [
+       "infant",
+       "wrinkles"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After my parents got ___, I was sad about my dad's …… from the house.",
+      "answers": [
+       "divorced"
+      ],
+      "bank": [
+       "absence",
+       "divorced"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After my parents got ……, I was sad about my dad's ___ from the house.",
+      "answers": [
+       "absence"
+      ],
+      "bank": [
+       "absence",
+       "divorced"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My boss asked me to ___ the image for her customers. She said it was very …….",
+      "answers": [
+       "reproduce"
+      ],
+      "bank": [
+       "urgent",
+       "reproduce"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My boss asked me to …… the image for her customers. She said it was very ___.",
+      "answers": [
+       "urgent"
+      ],
+      "bank": [
+       "urgent",
+       "reproduce"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After I fell, I ___ on my finger where I cut it. Then, my mom …… me on the back and told me to get up.",
+      "answers": [
+       "sucked"
+      ],
+      "bank": [
+       "sucked",
+       "patted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After I fell, I …… on my finger where I cut it. Then, my mom ___ me on the back and told me to get up.",
+      "answers": [
+       "patted"
+      ],
+      "bank": [
+       "sucked",
+       "patted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ man on television entertained viewers by saying …….",
+      "answers": [
+       "bald"
+      ],
+      "bank": [
+       "bald",
+       "rhymes"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… man on television entertained viewers by saying ___.",
+      "answers": [
+       "rhymes"
+      ],
+      "bank": [
+       "bald",
+       "rhymes"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Manuel's mom thought he had ___, but in reality he had just …… under his bed.",
+      "answers": [
+       "vanished"
+      ],
+      "bank": [
+       "crept",
+       "vanished"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Manuel's mom thought he had ……, but in reality he had just ___ under his bed.",
+      "answers": [
+       "crept"
+      ],
+      "bank": [
+       "crept",
+       "vanished"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was scared when my big sister left me in the ___. I was afraid someone would …… me.",
+      "answers": [
+       "wagon"
+      ],
+      "bank": [
+       "wagon",
+       "kidnap"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was scared when my big sister left me in the ……. I was afraid someone would ___ me.",
+      "answers": [
+       "kidnap"
+      ],
+      "bank": [
+       "wagon",
+       "kidnap"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was such a ___ to be finished with the long exam. I was so tired afterward that I needed to take a …….",
+      "answers": [
+       "relief"
+      ],
+      "bank": [
+       "nap",
+       "relief"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was such a …… to be finished with the long exam. I was so tired afterward that I needed to take a ___.",
+      "answers": [
+       "nap"
+      ],
+      "bank": [
+       "nap",
+       "relief"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Nellie wrapped a(n) ___ around her body and made funny sounds. She was …… a ghost.",
+      "answers": [
+       "blanket"
+      ],
+      "bank": [
+       "imitating",
+       "blanket"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Nellie wrapped a(n) …… around her body and made funny sounds. She was ___ a ghost.",
+      "answers": [
+       "imitating"
+      ],
+      "bank": [
+       "imitating",
+       "blanket"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "11": {
+  "unit": 11,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>A place where art work is stored and displayed</b>",
+      "options": [
+       "gallery",
+       "theater",
+       "canoe",
+       "refrigerator"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>A measure used to show if something is hot or cold</b>",
+      "options": [
+       "plane",
+       "refrigerator",
+       "upper",
+       "temperature"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>A vehicle that has an engine and wings and flies in the air</b>",
+      "options": [
+       "bird",
+       "car",
+       "plane",
+       "canoe"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>The design and form of a building</b>",
+      "options": [
+       "museum",
+       "guest",
+       "architecture",
+       "gallery"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>To greet someone with pleasure</b>",
+      "options": [
+       "welcome",
+       "host",
+       "basket",
+       "cousin"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "We watched a musical at the ___.",
+      "answers": [
+       "theater",
+       "theatre"
+      ],
+      "bank": [
+       "modern",
+       "theater",
+       "carpet",
+       "architecture",
+       "cousin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of the castle was classical in style.",
+      "answers": [
+       "architecture"
+      ],
+      "bank": [
+       "modern",
+       "theater",
+       "carpet",
+       "architecture",
+       "cousin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She spilled grape juice on the new ___.",
+      "answers": [
+       "carpet"
+      ],
+      "bank": [
+       "modern",
+       "theater",
+       "carpet",
+       "architecture",
+       "cousin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I am going to visit my aunt, uncle, and ___ next Saturday.",
+      "answers": [
+       "cousin",
+       "cousins"
+      ],
+      "bank": [
+       "modern",
+       "theater",
+       "carpet",
+       "architecture",
+       "cousin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She lived in a(n) ___ city.",
+      "answers": [
+       "modern"
+      ],
+      "bank": [
+       "modern",
+       "theater",
+       "carpet",
+       "architecture",
+       "cousin"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Choose the phrase that best fits each sentence.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "She wanted to keep the milk cold, so she ___.",
+      "options": [
+       "booked a <b>plane</b> ticket",
+       "kept it in the <b>refrigerator</b>",
+       "were in full <b>bloom</b>",
+       "checked his <b>temperature</b>",
+       "went for a <b>canoe</b> ride"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "She wanted to travel around the world, so she ___.",
+      "options": [
+       "booked a <b>plane</b> ticket",
+       "kept it in the <b>refrigerator</b>",
+       "were in full <b>bloom</b>",
+       "checked his <b>temperature</b>",
+       "went for a <b>canoe</b> ride"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The boy felt warm, so his mother ___.",
+      "options": [
+       "booked a <b>plane</b> ticket",
+       "kept it in the <b>refrigerator</b>",
+       "were in full <b>bloom</b>",
+       "checked his <b>temperature</b>",
+       "went for a <b>canoe</b> ride"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "The tulip show was beautiful because all the colorful tulips ___.",
+      "options": [
+       "booked a <b>plane</b> ticket",
+       "kept it in the <b>refrigerator</b>",
+       "were in full <b>bloom</b>",
+       "checked his <b>temperature</b>",
+       "went for a <b>canoe</b> ride"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "He wanted to enjoy the outdoors, so he ___.",
+      "options": [
+       "booked a <b>plane</b> ticket",
+       "kept it in the <b>refrigerator</b>",
+       "were in full <b>bloom</b>",
+       "checked his <b>temperature</b>",
+       "went for a <b>canoe</b> ride"
+      ],
+      "answer": 4
+     }
+    ]
+   },
+   {
+    "title": "Match the two parts to complete each word. Type the whole word.",
+    "items": [
+     {
+      "type": "write",
+      "text": "architec + ___",
+      "answers": [
+       "architecture",
+       "ture"
+      ],
+      "bank": [
+       "rn",
+       "per",
+       "come",
+       "ature",
+       "ture"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "mode + ___",
+      "answers": [
+       "modern",
+       "rn"
+      ],
+      "bank": [
+       "rn",
+       "per",
+       "come",
+       "ature",
+       "ture"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "up + ___",
+      "answers": [
+       "upper",
+       "per"
+      ],
+      "bank": [
+       "rn",
+       "per",
+       "come",
+       "ature",
+       "ture"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "wel + ___",
+      "answers": [
+       "welcome",
+       "come"
+      ],
+      "bank": [
+       "rn",
+       "per",
+       "come",
+       "ature",
+       "ture"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "temper + ___",
+      "answers": [
+       "temperature",
+       "ature"
+      ],
+      "bank": [
+       "rn",
+       "per",
+       "come",
+       "ature",
+       "ture"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "12": {
+  "unit": 12,
+  "sections": [
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>anticipate</b>",
+      "options": [
+       "to win",
+       "to wait for",
+       "to move apart in pieces",
+       "to go everywhere"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>kit</b>",
+      "options": [
+       "something that makes you sick",
+       "set of things needed to do something",
+       "a round container",
+       "to disappear in liquid"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>steel</b>",
+      "options": [
+       "a large bar",
+       "a small towel",
+       "shiny metal",
+       "a smell"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>contrary</b>",
+      "options": [
+       "careful",
+       "not fancy",
+       "fast",
+       "opposite"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>toss</b>",
+      "options": [
+       "to throw",
+       "small amount",
+       "to be careful",
+       "to lock down"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>triumph</b>",
+      "options": [
+       "to win",
+       "a round container",
+       "to lock something in place",
+       "careful"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>scatter</b>",
+      "options": [
+       "something that makes you sick",
+       "metal",
+       "to expect something",
+       "to go in many places"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>casual</b>",
+      "options": [
+       "a large bar",
+       "the opposite",
+       "relaxed or simple",
+       "smoke"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>rag</b>",
+      "options": [
+       "careful",
+       "a small towel",
+       "on purpose",
+       "to disappear in water"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>beam</b>",
+      "options": [
+       "to throw",
+       "small amount",
+       "to smell",
+       "a heavy metal bar"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a round container</b>",
+      "options": [
+       "scent",
+       "kit",
+       "beam",
+       "barrel"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>on purpose</b>",
+      "options": [
+       "deliberate",
+       "casual",
+       "swift",
+       "contrary"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>something that makes you sick</b>",
+      "options": [
+       "puff",
+       "rag",
+       "germ",
+       "triumph"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to lock something in place</b>",
+      "options": [
+       "anticipate",
+       "fasten",
+       "scatter",
+       "explode"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to mix in a liquid and disappear</b>",
+      "options": [
+       "caution",
+       "toss",
+       "dissolve",
+       "steel"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "When the house burned, <u>a large heavy bar</u> fell from the ceiling.",
+      "answers": [
+       "beam",
+       "a beam"
+      ],
+      "hint": "b… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Joshua smiled in <u>great emotion and feeling</u> after he got a good grade on his science test.",
+      "answers": [
+       "passion"
+      ],
+      "hint": "p… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She walked on the ice with <u>care</u> so she wouldn't fall.",
+      "answers": [
+       "caution"
+      ],
+      "hint": "c… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "It was scary when the car <u>suddenly moved apart in pieces</u>, but luckily no one was hurt.",
+      "answers": [
+       "exploded"
+      ],
+      "hint": "e… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I used a <u>small towel from the sink</u> to clean up the milk I spilled.",
+      "answers": [
+       "rag"
+      ],
+      "hint": "r… (3 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The basketball player was <u>fast</u> and stole the ball.",
+      "answers": [
+       "swift"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "You can wear <u>relaxed and simple</u> clothes to school.",
+      "answers": [
+       "casual"
+      ],
+      "hint": "c… (6 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "13": {
+  "unit": 13,
+  "sections": [
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "We cannot begin our ___ because there are too many passengers on the small …….",
+      "answers": [
+       "voyage"
+      ],
+      "bank": [
+       "voyage",
+       "vessel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We cannot begin our …… because there are too many passengers on the small ___.",
+      "answers": [
+       "vessel"
+      ],
+      "bank": [
+       "voyage",
+       "vessel"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ship entered the ___, and boxes of supplies were put …….",
+      "answers": [
+       "port"
+      ],
+      "bank": [
+       "aboard",
+       "port"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ship entered the ……, and boxes of supplies were put ___.",
+      "answers": [
+       "aboard"
+      ],
+      "bank": [
+       "aboard",
+       "port"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The criminal's shirt was soaked with ___ because he had been running from the …….",
+      "answers": [
+       "sweat"
+      ],
+      "bank": [
+       "sheriff",
+       "sweat"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The criminal's shirt was soaked with …… because he had been running from the ___.",
+      "answers": [
+       "sheriff"
+      ],
+      "bank": [
+       "sheriff",
+       "sweat"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ flew his private jet across the world to visit a new …… that was said to bring people luck.",
+      "answers": [
+       "millionaire"
+      ],
+      "bank": [
+       "millionaire",
+       "fountain"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… flew his private jet across the world to visit a new ___ that was said to bring people luck.",
+      "answers": [
+       "fountain"
+      ],
+      "bank": [
+       "millionaire",
+       "fountain"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Criminals ___ a prison, and the guards …… the rules.",
+      "answers": [
+       "inhabit"
+      ],
+      "bank": [
+       "enforce",
+       "inhabit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Criminals …… a prison, and the guards ___ the rules.",
+      "answers": [
+       "enforce"
+      ],
+      "bank": [
+       "enforce",
+       "inhabit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The criminal pulled the ___ of the gun, but it had no …….",
+      "answers": [
+       "trigger"
+      ],
+      "bank": [
+       "bullets",
+       "trigger"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The criminal pulled the …… of the gun, but it had no ___.",
+      "answers": [
+       "bullets"
+      ],
+      "bank": [
+       "bullets",
+       "trigger"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "To ___ the new soldiers, the officer had them …… together for an hour.",
+      "answers": [
+       "unify"
+      ],
+      "bank": [
+       "unify",
+       "march"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "To …… the new soldiers, the officer had them ___ together for an hour.",
+      "answers": [
+       "march"
+      ],
+      "bank": [
+       "unify",
+       "march"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I'm going to ___ my friends when I show up to the costume party dressed as a …….",
+      "answers": [
+       "startle"
+      ],
+      "bank": [
+       "startle",
+       "devil"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I'm going to …… my friends when I show up to the costume party dressed as a ___.",
+      "answers": [
+       "devil"
+      ],
+      "bank": [
+       "startle",
+       "devil"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy will be quite ___ if you let his kite …… away.",
+      "answers": [
+       "bitter"
+      ],
+      "bank": [
+       "bitter",
+       "drift"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy will be quite …… if you let his kite ___ away.",
+      "answers": [
+       "drift"
+      ],
+      "bank": [
+       "bitter",
+       "drift"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I will go on a <u>long journey</u> to Japan this spring.",
+      "answers": [
+       "voyage"
+      ],
+      "hint": "v… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I was <u>on</u> a plane headed to South America.",
+      "answers": [
+       "aboard"
+      ],
+      "hint": "a… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>part of a gun that you pull to make it fire</u> broke off the old gun.",
+      "answers": [
+       "trigger"
+      ],
+      "hint": "t… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>police officer in charge of a large area</u> arrested the criminal who robbed the bank.",
+      "answers": [
+       "sheriff"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "There is a beautiful <u>water source</u> at the shopping mall.",
+      "answers": [
+       "fountain"
+      ],
+      "hint": "f… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "My brother likes to hide in the closet and <u>suddenly scare</u> me.",
+      "answers": [
+       "startle"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The president wants to <u>bring together</u> the people of her country.",
+      "answers": [
+       "unify"
+      ],
+      "hint": "u… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "We sailed the boat into the <u>area where the boats are supposed to land</u>.",
+      "answers": [
+       "port"
+      ],
+      "hint": "p… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I hope a bear doesn't <u>live in</u> this cave!",
+      "answers": [
+       "inhabit"
+      ],
+      "hint": "i… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>evil spirit</u> made me commit the horrible crime.",
+      "answers": [
+       "devil"
+      ],
+      "hint": "d… (5 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Which of the following can afford very expensive things?",
+      "options": [
+       "A sheriff",
+       "A trigger",
+       "A millionaire",
+       "A devil"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "How do people feel when they are upset about a situation?",
+      "options": [
+       "Bitter",
+       "Aboard",
+       "Startled",
+       "Unified"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Where can many sailors be found?",
+      "options": [
+       "With a bullet",
+       "On a vessel",
+       "In a fountain",
+       "In a sweat"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "14": {
+  "unit": 14,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>hardworking</b>",
+      "options": [
+       "diligent",
+       "massive",
+       "horrible",
+       "impolite"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to lose control because of stress</b>",
+      "options": [
+       "bleed",
+       "kneel",
+       "panic",
+       "bond"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a person learning a job</b>",
+      "options": [
+       "emperor",
+       "apprentice",
+       "chef",
+       "thread"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>someone in control of a large area of land</b>",
+      "options": [
+       "priority",
+       "luxury",
+       "assure",
+       "emperor"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to angrily tell people that they did something wrong</b>",
+      "options": [
+       "scold",
+       "bandage",
+       "crown",
+       "robe"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The king wore a <u>large, golden hat</u>.",
+      "answers": [
+       "crown",
+       "a crown"
+      ],
+      "hint": "c… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Joan is a <u>person who gets paid to cook in a restaurant</u>.",
+      "answers": [
+       "chef"
+      ],
+      "hint": "c… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "George started to <u>lose blood</u> when he cut his finger.",
+      "answers": [
+       "bleed"
+      ],
+      "hint": "b… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The book was so <u>bad</u> that I couldn't read the whole thing.",
+      "answers": [
+       "horrible"
+      ],
+      "hint": "h… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "It is <u>rude</u> to walk away when someone is talking to you.",
+      "answers": [
+       "impolite"
+      ],
+      "hint": "i… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Everyone is supposed to <u>get down on one knee</u> when the king walks past.",
+      "answers": [
+       "kneel"
+      ],
+      "hint": "k… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Her new boat is <u>very big</u>. Twenty people can ride on it.",
+      "answers": [
+       "massive"
+      ],
+      "hint": "m… (7 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Why would someone need a bandage?",
+      "options": [
+       "They have overeaten.",
+       "They have hurt themselves.",
+       "They are sweaty.",
+       "They are sleepy."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "If someone panics, what might they do?",
+      "options": [
+       "Remain calm",
+       "Begin telling jokes",
+       "Take a quick nap to save energy",
+       "Scream and lose control"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Where would you probably not see someone wearing a robe?",
+      "options": [
+       "At the office",
+       "In a hospital",
+       "At home",
+       "In a king and queen's castle"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What is a good way to bond with a person?",
+      "options": [
+       "Find something you both like",
+       "Argue often",
+       "Tell rumors about that person",
+       "Fight with that person"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Which answer below would not be considered an important priority?",
+      "options": [
+       "Paying your bills",
+       "Having at least three meals a day",
+       "Drinking plenty of liquids",
+       "Having ice cream"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following best describes an apprentice?",
+      "options": [
+       "An experienced chef",
+       "A woman learning to drive",
+       "A married man",
+       "A girl learning a new job"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What will usually happen if someone is diligent?",
+      "options": [
+       "Success",
+       "Sadness",
+       "Failure",
+       "Laughter"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If you kneel, what does that make you become?",
+      "options": [
+       "Taller",
+       "Older",
+       "Shorter",
+       "Younger"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "If you are assuring someone of something, what are you doing?",
+      "options": [
+       "Making them feel less worried",
+       "Relieving a high fever",
+       "Dreaming with them",
+       "Playing with them"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Besides a departure time, airplane tickets will also have what other kind of time?",
+      "options": [
+       "A fun time",
+       "A sleep time",
+       "A movie time",
+       "An arrival time"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
+ },
+ "15": {
+  "unit": 15,
+  "sections": [
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "theft",
+       "nut",
+       "cereal",
+       "routine"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "roast",
+       "pharaoh",
+       "stove",
+       "pardon"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "assembly",
+       "affair",
+       "bless",
+       "nut"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "exploit",
+       "famine",
+       "merry",
+       "cheerful"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "scheme",
+       "slim",
+       "ripe",
+       "harvest"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The Sun has a larger <u>length across its center</u> than the Earth.",
+      "answers": [
+       "diameter"
+      ],
+      "hint": "d… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>criminal act of taking something</u> stunned all of the students.",
+      "answers": [
+       "theft"
+      ],
+      "hint": "t… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Her <u>new plan</u> may just solve our year-long problem.",
+      "answers": [
+       "scheme"
+      ],
+      "hint": "s… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The woman wanted the religious man to <u>ask God for help</u> for her.",
+      "answers": [
+       "bless"
+      ],
+      "hint": "b… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "During the <u>long time with no food</u>, her family had to move to the city.",
+      "answers": [
+       "famine"
+      ],
+      "hint": "f… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The oil company <u>used for greedy reasons</u> the resources of the poor country.",
+      "answers": [
+       "exploited"
+      ],
+      "hint": "e… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Since he is very <u>skinny</u>, most of his clothes don't fit him very well.",
+      "answers": [
+       "slim"
+      ],
+      "hint": "s… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "My <u>thing that I do every day</u> consists of going to work, the health club, and finally home.",
+      "answers": [
+       "routine"
+      ],
+      "hint": "r… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "<u>Don't be angry about this question</u>, but do you know where the library is?",
+      "answers": [
+       "pardon me",
+       "pardon"
+      ],
+      "hint": "p… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "In history class, the students learned about the <u>kings of ancient Egypt</u>.",
+      "answers": [
+       "pharaohs",
+       "pharaoh"
+      ],
+      "hint": "p… (8 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "After picking the ___ fruit, the cook …… it in the oven.",
+      "answers": [
+       "ripe"
+      ],
+      "bank": [
+       "ripe",
+       "roasted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After picking the …… fruit, the cook ___ it in the oven.",
+      "answers": [
+       "roasted"
+      ],
+      "bank": [
+       "ripe",
+       "roasted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy didn't hear what the police said, so he said, \"___ me. Did they say that there had been a …… in his home?\"",
+      "answers": [
+       "pardon"
+      ],
+      "bank": [
+       "pardon",
+       "theft"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The boy didn't hear what the police said, so he said, \"…… me. Did they say that there had been a ___ in his home?\"",
+      "answers": [
+       "theft"
+      ],
+      "bank": [
+       "pardon",
+       "theft"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "During the ___, only the …… had enough food to eat.",
+      "answers": [
+       "famine"
+      ],
+      "bank": [
+       "famine",
+       "pharaoh"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "During the ……, only the ___ had enough food to eat.",
+      "answers": [
+       "pharaoh"
+      ],
+      "bank": [
+       "famine",
+       "pharaoh"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He wasn't allowed to use the ___, so he made himself a bowl of …… instead of cooking.",
+      "answers": [
+       "stove"
+      ],
+      "bank": [
+       "cereal",
+       "stove"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He wasn't allowed to use the ……, so he made himself a bowl of ___ instead of cooking.",
+      "answers": [
+       "cereal"
+      ],
+      "bank": [
+       "cereal",
+       "stove"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After eating much of the food from the ___, she was no longer very …….",
+      "answers": [
+       "harvest"
+      ],
+      "bank": [
+       "slim",
+       "harvest"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After eating much of the food from the ……, she was no longer very ___.",
+      "answers": [
+       "slim"
+      ],
+      "bank": [
+       "slim",
+       "harvest"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You can tell the size of the food inside a ___ if you measure the …… of its shell.",
+      "answers": [
+       "nut"
+      ],
+      "bank": [
+       "diameter",
+       "nut"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You can tell the size of the food inside a …… if you measure the ___ of its shell.",
+      "answers": [
+       "diameter"
+      ],
+      "bank": [
+       "diameter",
+       "nut"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The party was such a happy ___; everyone seemed so …….",
+      "answers": [
+       "affair"
+      ],
+      "bank": [
+       "affair",
+       "merry"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The party was such a happy ……; everyone seemed so ___.",
+      "answers": [
+       "merry"
+      ],
+      "bank": [
+       "affair",
+       "merry"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her daily ___ included visiting her grandmother and asking God to …… her so she would stay healthy.",
+      "answers": [
+       "routine"
+      ],
+      "bank": [
+       "routine",
+       "bless"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her daily …… included visiting her grandmother and asking God to ___ her so she would stay healthy.",
+      "answers": [
+       "bless"
+      ],
+      "bank": [
+       "routine",
+       "bless"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The king had a plan to ___ the people, but the people held an …… to stop him.",
+      "answers": [
+       "exploit"
+      ],
+      "bank": [
+       "assembly",
+       "exploit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The king had a plan to …… the people, but the people held an ___ to stop him.",
+      "answers": [
+       "assembly"
+      ],
+      "bank": [
+       "assembly",
+       "exploit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She was ___ because everything about her …… had worked.",
+      "answers": [
+       "cheerful"
+      ],
+      "bank": [
+       "cheerful",
+       "scheme"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She was …… because everything about her ___ had worked.",
+      "answers": [
+       "scheme"
+      ],
+      "bank": [
+       "cheerful",
+       "scheme"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "16": {
+  "unit": 16,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>the condition of being away from other people</b>",
+      "options": [
+       "presume",
+       "privacy",
+       "slice",
+       "jury"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to say something nice to someone</b>",
+      "options": [
+       "compliment",
+       "sensible",
+       "hinder",
+       "swell"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>an object with medicine inside</b>",
+      "options": [
+       "straw",
+       "pill",
+       "aptitude",
+       "adolescent"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>fairness to others</b>",
+      "options": [
+       "sorrow",
+       "justice",
+       "liberty",
+       "punishment"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a store that sells medicine</b>",
+      "options": [
+       "pharmacy",
+       "compliment",
+       "literary",
+       "justice"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "What is a group of people that decides whether someone is guilty or not?",
+      "options": [
+       "A jury",
+       "A punishment",
+       "A pill",
+       "An adolescent"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If you are going to someone's wedding, what will others presume?",
+      "options": [
+       "That you are out for justice",
+       "That you know the couple",
+       "That you are tidy",
+       "That you work in a pharmacy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "If you are naturally skilled at something, what do you have?",
+      "options": [
+       "Aptitude",
+       "Swell",
+       "Privacy",
+       "Hinder"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "Which word describes a person who reads a lot of books?",
+      "options": [
+       "Literary",
+       "Liberty",
+       "Pill",
+       "Journalism"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What kind of person exercises regularly?",
+      "options": [
+       "One who values privacy",
+       "A sensible person",
+       "One who likes to give compliments",
+       "A person who enjoys a slice of pizza"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The teacher preferred working with children instead of <u>teenagers</u>.",
+      "answers": [
+       "adolescents"
+      ],
+      "hint": "a… (11 letters)"
+     },
+     {
+      "type": "write",
+      "text": "It was hard for the students not to feel <u>sadness or regret</u> at the end of the school year.",
+      "answers": [
+       "sorrow"
+      ],
+      "hint": "s… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The newspaper was known for its excellent <u>work in writing news stories</u>.",
+      "answers": [
+       "journalism"
+      ],
+      "hint": "j… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The pregnant woman's stomach started to <u>grow larger and rounder</u>.",
+      "answers": [
+       "swell"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The wall <u>stopped</u> his ability to see what was on the other side.",
+      "answers": [
+       "hindered"
+      ],
+      "hint": "h… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Henry's <u>sentence for doing wrong</u> was to spend two years in prison.",
+      "answers": [
+       "punishment"
+      ],
+      "hint": "p… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Everybody in the group received three <u>pieces or portions</u> of pizza each.",
+      "answers": [
+       "slices"
+      ],
+      "hint": "s… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I asked my father if we had any <u>long tubes for drinking liquid</u>.",
+      "answers": [
+       "straws"
+      ],
+      "hint": "s… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The children enjoyed their <u>freedom</u> on the playground after school.",
+      "answers": [
+       "liberty"
+      ],
+      "hint": "l… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The doctor's office was <u>clean and orderly</u>.",
+      "answers": [
+       "tidy"
+      ],
+      "hint": "t… (4 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "17": {
+  "unit": 17,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "Which of the following show that something is not important?",
+      "options": [
+       "Superstition",
+       "Dismiss",
+       "Vibrate",
+       "Miserable"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What is the power that causes things to happen?",
+      "options": [
+       "Affection",
+       "To originate",
+       "To wander",
+       "Fate"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What is the hot liquid from a volcano called?",
+      "options": [
+       "Shallow",
+       "Ash",
+       "Slope",
+       "Lava"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What is something that volcanos do?",
+      "options": [
+       "Fate",
+       "Erupt",
+       "Remainder",
+       "Sympathy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What is it called to have belief in something magical?",
+      "options": [
+       "Superstition",
+       "Vibrate",
+       "Agency",
+       "Confine"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Manny found a job with a local news <u>company that deals with other businesses</u>.",
+      "answers": [
+       "agency"
+      ],
+      "hint": "a… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The river in front of her house is <u>not deep</u>.",
+      "answers": [
+       "shallow"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I don't like to <u>keep my dog in one place</u>; I want him to run around.",
+      "answers": [
+       "confine"
+      ],
+      "hint": "c… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The house burned down, and there was only <u>grey powder</u> left.",
+      "answers": [
+       "ash"
+      ],
+      "hint": "a… (3 letters)"
+     },
+     {
+      "type": "write",
+      "text": "My plan to become a farmer <u>started</u> when I was a child.",
+      "answers": [
+       "originated"
+      ],
+      "hint": "o… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "He has <u>a feeling of love</u> for his grandfather.",
+      "answers": [
+       "affection"
+      ],
+      "hint": "a… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The people left the town when the ground started <u>shaking</u>.",
+      "answers": [
+       "vibrating"
+      ],
+      "hint": "v… (9 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The ___ …… in Europe and was brought to North America.",
+      "answers": [
+       "superstition"
+      ],
+      "bank": [
+       "originated",
+       "superstition"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… ___ in Europe and was brought to North America.",
+      "answers": [
+       "originated"
+      ],
+      "bank": [
+       "originated",
+       "superstition"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ quickly …… his idea as being too unrealistic to be of any use.",
+      "answers": [
+       "agency"
+      ],
+      "bank": [
+       "agency",
+       "dismissed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… quickly ___ his idea as being too unrealistic to be of any use.",
+      "answers": [
+       "dismissed"
+      ],
+      "bank": [
+       "agency",
+       "dismissed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Their house is built on a ___. There is great concern that …… from a nearby volcano will easily destroy the house.",
+      "answers": [
+       "slope"
+      ],
+      "bank": [
+       "slope",
+       "lava"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Their house is built on a ……. There is great concern that ___ from a nearby volcano will easily destroy the house.",
+      "answers": [
+       "lava"
+      ],
+      "bank": [
+       "slope",
+       "lava"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When he learned of his ___, he was frightened. It made his entire body …… uncontrollably.",
+      "answers": [
+       "fate"
+      ],
+      "bank": [
+       "vibrated",
+       "fate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When he learned of his ……, he was frightened. It made his entire body ___ uncontrollably.",
+      "answers": [
+       "vibrate",
+       "vibrated"
+      ],
+      "bank": [
+       "vibrated",
+       "fate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Please ___ your …… to someone who really needs it.",
+      "answers": [
+       "confine"
+      ],
+      "bank": [
+       "sympathy",
+       "confine"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Please …… your ___ to someone who really needs it.",
+      "answers": [
+       "sympathy"
+      ],
+      "bank": [
+       "sympathy",
+       "confine"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A gray cloud of ___ …… from the tailpipe of the car that had not been started in three years.",
+      "answers": [
+       "ash"
+      ],
+      "bank": [
+       "ash",
+       "erupted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A gray cloud of …… ___ from the tailpipe of the car that had not been started in three years.",
+      "answers": [
+       "erupted"
+      ],
+      "bank": [
+       "ash",
+       "erupted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I felt ___ all evening. Perhaps I caught a virus when I had to …… the missing sheep in the heavy rainstorm.",
+      "answers": [
+       "miserable"
+      ],
+      "bank": [
+       "retrieve",
+       "miserable"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I felt …… all evening. Perhaps I caught a virus when I had to ___ the missing sheep in the heavy rainstorm.",
+      "answers": [
+       "retrieve"
+      ],
+      "bank": [
+       "retrieve",
+       "miserable"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have great ___ for those who do exciting things. When I was young, I would often …… the countryside just for fun.",
+      "answers": [
+       "affection"
+      ],
+      "bank": [
+       "wander",
+       "affection"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I have great …… for those who do exciting things. When I was young, I would often ___ the countryside just for fun.",
+      "answers": [
+       "wander"
+      ],
+      "bank": [
+       "wander",
+       "affection"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We sent the youngsters home while the ___ of the group crossed the …… but fast-moving stream.",
+      "answers": [
+       "remainder"
+      ],
+      "bank": [
+       "remainder",
+       "shallow"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We sent the youngsters home while the …… of the group crossed the ___ but fast-moving stream.",
+      "answers": [
+       "shallow"
+      ],
+      "bank": [
+       "remainder",
+       "shallow"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was difficult, but we managed to ___ our way through the wilderness on a trip that …… five days.",
+      "answers": [
+       "navigate"
+      ],
+      "bank": [
+       "spanned",
+       "navigate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was difficult, but we managed to …… our way through the wilderness on a trip that ___ five days.",
+      "answers": [
+       "spanned"
+      ],
+      "bank": [
+       "spanned",
+       "navigate"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "18": {
+  "unit": 18,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to give up control</b>",
+      "options": [
+       "boom",
+       "blaze",
+       "yield",
+       "withdraw"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to make a loud, deep sound</b>",
+      "options": [
+       "boom",
+       "spear",
+       "retreat",
+       "blaze"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the highest point</b>",
+      "options": [
+       "knight",
+       "retreat",
+       "steep",
+       "summit"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a flat wall of rock</b>",
+      "options": [
+       "lightning",
+       "cliff",
+       "armor",
+       "withdraw"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>someone who disagrees with those in charge</b>",
+      "options": [
+       "thunder",
+       "invasion",
+       "rebel",
+       "troop"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>flame</b>",
+      "options": [
+       "a small piece of fire",
+       "the total amount",
+       "a long stick",
+       "a loud sound"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>spear</b>",
+      "options": [
+       "metal worn to protect",
+       "a brave soldier",
+       "a sharp weapon",
+       "to give up control"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>withdraw</b>",
+      "options": [
+       "to leave a place",
+       "a group of soldiers",
+       "to burn brightly",
+       "to stab with a point"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>lightning</b>",
+      "options": [
+       "a mountain",
+       "to run away",
+       "a high flat rock",
+       "light seen in a storm"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>knight</b>",
+      "options": [
+       "a king",
+       "a skilled soldier",
+       "a strange event",
+       "a group attack"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "withdraw",
+       "armor",
+       "steep",
+       "retreat"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "blaze",
+       "flame",
+       "summit",
+       "independence"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "cliff",
+       "spear",
+       "rebel",
+       "revolution"
+      ],
+      "answer": [
+       2,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "yield",
+       "knight",
+       "warrior",
+       "boom"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "thunder",
+       "troop",
+       "lightning",
+       "steep"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Miguel did not want to <u>give up control of</u> his managerial powers.",
+      "answers": [
+       "yield"
+      ],
+      "hint": "y… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "With his <u>long pointed stick with a blade at the end</u>, he was able to defend himself.",
+      "answers": [
+       "spear"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "During the storm, we heard <u>loud noises</u>.",
+      "answers": [
+       "thunder",
+       "booms"
+      ],
+      "hint": "t… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The army <u>was beaten, so it ran away</u> to a safe place.",
+      "answers": [
+       "retreated"
+      ],
+      "hint": "r… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>soldiers who fought in groups during the battle</u> were exhausted after the conflict.",
+      "answers": [
+       "troops"
+      ],
+      "hint": "t… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>metal we wore to protect our body</u> was heavy and hot during the summer.",
+      "answers": [
+       "armor",
+       "armour"
+      ],
+      "hint": "a… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "We walked carefully down the <u>sharp angle of the</u> mountain.",
+      "answers": [
+       "steep"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "A feeling of <u>being free</u> came over all the people after the election of the new prime minister.",
+      "answers": [
+       "independence"
+      ],
+      "hint": "i… (12 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The soldiers managed to hold off the <u>attack from another group</u>.",
+      "answers": [
+       "invasion"
+      ],
+      "hint": "i… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "We heard a <u>loud sound</u> when the hammer hit the brick wall.",
+      "answers": [
+       "boom"
+      ],
+      "hint": "b… (4 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "19": {
+  "unit": 19,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>having nothing inside</b>",
+      "options": [
+       "supper",
+       "shame",
+       "empty",
+       "mist"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a part of a flower</b>",
+      "options": [
+       "horror",
+       "mist",
+       "bench",
+       "stem"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>soft and easy to chew</b>",
+      "options": [
+       "tender",
+       "retreat",
+       "steep",
+       "summit"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a feeling of being afraid</b>",
+      "options": [
+       "incident",
+       "pregnant",
+       "horror",
+       "spare"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to breathe out loudly</b>",
+      "options": [
+       "sigh",
+       "daisy",
+       "shame",
+       "orphan"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>bench</b>",
+      "options": [
+       "quiet",
+       "a seat",
+       "no parents",
+       "a meal"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>plot</b>",
+      "options": [
+       "to plan",
+       "a flower",
+       "to hurt",
+       "soft"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>supper</b>",
+      "options": [
+       "a hard situation",
+       "to breathe",
+       "a meal",
+       "a flower part"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>dispute</b>",
+      "options": [
+       "an argument",
+       "a shock",
+       "a flat rock",
+       "a baby"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>incident</b>",
+      "options": [
+       "water",
+       "to feel bad",
+       "extra",
+       "a bad event"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "She went to the lawn and cut a ___ from the garden. It smelled good and was covered in …….",
+      "answers": [
+       "daisy"
+      ],
+      "bank": [
+       "mist",
+       "daisy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She went to the lawn and cut a …… from the garden. It smelled good and was covered in ___.",
+      "answers": [
+       "mist"
+      ],
+      "bank": [
+       "mist",
+       "daisy"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The couple had a heated ___ in the parking lot. Thankfully, it was ……, so no one could witness it.",
+      "answers": [
+       "dispute"
+      ],
+      "bank": [
+       "dispute",
+       "empty"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The couple had a heated …… in the parking lot. Thankfully, it was ___, so no one could witness it.",
+      "answers": [
+       "empty"
+      ],
+      "bank": [
+       "dispute",
+       "empty"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of the car accident made him too scared to drive. It wasn't until three years after the …… that he got into a car again.",
+      "answers": [
+       "horror"
+      ],
+      "bank": [
+       "incident",
+       "horror"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… of the car accident made him too scared to drive. It wasn't until three years after the ___ that he got into a car again.",
+      "answers": [
+       "incident"
+      ],
+      "bank": [
+       "incident",
+       "horror"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ woman couldn't go to work anymore, so she had a lot of time to …… for her hobbies.",
+      "answers": [
+       "pregnant"
+      ],
+      "bank": [
+       "pregnant",
+       "spare"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… woman couldn't go to work anymore, so she had a lot of time to ___ for her hobbies.",
+      "answers": [
+       "spare"
+      ],
+      "bank": [
+       "pregnant",
+       "spare"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He wasn't usually a person who tried to get ___. However, when he learned that his classmates had …… against him, he changed his position.",
+      "answers": [
+       "revenge"
+      ],
+      "bank": [
+       "revenge",
+       "plotted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He wasn't usually a person who tried to get ……. However, when he learned that his classmates had ___ against him, he changed his position.",
+      "answers": [
+       "plotted"
+      ],
+      "bank": [
+       "revenge",
+       "plotted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A dog got into the garden and ate all the flowers, leaving behind only the ___. When the owner found out, he felt …….",
+      "answers": [
+       "stems"
+      ],
+      "bank": [
+       "stems",
+       "rage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A dog got into the garden and ate all the flowers, leaving behind only the ……. When the owner found out, he felt ___.",
+      "answers": [
+       "rage"
+      ],
+      "bank": [
+       "stems",
+       "rage"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ didn't have anybody to take care of him. He often had to …… into empty houses during the winter just to keep warm.",
+      "answers": [
+       "orphan"
+      ],
+      "bank": [
+       "sneak",
+       "orphan"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… didn't have anybody to take care of him. He often had to ___ into empty houses during the winter just to keep warm.",
+      "answers": [
+       "sneak"
+      ],
+      "bank": [
+       "sneak",
+       "orphan"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "20": {
+  "unit": 20,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>a part of one's personality</b>",
+      "options": [
+       "trait",
+       "profound",
+       "necessity",
+       "cub"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to press together</b>",
+      "options": [
+       "vital",
+       "squeeze",
+       "terrific",
+       "trait"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to jump a long distance</b>",
+      "options": [
+       "squeeze",
+       "seize",
+       "howl",
+       "leap"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>frozen rain</b>",
+      "options": [
+       "hail",
+       "dissatisfied",
+       "outcome",
+       "dawn"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>the condition of having few or no problems</b>",
+      "options": [
+       "dawn",
+       "beneath",
+       "ease",
+       "pile"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The princess looked <u>beautiful and grand</u> in her new dress.",
+      "answers": [
+       "magnificent"
+      ],
+      "hint": "m… (11 letters)"
+     },
+     {
+      "type": "write",
+      "text": "It is a <u>needed thing</u> to hold your breath when swimming under water.",
+      "answers": [
+       "necessity"
+      ],
+      "hint": "n… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The runner was pleased with the <u>end</u> of the race.",
+      "answers": [
+       "outcome"
+      ],
+      "hint": "o… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The answer to this problem is <u>easy to understand</u>.",
+      "answers": [
+       "evident"
+      ],
+      "hint": "e… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "My father will be <u>unhappy</u> if I do not clean my bedroom.",
+      "answers": [
+       "dissatisfied"
+      ],
+      "hint": "d… (12 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The police <u>grab</u> criminals that try to run away.",
+      "answers": [
+       "seize"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The early news program comes on TV at <u>the time the sun rises</u>.",
+      "answers": [
+       "dawn"
+      ],
+      "hint": "d… (4 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "If you complete a task with no problem, then it was done with what?",
+      "options": [
+       "Necessity",
+       "Dawn",
+       "Ease",
+       "Leap"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Which of the following is the one that a police officer would seize?",
+      "options": [
+       "A mechanic",
+       "A criminal",
+       "A cold",
+       "A teacher"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "How would you describe something magnificent?",
+      "options": [
+       "Very lovely",
+       "Small and dirty",
+       "Having a bad smell",
+       "Extremely smart"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "A leap is most similar to which of the following?",
+      "options": [
+       "Sprint",
+       "Jump",
+       "Squat",
+       "Climb"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "Which of these would be considered profound?",
+      "options": [
+       "A puddle on the ground",
+       "A blank sheet of paper",
+       "New shoes",
+       "A great idea"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What could squeezing someone mean?",
+      "options": [
+       "You like that person.",
+       "You are hungry.",
+       "You are very tired.",
+       "You want to go home."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If you are beneath your friend, then where is he?",
+      "options": [
+       "He's above me.",
+       "He's below me.",
+       "He's beside me.",
+       "He's nowhere to be found."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What kind of animal will usually howl?",
+      "options": [
+       "A duck",
+       "A parrot",
+       "An ostrich",
+       "A wolf"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which is the least vital for human survival?",
+      "options": [
+       "Food",
+       "Water",
+       "A heart",
+       "Money"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What is something that would make you feel terrific?",
+      "options": [
+       "Making a friend happy",
+       "Being late for class",
+       "Pushing someone down",
+       "Breaking your finger"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ "21": {
+  "unit": 21,
+  "sections": [
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "I don't like cigarette smoke, so when my father said he would stop smoking, ___.",
+      "options": [
+       "I was upset",
+       "I was happy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "The extensive report ___.",
+      "options": [
+       "gave a lot of additional information",
+       "was written very quickly"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The male population of that village is higher, so there are ___.",
+      "options": [
+       "more men than women",
+       "more women than men"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "He did not want the dog to attack anyone, so he ___.",
+      "options": [
+       "let the dog roam free",
+       "kept it locked up inside"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "She measured her ingredients perfectly; therefore, ___.",
+      "options": [
+       "the final result was excellent",
+       "she was able to sleep"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "You need ___ to bake a cake.",
+      "answers": [
+       "sugar"
+      ],
+      "bank": [
+       "sugar",
+       "population"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The city's ___ is decreasing.",
+      "answers": [
+       "population"
+      ],
+      "bank": [
+       "sugar",
+       "population"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My aunt is a ___.",
+      "answers": [
+       "female"
+      ],
+      "bank": [
+       "female",
+       "male"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My grandfather is a ___.",
+      "answers": [
+       "male"
+      ],
+      "bank": [
+       "female",
+       "male"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ is easy to solve.",
+      "answers": [
+       "code"
+      ],
+      "bank": [
+       "code",
+       "cure"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "There is no ___ for cancer yet.",
+      "answers": [
+       "cure"
+      ],
+      "bank": [
+       "code",
+       "cure"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He was bleeding, and ___, he was in pain.",
+      "answers": [
+       "furthermore"
+      ],
+      "bank": [
+       "furthermore",
+       "cancerous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The cyst was found not to be ___.",
+      "answers": [
+       "cancerous"
+      ],
+      "bank": [
+       "furthermore",
+       "cancerous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The wild dog wanted to ___ my cat.",
+      "answers": [
+       "attack"
+      ],
+      "bank": [
+       "attack",
+       "inherit"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You will ___ the family fortune.",
+      "answers": [
+       "inherit"
+      ],
+      "bank": [
+       "attack",
+       "inherit"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "A baby can get milk from its mother's ___.",
+      "answers": [
+       "breast"
+      ],
+      "bank": [
+       "result",
+       "code",
+       "female",
+       "link",
+       "breast"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "DNA carries a special kind of ___.",
+      "answers": [
+       "code"
+      ],
+      "bank": [
+       "result",
+       "code",
+       "female",
+       "link",
+       "breast"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A father is male, and a mother is ___.",
+      "answers": [
+       "female"
+      ],
+      "bank": [
+       "result",
+       "code",
+       "female",
+       "link",
+       "breast"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "There is a ___ between smoking and lung cancer.",
+      "answers": [
+       "link"
+      ],
+      "bank": [
+       "result",
+       "code",
+       "female",
+       "link",
+       "breast"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "As a ___ of adding too much black paint, her picture was too dark.",
+      "answers": [
+       "result"
+      ],
+      "bank": [
+       "result",
+       "code",
+       "female",
+       "link",
+       "breast"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "22": {
+  "unit": 22,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to have enough room</b>",
+      "options": [
+       "accommodate",
+       "inquire",
+       "tame",
+       "steer"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to change the color of something</b>",
+      "options": [
+       "tempt",
+       "dye",
+       "stripe",
+       "dose"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a category of being either a boy or a girl</b>",
+      "options": [
+       "wipe",
+       "extent",
+       "informal",
+       "gender"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>the title of a newspaper story</b>",
+      "options": [
+       "pose",
+       "headline",
+       "ranch",
+       "inquire"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to pay someone to do something</b>",
+      "options": [
+       "portrait",
+       "commission",
+       "peer",
+       "messenger"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>inquire</b>",
+      "options": [
+       "to pay someone for something",
+       "to ask about something",
+       "to make someone want something",
+       "not wild"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>steer</b>",
+      "options": [
+       "a picture of someone",
+       "to stay in one position",
+       "a traveling show",
+       "to control the direction of a car"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>stripe</b>",
+      "options": [
+       "a line",
+       "a person who carries news",
+       "an amount of medicine",
+       "describes being either a boy or a girl"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>extent</b>",
+      "options": [
+       "to have room for",
+       "how much",
+       "to change color",
+       "a place with many animals"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>coincide</b>",
+      "options": [
+       "to happen at the same time",
+       "not official",
+       "to watch carefully",
+       "the title of a news story"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The patient ___ if the doctor could help his shoulder pain. The doctor gave him a(n) …… of medication that would relieve the pain.",
+      "answers": [
+       "inquired"
+      ],
+      "bank": [
+       "inquired",
+       "dose"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The patient …… if the doctor could help his shoulder pain. The doctor gave him a(n) ___ of medication that would relieve the pain.",
+      "answers": [
+       "dose"
+      ],
+      "bank": [
+       "inquired",
+       "dose"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The photographer ___ through the camera, but the picture didn't seem right. So he asked the people to …… differently.",
+      "answers": [
+       "peered"
+      ],
+      "bank": [
+       "pose",
+       "peered"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The photographer …… through the camera, but the picture didn't seem right. So he asked the people to ___ differently.",
+      "answers": [
+       "pose"
+      ],
+      "bank": [
+       "pose",
+       "peered"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her grandfather gave her a ___ that was painted when he was a boy. Her grandfather's family had …… a famous artist to do it.",
+      "answers": [
+       "portrait"
+      ],
+      "bank": [
+       "portrait",
+       "commissioned"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her grandfather gave her a …… that was painted when he was a boy. Her grandfather's family had ___ a famous artist to do it.",
+      "answers": [
+       "commissioned"
+      ],
+      "bank": [
+       "portrait",
+       "commissioned"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The day of the wedding ___ with an important baseball game. As a result, the hotels couldn't …… the extra guests.",
+      "answers": [
+       "coincided"
+      ],
+      "bank": [
+       "accommodate",
+       "coincided"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The day of the wedding …… with an important baseball game. As a result, the hotels couldn't ___ the extra guests.",
+      "answers": [
+       "accommodate"
+      ],
+      "bank": [
+       "accommodate",
+       "coincided"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The performers at the ___ had clothing that was …… funny colors.",
+      "answers": [
+       "circus"
+      ],
+      "bank": [
+       "circus",
+       "dyed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The performers at the …… had clothing that was ___ funny colors.",
+      "answers": [
+       "dyed"
+      ],
+      "bank": [
+       "circus",
+       "dyed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They didn't understand the ___ of the damage until they saw the …… that said that thousands of people had lost their homes in the storm.",
+      "answers": [
+       "extent"
+      ],
+      "bank": [
+       "headline",
+       "extent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They didn't understand the …… of the damage until they saw the ___ that said that thousands of people had lost their homes in the storm.",
+      "answers": [
+       "headline"
+      ],
+      "bank": [
+       "headline",
+       "extent"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ carried the notes in a bag that had a long green …… on the side.",
+      "answers": [
+       "messenger"
+      ],
+      "bank": [
+       "messenger",
+       "stripe"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… carried the notes in a bag that had a long green ___ on the side.",
+      "answers": [
+       "stripe"
+      ],
+      "bank": [
+       "messenger",
+       "stripe"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The owner of the ___ had a(n) …… meeting with his employees to talk to them about the recent problems.",
+      "answers": [
+       "ranch"
+      ],
+      "bank": [
+       "ranch",
+       "informal"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The owner of the …… had a(n) ___ meeting with his employees to talk to them about the recent problems.",
+      "answers": [
+       "informal"
+      ],
+      "bank": [
+       "ranch",
+       "informal"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I couldn't tell the ___ of the person …… the car because it was dark outside.",
+      "answers": [
+       "gender"
+      ],
+      "bank": [
+       "steering",
+       "gender"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I couldn't tell the …… of the person ___ the car because it was dark outside.",
+      "answers": [
+       "steering"
+      ],
+      "bank": [
+       "steering",
+       "gender"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The trainer ___ the …… tiger with a treat, but the animal remained in his place.",
+      "answers": [
+       "tempted"
+      ],
+      "bank": [
+       "tame",
+       "tempted"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The trainer …… the ___ tiger with a treat, but the animal remained in his place.",
+      "answers": [
+       "tame"
+      ],
+      "bank": [
+       "tame",
+       "tempted"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "23": {
+  "unit": 23,
+  "sections": [
+   {
+    "title": "Circle the answer that best answers the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "If you are exhausted, how do you feel?",
+      "options": [
+       "Very tired",
+       "Happy",
+       "Surprised",
+       "Very worried"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "If someone confesses, what do they do?",
+      "options": [
+       "Go away",
+       "Make up a story",
+       "Tell the truth",
+       "Go back home"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "Who often shaves their faces?",
+      "options": [
+       "Children",
+       "Women",
+       "Babies",
+       "Men"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "Which of the animals below is very fierce?",
+      "options": [
+       "A mouse",
+       "A lion",
+       "A rabbit",
+       "A horse"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What do you need if you want to gamble?",
+      "options": [
+       "A kitchen",
+       "Money",
+       "A book",
+       "Special boots"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What does it mean if you'll try anything to make a change?",
+      "options": [
+       "You are fierce.",
+       "You will rob.",
+       "You are desperate.",
+       "You are terrified."
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "What does a person with a lot of opportunities have?",
+      "options": [
+       "Cottages",
+       "Purses",
+       "Prospects",
+       "Lawns"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "What should a person be like when handling something dangerous?",
+      "options": [
+       "Cautious",
+       "Mow",
+       "Wizard",
+       "Confess"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What might happen to someone who doesn't follow the rules of a library?",
+      "options": [
+       "They may be sent to see a wizard.",
+       "They may be banned from the place.",
+       "They may have to mow the grass.",
+       "They may only be allowed to enter during the daytime."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What happens to a cloth that is washed too many times?",
+      "options": [
+       "Its colors begin to fade.",
+       "It's gambled.",
+       "It's outlawed.",
+       "It's seldom seen."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The ___ was in a small village that you reached after an …… climb up the hill.",
+      "answers": [
+       "cottage"
+      ],
+      "bank": [
+       "cottage",
+       "exhausting"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… was in a small village that you reached after an ___ climb up the hill.",
+      "answers": [
+       "exhausting"
+      ],
+      "bank": [
+       "cottage",
+       "exhausting"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The old ___ sat in his hideout trying to figure out what to do. He was out of …… and thought he should just turn himself in to the sheriff.",
+      "answers": [
+       "outlaw"
+      ],
+      "bank": [
+       "prospects",
+       "outlaw"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The old …… sat in his hideout trying to figure out what to do. He was out of ___ and thought he should just turn himself in to the sheriff.",
+      "answers": [
+       "prospects"
+      ],
+      "bank": [
+       "prospects",
+       "outlaw"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The popular ___ was tired of not having any privacy. So he …… his long beard and dyed his hair so no one would recognize him.",
+      "answers": [
+       "wizard"
+      ],
+      "bank": [
+       "wizard",
+       "shaved"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The popular …… was tired of not having any privacy. So he ___ his long beard and dyed his hair so no one would recognize him.",
+      "answers": [
+       "shaved"
+      ],
+      "bank": [
+       "wizard",
+       "shaved"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Be ___ when you …… with large amounts of money.",
+      "answers": [
+       "cautious"
+      ],
+      "bank": [
+       "gamble",
+       "cautious"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Be …… when you ___ with large amounts of money.",
+      "answers": [
+       "gamble"
+      ],
+      "bank": [
+       "gamble",
+       "cautious"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We decided to ___ all …… fires because they could spread easily.",
+      "answers": [
+       "ban"
+      ],
+      "bank": [
+       "daytime",
+       "ban"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We decided to …… all ___ fires because they could spread easily.",
+      "answers": [
+       "daytime"
+      ],
+      "bank": [
+       "daytime",
+       "ban"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Mr. Beck's once pretty ___ has become overgrown and …… since he moved away.",
+      "answers": [
+       "lawn"
+      ],
+      "bank": [
+       "lawn",
+       "faded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Mr. Beck's once pretty …… has become overgrown and ___ since he moved away.",
+      "answers": [
+       "faded"
+      ],
+      "bank": [
+       "lawn",
+       "faded"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ thief stole the woman's …… from the table.",
+      "answers": [
+       "desperate"
+      ],
+      "bank": [
+       "desperate",
+       "purse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The …… thief stole the woman's ___ from the table.",
+      "answers": [
+       "purse"
+      ],
+      "bank": [
+       "desperate",
+       "purse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I had to ___ the lawn in the old field yesterday. As I did, I uncovered a small den of …… raccoons.",
+      "answers": [
+       "mow"
+      ],
+      "bank": [
+       "mow",
+       "fierce"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I had to …… the lawn in the old field yesterday. As I did, I uncovered a small den of ___ raccoons.",
+      "answers": [
+       "fierce"
+      ],
+      "bank": [
+       "mow",
+       "fierce"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was ___ by the thought of going to jail. So I knew that the right thing to do would be to …… my crime to the authorities.",
+      "answers": [
+       "terrified"
+      ],
+      "bank": [
+       "terrified",
+       "confess"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was …… by the thought of going to jail. So I knew that the right thing to do would be to ___ my crime to the authorities.",
+      "answers": [
+       "confess"
+      ],
+      "bank": [
+       "terrified",
+       "confess"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My grandfather ___ lets anyone use his favorite fishing ……. But since it was my birthday, he let me use it.",
+      "answers": [
+       "seldom"
+      ],
+      "bank": [
+       "seldom",
+       "rod"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My grandfather …… lets anyone use his favorite fishing ___. But since it was my birthday, he let me use it.",
+      "answers": [
+       "rod"
+      ],
+      "bank": [
+       "seldom",
+       "rod"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "24": {
+  "unit": 24,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>something that happens within a particular country</b>",
+      "options": [
+       "domestic",
+       "abroad",
+       "endure",
+       "refer"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>something for sale at a lower price</b>",
+      "options": [
+       "jet",
+       "bargain",
+       "volume",
+       "official"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>the type of money used in a country</b>",
+      "options": [
+       "recommend",
+       "official",
+       "hobby",
+       "currency"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>a piece of written work that is not in its final form</b>",
+      "options": [
+       "data",
+       "brief",
+       "draft",
+       "audience"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a company that takes people to different places by plane</b>",
+      "options": [
+       "airline",
+       "jet",
+       "abroad",
+       "income"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write a word from the word bank to complete each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The ___ laughed at her jokes.",
+      "answers": [
+       "audience"
+      ],
+      "bank": [
+       "brief",
+       "data",
+       "audience",
+       "official",
+       "income"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Her ___ was just enough to cover her monthly rent.",
+      "answers": [
+       "income"
+      ],
+      "bank": [
+       "brief",
+       "data",
+       "audience",
+       "official",
+       "income"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The country's ___ language is English.",
+      "answers": [
+       "official"
+      ],
+      "bank": [
+       "brief",
+       "data",
+       "audience",
+       "official",
+       "income"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She had a(n) ___ meeting and was able to quickly get back to work.",
+      "answers": [
+       "brief"
+      ],
+      "bank": [
+       "brief",
+       "data",
+       "audience",
+       "official",
+       "income"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He lost all the ___ on his laptop.",
+      "answers": [
+       "data"
+      ],
+      "bank": [
+       "brief",
+       "data",
+       "audience",
+       "official",
+       "income"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Check the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "He wanted to increase his income, so he ___.",
+      "options": [
+       "found another job",
+       "traveled the world"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "She could stay for a maximum of thirty minutes because ___.",
+      "options": [
+       "she had no extra time",
+       "the audience laughed"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "The brief meeting with her boss was not helpful because ___.",
+      "options": [
+       "she quit her job",
+       "it was not long enough"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "She was very tired in the morning because she had a ___.",
+      "options": [
+       "visit with the dentist",
+       "sleepless night"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "They were asked to gather in the boardroom, so they ___.",
+      "options": [
+       "left a mess",
+       "all went in together"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
+ },
+ "25": {
+  "unit": 25,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>relates to the cold places on Earth</b>",
+      "options": [
+       "polar",
+       "marine",
+       "frost",
+       "underlying"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a small part of something</b>",
+      "options": [
+       "fraction",
+       "merit",
+       "ray",
+       "dynasty"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>something that appears real but is not</b>",
+      "options": [
+       "resign",
+       "circulate",
+       "derive",
+       "illusion"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>to get from another source</b>",
+      "options": [
+       "frost",
+       "illusion",
+       "derive",
+       "invade"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to die in the water from lack of air</b>",
+      "options": [
+       "via",
+       "drown",
+       "suicide",
+       "underlying"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>invade</b>",
+      "options": [
+       "to come from",
+       "to kill oneself",
+       "to take over another country",
+       "to happen because of something else"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>dynasty</b>",
+      "options": [
+       "thin layer of ice",
+       "a group of rulers from the same family",
+       "a person that knows about the sea",
+       "very cold"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>merit</b>",
+      "options": [
+       "a low-ranking officer",
+       "a good quality",
+       "a part of a whole",
+       "a hidden problem"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>resign</b>",
+      "options": [
+       "to quit",
+       "to die underwater",
+       "to shake",
+       "to move from place to place"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>ray</b>",
+      "options": [
+       "a way to get through",
+       "something that seems to be something else",
+       "a group of soldiers at sea",
+       "a line of light"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "tremble",
+       "circulate",
+       "ray",
+       "frost"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "dynasty",
+       "marine",
+       "navy",
+       "merit"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "lieutenant",
+       "derive",
+       "polar",
+       "invade"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "consequent",
+       "underlying",
+       "fraction",
+       "resign"
+      ],
+      "answer": [
+       0,
+       1
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "illusion",
+       "suicide",
+       "via",
+       "drown"
+      ],
+      "answer": [
+       1,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "We only require that you donate <u>a small portion</u> of your weekly earnings to our cause.",
+      "answers": [
+       "fraction",
+       "a fraction"
+      ],
+      "hint": "f… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The massive <u>empire that involved one family</u> ruled for over 2,000 years.",
+      "answers": [
+       "dynasty"
+      ],
+      "hint": "d… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>thin lines of sunlight</u> warmed the small room and made it comfortable.",
+      "answers": [
+       "rays"
+      ],
+      "hint": "r… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>unreal situation</u> fooled many people into thinking that it was real.",
+      "answers": [
+       "illusion"
+      ],
+      "hint": "i… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Josie arrived <u>by use of</u> the subway.",
+      "answers": [
+       "via"
+      ],
+      "hint": "v… (3 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The scent of her perfume <u>passed quickly from person to person</u> through the room.",
+      "answers": [
+       "circulated"
+      ],
+      "hint": "c… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "After hearing about the new policy, Mitch was so upset that he <u>quit</u> his position.",
+      "answers": [
+       "resigned"
+      ],
+      "hint": "r… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>thin layer of ice</u> covered the ground and the windows.",
+      "answers": [
+       "frost"
+      ],
+      "hint": "f… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The kitten <u>shook uncontrollably</u> from being cold and wet.",
+      "answers": [
+       "trembled"
+      ],
+      "hint": "t… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I was a <u>low-ranking officer after</u> graduating from the military academy.",
+      "answers": [
+       "lieutenant"
+      ],
+      "hint": "l… (10 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "26": {
+  "unit": 26,
+  "sections": [
+   {
+    "title": "Circle the two words in each group that are most closely related.",
+    "items": [
+     {
+      "type": "pick2",
+      "options": [
+       "collapse",
+       "alter",
+       "wire",
+       "crush"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "disgusting",
+       "envy",
+       "jealous",
+       "wipe"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "ginger",
+       "autumn",
+       "receipt",
+       "flour"
+      ],
+      "answer": [
+       0,
+       3
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "fuse",
+       "curve",
+       "fireworks",
+       "drain"
+      ],
+      "answer": [
+       0,
+       2
+      ]
+     },
+     {
+      "type": "pick2",
+      "options": [
+       "aside",
+       "paste",
+       "blend",
+       "embrace"
+      ],
+      "answer": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The mixture was a funny color and looked <u>very unpleasant</u>.",
+      "answers": [
+       "disgusting"
+      ],
+      "hint": "d… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "After the house <u>fell down suddenly</u>, the family built a new home somewhere else.",
+      "answers": [
+       "collapsed"
+      ],
+      "hint": "c… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "When the boy spilled his milk, his mother <u>rubbed a cloth over</u> it.",
+      "answers": [
+       "wiped"
+      ],
+      "hint": "w… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The bird <u>moved in a line that was not straight</u> through the sky.",
+      "answers": [
+       "curved"
+      ],
+      "hint": "c… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The mother <u>hugged</u> the crying child to make her feel better.",
+      "answers": [
+       "embraced"
+      ],
+      "hint": "e… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The farmer's crops were usually ready in the <u>season before winter</u>.",
+      "answers": [
+       "autumn",
+       "fall"
+      ],
+      "hint": "a… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>metal string</u> was in between the two poles.",
+      "answers": [
+       "wire"
+      ],
+      "hint": "w… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She <u>changed</u> her drawing before giving it to her friend.",
+      "answers": [
+       "altered"
+      ],
+      "hint": "a… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>pipe that carries water away</u> was clogged with hair.",
+      "answers": [
+       "drain"
+      ],
+      "hint": "d… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I asked the taxi driver to give me a <u>document that proved how much I paid</u>.",
+      "answers": [
+       "receipt"
+      ],
+      "hint": "r… (7 letters)"
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The roof of the old house hadn't been ___ since it was built. Since it wasn't cared for, it eventually …….",
+      "answers": [
+       "altered"
+      ],
+      "bank": [
+       "collapsed",
+       "altered"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The roof of the old house hadn't been …… since it was built. Since it wasn't cared for, it eventually ___.",
+      "answers": [
+       "collapsed"
+      ],
+      "bank": [
+       "collapsed",
+       "altered"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The recipe says to use two tablespoons of fresh ___. Then, …… all of the ingredients together and put it over the meat.",
+      "answers": [
+       "ginger"
+      ],
+      "bank": [
+       "blend",
+       "ginger"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The recipe says to use two tablespoons of fresh ……. Then, ___ all of the ingredients together and put it over the meat.",
+      "answers": [
+       "blend"
+      ],
+      "bank": [
+       "blend",
+       "ginger"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Last ___, my neighbor's parents gave him a toy rocket to put together. I …… him because I've always wanted one.",
+      "answers": [
+       "autumn"
+      ],
+      "bank": [
+       "envied",
+       "autumn"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Last ……, my neighbor's parents gave him a toy rocket to put together. I ___ him because I've always wanted one.",
+      "answers": [
+       "envied"
+      ],
+      "bank": [
+       "envied",
+       "autumn"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The family stood ___ as the father tried to fix the car. He was sure that he just needed to fix the …… on it.",
+      "answers": [
+       "aside"
+      ],
+      "bank": [
+       "aside",
+       "wires"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The family stood …… as the father tried to fix the car. He was sure that he just needed to fix the ___ on it.",
+      "answers": [
+       "wires"
+      ],
+      "bank": [
+       "aside",
+       "wires"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "On my way home, I accidentally ___ the carton of eggs. The store let me exchange them since I had my …….",
+      "answers": [
+       "crushed"
+      ],
+      "bank": [
+       "crushed",
+       "receipt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "On my way home, I accidentally …… the carton of eggs. The store let me exchange them since I had my ___.",
+      "answers": [
+       "receipt"
+      ],
+      "bank": [
+       "crushed",
+       "receipt"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "At the end of the festival, there were supposed to be ___. However, they didn't work because something had damaged the …….",
+      "answers": [
+       "fireworks"
+      ],
+      "bank": [
+       "fuse",
+       "fireworks"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "At the end of the festival, there were supposed to be ……. However, they didn't work because something had damaged the ___.",
+      "answers": [
+       "fuse"
+      ],
+      "bank": [
+       "fuse",
+       "fireworks"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Annie bought a type of paint that was a thick ___. It was easy to use, and when she was done, she …… it up with an old cloth.",
+      "answers": [
+       "paste"
+      ],
+      "bank": [
+       "paste",
+       "wiped"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Annie bought a type of paint that was a thick ……. It was easy to use, and when she was done, she ___ it up with an old cloth.",
+      "answers": [
+       "wiped"
+      ],
+      "bank": [
+       "paste",
+       "wiped"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The player hit the ball, and it ___ through the field without anybody touching it. As a result, the team won the game and …… each other in happiness.",
+      "answers": [
+       "curved"
+      ],
+      "bank": [
+       "curved",
+       "embraced"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The player hit the ball, and it …… through the field without anybody touching it. As a result, the team won the game and ___ each other in happiness.",
+      "answers": [
+       "embraced"
+      ],
+      "bank": [
+       "curved",
+       "embraced"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The girl wasn't ___ of her brother's new friend. All they did was talk about …… things like frogs and snakes.",
+      "answers": [
+       "jealous"
+      ],
+      "bank": [
+       "disgusting",
+       "jealous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The girl wasn't …… of her brother's new friend. All they did was talk about ___ things like frogs and snakes.",
+      "answers": [
+       "disgusting"
+      ],
+      "bank": [
+       "disgusting",
+       "jealous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Megan didn't use enough ___ when making the pancakes. As a result, she poured the mixture down the …… and tried again.",
+      "answers": [
+       "flour"
+      ],
+      "bank": [
+       "flour",
+       "drain"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Megan didn't use enough …… when making the pancakes. As a result, she poured the mixture down the ___ and tried again.",
+      "answers": [
+       "drain"
+      ],
+      "bank": [
+       "flour",
+       "drain"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "27": {
+  "unit": 27,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>something you keep flowers in</b>",
+      "options": [
+       "vase",
+       "stack",
+       "tin",
+       "spectacle"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>to say something is better than it really is</b>",
+      "options": [
+       "exaggerate",
+       "drag",
+       "heritage",
+       "insult"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a rich and important person</b>",
+      "options": [
+       "ambassador",
+       "noble",
+       "necklace",
+       "prejudice"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>having light, yellow-colored hair</b>",
+      "options": [
+       "suspicious",
+       "blonde",
+       "rumor",
+       "conquer"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>not trusting of someone</b>",
+      "options": [
+       "suspicious",
+       "meanwhile",
+       "acknowledge",
+       "precious"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>heritage</b>",
+      "options": [
+       "features of a society",
+       "to put into something else",
+       "a government worker",
+       "a rich and powerful person"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>spectacle</b>",
+      "options": [
+       "an amazing sight",
+       "to take something",
+       "something that is wrong",
+       "a piece of jewelry"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>drag</b>",
+      "options": [
+       "to attack",
+       "very important",
+       "not trusting",
+       "to pull something"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>sin</b>",
+      "options": [
+       "something wrong for religious reasons",
+       "the traditions of a country",
+       "a place to keep flowers",
+       "an official working in a foreign country"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>tin</b>",
+      "options": [
+       "a color of hair",
+       "to say mean things",
+       "a cheap metal",
+       "to control a country"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The police waited for the criminals. <u>While this was happening</u>, the criminals were entering the building through the back door.",
+      "answers": [
+       "meanwhile"
+      ],
+      "hint": "m… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>person who works for the government</u> is from the UK but works in China.",
+      "answers": [
+       "ambassador"
+      ],
+      "hint": "a… (10 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>piece of jewelry worn around the neck</u> was made of pure gold.",
+      "answers": [
+       "necklace"
+      ],
+      "hint": "n… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I <u>admit</u> that I was wrong in that situation.",
+      "answers": [
+       "acknowledge"
+      ],
+      "hint": "a… (11 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Don't <u>say unkind things to</u> your little sister!",
+      "answers": [
+       "insult"
+      ],
+      "hint": "i… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Alexander the Great <u>attacked and took control over</u> many countries in Africa and Asia.",
+      "answers": [
+       "conquered"
+      ],
+      "hint": "c… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She admired the <u>very valuable</u> ring that her mother wore.",
+      "answers": [
+       "precious"
+      ],
+      "hint": "p… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Please put this box on that <u>pile of things</u>.",
+      "answers": [
+       "stack"
+      ],
+      "hint": "s… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "You shouldn't spread <u>things that may not be true</u> about people.",
+      "answers": [
+       "rumors",
+       "rumours"
+      ],
+      "hint": "r… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Some visitors to foreign countries experience <u>unfair judgment</u>, but most have pleasant experiences.",
+      "answers": [
+       "prejudice"
+      ],
+      "hint": "p… (9 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "28": {
+  "unit": 28,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>from the far north</b>",
+      "options": [
+       "arctic",
+       "grocer",
+       "canal",
+       "tide"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>a person who sells things</b>",
+      "options": [
+       "dairy",
+       "merchant",
+       "stubborn",
+       "congress"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>something very bad</b>",
+      "options": [
+       "chemist",
+       "chill",
+       "tragedy",
+       "tide"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>to go down</b>",
+      "options": [
+       "hesitate",
+       "descend",
+       "institution",
+       "splash"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>to run slowly</b>",
+      "options": [
+       "postpone",
+       "suburb",
+       "poke",
+       "jog"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>hesitate</b>",
+      "options": [
+       "an organization",
+       "to feel pain",
+       "to wait for a moment",
+       "to make something happen later"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>canal</b>",
+      "options": [
+       "to go down",
+       "a path for water",
+       "things made from milk",
+       "a small city"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>chill</b>",
+      "options": [
+       "a group of leaders",
+       "a feeling of cold",
+       "a person who sells food",
+       "to run"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>stubborn</b>",
+      "options": [
+       "a very bad thing",
+       "a person who sells things",
+       "when water hits something",
+       "not changing your mind"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>poke</b>",
+      "options": [
+       "to make something later",
+       "the level of the sea",
+       "to push with your finger",
+       "a scientist"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The party was planned for tonight, but it was <u>moved to a later time</u>.",
+      "answers": [
+       "postponed"
+      ],
+      "hint": "p… (9 letters)"
+     },
+     {
+      "type": "write",
+      "text": "I was recently elected to <u>the group of people who make laws in a government</u>.",
+      "answers": [
+       "congress",
+       "the congress"
+      ],
+      "hint": "c… (8 letters)"
+     },
+     {
+      "type": "write",
+      "text": "My grandfather was a <u>person who sold food</u>.",
+      "answers": [
+       "grocer"
+      ],
+      "hint": "g… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The hospital is an important <u>organization</u> in the town.",
+      "answers": [
+       "institution"
+      ],
+      "hint": "i… (11 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>scientist who works with chemicals</u> created a new formula for improving health.",
+      "answers": [
+       "chemist"
+      ],
+      "hint": "c… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>food made from milk</u> is in the back of the supermarket.",
+      "answers": [
+       "dairy"
+      ],
+      "hint": "d… (5 letters)"
+     },
+     {
+      "type": "write",
+      "text": "Don't <u>crash into</u> the water inside the tub.",
+      "answers": [
+       "splash"
+      ],
+      "hint": "s… (6 letters)"
+     },
+     {
+      "type": "write",
+      "text": "She lives in the <u>small parts of the large city</u>.",
+      "answers": [
+       "suburbs",
+       "suburb"
+      ],
+      "hint": "s… (7 letters)"
+     },
+     {
+      "type": "write",
+      "text": "The <u>level of the water in the sea</u> rises and falls every day.",
+      "answers": [
+       "tide"
+      ],
+      "hint": "t… (4 letters)"
+     },
+     {
+      "type": "write",
+      "text": "It <u>hurts</u> in my lower back.",
+      "answers": [
+       "aches"
+      ],
+      "hint": "a… (5 letters)"
+     }
+    ]
+   }
+  ]
+ },
+ "29": {
+  "unit": 29,
+  "sections": [
+   {
+    "title": "Circle the word that fits the definition.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>to show in a picture</b>",
+      "options": [
+       "portray",
+       "trace",
+       "gaze",
+       "rotate"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>something that causes an event</b>",
+      "options": [
+       "souvenir",
+       "certificate",
+       "circumstance",
+       "criticism"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a feeling of sadness</b>",
+      "options": [
+       "frown",
+       "grief",
+       "bomb",
+       "glance"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>a box for burying dead people</b>",
+      "options": [
+       "groom",
+       "license",
+       "coffin",
+       "cope"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>a device for making small things look bigger</b>",
+      "options": [
+       "submarine",
+       "microscope",
+       "devastate",
+       "nuclear"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Circle the right definition for the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>certificate</b>",
+      "options": [
+       "a document for permission",
+       "something bought to remind of a place",
+       "between two sizes",
+       "a document that claims a fact"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>cope</b>",
+      "options": [
+       "to deal with a difficult situation",
+       "to look at something quickly",
+       "to completely destroy something",
+       "to turn around in a circle"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>trace</b>",
+      "options": [
+       "to look at for a long time",
+       "to follow over with the eyes",
+       "to show in a picture",
+       "to express dislike or sadness"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>groom</b>",
+      "options": [
+       "a boat that can go under water",
+       "a box used to bury dead people",
+       "a man about to be married",
+       "something that causes an event"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>bomb</b>",
+      "options": [
+       "to go between two places",
+       "the act of finding fault with someone",
+       "an object that explodes",
+       "a feeling of sadness because of death"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each blank.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The engineer ___ a line with his finger to where he thought the police officers would find the …….",
+      "answers": [
+       "traced"
+      ],
+      "bank": [
+       "traced",
+       "bomb"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The engineer …… a line with his finger to where he thought the police officers would find the ___.",
+      "answers": [
+       "bomb"
+      ],
+      "bank": [
+       "traced",
+       "bomb"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The politician said that there were many ___ that lead to the US using a …… weapon on Japan.",
+      "answers": [
+       "circumstances"
+      ],
+      "bank": [
+       "nuclear",
+       "circumstances"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The politician said that there were many …… that lead to the US using a ___ weapon on Japan.",
+      "answers": [
+       "nuclear"
+      ],
+      "bank": [
+       "nuclear",
+       "circumstances"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was so busy that I could only ___ at my daughter's …… of achievement. I will take a longer look at it when I get home.",
+      "answers": [
+       "glance"
+      ],
+      "bank": [
+       "glance",
+       "certificate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was so busy that I could only …… at my daughter's ___ of achievement. I will take a longer look at it when I get home.",
+      "answers": [
+       "certificate"
+      ],
+      "bank": [
+       "glance",
+       "certificate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The entire family was filled with ___ as their father's …… was slowly lowered into the ground.",
+      "answers": [
+       "grief"
+      ],
+      "bank": [
+       "coffin",
+       "grief"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The entire family was filled with …… as their father's ___ was slowly lowered into the ground.",
+      "answers": [
+       "coffin"
+      ],
+      "bank": [
+       "coffin",
+       "grief"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was completely ___ when I heard the news of her accident. I hope that her husband can …… with the situation.",
+      "answers": [
+       "devastated"
+      ],
+      "bank": [
+       "cope",
+       "devastated"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I was completely …… when I heard the news of her accident. I hope that her husband can ___ with the situation.",
+      "answers": [
+       "cope"
+      ],
+      "bank": [
+       "cope",
+       "devastated"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Maria ___ her …… so that all of her classmates could get a good look at it.",
+      "answers": [
+       "rotated"
+      ],
+      "bank": [
+       "rotated",
+       "souvenir"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Maria …… her ___ so that all of her classmates could get a good look at it.",
+      "answers": [
+       "souvenir"
+      ],
+      "bank": [
+       "rotated",
+       "souvenir"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After receiving a great deal of ___ about her idea, Katie …… but was determined not to quit.",
+      "answers": [
+       "criticism"
+      ],
+      "bank": [
+       "frowned",
+       "criticism"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After receiving a great deal of …… about her idea, Katie ___ but was determined not to quit.",
+      "answers": [
+       "frowned"
+      ],
+      "bank": [
+       "frowned",
+       "criticism"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Tony ___ at the pictures of the new forms of bacteria that had been discovered. Curious, he viewed samples of them through a powerful …….",
+      "answers": [
+       "gazed"
+      ],
+      "bank": [
+       "gazed",
+       "microscope"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Tony …… at the pictures of the new forms of bacteria that had been discovered. Curious, he viewed samples of them through a powerful ___.",
+      "answers": [
+       "microscope"
+      ],
+      "bank": [
+       "gazed",
+       "microscope"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Eric did not have a ___ to operate the sophisticated …….",
+      "answers": [
+       "license",
+       "licence"
+      ],
+      "bank": [
+       "submarine",
+       "license"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Eric did not have a …… to operate the sophisticated ___.",
+      "answers": [
+       "submarine"
+      ],
+      "bank": [
+       "submarine",
+       "license"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Lisa ___ her new …… as the perfect husband. But we all knew that he had many faults.",
+      "answers": [
+       "portrayed"
+      ],
+      "bank": [
+       "groom",
+       "portrayed"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Lisa …… her new ___ as the perfect husband. But we all knew that he had many faults.",
+      "answers": [
+       "groom"
+      ],
+      "bank": [
+       "groom",
+       "portrayed"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "30": {
+  "unit": 30,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "What would be hard to tolerate?",
+      "options": [
+       "A nice summer day",
+       "A good movie",
+       "A tasty dinner",
+       "A broken leg"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "What is something that could be implemented?",
+      "options": [
+       "A plan",
+       "A cloud",
+       "A school",
+       "A storm"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "What has a ridge?",
+      "options": [
+       "A person",
+       "A mountain",
+       "A swamp",
+       "Fog"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "What could happen to you if you were given a shove?",
+      "options": [
+       "You would be happy.",
+       "You would stand still.",
+       "You could fall over.",
+       "You could eat it."
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "What would happen if you hurt your shoulder?",
+      "options": [
+       "You could not walk.",
+       "You would not be able to eat.",
+       "You would have a headache.",
+       "You could not use your arm well."
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>fracture</b>",
+      "options": [
+       "a failure",
+       "a break",
+       "an idea",
+       "a creation"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>limb</b>",
+      "options": [
+       "a party",
+       "an activity",
+       "a branch",
+       "a belief"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>thrust</b>",
+      "options": [
+       "to push",
+       "to grow",
+       "to succeed",
+       "to fall"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>raft</b>",
+      "options": [
+       "a vine",
+       "a shore",
+       "a boat",
+       "a leaf"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>devise</b>",
+      "options": [
+       "to impress",
+       "beautiful",
+       "to plan",
+       "confusing"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>optimism</b>",
+      "options": [
+       "a good feeling",
+       "to love",
+       "to determine",
+       "to reveal"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>insight</b>",
+      "options": [
+       "a skill",
+       "a journey",
+       "a method",
+       "an understanding"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write a word from the word bank to complete each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The man suffered a(n) ___ in his arm while playing with his kids.",
+      "answers": [
+       "fracture"
+      ],
+      "bank": [
+       "insight",
+       "fracture",
+       "deter",
+       "spouse",
+       "tolerate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In order to apply for this account, your ___ must also be present.",
+      "answers": [
+       "spouse"
+      ],
+      "bank": [
+       "insight",
+       "fracture",
+       "deter",
+       "spouse",
+       "tolerate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My mother doesn't ___ bad language at home.",
+      "answers": [
+       "tolerate"
+      ],
+      "bank": [
+       "insight",
+       "fracture",
+       "deter",
+       "spouse",
+       "tolerate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Do you have any ___ into taking a good picture?",
+      "answers": [
+       "insight"
+      ],
+      "bank": [
+       "insight",
+       "fracture",
+       "deter",
+       "spouse",
+       "tolerate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Don't let my mother ___ you from coming to the party.",
+      "answers": [
+       "deter"
+      ],
+      "bank": [
+       "insight",
+       "fracture",
+       "deter",
+       "spouse",
+       "tolerate"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Some people dislike her ___, but I like it.",
+      "answers": [
+       "optimism"
+      ],
+      "bank": [
+       "optimism",
+       "proficient"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He asked if I was ___ at using computers.",
+      "answers": [
+       "proficient"
+      ],
+      "bank": [
+       "optimism",
+       "proficient"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I got a ___ from the strong smell.",
+      "answers": [
+       "headache"
+      ],
+      "bank": [
+       "headache",
+       "shoulders"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Baseball players often injure their ___.",
+      "answers": [
+       "shoulders"
+      ],
+      "bank": [
+       "headache",
+       "shoulders"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The man ___ the young boy out of the way.",
+      "answers": [
+       "shoved"
+      ],
+      "bank": [
+       "shoved",
+       "spouse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Please fill out this form for your ___.",
+      "answers": [
+       "spouse"
+      ],
+      "bank": [
+       "shoved",
+       "spouse"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He had a small ___ on his foot.",
+      "answers": [
+       "fracture"
+      ],
+      "bank": [
+       "limb",
+       "fracture"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "He sawed off a dead ___ from the tree.",
+      "answers": [
+       "limb"
+      ],
+      "bank": [
+       "limb",
+       "fracture"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The store sold plastic ___ to use at the beach.",
+      "answers": [
+       "rafts"
+      ],
+      "bank": [
+       "rafts",
+       "ridge"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Be careful when standing at the edge of the ___.",
+      "answers": [
+       "ridge"
+      ],
+      "bank": [
+       "rafts",
+       "ridge"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

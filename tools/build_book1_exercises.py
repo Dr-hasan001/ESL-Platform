@@ -5,7 +5,8 @@ The .txt is the human-editable source (format documented at its top). The
 JSON is what the Exercises page (/units/{id}/exercises) reads at runtime, so
 no database change or seeding is needed: commit both files and deploy.
 
-Run: python tools/build_book1_exercises.py
+Run: python tools/build_book1_exercises.py            (Book 1)
+     python tools/build_book1_exercises.py --book 3   (Book 3)
 Fails loudly (exit 1) on any malformed line, so a broken key never ships.
 """
 
@@ -16,8 +17,10 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "tools", "book1_exercises.txt")
-OUT = os.path.join(ROOT, "app", "content", "book1_exercises.json")
+# Default Book 1; "--book N" builds tools/bookN_exercises.txt instead.
+BOOK = int(sys.argv[sys.argv.index("--book") + 1]) if "--book" in sys.argv else 1
+SRC = os.path.join(ROOT, "tools", f"book{BOOK}_exercises.txt")
+OUT = os.path.join(ROOT, "app", "content", f"book{BOOK}_exercises.json")
 
 
 def fmt(text: str) -> str:
@@ -66,6 +69,22 @@ def parse(lines):
             bank = [w.strip() for w in s[5:].split(",") if w.strip()]
             continue
         kind, _, body = s.partition(" ")
+        if kind == "T":
+            # Two-blank sentence with its own two-word bank:
+            #   T w1 / w2 :: sentence ___ ... ___ = answer1 ; answer2
+            # becomes two typed items (one per blank); the other blank shows "……".
+            words, sep, rest = body.partition("::")
+            text, sep2, ans = rest.rpartition(" = ")
+            answers = [a.strip() for a in ans.split(";")]
+            pair = [w.strip() for w in words.split("/") if w.strip()]
+            if not sep or not sep2 or len(answers) != 2 or text.count("___") != 2 or len(pair) != 2:
+                errors.append(f"line {n}: T item needs 'w1 / w2 :: text with two ___ = a1 ; a2'")
+                continue
+            first, middle, last = text.split("___")
+            for k, a in enumerate(answers):
+                t = first + ("___" if k == 0 else "……") + middle + ("……" if k == 0 else "___") + last
+                section["items"].append({"type": "write", "text": fmt(t), "answers": [x.strip() for x in a.split(" / ")], "bank": pair})
+            continue
         if kind == "W":
             if " = " not in body:
                 errors.append(f"line {n}: W item needs ' = answer'")

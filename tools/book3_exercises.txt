@@ -1,0 +1,829 @@
+# Book 3 (4000 Essential English Words 3, 2nd ed.) — unit exercises.
+# Source of truth for the Exercises page. Build with:
+#     python tools/build_book1_exercises.py --book 3
+# which writes app/content/book3_exercises.json (read by /units/{id}/exercises).
+# Same format as tools/book1_exercises.txt (documented at its top).
+# The book prints no answer key; the answers below were worked out from the
+# unit's word list and story.
+
+# UNIT 1
+## Circle the word that fits the definition.
+M **The study of ancient societies by examining their buildings, tools, and other things** :: *archaeology | surface | stairs | corridor
+M **A large animal from the cat family** :: sole | distinct | sphinx | *lion
+M **Another life that some people believe begins after death** :: king | pyramid | chamber | *afterlife
+M **A unit for measuring area** :: royal | limestone | *acre | soul
+M **The inside of something** :: *interior | sphinx | glory | elite
+## Write the word from the word bank that best fits each sentence.
+bank: glory, distinct, interior, role, elite
+W Members of the ___ group were allowed to enter without a problem. = elite
+W She had a(n) ___ birthmark on her forearm. = distinct
+W The Statue of Liberty was displayed in all its ___. = glory
+W The ___ of the royal chamber was beautifully designed. = interior
+W Thomas Jefferson played an important ___ in the history of the United States. = role
+## Choose the phrase that best fits each sentence.
+M He wanted to **engineer** the machine, so he ___. :: there was a huge gap under the door | *planned the design carefully | she is a queen | he is an only child | differs by religion
+M Queen Elizabeth can be considered a member of the **elite** class because ___. :: there was a huge gap under the door | planned the design carefully | *she is a queen | he is an only child | differs by religion
+M He is the **sole** heir of the family fortune because ___. :: there was a huge gap under the door | planned the design carefully | she is a queen | *he is an only child | differs by religion
+M A **lion** was able to come into the house because ___. :: *there was a huge gap under the door | planned the design carefully | she is a queen | he is an only child | differs by religion
+M The idea of an **afterlife** and what happens after death ___. :: there was a huge gap under the door | planned the design carefully | she is a queen | he is an only child | *differs by religion
+## Match the two parts to complete each word. Type the whole word.
+bank: terior, life, face, ber, logy
+W archaeo + ___ = archaeology / logy
+W in + ___ = interior / terior
+W sur + ___ = surface / face
+W cham + ___ = chamber / ber
+W after + ___ = afterlife / life
+
+# UNIT 2
+## Circle the word that fits the definition.
+M **to make or produce with difficulty** :: prosper | arise | penny | *forge
+M **a person who works with metal** :: iron | *blacksmith | agreement | benefactor
+M **to keep something going** :: exceed | *sustain | preach | occupy
+M **an area that is part of a country** :: ladder | *province | encounter | compensate
+M **thinking of oneself as not being too important** :: penny | satisfaction | chimney | *modest
+## Circle the right definition for the given word.
+M **benefactor** :: *a giver | an area | money | too much
+M **compensate** :: where smoke goes | to shape metal | a tool used to climb | *to pay someone
+M **occupy** :: to be rich | to happen | to see someone you know | *to be in a place
+M **iron** :: a small coin | *a type of metal | a good feeling | a person who makes things with metal
+M **exceed** :: to keep something going | to not talk about yourself too much | to be kind to others | *to go past a certain limit
+## Circle the answer that best fits the question.
+M Which of the following is a form of money? :: A province | *A penny | A blacksmith | A ladder
+M If you meet a boy on the street, you ___ him. :: exceed | occupy | *encounter | sustain
+M Which of the following is a good feeling? :: Modest | Humble | *Satisfaction | Charitable
+M Which one is part of a house? :: Forge | Compensate | Arise | *Chimney
+M Which word relates to religion? :: Iron | *Preach | Benefactor | Prosper
+M Which of the following means **to happen**? :: Sustain | *Arise | Province | Prosper
+M Which of the following do people use to reach high places? :: A chimney | A blacksmith | A benefactor | *A ladder
+M If you are smart with your money, then what will happen to you? :: You will occupy a jail cell. | You will forge a strong relationship. | *You will prosper. | You will become humble.
+M What do we require from everyone before beginning something in a group? :: Laughter | *Agreement | Home | Ladder
+M Which of the following describes people who think they are not better than others? :: Benefactor | Satisfaction | *Humble | Compensate
+
+# UNIT 3
+## Circle the word that fits the definition.
+M **a strong feeling of not liking someone or something** :: deceive | repay | offense | *hatred
+M **not as good as** :: *inferior | hatred | satisfactory | venture
+M **to get something** :: overlook | discourage | lodge | *acquire
+M **to go to a dangerous place** :: wheat | *venture | newcomer | caretaker
+M **a plant from which we get flour** :: fake | *wheat | shepherd | hut
+## Circle the right definition for the given word.
+M **satisfactory** :: to pretend | to care for | *good enough | project
+M **newcomer** :: not comfortable | *someone new to a place | not as good as | a glass lamp
+M **repay** :: *to give back | to not pay attention to | a house for hunting | a bad thing that someone does
+M **fake** :: to fail to notice | *not real | to get | to protect
+M **discourage** :: to go to a high place | to dislike a lot | to make not real | *to make less excited
+## Circle the two words in each group that are most closely related.
+P discourage | *lodge | venture | *hut
+P *shepherd | *caretaker | repay | wheat
+P offense | *fake | hatred | *deceive
+P acquire | *awkward | newcomer | *ridiculous
+P *overlook | inferior | *neglect | satisfactory
+## Write the word that best fits each blank.
+bank: fake, newcomers
+W The girl didn't like the ___, so she played a joke on them. She put …… bugs in their drinks. = newcomers
+W The girl didn't like the ……, so she played a joke on them. She put ___ bugs in their drinks. = fake
+bank: repay, neglected
+W She was eager to ___ the boy who had helped repair her bike. While others had simply …… her, he was happy to help. = repay
+W She was eager to …… the boy who had helped repair her bike. While others had simply ___ her, he was happy to help. = neglected
+bank: offenses, discouraged
+W Going to jail ___ the man from any …… in the future. = discouraged
+W Going to jail …… the man from any ___ in the future. = offenses
+bank: shepherd, venturing
+W In the middle of the storm, the ___ looked for his lost sheep by …… up the mountain. = shepherd
+W In the middle of the storm, the …… looked for his lost sheep by ___ up the mountain. = venturing
+bank: deceive, ridiculous
+W My little brother tried to ___ us by dressing in my dad's clothes, but he just looked ……. = deceive
+W My little brother tried to …… us by dressing in my dad's clothes, but he just looked ___. = ridiculous
+bank: wheat, hut
+W The farmer built his ___ close to the …… field so he could constantly watch it. = hut
+W The farmer built his …… close to the ___ field so he could constantly watch it. = wheat
+bank: awkward, caretaker
+W After the ___ started a small fire in the kitchen, he felt very ……. = caretaker
+W After the …… started a small fire in the kitchen, he felt very ___. = awkward
+
+# UNIT 4
+## Circle the word that fits the definition.
+M **not strongly put in place** :: kid | *loose | disgraceful | sensation
+M **thankful** :: decent | irritate | *grateful | offend
+M **a job or task** :: sled | *chore | alley | ax
+M **someone you love or admire** :: *valentine | pine | bunch | elbow
+M **to make angry** :: *offend | scar | persist | overnight
+## Circle the right definition for the given word.
+M **bunch** :: *a group of things | a tool | a narrow road | wood from a tree
+M **elbow** :: a picture | a mark on the skin | *a part of the arm | a vehicle for snow
+M **disgraceful** :: *very bad | amusing | during the night | not strongly attached
+M **overnight** :: *happening during the night | to make fun of someone | not held in place | a feeling one gets from senses
+M **ax** :: a tall tree | *a tool used for cutting | a part of the arm | a feeling of shame
+## Write the word that best fits each blank.
+T ax / pine :: The man bought a big ___. He needed it to cut down a(n) ___ tree in his yard. = ax ; pine
+T offend / tease :: The bully likes to ___ the smaller children. He does not know that his actions ___ them. = tease ; offend
+T overnight / loose :: The door to the shed is ___. It will be windy tomorrow, so I must work ___ to fix it so it does not blow away. = loose ; overnight
+T chore / grateful :: The ___ of cutting the grass was difficult. However, the boy was ___ when he was paid for his hard work. = chore ; grateful
+T alley / sled :: After the snowstorm, the ___ was covered with snow and ice. It was fun to ride our ___ down the path. = alley ; sled
+T elbow / scar :: She hurt her ___ and had to go to the doctor. There is a large ___ where the cut healed. = elbow ; scar
+T persist / bunch :: She must put all of the leaves into a ___. It will not be easy, but she must ___ to get the job done. = bunch ; persist
+T kids / irritate :: The boy always ___ his friend about things that aren't true. But he will ___ his friend if he continues this action. = kids ; irritate
+T valentine / decent :: He thought that until he got a ___ haircut, Elena would never be his ___. = decent ; valentine
+T sensation / disgraceful :: This is a ___ waste of time. He had a terrible ___ in his stomach. = disgraceful ; sensation
+
+# UNIT 5
+## Write the word that best fits each blank.
+T creature / cursed :: The faceless ___ moved towards the man and ___ him. = creature ; cursed
+T skeletons / cemetery :: I don't like to walk in the ___. I always think about the ___ that are under the ground there. = cemetery ; skeletons
+T fancy / hood :: My mother bought me a ___ new coat. My favorite part is the warm ___. = fancy ; hood
+T riddles / flashlight :: When my friend stayed at my house, we sat with a ___. Instead of sleeping, we stayed up and told ___ for an hour! = flashlight ; riddles
+T disguise / wicked :: Judy wanted to find a ___ that was scary. Finally, she decided to dress like a ___ witch. = disguise ; wicked
+T rotted / nourish :: We planted a vegetable garden to help ___ our family. But many of the plants ___ before we could eat them. = nourish ; rotted
+T spoiled / starving :: The poor family was ___ after all of their food ___. = starving ; spoiled
+T inhabitant / shortly :: Tim loves being a(n) ___ of that town. ___ after he moved there, he made many friends. = inhabitant ; shortly
+T publication / thrill :: I entered a contest that was in my favorite ___. Imagine the ___ when I won! = publication ; thrill
+T acquainted / pirates :: Christie ___ me with the city library. Since then, I have read every book they have about ___. = acquainted ; pirates
+## Circle the answer that best fits the question.
+M Which of the following best describes an evil person? :: Shortly | Curse | Fancy | *Wicked
+M Which one is a feeling? :: *A thrill | A hood | A flashlight | An inhabitant
+M Which one can you wear? :: A cemetery | *A disguise | A publication | A riddle
+M Which of the following is most related to death? :: Spoil | Acquaint | *Starve | Nourish
+M Which of the following is most commonly related to the ocean? :: Rot | Starve | Skeleton | *Pirate
+## Write a word that is similar in meaning to the underlined part.
+W Mom says we need to hurry because the game will start {very soon}. = shortly
+W It's a good idea to {get to know} your co-workers. = acquaint / become acquainted with / get acquainted with
+W My little brother bothered me all day by asking me to solve his {difficult questions}. = riddles
+W A reporter at that {newspaper} won a prize. = publication
+W I am an {individual who lives} in the central part of town. = inhabitant
+W I want to buy that {really nice} dress I saw in the store. = fancy
+W The children were afraid that the witch would {hope bad things would happen to} them. = curse
+
+# UNIT 6
+## Write the word that best fits each blank.
+T districts / senator :: The ___ lived in one of the poorest ___ in the country. = senator ; districts
+T skull / tapped :: When he ___ his fist on the top of his ___, it made a funny sound. = tapped ; skull
+T underneath / worm :: If you want to find a ___, try looking ___ rocks or pieces of wood. = worm ; underneath
+T consoled / broadcast :: She ___ her children by watching a humorous ___ with them after school. = consoled ; broadcast
+T executed / tremendous :: She felt ___ sorrow after her husband was ___ for his crime. = tremendous ; executed
+T endure / bulletin :: He decided to listen to the news ___ because he could no longer ___ the boredom of being home alone. = bulletin ; endure
+T grasp / stir :: The soup was very thick. He had to ___ the spoon with both hands in order to ___ it. = grasp ; stir
+T alerted / rear :: The television news ___ us of the storm. We put the car in the ___ of the house where it would be protected. = alerted ; rear
+T chop / drawer :: She looked at all the tools in the ___ but could not find anything to use to ___ the meat. = drawer ; chop
+T bump / closet :: The ___ I got from hitting my head on the ___ door was painful. = bump ; closet
+## Write a word that is similar in meaning to the underlined part.
+W The mother {comforted} her crying child. = consoled
+W Every Sunday, the family watched {a television show} about animals. = broadcast / a broadcast / bulletin / a bulletin
+W I couldn't find my coat in the {small room}. = closet
+W John left his paper {lower than} his school books. = underneath
+W The {person who makes laws} sat behind a large desk. = senator
+W In order to get over the wall, the cat had to make a {very large} jump. = tremendous
+W Harold slowed the car down as he drove over the {small raised part}. = bump
+W There is very little rain in my {part of the state}. = district
+W Because he committed such a horrible crime, he was {killed} by the legal system. = executed
+W The cook {cut into pieces} the vegetables for his soup. = chopped
+
+# UNIT 7
+## Circle the word that fits the definition.
+M **a doctor for animals** :: ambitious | *veterinarian | mayor | mutual
+M **to leave something** :: rub | bark | *abandon | restore
+M **very smart** :: loyal | enthusiastic | deaf | *brilliant
+M **a safe place** :: *refuge | horizon | bay | expedition
+M **the bottom part of a face** :: complaint | *chin | senses | overweight
+## Circle the right definition for the given word.
+M **complaint** :: a trip | *a statement of unhappiness | a safe place | where the land curves in
+M **bark** :: a part of the face | a doctor for animals | *a sound made by a dog | the bottom of the sky
+M **mayor** :: *a town leader | to press back and forth | to put back | the ability to see and touch
+M **horizon** :: very smart | to want to be successful | *where the sky and earth meet | hard working
+M **restore** :: *to change to the way it used to be | to leave behind | to agree to do the job | unable to hear
+## Circle the answer that best fits the question.
+M Where could you put a boat? :: On the horizon | In a refuge | *In the bay | In an expedition
+M What would happen if you ate too much? :: *You might become overweight. | You would be brilliant. | You could become a veterinarian. | You might be loyal.
+M What helps you smell things? :: The mayor | Your complaints | Being deaf | *Your senses
+M Which of the following can you feel about a holiday? :: Mutual | Ambitious | *Enthusiastic | Abandon
+M What do you do to improve an old house? :: *Restore it | Bark at it | Rub it | Point your chin at it
+M What does it mean to be deaf? :: You can't smell. | You are dead. | *You can't hear. | You can't feel.
+M Which of these people goes on expeditions as part of their job? :: *An airplane pilot | A school teacher | A police officer | A veterinarian
+M Which of the following words is most likely to be related to the horizon? :: Computer | School | Newspaper | *Sun
+M Which of the following means to try to be rich and successful? :: Mayor | *Ambitious | Overweight | Loyal
+M Which of the following means having the same feelings as someone else? :: Ambitious | Enthusiastic | Overweight | *Mutual
+
+# UNIT 8
+## Write the word that best fits each blank.
+T anniversary / elegant :: Because it was their ___, my father bought my mother a gift. It was an ___ coat. = anniversary ; elegant
+T arithmetic / upwards :: It takes a lot of ___ to design new airplanes. You have to know how to make them go ___ in the easiest way. = arithmetic ; upwards
+T couch / ashamed :: You should be ___ of yourself! You know you're not supposed to eat on the ___! = ashamed ; couch
+T burst / dripped :: When the wind blew, the door ___ open. And since it was raining, water ___ into the room. = burst ; dripped
+T sew / carpenter :: My brother is a ___, so he knows about construction. However, he doesn't know how to ___. = carpenter ; sew
+T coal / highlands :: I heard a news story about something in the ___. I guess they found ___ under the ground. = highlands ; coal
+T ivory / needles :: Archaeologists found ___ made from ___ in Africa. = needles ; ivory
+T threads / mill :: People who work at the ___ do many things to stay safe. For example, they do not have ___ hanging from their clothing because they can get caught in the machinery. = mill ; threads
+T fabric / polish :: Bruce worked hard to ___ the wood floor. Afterwards, he wiped the floor with a soft ___. = polish ; fabric
+T shed / trim :: On Saturday, my dad made me clean out the ___. I also had to ___ the bushes. = shed ; trim
+## Write a word that is similar in meaning to the underlined part.
+W How good are you at {math}? = arithmetic
+W I wanted to get a {little hair cut off} today, but I had no time to go to the salon. = trim
+W The {cloth} was dirty from being outside. = fabric
+W Smoke from the fire rose {high into the air}. = upwards
+W I live in the {mountainous area} of the country. = highlands
+W The old {place where they made flour} was interesting to visit. = mill
+W I used to {put cloth together} with my grandmother. = sew
+## Circle the answer that best fits the question.
+M What kind of material does a carpenter work with? :: Plastic | Iron | Brick | *Wood
+M Which of these things could drip? :: A dog | *Water | A ball | Dirt
+M What could you make with a needle? :: *A shirt | A car | A computer | A chair
+M What does it mean if your water pipes burst? :: They are new. | They've been cleaned. | They are frozen. | *They've exploded.
+M Which is the same color as ivory? :: A needle | *A tooth | Coal | Wood
+
+# UNIT 9
+## Circle the word that fits the definition.
+M **someone who helps you** :: bully | *ally | bounce | quarrel
+M **to move your head up and down** :: wrestle | strain | *nod | defeat
+M **to move on your hands and knees** :: *crawl | boast | torture | mercy
+M **to move something up and away after hitting it** :: sore | sting | defeat | *bounce
+M **to cause difficulty or pain** :: rival | entire | *torture | carbohydrate
+## Circle the right definition for the given word.
+M **dominant** :: to be hurt | a friend | *stronger | a fight
+M **defeat** :: to feel tired | to try hard | *to beat | a face
+M **mercy** :: someone on the other side | to push to the ground | *an act of kindness | to feel terrible
+M **quarrel** :: *an argument | a face of a clock | to move your head | to talk about yourself
+M **wrestle** :: someone on the other side | *to push to the ground | to be hurt | to feel terrible
+## Write a word that is similar in meaning to the underlined part.
+W Carol is always {talking about how good she is} to other people. = boasting
+W Jerry is a {person who enjoys being mean} to classmates. = bully
+W {Foods like bread and rice} give you a lot of energy for an active lifestyle. = carbohydrates
+W We were all sad after our team was {beaten in the game}. = defeated
+W I was {caused pain by a sharp point} as I was walking through the grass barefoot. = stung
+W Look at the numbers on the {clock face} to see what time it is. = dial
+W If you can't speak, then {move your head up and down} for yes. = nod
+W The {person who was fighting against me} tried to catch me off guard. = opponent / rival
+W I {tried very hard} to lift the heavy boxes from the desk. = strained
+W Sitting through his long, boring speech was {horrible mental pain}. = torture
+
+# UNIT 10
+## Circle the word that fits the definition.
+M **not having any hair** :: *bald | urgent | absence | nowhere
+M **a good feeling when something bad goes away** :: divorce | pat | roar | *relief
+M **to put something in your mouth and get something from it** :: wrinkle | *suck | rhyme | nap
+M **to act like someone else** :: suck | aloud | creep | *imitate
+M **to go away suddenly** :: blanket | kidnap | *vanish | reproduce
+## Circle the answer that best fits the question.
+M What is it called when you don't have something? :: A nap | *An absence | A divorce | A pat
+M What is a very young person called? :: Vanish | Suck | Creep | *Infant
+M What could you use to carry wood? :: *A wagon | An infant | A wrinkle | A blanket
+M Which of the following actions is a crime? :: To rhyme | *To kidnap | To reproduce | To pat
+M What is the following an example of: "The cat and bat sat in a hat"? :: Bald | Urgent | Aloud | *Rhyme
+M How would you creep? :: Angrily | Loudly | Quickly | *Slowly
+M Which of the following would you pat? :: A fish | A sock | *A dog | A table
+## Write the word that best fits each blank.
+T aloud / nowhere :: I asked my mom ___ where she was going. She told me she was going ___. = aloud ; nowhere
+T infant / wrinkles :: The ___ has perfect skin without any scars or ___. = infant ; wrinkles
+T absence / divorced :: After my parents got ___, I was sad about my dad's ___ from the house. = divorced ; absence
+T urgent / reproduce :: My boss asked me to ___ the image for her customers. She said it was very ___. = reproduce ; urgent
+T sucked / patted :: After I fell, I ___ on my finger where I cut it. Then, my mom ___ me on the back and told me to get up. = sucked ; patted
+T bald / rhymes :: The ___ man on television entertained viewers by saying ___. = bald ; rhymes
+T crept / vanished :: Manuel's mom thought he had ___, but in reality he had just ___ under his bed. = vanished ; crept
+T wagon / kidnap :: I was scared when my big sister left me in the ___. I was afraid someone would ___ me. = wagon ; kidnap
+T nap / relief :: It was such a ___ to be finished with the long exam. I was so tired afterward that I needed to take a ___. = relief ; nap
+T imitating / blanket :: Nellie wrapped a(n) ___ around her body and made funny sounds. She was ___ a ghost. = blanket ; imitating
+
+# UNIT 11
+## Circle the word that fits the definition.
+M **A place where art work is stored and displayed** :: *gallery | theater | canoe | refrigerator
+M **A measure used to show if something is hot or cold** :: plane | refrigerator | upper | *temperature
+M **A vehicle that has an engine and wings and flies in the air** :: bird | car | *plane | canoe
+M **The design and form of a building** :: museum | guest | *architecture | gallery
+M **To greet someone with pleasure** :: *welcome | host | basket | cousin
+## Write the word from the word bank that best fits each sentence.
+bank: modern, theater, carpet, architecture, cousin
+W We watched a musical at the ___. = theater / theatre
+W The ___ of the castle was classical in style. = architecture
+W She spilled grape juice on the new ___. = carpet
+W I am going to visit my aunt, uncle, and ___ next Saturday. = cousin / cousins
+W She lived in a(n) ___ city. = modern
+## Choose the phrase that best fits each sentence.
+M She wanted to keep the milk cold, so she ___. :: booked a **plane** ticket | *kept it in the **refrigerator** | were in full **bloom** | checked his **temperature** | went for a **canoe** ride
+M She wanted to travel around the world, so she ___. :: *booked a **plane** ticket | kept it in the **refrigerator** | were in full **bloom** | checked his **temperature** | went for a **canoe** ride
+M The boy felt warm, so his mother ___. :: booked a **plane** ticket | kept it in the **refrigerator** | were in full **bloom** | *checked his **temperature** | went for a **canoe** ride
+M The tulip show was beautiful because all the colorful tulips ___. :: booked a **plane** ticket | kept it in the **refrigerator** | *were in full **bloom** | checked his **temperature** | went for a **canoe** ride
+M He wanted to enjoy the outdoors, so he ___. :: booked a **plane** ticket | kept it in the **refrigerator** | were in full **bloom** | checked his **temperature** | *went for a **canoe** ride
+## Match the two parts to complete each word. Type the whole word.
+bank: rn, per, come, ature, ture
+W architec + ___ = architecture / ture
+W mode + ___ = modern / rn
+W up + ___ = upper / per
+W wel + ___ = welcome / come
+W temper + ___ = temperature / ature
+
+# UNIT 12
+## Circle the right definition for the given word.
+M **anticipate** :: to win | *to wait for | to move apart in pieces | to go everywhere
+M **kit** :: something that makes you sick | *set of things needed to do something | a round container | to disappear in liquid
+M **steel** :: a large bar | a small towel | *shiny metal | a smell
+M **contrary** :: careful | not fancy | fast | *opposite
+M **toss** :: *to throw | small amount | to be careful | to lock down
+M **triumph** :: *to win | a round container | to lock something in place | careful
+M **scatter** :: something that makes you sick | metal | to expect something | *to go in many places
+M **casual** :: a large bar | the opposite | *relaxed or simple | smoke
+M **rag** :: careful | *a small towel | on purpose | to disappear in water
+M **beam** :: to throw | small amount | to smell | *a heavy metal bar
+## Circle the word that fits the definition.
+M **a round container** :: scent | kit | beam | *barrel
+M **on purpose** :: *deliberate | casual | swift | contrary
+M **something that makes you sick** :: puff | rag | *germ | triumph
+M **to lock something in place** :: anticipate | *fasten | scatter | explode
+M **to mix in a liquid and disappear** :: caution | toss | *dissolve | steel
+## Write a word that is similar in meaning to the underlined part.
+W When the house burned, {a large heavy bar} fell from the ceiling. = beam / a beam
+W Joshua smiled in {great emotion and feeling} after he got a good grade on his science test. = passion
+W She walked on the ice with {care} so she wouldn't fall. = caution
+W It was scary when the car {suddenly moved apart in pieces}, but luckily no one was hurt. = exploded
+W I used a {small towel from the sink} to clean up the milk I spilled. = rag
+W The basketball player was {fast} and stole the ball. = swift
+W You can wear {relaxed and simple} clothes to school. = casual
+
+# UNIT 13
+## Write the word that best fits each blank.
+T voyage / vessel :: We cannot begin our ___ because there are too many passengers on the small ___. = voyage ; vessel
+T aboard / port :: The ship entered the ___, and boxes of supplies were put ___. = port ; aboard
+T sheriff / sweat :: The criminal's shirt was soaked with ___ because he had been running from the ___. = sweat ; sheriff
+T millionaire / fountain :: The ___ flew his private jet across the world to visit a new ___ that was said to bring people luck. = millionaire ; fountain
+T enforce / inhabit :: Criminals ___ a prison, and the guards ___ the rules. = inhabit ; enforce
+T bullets / trigger :: The criminal pulled the ___ of the gun, but it had no ___. = trigger ; bullets
+T unify / march :: To ___ the new soldiers, the officer had them ___ together for an hour. = unify ; march
+T startle / devil :: I'm going to ___ my friends when I show up to the costume party dressed as a ___. = startle ; devil
+T bitter / drift :: The boy will be quite ___ if you let his kite ___ away. = bitter ; drift
+## Write a word that is similar in meaning to the underlined part.
+W I will go on a {long journey} to Japan this spring. = voyage
+W I was {on} a plane headed to South America. = aboard
+W The {part of a gun that you pull to make it fire} broke off the old gun. = trigger
+W The {police officer in charge of a large area} arrested the criminal who robbed the bank. = sheriff
+W There is a beautiful {water source} at the shopping mall. = fountain
+W My brother likes to hide in the closet and {suddenly scare} me. = startle
+W The president wants to {bring together} the people of her country. = unify
+W We sailed the boat into the {area where the boats are supposed to land}. = port
+W I hope a bear doesn't {live in} this cave! = inhabit
+W The {evil spirit} made me commit the horrible crime. = devil
+## Circle the answer that best fits the question.
+M Which of the following can afford very expensive things? :: A sheriff | A trigger | *A millionaire | A devil
+M How do people feel when they are upset about a situation? :: *Bitter | Aboard | Startled | Unified
+M Where can many sailors be found? :: With a bullet | *On a vessel | In a fountain | In a sweat
+
+# UNIT 14
+## Circle the word that fits the definition.
+M **hardworking** :: *diligent | massive | horrible | impolite
+M **to lose control because of stress** :: bleed | kneel | *panic | bond
+M **a person learning a job** :: emperor | *apprentice | chef | thread
+M **someone in control of a large area of land** :: priority | luxury | assure | *emperor
+M **to angrily tell people that they did something wrong** :: *scold | bandage | crown | robe
+## Write a word that is similar in meaning to the underlined part.
+W The king wore a {large, golden hat}. = crown / a crown
+W Joan is a {person who gets paid to cook in a restaurant}. = chef
+W George started to {lose blood} when he cut his finger. = bleed
+W The book was so {bad} that I couldn't read the whole thing. = horrible
+W It is {rude} to walk away when someone is talking to you. = impolite
+W Everyone is supposed to {get down on one knee} when the king walks past. = kneel
+W Her new boat is {very big}. Twenty people can ride on it. = massive
+## Circle the answer that best fits the question.
+M Why would someone need a bandage? :: They have overeaten. | *They have hurt themselves. | They are sweaty. | They are sleepy.
+M If someone panics, what might they do? :: Remain calm | Begin telling jokes | Take a quick nap to save energy | *Scream and lose control
+M Where would you probably not see someone wearing a robe? :: *At the office | In a hospital | At home | In a king and queen's castle
+M What is a good way to bond with a person? :: *Find something you both like | Argue often | Tell rumors about that person | Fight with that person
+M Which answer below would not be considered an important priority? :: Paying your bills | Having at least three meals a day | Drinking plenty of liquids | *Having ice cream
+M Which of the following best describes an apprentice? :: An experienced chef | A woman learning to drive | A married man | *A girl learning a new job
+M What will usually happen if someone is diligent? :: *Success | Sadness | Failure | Laughter
+M If you kneel, what does that make you become? :: Taller | Older | *Shorter | Younger
+M If you are assuring someone of something, what are you doing? :: *Making them feel less worried | Relieving a high fever | Dreaming with them | Playing with them
+M Besides a departure time, airplane tickets will also have what other kind of time? :: A fun time | A sleep time | A movie time | *An arrival time
+
+# UNIT 15
+## Circle the two words in each group that are most closely related.
+P theft | *nut | *cereal | routine
+P *roast | pharaoh | *stove | pardon
+P *assembly | *affair | bless | nut
+P exploit | famine | *merry | *cheerful
+P scheme | slim | *ripe | *harvest
+## Write a word that is similar in meaning to the underlined part.
+W The Sun has a larger {length across its center} than the Earth. = diameter
+W The {criminal act of taking something} stunned all of the students. = theft
+W Her {new plan} may just solve our year-long problem. = scheme
+W The woman wanted the religious man to {ask God for help} for her. = bless
+W During the {long time with no food}, her family had to move to the city. = famine
+W The oil company {used for greedy reasons} the resources of the poor country. = exploited
+W Since he is very {skinny}, most of his clothes don't fit him very well. = slim
+W My {thing that I do every day} consists of going to work, the health club, and finally home. = routine
+W {Don't be angry about this question}, but do you know where the library is? = pardon me / pardon
+W In history class, the students learned about the {kings of ancient Egypt}. = pharaohs / pharaoh
+## Write the word that best fits each blank.
+T ripe / roasted :: After picking the ___ fruit, the cook ___ it in the oven. = ripe ; roasted
+T pardon / theft :: The boy didn't hear what the police said, so he said, "___ me. Did they say that there had been a ___ in his home?" = pardon ; theft
+T famine / pharaoh :: During the ___, only the ___ had enough food to eat. = famine ; pharaoh
+T cereal / stove :: He wasn't allowed to use the ___, so he made himself a bowl of ___ instead of cooking. = stove ; cereal
+T slim / harvest :: After eating much of the food from the ___, she was no longer very ___. = harvest ; slim
+T diameter / nut :: You can tell the size of the food inside a ___ if you measure the ___ of its shell. = nut ; diameter
+T affair / merry :: The party was such a happy ___; everyone seemed so ___. = affair ; merry
+T routine / bless :: Her daily ___ included visiting her grandmother and asking God to ___ her so she would stay healthy. = routine ; bless
+T assembly / exploit :: The king had a plan to ___ the people, but the people held an ___ to stop him. = exploit ; assembly
+T cheerful / scheme :: She was ___ because everything about her ___ had worked. = cheerful ; scheme
+
+# UNIT 16
+## Circle the word that fits the definition.
+M **the condition of being away from other people** :: presume | *privacy | slice | jury
+M **to say something nice to someone** :: *compliment | sensible | hinder | swell
+M **an object with medicine inside** :: straw | *pill | aptitude | adolescent
+M **fairness to others** :: sorrow | *justice | liberty | punishment
+M **a store that sells medicine** :: *pharmacy | compliment | literary | justice
+## Circle the answer that best fits the question.
+M What is a group of people that decides whether someone is guilty or not? :: *A jury | A punishment | A pill | An adolescent
+M If you are going to someone's wedding, what will others presume? :: That you are out for justice | *That you know the couple | That you are tidy | That you work in a pharmacy
+M If you are naturally skilled at something, what do you have? :: *Aptitude | Swell | Privacy | Hinder
+M Which word describes a person who reads a lot of books? :: *Literary | Liberty | Pill | Journalism
+M What kind of person exercises regularly? :: One who values privacy | *A sensible person | One who likes to give compliments | A person who enjoys a slice of pizza
+## Write a word that is similar in meaning to the underlined part.
+W The teacher preferred working with children instead of {teenagers}. = adolescents
+W It was hard for the students not to feel {sadness or regret} at the end of the school year. = sorrow
+W The newspaper was known for its excellent {work in writing news stories}. = journalism
+W The pregnant woman's stomach started to {grow larger and rounder}. = swell
+W The wall {stopped} his ability to see what was on the other side. = hindered
+W Henry's {sentence for doing wrong} was to spend two years in prison. = punishment
+W Everybody in the group received three {pieces or portions} of pizza each. = slices
+W I asked my father if we had any {long tubes for drinking liquid}. = straws
+W The children enjoyed their {freedom} on the playground after school. = liberty
+W The doctor's office was {clean and orderly}. = tidy
+
+# UNIT 17
+## Circle the answer that best fits the question.
+M Which of the following show that something is not important? :: Superstition | *Dismiss | Vibrate | Miserable
+M What is the power that causes things to happen? :: Affection | To originate | To wander | *Fate
+M What is the hot liquid from a volcano called? :: Shallow | Ash | Slope | *Lava
+M What is something that volcanos do? :: Fate | *Erupt | Remainder | Sympathy
+M What is it called to have belief in something magical? :: *Superstition | Vibrate | Agency | Confine
+## Write a word that is similar in meaning to the underlined part.
+W Manny found a job with a local news {company that deals with other businesses}. = agency
+W The river in front of her house is {not deep}. = shallow
+W I don't like to {keep my dog in one place}; I want him to run around. = confine
+W The house burned down, and there was only {grey powder} left. = ash
+W My plan to become a farmer {started} when I was a child. = originated
+W He has {a feeling of love} for his grandfather. = affection
+W The people left the town when the ground started {shaking}. = vibrating
+## Write the word that best fits each blank.
+T originated / superstition :: The ___ ___ in Europe and was brought to North America. = superstition ; originated
+T agency / dismissed :: The ___ quickly ___ his idea as being too unrealistic to be of any use. = agency ; dismissed
+T slope / lava :: Their house is built on a ___. There is great concern that ___ from a nearby volcano will easily destroy the house. = slope ; lava
+T vibrated / fate :: When he learned of his ___, he was frightened. It made his entire body ___ uncontrollably. = fate ; vibrate / vibrated
+T sympathy / confine :: Please ___ your ___ to someone who really needs it. = confine ; sympathy
+T ash / erupted :: A gray cloud of ___ ___ from the tailpipe of the car that had not been started in three years. = ash ; erupted
+T retrieve / miserable :: I felt ___ all evening. Perhaps I caught a virus when I had to ___ the missing sheep in the heavy rainstorm. = miserable ; retrieve
+T wander / affection :: I have great ___ for those who do exciting things. When I was young, I would often ___ the countryside just for fun. = affection ; wander
+T remainder / shallow :: We sent the youngsters home while the ___ of the group crossed the ___ but fast-moving stream. = remainder ; shallow
+T spanned / navigate :: It was difficult, but we managed to ___ our way through the wilderness on a trip that ___ five days. = navigate ; spanned
+
+# UNIT 18
+## Circle the word that fits the definition.
+M **to give up control** :: boom | blaze | *yield | withdraw
+M **to make a loud, deep sound** :: *boom | spear | retreat | blaze
+M **the highest point** :: knight | retreat | steep | *summit
+M **a flat wall of rock** :: lightning | *cliff | armor | withdraw
+M **someone who disagrees with those in charge** :: thunder | invasion | *rebel | troop
+## Circle the right definition for the given word.
+M **flame** :: *a small piece of fire | the total amount | a long stick | a loud sound
+M **spear** :: metal worn to protect | a brave soldier | *a sharp weapon | to give up control
+M **withdraw** :: *to leave a place | a group of soldiers | to burn brightly | to stab with a point
+M **lightning** :: a mountain | to run away | a high flat rock | *light seen in a storm
+M **knight** :: a king | *a skilled soldier | a strange event | a group attack
+## Circle the two words in each group that are most closely related.
+P *withdraw | armor | steep | *retreat
+P *blaze | *flame | summit | independence
+P cliff | spear | *rebel | *revolution
+P yield | *knight | *warrior | boom
+P *thunder | troop | *lightning | steep
+## Write a word that is similar in meaning to the underlined part.
+W Miguel did not want to {give up control of} his managerial powers. = yield
+W With his {long pointed stick with a blade at the end}, he was able to defend himself. = spear
+W During the storm, we heard {loud noises}. = thunder / booms
+W The army {was beaten, so it ran away} to a safe place. = retreated
+W The {soldiers who fought in groups during the battle} were exhausted after the conflict. = troops
+W The {metal we wore to protect our body} was heavy and hot during the summer. = armor / armour
+W We walked carefully down the {sharp angle of the} mountain. = steep
+W A feeling of {being free} came over all the people after the election of the new prime minister. = independence
+W The soldiers managed to hold off the {attack from another group}. = invasion
+W We heard a {loud sound} when the hammer hit the brick wall. = boom
+
+# UNIT 19
+## Circle the word that fits the definition.
+M **having nothing inside** :: supper | shame | *empty | mist
+M **a part of a flower** :: horror | mist | bench | *stem
+M **soft and easy to chew** :: *tender | retreat | steep | summit
+M **a feeling of being afraid** :: incident | pregnant | *horror | spare
+M **to breathe out loudly** :: *sigh | daisy | shame | orphan
+## Circle the right definition for the given word.
+M **bench** :: quiet | *a seat | no parents | a meal
+M **plot** :: *to plan | a flower | to hurt | soft
+M **supper** :: a hard situation | to breathe | *a meal | a flower part
+M **dispute** :: *an argument | a shock | a flat rock | a baby
+M **incident** :: water | to feel bad | extra | *a bad event
+## Write the word that best fits each blank.
+T mist / daisy :: She went to the lawn and cut a ___ from the garden. It smelled good and was covered in ___. = daisy ; mist
+T dispute / empty :: The couple had a heated ___ in the parking lot. Thankfully, it was ___, so no one could witness it. = dispute ; empty
+T incident / horror :: The ___ of the car accident made him too scared to drive. It wasn't until three years after the ___ that he got into a car again. = horror ; incident
+T pregnant / spare :: The ___ woman couldn't go to work anymore, so she had a lot of time to ___ for her hobbies. = pregnant ; spare
+T revenge / plotted :: He wasn't usually a person who tried to get ___. However, when he learned that his classmates had ___ against him, he changed his position. = revenge ; plotted
+T stems / rage :: A dog got into the garden and ate all the flowers, leaving behind only the ___. When the owner found out, he felt ___. = stems ; rage
+T sneak / orphan :: The ___ didn't have anybody to take care of him. He often had to ___ into empty houses during the winter just to keep warm. = orphan ; sneak
+
+# UNIT 20
+## Circle the word that fits the definition.
+M **a part of one's personality** :: *trait | profound | necessity | cub
+M **to press together** :: vital | *squeeze | terrific | trait
+M **to jump a long distance** :: squeeze | seize | howl | *leap
+M **frozen rain** :: *hail | dissatisfied | outcome | dawn
+M **the condition of having few or no problems** :: dawn | beneath | *ease | pile
+## Write a word that is similar in meaning to the underlined part.
+W The princess looked {beautiful and grand} in her new dress. = magnificent
+W It is a {needed thing} to hold your breath when swimming under water. = necessity
+W The runner was pleased with the {end} of the race. = outcome
+W The answer to this problem is {easy to understand}. = evident
+W My father will be {unhappy} if I do not clean my bedroom. = dissatisfied
+W The police {grab} criminals that try to run away. = seize
+W The early news program comes on TV at {the time the sun rises}. = dawn
+## Circle the answer that best fits the question.
+M If you complete a task with no problem, then it was done with what? :: Necessity | Dawn | *Ease | Leap
+M Which of the following is the one that a police officer would seize? :: A mechanic | *A criminal | A cold | A teacher
+M How would you describe something magnificent? :: *Very lovely | Small and dirty | Having a bad smell | Extremely smart
+M A leap is most similar to which of the following? :: Sprint | *Jump | Squat | Climb
+M Which of these would be considered profound? :: A puddle on the ground | A blank sheet of paper | New shoes | *A great idea
+M What could squeezing someone mean? :: *You like that person. | You are hungry. | You are very tired. | You want to go home.
+M If you are beneath your friend, then where is he? :: *He's above me. | He's below me. | He's beside me. | He's nowhere to be found.
+M What kind of animal will usually howl? :: A duck | A parrot | An ostrich | *A wolf
+M Which is the least vital for human survival? :: Food | Water | A heart | *Money
+M What is something that would make you feel terrific? :: *Making a friend happy | Being late for class | Pushing someone down | Breaking your finger
+
+# UNIT 21
+## Check the one that best fits the blank.
+M I don't like cigarette smoke, so when my father said he would stop smoking, ___. :: I was upset | *I was happy
+M The extensive report ___. :: *gave a lot of additional information | was written very quickly
+M The male population of that village is higher, so there are ___. :: *more men than women | more women than men
+M He did not want the dog to attack anyone, so he ___. :: let the dog roam free | *kept it locked up inside
+M She measured her ingredients perfectly; therefore, ___. :: *the final result was excellent | she was able to sleep
+## Write the word that best fits each sentence.
+bank: sugar, population
+W You need ___ to bake a cake. = sugar
+W The city's ___ is decreasing. = population
+bank: female, male
+W My aunt is a ___. = female
+W My grandfather is a ___. = male
+bank: code, cure
+W The ___ is easy to solve. = code
+W There is no ___ for cancer yet. = cure
+bank: furthermore, cancerous
+W He was bleeding, and ___, he was in pain. = furthermore
+W The cyst was found not to be ___. = cancerous
+bank: attack, inherit
+W The wild dog wanted to ___ my cat. = attack
+W You will ___ the family fortune. = inherit
+## Write the word from the word bank that best fits each sentence.
+bank: result, code, female, link, breast
+W A baby can get milk from its mother's ___. = breast
+W DNA carries a special kind of ___. = code
+W A father is male, and a mother is ___. = female
+W There is a ___ between smoking and lung cancer. = link
+W As a ___ of adding too much black paint, her picture was too dark. = result
+
+# UNIT 22
+## Circle the word that fits the definition.
+M **to have enough room** :: *accommodate | inquire | tame | steer
+M **to change the color of something** :: tempt | *dye | stripe | dose
+M **a category of being either a boy or a girl** :: wipe | extent | informal | *gender
+M **the title of a newspaper story** :: pose | *headline | ranch | inquire
+M **to pay someone to do something** :: portrait | *commission | peer | messenger
+## Circle the right definition for the given word.
+M **inquire** :: to pay someone for something | *to ask about something | to make someone want something | not wild
+M **steer** :: a picture of someone | to stay in one position | a traveling show | *to control the direction of a car
+M **stripe** :: *a line | a person who carries news | an amount of medicine | describes being either a boy or a girl
+M **extent** :: to have room for | *how much | to change color | a place with many animals
+M **coincide** :: *to happen at the same time | not official | to watch carefully | the title of a news story
+## Write the word that best fits each blank.
+T inquired / dose :: The patient ___ if the doctor could help his shoulder pain. The doctor gave him a(n) ___ of medication that would relieve the pain. = inquired ; dose
+T pose / peered :: The photographer ___ through the camera, but the picture didn't seem right. So he asked the people to ___ differently. = peered ; pose
+T portrait / commissioned :: Her grandfather gave her a ___ that was painted when he was a boy. Her grandfather's family had ___ a famous artist to do it. = portrait ; commissioned
+T accommodate / coincided :: The day of the wedding ___ with an important baseball game. As a result, the hotels couldn't ___ the extra guests. = coincided ; accommodate
+T circus / dyed :: The performers at the ___ had clothing that was ___ funny colors. = circus ; dyed
+T headline / extent :: They didn't understand the ___ of the damage until they saw the ___ that said that thousands of people had lost their homes in the storm. = extent ; headline
+T messenger / stripe :: The ___ carried the notes in a bag that had a long green ___ on the side. = messenger ; stripe
+T ranch / informal :: The owner of the ___ had a(n) ___ meeting with his employees to talk to them about the recent problems. = ranch ; informal
+T steering / gender :: I couldn't tell the ___ of the person ___ the car because it was dark outside. = gender ; steering
+T tame / tempted :: The trainer ___ the ___ tiger with a treat, but the animal remained in his place. = tempted ; tame
+
+# UNIT 23
+## Circle the answer that best answers the question.
+M If you are exhausted, how do you feel? :: *Very tired | Happy | Surprised | Very worried
+M If someone confesses, what do they do? :: Go away | Make up a story | *Tell the truth | Go back home
+M Who often shaves their faces? :: Children | Women | Babies | *Men
+M Which of the animals below is very fierce? :: A mouse | *A lion | A rabbit | A horse
+M What do you need if you want to gamble? :: A kitchen | *Money | A book | Special boots
+M What does it mean if you'll try anything to make a change? :: You are fierce. | You will rob. | *You are desperate. | You are terrified.
+M What does a person with a lot of opportunities have? :: Cottages | Purses | *Prospects | Lawns
+M What should a person be like when handling something dangerous? :: *Cautious | Mow | Wizard | Confess
+M What might happen to someone who doesn't follow the rules of a library? :: They may be sent to see a wizard. | *They may be banned from the place. | They may have to mow the grass. | They may only be allowed to enter during the daytime.
+M What happens to a cloth that is washed too many times? :: *Its colors begin to fade. | It's gambled. | It's outlawed. | It's seldom seen.
+## Write the word that best fits each blank.
+T cottage / exhausting :: The ___ was in a small village that you reached after an ___ climb up the hill. = cottage ; exhausting
+T prospects / outlaw :: The old ___ sat in his hideout trying to figure out what to do. He was out of ___ and thought he should just turn himself in to the sheriff. = outlaw ; prospects
+T wizard / shaved :: The popular ___ was tired of not having any privacy. So he ___ his long beard and dyed his hair so no one would recognize him. = wizard ; shaved
+T gamble / cautious :: Be ___ when you ___ with large amounts of money. = cautious ; gamble
+T daytime / ban :: We decided to ___ all ___ fires because they could spread easily. = ban ; daytime
+T lawn / faded :: Mr. Beck's once pretty ___ has become overgrown and ___ since he moved away. = lawn ; faded
+T desperate / purse :: The ___ thief stole the woman's ___ from the table. = desperate ; purse
+T mow / fierce :: I had to ___ the lawn in the old field yesterday. As I did, I uncovered a small den of ___ raccoons. = mow ; fierce
+T terrified / confess :: I was ___ by the thought of going to jail. So I knew that the right thing to do would be to ___ my crime to the authorities. = terrified ; confess
+T seldom / rod :: My grandfather ___ lets anyone use his favorite fishing ___. But since it was my birthday, he let me use it. = seldom ; rod
+
+# UNIT 24
+## Circle the word that fits the definition.
+M **something that happens within a particular country** :: *domestic | abroad | endure | refer
+M **something for sale at a lower price** :: jet | *bargain | volume | official
+M **the type of money used in a country** :: recommend | official | hobby | *currency
+M **a piece of written work that is not in its final form** :: data | brief | *draft | audience
+M **a company that takes people to different places by plane** :: *airline | jet | abroad | income
+## Write a word from the word bank to complete each sentence.
+bank: brief, data, audience, official, income
+W The ___ laughed at her jokes. = audience
+W Her ___ was just enough to cover her monthly rent. = income
+W The country's ___ language is English. = official
+W She had a(n) ___ meeting and was able to quickly get back to work. = brief
+W He lost all the ___ on his laptop. = data
+## Check the one that best fits the blank.
+M He wanted to increase his income, so he ___. :: *found another job | traveled the world
+M She could stay for a maximum of thirty minutes because ___. :: *she had no extra time | the audience laughed
+M The brief meeting with her boss was not helpful because ___. :: she quit her job | *it was not long enough
+M She was very tired in the morning because she had a ___. :: visit with the dentist | *sleepless night
+M They were asked to gather in the boardroom, so they ___. :: left a mess | *all went in together
+
+# UNIT 25
+## Circle the word that fits the definition.
+M **relates to the cold places on Earth** :: *polar | marine | frost | underlying
+M **a small part of something** :: *fraction | merit | ray | dynasty
+M **something that appears real but is not** :: resign | circulate | derive | *illusion
+M **to get from another source** :: frost | illusion | *derive | invade
+M **to die in the water from lack of air** :: via | *drown | suicide | underlying
+## Circle the right definition for the given word.
+M **invade** :: to come from | to kill oneself | *to take over another country | to happen because of something else
+M **dynasty** :: thin layer of ice | *a group of rulers from the same family | a person that knows about the sea | very cold
+M **merit** :: a low-ranking officer | *a good quality | a part of a whole | a hidden problem
+M **resign** :: *to quit | to die underwater | to shake | to move from place to place
+M **ray** :: a way to get through | something that seems to be something else | a group of soldiers at sea | *a line of light
+## Circle the two words in each group that are most closely related.
+P *tremble | circulate | ray | *frost
+P dynasty | *marine | *navy | merit
+P *lieutenant | derive | polar | *invade
+P *consequent | *underlying | fraction | resign
+P illusion | *suicide | via | *drown
+## Write a word that is similar in meaning to the underlined part.
+W We only require that you donate {a small portion} of your weekly earnings to our cause. = fraction / a fraction
+W The massive {empire that involved one family} ruled for over 2,000 years. = dynasty
+W The {thin lines of sunlight} warmed the small room and made it comfortable. = rays
+W The {unreal situation} fooled many people into thinking that it was real. = illusion
+W Josie arrived {by use of} the subway. = via
+W The scent of her perfume {passed quickly from person to person} through the room. = circulated
+W After hearing about the new policy, Mitch was so upset that he {quit} his position. = resigned
+W The {thin layer of ice} covered the ground and the windows. = frost
+W The kitten {shook uncontrollably} from being cold and wet. = trembled
+W I was a {low-ranking officer after} graduating from the military academy. = lieutenant
+
+# UNIT 26
+## Circle the two words in each group that are most closely related.
+P *collapse | alter | wire | *crush
+P disgusting | *envy | *jealous | wipe
+P *ginger | autumn | receipt | *flour
+P *fuse | curve | *fireworks | drain
+P aside | *paste | *blend | embrace
+## Write a word that is similar in meaning to the underlined part.
+W The mixture was a funny color and looked {very unpleasant}. = disgusting
+W After the house {fell down suddenly}, the family built a new home somewhere else. = collapsed
+W When the boy spilled his milk, his mother {rubbed a cloth over} it. = wiped
+W The bird {moved in a line that was not straight} through the sky. = curved
+W The mother {hugged} the crying child to make her feel better. = embraced
+W The farmer's crops were usually ready in the {season before winter}. = autumn / fall
+W The {metal string} was in between the two poles. = wire
+W She {changed} her drawing before giving it to her friend. = altered
+W The {pipe that carries water away} was clogged with hair. = drain
+W I asked the taxi driver to give me a {document that proved how much I paid}. = receipt
+## Write the word that best fits each sentence.
+T collapsed / altered :: The roof of the old house hadn't been ___ since it was built. Since it wasn't cared for, it eventually ___. = altered ; collapsed
+T blend / ginger :: The recipe says to use two tablespoons of fresh ___. Then, ___ all of the ingredients together and put it over the meat. = ginger ; blend
+T envied / autumn :: Last ___, my neighbor's parents gave him a toy rocket to put together. I ___ him because I've always wanted one. = autumn ; envied
+T aside / wires :: The family stood ___ as the father tried to fix the car. He was sure that he just needed to fix the ___ on it. = aside ; wires
+T crushed / receipt :: On my way home, I accidentally ___ the carton of eggs. The store let me exchange them since I had my ___. = crushed ; receipt
+T fuse / fireworks :: At the end of the festival, there were supposed to be ___. However, they didn't work because something had damaged the ___. = fireworks ; fuse
+T paste / wiped :: Annie bought a type of paint that was a thick ___. It was easy to use, and when she was done, she ___ it up with an old cloth. = paste ; wiped
+T curved / embraced :: The player hit the ball, and it ___ through the field without anybody touching it. As a result, the team won the game and ___ each other in happiness. = curved ; embraced
+T disgusting / jealous :: The girl wasn't ___ of her brother's new friend. All they did was talk about ___ things like frogs and snakes. = jealous ; disgusting
+T flour / drain :: Megan didn't use enough ___ when making the pancakes. As a result, she poured the mixture down the ___ and tried again. = flour ; drain
+
+# UNIT 27
+## Circle the word that fits the definition.
+M **something you keep flowers in** :: *vase | stack | tin | spectacle
+M **to say something is better than it really is** :: *exaggerate | drag | heritage | insult
+M **a rich and important person** :: ambassador | *noble | necklace | prejudice
+M **having light, yellow-colored hair** :: suspicious | *blonde | rumor | conquer
+M **not trusting of someone** :: *suspicious | meanwhile | acknowledge | precious
+## Circle the right definition for the given word.
+M **heritage** :: *features of a society | to put into something else | a government worker | a rich and powerful person
+M **spectacle** :: *an amazing sight | to take something | something that is wrong | a piece of jewelry
+M **drag** :: to attack | very important | not trusting | *to pull something
+M **sin** :: *something wrong for religious reasons | the traditions of a country | a place to keep flowers | an official working in a foreign country
+M **tin** :: a color of hair | to say mean things | *a cheap metal | to control a country
+## Write a word that is similar in meaning to the underlined part.
+W The police waited for the criminals. {While this was happening}, the criminals were entering the building through the back door. = meanwhile
+W The {person who works for the government} is from the UK but works in China. = ambassador
+W The {piece of jewelry worn around the neck} was made of pure gold. = necklace
+W I {admit} that I was wrong in that situation. = acknowledge
+W Don't {say unkind things to} your little sister! = insult
+W Alexander the Great {attacked and took control over} many countries in Africa and Asia. = conquered
+W She admired the {very valuable} ring that her mother wore. = precious
+W Please put this box on that {pile of things}. = stack
+W You shouldn't spread {things that may not be true} about people. = rumors / rumours
+W Some visitors to foreign countries experience {unfair judgment}, but most have pleasant experiences. = prejudice
+
+# UNIT 28
+## Circle the word that fits the definition.
+M **from the far north** :: *arctic | grocer | canal | tide
+M **a person who sells things** :: dairy | *merchant | stubborn | congress
+M **something very bad** :: chemist | chill | *tragedy | tide
+M **to go down** :: hesitate | *descend | institution | splash
+M **to run slowly** :: postpone | suburb | poke | *jog
+## Circle the right definition for the given word.
+M **hesitate** :: an organization | to feel pain | *to wait for a moment | to make something happen later
+M **canal** :: to go down | *a path for water | things made from milk | a small city
+M **chill** :: a group of leaders | *a feeling of cold | a person who sells food | to run
+M **stubborn** :: a very bad thing | a person who sells things | when water hits something | *not changing your mind
+M **poke** :: to make something later | the level of the sea | *to push with your finger | a scientist
+## Write a word that is similar in meaning to the underlined part.
+W The party was planned for tonight, but it was {moved to a later time}. = postponed
+W I was recently elected to {the group of people who make laws in a government}. = congress / the congress
+W My grandfather was a {person who sold food}. = grocer
+W The hospital is an important {organization} in the town. = institution
+W The {scientist who works with chemicals} created a new formula for improving health. = chemist
+W The {food made from milk} is in the back of the supermarket. = dairy
+W Don't {crash into} the water inside the tub. = splash
+W She lives in the {small parts of the large city}. = suburbs / suburb
+W The {level of the water in the sea} rises and falls every day. = tide
+W It {hurts} in my lower back. = aches
+
+# UNIT 29
+## Circle the word that fits the definition.
+M **to show in a picture** :: *portray | trace | gaze | rotate
+M **something that causes an event** :: souvenir | certificate | *circumstance | criticism
+M **a feeling of sadness** :: frown | *grief | bomb | glance
+M **a box for burying dead people** :: groom | license | *coffin | cope
+M **a device for making small things look bigger** :: submarine | *microscope | devastate | nuclear
+## Circle the right definition for the given word.
+M **certificate** :: a document for permission | something bought to remind of a place | between two sizes | *a document that claims a fact
+M **cope** :: *to deal with a difficult situation | to look at something quickly | to completely destroy something | to turn around in a circle
+M **trace** :: to look at for a long time | *to follow over with the eyes | to show in a picture | to express dislike or sadness
+M **groom** :: a boat that can go under water | a box used to bury dead people | *a man about to be married | something that causes an event
+M **bomb** :: to go between two places | the act of finding fault with someone | *an object that explodes | a feeling of sadness because of death
+## Write the word that best fits each blank.
+T traced / bomb :: The engineer ___ a line with his finger to where he thought the police officers would find the ___. = traced ; bomb
+T nuclear / circumstances :: The politician said that there were many ___ that lead to the US using a ___ weapon on Japan. = circumstances ; nuclear
+T glance / certificate :: I was so busy that I could only ___ at my daughter's ___ of achievement. I will take a longer look at it when I get home. = glance ; certificate
+T coffin / grief :: The entire family was filled with ___ as their father's ___ was slowly lowered into the ground. = grief ; coffin
+T cope / devastated :: I was completely ___ when I heard the news of her accident. I hope that her husband can ___ with the situation. = devastated ; cope
+T rotated / souvenir :: Maria ___ her ___ so that all of her classmates could get a good look at it. = rotated ; souvenir
+T frowned / criticism :: After receiving a great deal of ___ about her idea, Katie ___ but was determined not to quit. = criticism ; frowned
+T gazed / microscope :: Tony ___ at the pictures of the new forms of bacteria that had been discovered. Curious, he viewed samples of them through a powerful ___. = gazed ; microscope
+T submarine / license :: Eric did not have a ___ to operate the sophisticated ___. = license / licence ; submarine
+T groom / portrayed :: Lisa ___ her new ___ as the perfect husband. But we all knew that he had many faults. = portrayed ; groom
+
+# UNIT 30
+## Circle the answer that best fits the question.
+M What would be hard to tolerate? :: A nice summer day | A good movie | A tasty dinner | *A broken leg
+M What is something that could be implemented? :: *A plan | A cloud | A school | A storm
+M What has a ridge? :: A person | *A mountain | A swamp | Fog
+M What could happen to you if you were given a shove? :: You would be happy. | You would stand still. | *You could fall over. | You could eat it.
+M What would happen if you hurt your shoulder? :: You could not walk. | You would not be able to eat. | You would have a headache. | *You could not use your arm well.
+## Circle the one that is similar in meaning to the given word.
+M **fracture** :: a failure | *a break | an idea | a creation
+M **limb** :: a party | an activity | *a branch | a belief
+M **thrust** :: *to push | to grow | to succeed | to fall
+M **raft** :: a vine | a shore | *a boat | a leaf
+M **devise** :: to impress | beautiful | *to plan | confusing
+M **optimism** :: *a good feeling | to love | to determine | to reveal
+M **insight** :: a skill | a journey | a method | *an understanding
+## Write a word from the word bank to complete each sentence.
+bank: insight, fracture, deter, spouse, tolerate
+W The man suffered a(n) ___ in his arm while playing with his kids. = fracture
+W In order to apply for this account, your ___ must also be present. = spouse
+W My mother doesn't ___ bad language at home. = tolerate
+W Do you have any ___ into taking a good picture? = insight
+W Don't let my mother ___ you from coming to the party. = deter
+## Write the word that best fits each sentence.
+bank: optimism, proficient
+W Some people dislike her ___, but I like it. = optimism
+W He asked if I was ___ at using computers. = proficient
+bank: headache, shoulders
+W I got a ___ from the strong smell. = headache
+W Baseball players often injure their ___. = shoulders
+bank: shoved, spouse
+W The man ___ the young boy out of the way. = shoved
+W Please fill out this form for your ___. = spouse
+bank: limb, fracture
+W He had a small ___ on his foot. = fracture
+W He sawed off a dead ___ from the tree. = limb
+bank: rafts, ridge
+W The store sold plastic ___ to use at the beach. = rafts
+W Be careful when standing at the edge of the ___. = ridge
