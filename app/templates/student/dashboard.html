@@ -45,6 +45,8 @@
     animation: cardIn .5s ease both;
   }
   .book-card:hover { transform: translateY(-6px); box-shadow: 0 12px 34px var(--shadow); }
+  .book-card.locked { cursor: default; filter: grayscale(.85); opacity: .55; }
+  .book-card.locked:hover { transform: none; box-shadow: 0 6px 22px var(--shadow); }
 
   .book-level {
     font-family: 'Playfair Display', serif;
@@ -106,12 +108,13 @@
 
   <div class="book-grid">
     {% for book in books %}
-    <a class="book-card" href="/books/{{ book.id }}"
+    {% set locked = allowed is not none and book.book_number not in allowed %}
+    <a class="book-card{% if locked %} locked{% endif %}" {% if locked %}aria-disabled="true" role="link"{% else %}href="/books/{{ book.id }}"{% endif %}
        style="background: {{ color_map.get(book.cefr_level, '#1E5C72') }};">
       <span class="book-level">Book {{ book.book_number }}</span>
       <div class="book-divider"></div>
       <span class="book-name">{{ book.cefr_level }}</span>
-      <span class="book-units">{{ book.unit_count }} Units</span>
+      {% if locked %}<span class="book-units book-lock">&#128274; Locked</span>{% else %}<span class="book-units">{{ book.unit_count }} Units</span>{% endif %}
     </a>
     {% else %}
     <p style="color:var(--muted); font-size:.88rem;">No books available yet.</p>

@@ -10,14 +10,14 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models.book import Book, Unit, Word, UnitProgress, UnitStory
 from app.models.user import User
-from app.routers.deps import current_user
+from app.routers.deps import allowed_book_numbers, current_user, require_book
 from app.speech import split_story, word_audio_url
 from app.translate import ar
 
 
 def _assert_level(book: Book, user: User):
-    """Library is open to every student — all 6 books accessible regardless of CEFR level."""
-    return
+    """A student opens only the books they bought (users.allowed_books); empty = all."""
+    require_book(user, book.book_number)
 
 router = APIRouter()
 templates = Jinja2Templates(directory="app/templates")
@@ -29,7 +29,8 @@ templates = Jinja2Templates(directory="app/templates")
 async def bookshelf_page(request: Request, db: Session = Depends(get_db), user: User = Depends(current_user)):
     # Show the full 6-book library to every student (no CEFR filter)
     books = db.query(Book).order_by(Book.book_number).all()
-    return templates.TemplateResponse("student/bookshelf.html", {"request": request, "books": books, "user": user})
+    return templates.TemplateResponse("student/bookshelf.html", {
+        "request": request, "books": books, "user": user, "allowed": allowed_book_numbers(user)})
 
 
 @router.get("/books/{book_id}")
@@ -94,7 +95,10 @@ async def quiz_create_page(request: Request, db: Session = Depends(get_db), user
     # Show the full 6-book library to every student (no CEFR filter)
     books = db.query(Book).order_by(Book.book_number).all()
     books_with_units = []
+    allowed = allowed_book_numbers(user)
     for b in books:
+        if allowed is not None and b.book_number not in allowed:
+            continue
         units = (
             db.query(Unit)
             .filter(Unit.book_id == b.id)
@@ -224,7 +228,9 @@ async def exercises_page(unit_id: int, request: Request, db: Session = Depends(g
 async def api_books(db: Session = Depends(get_db), user: User = Depends(current_user)):
     # Show the full 6-book library to every student (no CEFR filter)
     books = db.query(Book).order_by(Book.book_number).all()
-    return [{"id": b.id, "title": b.title, "cefr_level": b.cefr_level, "cover_color": b.cover_color, "unit_count": b.unit_count} for b in books]
+    allowed = allowed_book_numbers(user)
+    return [{"id": b.id, "title": b.title, "cefr_level": b.cefr_level, "cover_color": b.cover_color, "unit_count": b.unit_count,
+             "locked": allowed is not None and b.book_number not in allowed} for b in books]
 
 
 @router.get("/api/books/{book_id}/units")

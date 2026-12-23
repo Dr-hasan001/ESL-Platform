@@ -21,6 +21,8 @@ from app.models import *  # noqa: F401 — import all models so Base sees them
 from app.services.auth_service import hash_password
 
 Base.metadata.create_all(bind=engine)
+from app.schema_patch import ensure_columns  # noqa: E402
+ensure_columns(engine)  # new users columns, before any query reads users
 
 # Migrate existing tables — add new columns if they don't exist yet
 from sqlalchemy import text, inspect as sa_inspect

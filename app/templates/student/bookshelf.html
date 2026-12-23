@@ -59,6 +59,9 @@
     padding: .3em .9em;
     border-radius: 50px;
   }
+  .shelf-card.locked { cursor: default; filter: grayscale(.85); opacity: .55; }
+  .shelf-card.locked:hover { transform: none; box-shadow: 0 6px 28px var(--shadow); }
+  .shelf-lock { white-space: normal; line-height: 1.4; }
 </style>
 {% endblock %}
 
@@ -75,11 +78,16 @@
 <div class="shelf-grid">
   {% set book_colors = ['#C84830','#1E5C72','#4A3580','#2A6B3D','#8B4513','#1A1209'] %}
   {% for book in books %}
-  <a class="shelf-card" href="/books/{{ book.id }}" style="background: {{ book_colors[loop.index0 % 6] }}; animation-delay: {{ loop.index0 * 0.07 }}s">
+  {% set locked = allowed is not none and book.book_number not in allowed %}
+  <a class="shelf-card{% if locked %} locked{% endif %}" {% if locked %}aria-disabled="true" role="link"{% else %}href="/books/{{ book.id }}"{% endif %} style="background: {{ book_colors[loop.index0 % 6] }}; animation-delay: {{ loop.index0 * 0.07 }}s">
     <span class="shelf-level">Book {{ book.book_number }}</span>
     <span class="shelf-book-name">{{ book.cefr_level }} · Level</span>
     <span class="shelf-series">{{ book.series or '4000 Essential English Words' }}</span>
+    {% if locked %}
+    <span class="shelf-units shelf-lock">&#128274; Ask your teacher to unlock</span>
+    {% else %}
     <span class="shelf-units">{{ book.unit_count }} Units</span>
+    {% endif %}
   </a>
   {% endfor %}
 </div>

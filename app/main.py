@@ -11,6 +11,8 @@ from app.routers import auth, books, homework, media, submissions, admin, pdfs, 
 
 # Create all tables (dev convenience — in prod use Alembic)
 Base.metadata.create_all(bind=engine)
+from app.schema_patch import ensure_columns  # noqa: E402
+ensure_columns(engine)
 
 # Unit PDFs used to be cached inside Neon (unit_pdf_cache, ~3 MB per PDF).
 # They now live in a temporary server-disk cache (app/routers/pdfs.py), so the
@@ -63,12 +65,28 @@ async def revalidate_css_js(request: Request, call_next):
     return response
 
 
+_LOCKED_PAGE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Book locked</title>
+<style>body{font-family:system-ui,sans-serif;background:#faf7f2;color:#1a1209;display:grid;place-items:center;
+min-height:100vh;margin:0;padding:1.5rem;box-sizing:border-box;text-align:center}
+.box{max-width:420px}.lock{font-size:3rem}h1{font-size:1.4rem;margin:.5rem 0}
+p{color:#5c5248;line-height:1.6}p.ar{font-size:1.1rem;direction:rtl}
+a{display:inline-block;margin-top:1rem;padding:.75rem 1.4rem;border-radius:999px;background:#1a1209;color:#fff;text-decoration:none;font-weight:700}
+</style></head><body><div class="box"><div class="lock">&#128274;</div><h1>This book is locked</h1>
+<p>Ask your teacher to unlock it.</p><p class="ar">هذا الكتاب مقفل. اطلب من أستاذك فتحه.</p>
+<a href="/books">&larr; My books</a></div></body></html>"""
+
+
 @app.exception_handler(StarletteHTTPException)
 async def auth_redirect_handler(request: Request, exc: StarletteHTTPException):
     if exc.status_code == 401:
         # HTML routes redirect to login; API routes return JSON
         if not request.url.path.startswith("/api/"):
             return RedirectResponse(url="/login", status_code=302)
+    if exc.status_code == 403 and str(exc.detail).startswith("This book is locked") \
+            and not request.url.path.startswith("/api/"):
+        from fastapi.responses import HTMLResponse
+        return HTMLResponse(status_code=403, content=_LOCKED_PAGE)
     from fastapi.responses import JSONResponse
     return JSONResponse(status_code=exc.status_code, content={"detail": exc.detail})
 
@@ -186,12 +204,14 @@ async def dashboard(request: Request):
         from app.models.book import Book
         # Show the full 6-book library to every student (no CEFR filter)
         books = db.query(Book).order_by(Book.book_number).all()
+        from app.routers.deps import allowed_book_numbers
 
         return templates.TemplateResponse("student/dashboard.html", {
             "request": request,
             "user": user,
             "homework": hw_list,
             "books": books,
+            "allowed": allowed_book_numbers(user),
         })
     finally:
         db.close()

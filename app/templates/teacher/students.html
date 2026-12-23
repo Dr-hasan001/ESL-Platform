@@ -138,7 +138,7 @@
       <tbody>
         {% for s in cls.students %}
         <tr id="row-{{ s.id }}" {% if not s.is_active %}class="inactive"{% endif %}>
-          <td style="font-weight:800;">{{ s.display_name or s.username }}</td>
+          <td style="font-weight:800;">{{ s.display_name or s.username }}{% if s.allowed_books %}<br><span style="font-size:.7rem;font-weight:700;color:#4A3580;">&#128214; Book {{ s.allowed_books.replace(',', ', ') }} only</span>{% endif %}</td>
           <td style="font-family:monospace;">{{ s.username }}</td>
           <td>
             <div class="pw-wrap">

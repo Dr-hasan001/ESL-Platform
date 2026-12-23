@@ -16,7 +16,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models.book import Book, Unit, Word
 from app.models.user import User
-from app.routers.deps import current_user
+from app.routers.deps import allowed_book_numbers, current_user
 from app.speech import word_audio_url
 
 router = APIRouter()
@@ -112,13 +112,13 @@ def _score_en(r: dict, q: str) -> int:
     return 0
 
 
-def search(db: Session, query: str, limit: int = 12) -> list[dict]:
+def search(db: Session, query: str, limit: int = 12, books: set[int] | None = None) -> list[dict]:
     arabic = bool(_AR_LETTERS.search(query or ""))
     q = norm_ar(query) if arabic else norm_en(query)
     if not q:
         return []
     score = _score_ar if arabic else _score_en
-    hits = [(score(r, q), r) for r in _rows(db)]
+    hits = [(score(r, q), r) for r in _rows(db) if books is None or r["book"] in books]
     hits = sorted((h for h in hits if h[0] > 0), key=lambda h: (-h[0], h[1]["book"], h[1]["unit"]))
     out = []
     for s, r in hits[:limit]:
@@ -130,7 +130,7 @@ def search(db: Session, query: str, limit: int = 12) -> list[dict]:
 
 @router.get("/api/words/search")
 async def api_search(q: str = "", db: Session = Depends(get_db), user: User = Depends(current_user)):
-    return {"q": q, "results": search(db, q[:60])}
+    return {"q": q, "results": search(db, q[:60], books=allowed_book_numbers(user))}
 
 
 @router.get("/words")

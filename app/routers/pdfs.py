@@ -14,7 +14,7 @@ from app.database import get_db
 from app.models.book import Book, Unit, Word
 from app.models.user import User
 from app.pdf_generator import PDF_GENERATORS, generate_exam_pdf
-from app.routers.deps import current_user, current_teacher
+from app.routers.deps import current_user, current_teacher, require_book
 
 router = APIRouter()
 templates = Jinja2Templates(directory="app/templates")
@@ -158,6 +158,9 @@ def download_revision(unit_id: int, db: Session = Depends(get_db), user: User = 
     unit = db.query(Unit).filter(Unit.id == unit_id).first()
     if not unit:
         raise HTTPException(status_code=404, detail="Unit not found")
+    book = db.query(Book).filter(Book.id == unit.book_id).first()
+    if book:
+        require_book(user, book.book_number)
     pdf = _get_or_build_pdf(db, unit, "revision")
     return _pdf_response(pdf, _filename(unit, "revision"))
 
