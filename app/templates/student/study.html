@@ -90,6 +90,20 @@
   .dl-btn:hover { background: var(--text); color: #fff; border-color: var(--text); transform: translateY(-1px); }
   .dl-btn .dl-ico { font-size: .9rem; }
 
+
+  /* Download progress state */
+  .dl-btn.dl-busy, .dl-opt.dl-busy { pointer-events: none; }
+  .dl-btn.dl-busy { background: var(--text); color: #fff; border-color: var(--text); }
+  .dl-btn.dl-done { background: #1f7a4d; color: #fff; border-color: #1f7a4d; }
+  .dl-btn.dl-fail { background: #fff; color: #b3261e; border-color: #b3261e; }
+  .dl-state { display: inline-flex; align-items: center; gap: .55rem; text-align: left; }
+  .dl-state small { display: block; font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: none; opacity: .8; margin-top: .1rem; }
+  .dl-spin { width: 1rem; height: 1rem; flex: none; border-radius: 50%;
+    border: 2px solid currentColor; border-right-color: transparent; animation: dlspin .8s linear infinite; }
+  .dl-opt .dl-state { color: var(--text); font-weight: 800; font-size: .8rem; margin-top: .35rem; }
+  @keyframes dlspin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .dl-spin { animation-duration: 2.4s; } }
+
   /* Modal */
   .dl-modal-overlay {
     display: none; position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 9000;
@@ -153,17 +167,17 @@
 
 <div class="dl-bar">
   {% if user.role == 'teacher' %}
-  <a class="dl-btn" href="/units/{{ unit.id }}/download/flashcards.pdf">
+  <a class="dl-btn dl-pdf" href="/units/{{ unit.id }}/download/flashcards.pdf">
     <span class="dl-ico">⬇</span> Download Flash Cards
   </a>
   <button class="dl-btn" type="button" onclick="document.getElementById('dlDefModal').classList.add('show')">
     <span class="dl-ico">⬇</span> Download Definitions
   </button>
-  <a class="dl-btn" href="/units/{{ unit.id }}/download/images.pdf">
+  <a class="dl-btn dl-pdf" href="/units/{{ unit.id }}/download/images.pdf">
     <span class="dl-ico">⬇</span> Download Image Cards
   </a>
   {% endif %}
-  <a class="dl-btn" href="/units/{{ unit.id }}/download/revision.pdf">
+  <a class="dl-btn dl-pdf" href="/units/{{ unit.id }}/download/revision.pdf">
     <span class="dl-ico">⬇</span> Download Unit
   </a>
 </div>
@@ -173,14 +187,14 @@
   <div class="dl-modal">
     <h3>Download Definitions</h3>
     <p>Choose how you want the definition cards laid out.</p>
-    <a class="dl-opt" href="/units/{{ unit.id }}/download/definitions/game.pdf">
+    <a class="dl-opt dl-pdf" href="/units/{{ unit.id }}/download/definitions/game.pdf">
       <div class="dl-opt-ico">🎯</div>
       <div>
         <div class="dl-opt-title">Guess the Word Game</div>
         <div class="dl-opt-desc">Definition shown — the answer word is printed upside-down in the corner so students can self-check after guessing.</div>
       </div>
     </a>
-    <a class="dl-opt" href="/units/{{ unit.id }}/download/definitions/study.pdf">
+    <a class="dl-opt dl-pdf" href="/units/{{ unit.id }}/download/definitions/study.pdf">
       <div class="dl-opt-ico">📖</div>
       <div>
         <div class="dl-opt-title">Study Definitions</div>
@@ -290,4 +304,66 @@ updateProgress();
 </script>
 
 
+
+<script>
+// Unit PDFs can take ~15 s to build the first time on the server. Show progress
+// instead of a silent tap; fall back to the plain link if anything is unusual.
+(function () {
+  if (!window.fetch || !window.Blob || !window.URL || !URL.createObjectURL) return;
+  const LABELS = {
+    busy: '<span class="dl-spin" aria-hidden="true"></span><span>Preparing your PDF…<small>about 15 seconds</small></span>',
+    done: '<span aria-hidden="true">✓</span><span>Downloaded</span>',
+    fail: '<span aria-hidden="true">↻</span><span>Try again</span>',
+  };
+  function fileName(res, href) {
+    const m = /filename="?([^";]+)"?/i.exec(res.headers.get('Content-Disposition') || '');
+    return m ? m[1] : href.split('/').pop();
+  }
+  function setState(el, state) {
+    el.classList.remove('dl-busy', 'dl-done', 'dl-fail');
+    if (!state) {                       // restore the original button
+      if (el._dlOrig != null) el.innerHTML = el._dlOrig;
+      el.removeAttribute('aria-busy');
+      return;
+    }
+    el.classList.add('dl-' + state);
+    el.setAttribute('aria-busy', state === 'busy' ? 'true' : 'false');
+    const html = '<span class="dl-state" role="status">' + LABELS[state] + '</span>';
+    if (el.classList.contains('dl-opt')) {
+      const old = el.querySelector('.dl-state'); if (old) old.remove();
+      el.querySelector('div:last-child').insertAdjacentHTML('beforeend', html);
+    } else {
+      el.innerHTML = html;
+    }
+  }
+  document.addEventListener('click', async function (e) {
+    const el = e.target.closest('a.dl-pdf');
+    if (!el || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    if (el.classList.contains('dl-busy')) return;          // ignore double taps
+    if (el._dlOrig == null) el._dlOrig = el.innerHTML;
+    clearTimeout(el._dlTimer);
+    setState(el, 'busy');
+    try {
+      const res = await fetch(el.href, { credentials: 'same-origin' });
+      const type = res.headers.get('Content-Type') || '';
+      if (!res.ok || type.indexOf('application/pdf') === -1) {
+        // e.g. the login expired and we were redirected: let the browser handle it
+        if (res.ok || res.redirected) { location.href = el.href; return; }
+        throw new Error('HTTP ' + res.status);
+      }
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = fileName(res, el.href);
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+      setState(el, 'done');
+    } catch (err) {
+      setState(el, 'fail');
+    }
+    el._dlTimer = setTimeout(function () { setState(el, null); }, 4000);
+  });
+})();
+</script>
 {% endblock %}
