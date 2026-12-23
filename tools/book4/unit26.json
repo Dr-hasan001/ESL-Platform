@@ -1,0 +1,592 @@
+{
+ "unit": 26,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 26, book pages 158-163. Story: the book prints 'reserve the situation'; the unit word is 'reverse', used here.",
+ "words": [
+  {
+   "word": "adhere",
+   "part_of_speech": "verb",
+   "definition": "To adhere means to act in the way that a rule or agreement says is right.",
+   "example": "If the new employees wish to succeed, they must adhere to the boss's rules.",
+   "emoji": "✋",
+   "arabic": "يلتزم بـ",
+   "derivatives": []
+  },
+  {
+   "word": "administer",
+   "part_of_speech": "verb",
+   "definition": "To administer means to take responsibility for organizing something.",
+   "example": "The teacher's assistant will administer the test.",
+   "emoji": "📋",
+   "arabic": "يدير / يشرف على",
+   "derivatives": [
+    "administers (v)"
+   ]
+  },
+  {
+   "word": "compassionate",
+   "part_of_speech": "adjective",
+   "definition": "When people are compassionate, they feel pity and sympathy for others.",
+   "example": "The compassionate nurse tried to make the sick man feel comfortable.",
+   "emoji": "🤲",
+   "arabic": "عطوف / رحيم",
+   "derivatives": [
+    "compassion (n)"
+   ]
+  },
+  {
+   "word": "contaminate",
+   "part_of_speech": "verb",
+   "definition": "To contaminate something means to put dirty or harmful chemicals into it.",
+   "example": "The lake was contaminated when pollutants entered the water.",
+   "emoji": "☣️",
+   "arabic": "يلوّث",
+   "derivatives": [
+    "contamination (n)"
+   ]
+  },
+  {
+   "word": "deficiency",
+   "part_of_speech": "noun",
+   "definition": "A deficiency is a lack of something, especially something that is needed.",
+   "example": "Your snack has a deficiency of any real nutrients.",
+   "emoji": "📉",
+   "arabic": "نقص",
+   "derivatives": []
+  },
+  {
+   "word": "emphasis",
+   "part_of_speech": "noun",
+   "definition": "When you put an emphasis on prevention, you give special attention to prevention.",
+   "example": "The government placed a strong emphasis on educational reform.",
+   "emoji": "❗",
+   "arabic": "تأكيد / اهتمام خاص",
+   "derivatives": [
+    "emphasize (v)"
+   ]
+  },
+  {
+   "word": "epidemic",
+   "part_of_speech": "noun",
+   "definition": "An epidemic is an outbreak of a disease that spreads quickly.",
+   "example": "It was difficult to stop the flu epidemic.",
+   "emoji": "😷",
+   "arabic": "وباء",
+   "derivatives": []
+  },
+  {
+   "word": "hazard",
+   "part_of_speech": "noun",
+   "definition": "A hazard is something that could be dangerous to a person's health or safety.",
+   "example": "Smoking cigarettes poses many health hazards.",
+   "emoji": "⚠️",
+   "arabic": "خطر",
+   "derivatives": [
+    "hazardous (adj)"
+   ]
+  },
+  {
+   "word": "imperative",
+   "part_of_speech": "adjective",
+   "definition": "When something is imperative, it is extremely important and must be done.",
+   "example": "It was imperative for him to find a job.",
+   "emoji": "‼️",
+   "arabic": "ضروري جدًا / حتمي",
+   "derivatives": []
+  },
+  {
+   "word": "intestines",
+   "part_of_speech": "noun",
+   "definition": "Intestines are tubes through which food passes after it leaves the stomach.",
+   "example": "Whatever you eat goes into your intestines.",
+   "emoji": "🫃",
+   "arabic": "الأمعاء",
+   "derivatives": []
+  },
+  {
+   "word": "manifest",
+   "part_of_speech": "verb",
+   "definition": "To manifest means to make something visible or obvious.",
+   "example": "The joy of the holiday season manifested as bright smiles on the faces of the children.",
+   "emoji": "😃",
+   "arabic": "يُظهر / يتجلّى",
+   "derivatives": [
+    "manifested (past)"
+   ]
+  },
+  {
+   "word": "overcrowded",
+   "part_of_speech": "adjective",
+   "definition": "When a place is overcrowded, it has too many people or things in it.",
+   "example": "The lobby was overcrowded with people.",
+   "emoji": "👥",
+   "arabic": "مكتظّ",
+   "derivatives": []
+  },
+  {
+   "word": "practitioner",
+   "part_of_speech": "noun",
+   "definition": "A practitioner is a doctor.",
+   "example": "She made an appointment with the practitioner to treat her cough.",
+   "emoji": "👩‍⚕️",
+   "arabic": "طبيب / ممارس",
+   "derivatives": [
+    "practitioners (pl)"
+   ]
+  },
+  {
+   "word": "provision",
+   "part_of_speech": "noun",
+   "definition": "The provision of something is the act of giving it to people in need or want.",
+   "example": "That department is responsible for the provision of emergency supplies.",
+   "emoji": "📦",
+   "arabic": "توفير / تزويد",
+   "derivatives": [
+    "provide (v)"
+   ]
+  },
+  {
+   "word": "replenish",
+   "part_of_speech": "verb",
+   "definition": "To replenish something means to make it full or complete again.",
+   "example": "We planted nearly one hundred seeds to replenish the garden after the fire.",
+   "emoji": "🌱",
+   "arabic": "يجدّد / يعيد ملء",
+   "derivatives": []
+  },
+  {
+   "word": "reverse",
+   "part_of_speech": "verb",
+   "definition": "When a car reverses, it goes backwards.",
+   "example": "We reversed out of the parking place and then drove away.",
+   "emoji": "🔙",
+   "arabic": "يعكس / يرجع للخلف",
+   "derivatives": []
+  },
+  {
+   "word": "sterile",
+   "part_of_speech": "adjective",
+   "definition": "When something is sterile, it is completely clean and free from germs.",
+   "example": "The hospital room looked quite sterile.",
+   "emoji": "🧼",
+   "arabic": "معقّم",
+   "derivatives": []
+  },
+  {
+   "word": "upgrade",
+   "part_of_speech": "verb",
+   "definition": "To upgrade something means to improve it or make it more efficient.",
+   "example": "He upgraded to a real fancy car.",
+   "emoji": "⬆️",
+   "arabic": "يطوّر / يرقّي",
+   "derivatives": [
+    "upgraded (past)"
+   ]
+  },
+  {
+   "word": "viable",
+   "part_of_speech": "adjective",
+   "definition": "When something is viable, it is capable of doing what it is intended to do.",
+   "example": "Her method of solving the math problem seemed viable.",
+   "emoji": "✅",
+   "arabic": "قابل للتطبيق / مُجدٍ",
+   "derivatives": []
+  },
+  {
+   "word": "voluntary",
+   "part_of_speech": "adjective",
+   "definition": "When something is voluntary, it is done by choice but is not required.",
+   "example": "Many people attended the voluntary boat safety class.",
+   "emoji": "🙋",
+   "arabic": "تطوّعي / اختياري",
+   "derivatives": [
+    "volunteer (n)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Epidemic in Zimbabwe",
+  "paragraphs": [
+   "In August of 2008, a deadly cholera [epidemic] [manifested] itself in Zimbabwe. A severe health [hazard] caused the outbreak. There was a lack of clean drinking water in the [overcrowded] urban areas. Garbage and chemicals got into the public water supplies and [contaminated] them. Since people did not have access to other sources, they had to drink the dirty water.",
+   "The outbreak spread rapidly and infected almost 16,000 people. The illness caused extreme pain in people's [intestines]. It also caused a [deficiency] of important fluids in sick people's bodies. Without the proper fluids and minerals, their bodies stopped working correctly. People were unable to digest food properly or [replenish] their lost nutrients. Without [viable] treatment, they would die. It was [imperative] to [reverse] the situation.",
+   "However, the government of Zimbabwe was unable to provide help to its people. The government didn't have a plan to stop the spread of cholera. In addition, the country was too poor to get clean water or medication for the sick. The people seemed to be doomed.",
+   "Luckily, many other countries recognized the need to contain the outbreak. Dozens of [voluntary] [practitioners] from Britain, France, the United States, and other countries went to Zimbabwe to treat the disease. Through the [provision] of [sterile] drinking water and medication, people finally got the treatment they badly needed. The [compassionate] doctors were able to save the lives of thousands. By January of 2009, the epidemic was almost completely contained.",
+   "Today, the Zimbabwean government is investing in measures to avoid future epidemics and placing an [emphasis] on prevention. They are cleaning up the water supply and making changes to reduce health hazards. The system used to filter water is being [upgraded]. The government now [administers] the water supply plants and makes sure that they [adhere] to strict safety guidelines. Hopefully, future instances of cholera will be treated before they start deadly epidemics."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The health hazard was a lack of sterile drinking water in overcrowded urban cities.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A deficiency of contaminated water caused people's bodies to stop working correctly.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: It was imperative that people received viable treatment quickly.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The government used to filter water is being upgraded.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The government now administers water supply plants to make sure they adhere to guidelines.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Importing water",
+     "Accepting global aid",
+     "Upgrading water filters",
+     "Controlling an epidemic"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What need did other countries recognize?",
+    "opts": [
+     "The need to contain the outbreak",
+     "The need to buy water from Zimbabwe",
+     "The need to build new cities",
+     "The need to close their borders"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What provisions did the compassionate doctors provide?",
+    "opts": [
+     "Food and clothes",
+     "Sterile drinking water and medication",
+     "Money and houses",
+     "Books and teachers"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'epidemic' means:",
+    "opts": [
+     "an outbreak of a disease that spreads quickly",
+     "a kind of medicine",
+     "a water filter",
+     "a hospital"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'voluntary' practitioners are doctors who work:",
+    "opts": [
+     "by choice, not because they must",
+     "for a lot of money",
+     "only at night",
+     "against the government"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "What can start an epidemic?",
+     [
+      "A kingdom",
+      "A virus",
+      "A fire",
+      "A storm"
+     ],
+     1
+    ],
+    [
+     "What is found inside intestines?",
+     [
+      "Books",
+      "Students",
+      "Food",
+      "Electronics"
+     ],
+     2
+    ],
+    [
+     "If you replenish an empty refrigerator, you ___.",
+     [
+      "turn the temperature down",
+      "fill it with food",
+      "clean it with a sponge",
+      "replace the light bulb"
+     ],
+     1
+    ],
+    [
+     "What is a hazard on a street?",
+     [
+      "A stop sign",
+      "A hole in the ground",
+      "A carpool lane",
+      "A crosswalk"
+     ],
+     1
+    ],
+    [
+     "What can contaminate the air?",
+     [
+      "A poison",
+      "A flower",
+      "A mosquito",
+      "A flag"
+     ],
+     0
+    ],
+    [
+     "Which of the following is the most serious to have a deficiency of?",
+     [
+      "Children",
+      "Addresses",
+      "Vitamins",
+      "Pencils"
+     ],
+     2
+    ],
+    [
+     "Who are most likely to place an emphasis on cleanliness?",
+     [
+      "Singers",
+      "Wood cutters",
+      "Children",
+      "Nurses"
+     ],
+     3
+    ],
+    [
+     "What is important when swimming underwater?",
+     [
+      "Not getting wet",
+      "Holding your breath",
+      "Breathing regularly",
+      "Stretching your limbs"
+     ],
+     1
+    ],
+    [
+     "What needs to be sterile?",
+     [
+      "A hospital room",
+      "An ocean",
+      "A bicycle rack",
+      "The soil"
+     ],
+     0
+    ],
+    [
+     "What does a practitioner do?",
+     [
+      "Make furniture",
+      "Fight crime",
+      "Make laws",
+      "Treat the sick"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "voluntary",
+     [
+      "heavy",
+      "required",
+      "obvious",
+      "nonexistent"
+     ],
+     1
+    ],
+    [
+     "imperative",
+     [
+      "unimportant",
+      "faulty",
+      "mastered",
+      "chosen"
+     ],
+     0
+    ],
+    [
+     "compassionate",
+     [
+      "likely",
+      "distant",
+      "afraid",
+      "uncaring"
+     ],
+     3
+    ],
+    [
+     "sterile",
+     [
+      "not fair",
+      "not clean",
+      "not free",
+      "not working"
+     ],
+     1
+    ],
+    [
+     "overcrowded",
+     [
+      "empty",
+      "costly",
+      "silly",
+      "bland"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "upgrade",
+    "imperative",
+    "provision",
+    "manifest",
+    "viable",
+    "adhere",
+    "voluntary",
+    "overcrowded",
+    "administer",
+    "compassionate"
+   ],
+   "items": [
+    [
+     "They need to <u>improve and make more efficient</u> the medical devices in the hospital. → ___",
+     "upgrade"
+    ],
+    [
+     "To save the boy, rushing into the burning house is <u>extremely important and must be done</u>. → ___",
+     "imperative"
+    ],
+    [
+     "Handing out rain jackets was a necessary <u>act of giving</u>. → ___",
+     "provision"
+    ],
+    [
+     "Sometimes, cold weather can <u>be made visible or obvious</u> in the most unlikely places. → ___",
+     "manifest"
+    ],
+    [
+     "The theory seems <u>capable of doing what it needs to do</u> to me. → ___",
+     "viable"
+    ],
+    [
+     "You must <u>act in a way that is right according</u> to the rules of the game. → ___",
+     "adhere"
+    ],
+    [
+     "Joining the choir will be <u>an action that is done by choice</u>. → ___",
+     "voluntary"
+    ],
+    [
+     "The amusement park was no fun because it was <u>occupied by too many people</u>. → ___",
+     "overcrowded"
+    ],
+    [
+     "Who is going to <u>take responsibility for organizing</u> the protest? → ___",
+     "administer"
+    ],
+    [
+     "The criminal was certainly not <u>feeling pity or sympathy</u> for suffering people. → ___",
+     "compassionate"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "In August of 2008, a deadly cholera epidemic manifested itself in Zimbabwe.": "في آب 2008، ظهر وباء كوليرا قاتل في زيمبابوي.",
+  "A severe health hazard caused the outbreak.": "وكان سبب تفشّيه خطرًا صحيًا شديدًا.",
+  "There was a lack of clean drinking water in the overcrowded urban areas.": "فقد كان هناك نقص في مياه الشرب النظيفة في المناطق الحضرية المكتظّة.",
+  "Garbage and chemicals got into the public water supplies and contaminated them.": "ودخلت النفايات والمواد الكيميائية إلى إمدادات المياه العامة فلوّثتها.",
+  "Since people did not have access to other sources, they had to drink the dirty water.": "ولأن الناس لم يكن لديهم مصادر أخرى، اضطرّوا إلى شرب الماء الملوّث.",
+  "The outbreak spread rapidly and infected almost 16,000 people.": "انتشر الوباء بسرعة وأصاب نحو ستة عشر ألف شخص.",
+  "The illness caused extreme pain in people's intestines.": "سبّب المرض ألمًا شديدًا في أمعاء الناس.",
+  "It also caused a deficiency of important fluids in sick people's bodies.": "كما سبّب نقصًا في السوائل المهمة في أجسام المرضى.",
+  "Without the proper fluids and minerals, their bodies stopped working correctly.": "ومن دون السوائل والمعادن اللازمة، توقّفت أجسامهم عن العمل بشكل صحيح.",
+  "People were unable to digest food properly or replenish their lost nutrients.": "ولم يعد الناس قادرين على هضم الطعام جيدًا أو تعويض العناصر الغذائية التي فقدوها.",
+  "Without viable treatment, they would die.": "ومن دون علاج ناجع، كانوا سيموتون.",
+  "It was imperative to reverse the situation.": "كان من الضروري جدًا عكس هذا الوضع.",
+  "However, the government of Zimbabwe was unable to provide help to its people.": "لكن حكومة زيمبابوي لم تكن قادرة على مساعدة شعبها.",
+  "The government didn't have a plan to stop the spread of cholera.": "فلم تكن لديها خطّة لوقف انتشار الكوليرا.",
+  "In addition, the country was too poor to get clean water or medication for the sick.": "كما كان البلد أفقر من أن يوفّر ماءً نظيفًا أو دواءً للمرضى.",
+  "The people seemed to be doomed.": "وبدا أن الناس محكوم عليهم بالهلاك.",
+  "Luckily, many other countries recognized the need to contain the outbreak.": "ولحسن الحظ، أدركت دول كثيرة أخرى ضرورة احتواء الوباء.",
+  "Dozens of voluntary practitioners from Britain, France, the United States, and other countries went to Zimbabwe to treat the disease.": "فذهب عشرات الأطباء المتطوّعين من بريطانيا وفرنسا والولايات المتحدة ودول أخرى إلى زيمبابوي لعلاج المرض.",
+  "Through the provision of sterile drinking water and medication, people finally got the treatment they badly needed.": "ومن خلال توفير مياه شرب معقّمة وأدوية، حصل الناس أخيرًا على العلاج الذي كانوا في أمسّ الحاجة إليه.",
+  "The compassionate doctors were able to save the lives of thousands.": "واستطاع الأطباء الرحماء إنقاذ حياة الآلاف.",
+  "By January of 2009, the epidemic was almost completely contained.": "وبحلول كانون الثاني 2009، كان الوباء قد احتُوي بالكامل تقريبًا.",
+  "Today, the Zimbabwean government is investing in measures to avoid future epidemics and placing an emphasis on prevention.": "واليوم تستثمر حكومة زيمبابوي في إجراءات لتجنّب الأوبئة مستقبلًا، وتولي الوقاية اهتمامًا خاصًا.",
+  "They are cleaning up the water supply and making changes to reduce health hazards.": "فهي تنظّف إمدادات المياه وتُجري تغييرات لتقليل المخاطر الصحية.",
+  "The system used to filter water is being upgraded.": "ويجري تطوير النظام المستخدم لتصفية المياه.",
+  "The government now administers the water supply plants and makes sure that they adhere to strict safety guidelines.": "وتدير الحكومة الآن محطّات تزويد المياه وتتأكّد من التزامها بإرشادات سلامة صارمة.",
+  "Hopefully, future instances of cholera will be treated before they start deadly epidemics.": "ونأمل أن تُعالَج حالات الكوليرا مستقبلًا قبل أن تتحوّل إلى أوبئة قاتلة.",
+  "True or false: The health hazard was a lack of sterile drinking water in overcrowded urban cities.": "صح أم خطأ: كان الخطر الصحي نقص مياه الشرب المعقّمة في المدن المكتظّة.",
+  "True or false: A deficiency of contaminated water caused people's bodies to stop working correctly.": "صح أم خطأ: تسبّب نقص الماء الملوّث في توقّف أجسام الناس عن العمل بشكل صحيح.",
+  "True or false: It was imperative that people received viable treatment quickly.": "صح أم خطأ: كان من الضروري جدًا أن يتلقّى الناس علاجًا ناجعًا بسرعة.",
+  "True or false: The government used to filter water is being upgraded.": "صح أم خطأ: الحكومة التي كانت تُستخدم لتصفية المياه يجري تطويرها.",
+  "True or false: The government now administers water supply plants to make sure they adhere to guidelines.": "صح أم خطأ: تدير الحكومة الآن محطّات تزويد المياه لتتأكّد من التزامها بالإرشادات.",
+  "What need did other countries recognize?": "أيّ حاجة أدركتها الدول الأخرى؟",
+  "What provisions did the compassionate doctors provide?": "ماذا وفّر الأطباء الرحماء؟",
+  "In the story, the word 'epidemic' means:": "في القصة، كلمة «epidemic» تعني:",
+  "In the story, 'voluntary' practitioners are doctors who work:": "في القصة، الأطباء «voluntary» هم أطباء يعملون:",
+  "What can start an epidemic?": "ما الذي يمكن أن يبدأ وباءً؟",
+  "What is found inside intestines?": "ماذا يوجد داخل الأمعاء؟",
+  "If you replenish an empty refrigerator, you ....": "إذا أعدت ملء ثلاجة فارغة، فأنت ... .",
+  "What is a hazard on a street?": "ما الشيء الخطر في الشارع؟",
+  "What can contaminate the air?": "ما الذي يمكن أن يلوّث الهواء؟",
+  "Which of the following is the most serious to have a deficiency of?": "نقص أيّ مما يلي هو الأخطر؟",
+  "Who are most likely to place an emphasis on cleanliness?": "من الأكثر اهتمامًا بالنظافة على الأرجح؟",
+  "What is important when swimming underwater?": "ما المهمّ عند السباحة تحت الماء؟",
+  "What needs to be sterile?": "ما الذي يجب أن يكون معقّمًا؟",
+  "What does a practitioner do?": "ماذا يفعل الطبيب الممارس؟",
+  "voluntary": "«voluntary»",
+  "imperative": "«imperative»",
+  "compassionate": "«compassionate»",
+  "sterile": "«sterile»",
+  "overcrowded": "«overcrowded»",
+  "They need to improve and make more efficient the medical devices in the hospital. → ...": "يحتاجون إلى تحسين الأجهزة الطبية في المستشفى وجعلها أكثر كفاءة. ← ...",
+  "To save the boy, rushing into the burning house is extremely important and must be done. → ...": "لإنقاذ الصبي، فإن الاندفاع إلى البيت المحترق أمر بالغ الأهمية ولا بدّ منه. ← ...",
+  "Handing out rain jackets was a necessary act of giving. → ...": "كان توزيع معاطف المطر عملًا ضروريًا من أعمال العطاء. ← ...",
+  "Sometimes, cold weather can be made visible or obvious in the most unlikely places. → ...": "أحيانًا قد يظهر الطقس البارد بوضوح في أغرب الأماكن. ← ...",
+  "The theory seems capable of doing what it needs to do to me. → ...": "تبدو النظرية لي قادرة على أداء ما يجب أن تؤدّيه. ← ...",
+  "You must act in a way that is right according to the rules of the game. → ...": "يجب أن تتصرّف بالطريقة الصحيحة وفق قواعد اللعبة. ← ...",
+  "Joining the choir will be an action that is done by choice. → ...": "سيكون الانضمام إلى الجوقة أمرًا يتمّ باختيارك. ← ...",
+  "The amusement park was no fun because it was occupied by too many people. → ...": "لم تكن مدينة الألعاب ممتعة لأنها كانت مليئة بعدد كبير جدًا من الناس. ← ...",
+  "Who is going to take responsibility for organizing the protest? → ...": "من سيتولّى مسؤولية تنظيم الاحتجاج؟ ← ...",
+  "The criminal was certainly not feeling pity or sympathy for suffering people. → ...": "لم يكن المجرم بالتأكيد يشعر بالشفقة أو التعاطف مع المتألّمين. ← ..."
+ }
+}

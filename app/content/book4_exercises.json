@@ -8853,5 +8853,380 @@
     ]
    }
   ]
+ },
+ "26": {
+  "unit": 26,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>What can start an epidemic?</b>",
+      "options": [
+       "A kingdom",
+       "A virus",
+       "A fire",
+       "A storm"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is found inside intestines?</b>",
+      "options": [
+       "Books",
+       "Students",
+       "Food",
+       "Electronics"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>If you replenish an empty refrigerator, you ___.</b>",
+      "options": [
+       "turn the temperature down",
+       "fill it with food",
+       "clean it with a sponge",
+       "replace the light bulb"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is a hazard on a street?</b>",
+      "options": [
+       "A stop sign",
+       "A hole in the ground",
+       "A carpool lane",
+       "A crosswalk"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What can contaminate the air?</b>",
+      "options": [
+       "A poison",
+       "A flower",
+       "A mosquito",
+       "A flag"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which of the following is the most serious to have a deficiency of?</b>",
+      "options": [
+       "Children",
+       "Addresses",
+       "Vitamins",
+       "Pencils"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>Who are most likely to place an emphasis on cleanliness?</b>",
+      "options": [
+       "Singers",
+       "Wood cutters",
+       "Children",
+       "Nurses"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>What is important when swimming underwater?</b>",
+      "options": [
+       "Not getting wet",
+       "Holding your breath",
+       "Breathing regularly",
+       "Stretching your limbs"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>What needs to be sterile?</b>",
+      "options": [
+       "A hospital room",
+       "An ocean",
+       "A bicycle rack",
+       "The soil"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What does a practitioner do?</b>",
+      "options": [
+       "Make furniture",
+       "Fight crime",
+       "Make laws",
+       "Treat the sick"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>voluntary</b>",
+      "options": [
+       "heavy",
+       "required",
+       "obvious",
+       "nonexistent"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>imperative</b>",
+      "options": [
+       "unimportant",
+       "faulty",
+       "mastered",
+       "chosen"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>compassionate</b>",
+      "options": [
+       "likely",
+       "distant",
+       "afraid",
+       "uncaring"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>sterile</b>",
+      "options": [
+       "not fair",
+       "not clean",
+       "not free",
+       "not working"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>overcrowded</b>",
+      "options": [
+       "empty",
+       "costly",
+       "silly",
+       "bland"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "They need to <u>improve and make more efficient</u> the medical devices in the hospital. → ___",
+      "answers": [
+       "upgrade"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "To save the boy, rushing into the burning house is <u>extremely important and must be done</u>. → ___",
+      "answers": [
+       "imperative"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Handing out rain jackets was a necessary <u>act of giving</u>. → ___",
+      "answers": [
+       "provision"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Sometimes, cold weather can <u>be made visible or obvious</u> in the most unlikely places. → ___",
+      "answers": [
+       "manifest"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The theory seems <u>capable of doing what it needs to do</u> to me. → ___",
+      "answers": [
+       "viable"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You must <u>act in a way that is right according</u> to the rules of the game. → ___",
+      "answers": [
+       "adhere"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Joining the choir will be <u>an action that is done by choice</u>. → ___",
+      "answers": [
+       "voluntary"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The amusement park was no fun because it was <u>occupied by too many people</u>. → ___",
+      "answers": [
+       "overcrowded"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Who is going to <u>take responsibility for organizing</u> the protest? → ___",
+      "answers": [
+       "administer"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The criminal was certainly not <u>feeling pity or sympathy</u> for suffering people. → ___",
+      "answers": [
+       "compassionate"
+      ],
+      "bank": [
+       "upgrade",
+       "imperative",
+       "provision",
+       "manifest",
+       "viable",
+       "adhere",
+       "voluntary",
+       "overcrowded",
+       "administer",
+       "compassionate"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

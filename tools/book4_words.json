@@ -5738,5 +5738,227 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "26": [
+  {
+   "word": "adhere",
+   "part_of_speech": "verb",
+   "definition": "To adhere means to act in the way that a rule or agreement says is right.",
+   "example": "If the new employees wish to succeed, they must adhere to the boss's rules.",
+   "emoji": "✋",
+   "arabic": "يلتزم بـ",
+   "derivatives": [],
+   "position": 1
+  },
+  {
+   "word": "administer",
+   "part_of_speech": "verb",
+   "definition": "To administer means to take responsibility for organizing something.",
+   "example": "The teacher's assistant will administer the test.",
+   "emoji": "📋",
+   "arabic": "يدير / يشرف على",
+   "derivatives": [
+    "administers (v)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "compassionate",
+   "part_of_speech": "adjective",
+   "definition": "When people are compassionate, they feel pity and sympathy for others.",
+   "example": "The compassionate nurse tried to make the sick man feel comfortable.",
+   "emoji": "🤲",
+   "arabic": "عطوف / رحيم",
+   "derivatives": [
+    "compassion (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "contaminate",
+   "part_of_speech": "verb",
+   "definition": "To contaminate something means to put dirty or harmful chemicals into it.",
+   "example": "The lake was contaminated when pollutants entered the water.",
+   "emoji": "☣️",
+   "arabic": "يلوّث",
+   "derivatives": [
+    "contamination (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "deficiency",
+   "part_of_speech": "noun",
+   "definition": "A deficiency is a lack of something, especially something that is needed.",
+   "example": "Your snack has a deficiency of any real nutrients.",
+   "emoji": "📉",
+   "arabic": "نقص",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "emphasis",
+   "part_of_speech": "noun",
+   "definition": "When you put an emphasis on prevention, you give special attention to prevention.",
+   "example": "The government placed a strong emphasis on educational reform.",
+   "emoji": "❗",
+   "arabic": "تأكيد / اهتمام خاص",
+   "derivatives": [
+    "emphasize (v)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "epidemic",
+   "part_of_speech": "noun",
+   "definition": "An epidemic is an outbreak of a disease that spreads quickly.",
+   "example": "It was difficult to stop the flu epidemic.",
+   "emoji": "😷",
+   "arabic": "وباء",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "hazard",
+   "part_of_speech": "noun",
+   "definition": "A hazard is something that could be dangerous to a person's health or safety.",
+   "example": "Smoking cigarettes poses many health hazards.",
+   "emoji": "⚠️",
+   "arabic": "خطر",
+   "derivatives": [
+    "hazardous (adj)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "imperative",
+   "part_of_speech": "adjective",
+   "definition": "When something is imperative, it is extremely important and must be done.",
+   "example": "It was imperative for him to find a job.",
+   "emoji": "‼️",
+   "arabic": "ضروري جدًا / حتمي",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "intestines",
+   "part_of_speech": "noun",
+   "definition": "Intestines are tubes through which food passes after it leaves the stomach.",
+   "example": "Whatever you eat goes into your intestines.",
+   "emoji": "🫃",
+   "arabic": "الأمعاء",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "manifest",
+   "part_of_speech": "verb",
+   "definition": "To manifest means to make something visible or obvious.",
+   "example": "The joy of the holiday season manifested as bright smiles on the faces of the children.",
+   "emoji": "😃",
+   "arabic": "يُظهر / يتجلّى",
+   "derivatives": [
+    "manifested (past)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "overcrowded",
+   "part_of_speech": "adjective",
+   "definition": "When a place is overcrowded, it has too many people or things in it.",
+   "example": "The lobby was overcrowded with people.",
+   "emoji": "👥",
+   "arabic": "مكتظّ",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "practitioner",
+   "part_of_speech": "noun",
+   "definition": "A practitioner is a doctor.",
+   "example": "She made an appointment with the practitioner to treat her cough.",
+   "emoji": "👩‍⚕️",
+   "arabic": "طبيب / ممارس",
+   "derivatives": [
+    "practitioners (pl)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "provision",
+   "part_of_speech": "noun",
+   "definition": "The provision of something is the act of giving it to people in need or want.",
+   "example": "That department is responsible for the provision of emergency supplies.",
+   "emoji": "📦",
+   "arabic": "توفير / تزويد",
+   "derivatives": [
+    "provide (v)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "replenish",
+   "part_of_speech": "verb",
+   "definition": "To replenish something means to make it full or complete again.",
+   "example": "We planted nearly one hundred seeds to replenish the garden after the fire.",
+   "emoji": "🌱",
+   "arabic": "يجدّد / يعيد ملء",
+   "derivatives": [],
+   "position": 15
+  },
+  {
+   "word": "reverse",
+   "part_of_speech": "verb",
+   "definition": "When a car reverses, it goes backwards.",
+   "example": "We reversed out of the parking place and then drove away.",
+   "emoji": "🔙",
+   "arabic": "يعكس / يرجع للخلف",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "sterile",
+   "part_of_speech": "adjective",
+   "definition": "When something is sterile, it is completely clean and free from germs.",
+   "example": "The hospital room looked quite sterile.",
+   "emoji": "🧼",
+   "arabic": "معقّم",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "upgrade",
+   "part_of_speech": "verb",
+   "definition": "To upgrade something means to improve it or make it more efficient.",
+   "example": "He upgraded to a real fancy car.",
+   "emoji": "⬆️",
+   "arabic": "يطوّر / يرقّي",
+   "derivatives": [
+    "upgraded (past)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "viable",
+   "part_of_speech": "adjective",
+   "definition": "When something is viable, it is capable of doing what it is intended to do.",
+   "example": "Her method of solving the math problem seemed viable.",
+   "emoji": "✅",
+   "arabic": "قابل للتطبيق / مُجدٍ",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "voluntary",
+   "part_of_speech": "adjective",
+   "definition": "When something is voluntary, it is done by choice but is not required.",
+   "example": "Many people attended the voluntary boat safety class.",
+   "emoji": "🙋",
+   "arabic": "تطوّعي / اختياري",
+   "derivatives": [
+    "volunteer (n)"
+   ],
+   "position": 20
+  }
  ]
 }

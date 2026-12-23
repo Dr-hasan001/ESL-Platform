@@ -2423,5 +2423,102 @@
     "ans": 0
    }
   ]
+ },
+ "26": {
+  "unit": 26,
+  "title": "Epidemic in Zimbabwe",
+  "story_html": "<p>In August of 2008, a deadly cholera <span class=\"vocab\">epidemic</span> <span class=\"vocab\">manifested</span> itself in Zimbabwe. A severe health <span class=\"vocab\">hazard</span> caused the outbreak. There was a lack of clean drinking water in the <span class=\"vocab\">overcrowded</span> urban areas. Garbage and chemicals got into the public water supplies and <span class=\"vocab\">contaminated</span> them. Since people did not have access to other sources, they had to drink the dirty water.</p><p>The outbreak spread rapidly and infected almost 16,000 people. The illness caused extreme pain in people's <span class=\"vocab\">intestines</span>. It also caused a <span class=\"vocab\">deficiency</span> of important fluids in sick people's bodies. Without the proper fluids and minerals, their bodies stopped working correctly. People were unable to digest food properly or <span class=\"vocab\">replenish</span> their lost nutrients. Without <span class=\"vocab\">viable</span> treatment, they would die. It was <span class=\"vocab\">imperative</span> to <span class=\"vocab\">reverse</span> the situation.</p><p>However, the government of Zimbabwe was unable to provide help to its people. The government didn't have a plan to stop the spread of cholera. In addition, the country was too poor to get clean water or medication for the sick. The people seemed to be doomed.</p><p>Luckily, many other countries recognized the need to contain the outbreak. Dozens of <span class=\"vocab\">voluntary</span> <span class=\"vocab\">practitioners</span> from Britain, France, the United States, and other countries went to Zimbabwe to treat the disease. Through the <span class=\"vocab\">provision</span> of <span class=\"vocab\">sterile</span> drinking water and medication, people finally got the treatment they badly needed. The <span class=\"vocab\">compassionate</span> doctors were able to save the lives of thousands. By January of 2009, the epidemic was almost completely contained.</p><p>Today, the Zimbabwean government is investing in measures to avoid future epidemics and placing an <span class=\"vocab\">emphasis</span> on prevention. They are cleaning up the water supply and making changes to reduce health hazards. The system used to filter water is being <span class=\"vocab\">upgraded</span>. The government now <span class=\"vocab\">administers</span> the water supply plants and makes sure that they <span class=\"vocab\">adhere</span> to strict safety guidelines. Hopefully, future instances of cholera will be treated before they start deadly epidemics.</p>",
+  "questions": [
+   {
+    "q": "True or false: The health hazard was a lack of sterile drinking water in overcrowded urban cities.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A deficiency of contaminated water caused people's bodies to stop working correctly.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: It was imperative that people received viable treatment quickly.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The government used to filter water is being upgraded.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The government now administers water supply plants to make sure they adhere to guidelines.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Importing water",
+     "Accepting global aid",
+     "Upgrading water filters",
+     "Controlling an epidemic"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What need did other countries recognize?",
+    "opts": [
+     "The need to contain the outbreak",
+     "The need to buy water from Zimbabwe",
+     "The need to build new cities",
+     "The need to close their borders"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What provisions did the compassionate doctors provide?",
+    "opts": [
+     "Food and clothes",
+     "Sterile drinking water and medication",
+     "Money and houses",
+     "Books and teachers"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'epidemic' means:",
+    "opts": [
+     "an outbreak of a disease that spreads quickly",
+     "a kind of medicine",
+     "a water filter",
+     "a hospital"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'voluntary' practitioners are doctors who work:",
+    "opts": [
+     "by choice, not because they must",
+     "for a lot of money",
+     "only at night",
+     "against the government"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }
