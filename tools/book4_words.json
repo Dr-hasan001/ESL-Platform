@@ -4850,5 +4850,221 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "22": [
+  {
+   "word": "altar",
+   "part_of_speech": "noun",
+   "definition": "An altar is a table used in churches.",
+   "example": "The altar had many lit candles on it.",
+   "emoji": "🕯️",
+   "arabic": "مذبح (طاولة في الكنيسة)",
+   "derivatives": [],
+   "position": 1
+  },
+  {
+   "word": "arthritis",
+   "part_of_speech": "noun",
+   "definition": "Arthritis is an illness causing pain and swelling in a person's joints.",
+   "example": "Agatha couldn't play the piano anymore because of her arthritis.",
+   "emoji": "🦴",
+   "arabic": "التهاب المفاصل",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "botany",
+   "part_of_speech": "noun",
+   "definition": "Botany is the study of plants.",
+   "example": "Gardens are the best places for botany.",
+   "emoji": "🌿",
+   "arabic": "علم النبات",
+   "derivatives": [
+    "botanist (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "credible",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is credible, they can be believed or trusted.",
+   "example": "Dick gave a credible reason for being late and didn't get in any trouble.",
+   "emoji": "👍",
+   "arabic": "موثوق / قابل للتصديق",
+   "derivatives": [
+    "credibility (n)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "deceased",
+   "part_of_speech": "adjective",
+   "definition": "If someone is deceased, they are dead.",
+   "example": "We visited the graves of our deceased grandparents.",
+   "emoji": "🪦",
+   "arabic": "متوفّى",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "deception",
+   "part_of_speech": "noun",
+   "definition": "Deception is the act of lying or tricking someone.",
+   "example": "The magic looked very real, but it was only deception.",
+   "emoji": "🎩",
+   "arabic": "خداع",
+   "derivatives": [
+    "deceive (v)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "document",
+   "part_of_speech": "noun",
+   "definition": "A document is a written text, usually not in the form of a book.",
+   "example": "Please scan this document so we have an electronic copy.",
+   "emoji": "📄",
+   "arabic": "وثيقة / مستند",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "dung",
+   "part_of_speech": "noun",
+   "definition": "Dung is solid waste material produced by animals.",
+   "example": "There was cow dung all over the field.",
+   "emoji": "🐄",
+   "arabic": "روث",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "dusk",
+   "part_of_speech": "noun",
+   "definition": "Dusk is the time in the evening when it begins to get dark.",
+   "example": "After dusk, Hannah went to catch fireflies in the park.",
+   "emoji": "🌆",
+   "arabic": "الغسق / وقت الغروب",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "gratify",
+   "part_of_speech": "verb",
+   "definition": "To gratify someone means to please them.",
+   "example": "Bonnie was gratified after receiving her gift from her parents.",
+   "emoji": "😊",
+   "arabic": "يُرضي / يُسعد",
+   "derivatives": [
+    "gratified (adj)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "hone",
+   "part_of_speech": "verb",
+   "definition": "To hone something is to improve it and make it very good.",
+   "example": "Lisa honed her chess skills through hours and hours of practice.",
+   "emoji": "♟️",
+   "arabic": "يصقل / يحسّن",
+   "derivatives": [
+    "honed (past)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "interpret",
+   "part_of_speech": "verb",
+   "definition": "When you interpret something, you find its meaning, often by changing it into a different language.",
+   "example": "It is difficult to interpret while someone is speaking.",
+   "emoji": "🗣️",
+   "arabic": "يفسّر / يترجم",
+   "derivatives": [
+    "interpreter (n)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "motive",
+   "part_of_speech": "noun",
+   "definition": "Your motive is your reason for doing something.",
+   "example": "We can show he had a motive to commit the crime, but we cannot show he did it.",
+   "emoji": "🎯",
+   "arabic": "دافع",
+   "derivatives": [
+    "motives (pl)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "pneumonia",
+   "part_of_speech": "noun",
+   "definition": "Pneumonia is a dangerous illness causing the lungs to fill with liquid.",
+   "example": "Elaine got pneumonia after playing outside in the rain without a coat.",
+   "emoji": "🫁",
+   "arabic": "التهاب رئوي",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "psychic",
+   "part_of_speech": "adjective",
+   "definition": "When someone is psychic, they know what will happen or what people think.",
+   "example": "I think my grandmother has psychic abilities because she can predict anything.",
+   "emoji": "🔮",
+   "arabic": "روحاني / يتنبّأ",
+   "derivatives": [],
+   "position": 15
+  },
+  {
+   "word": "psychotic",
+   "part_of_speech": "adjective",
+   "definition": "If someone is psychotic, they have a very serious mental illness.",
+   "example": "The psychotic patient believed he saw things that weren't real.",
+   "emoji": "🏥",
+   "arabic": "مُصاب بالذهان",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "scope",
+   "part_of_speech": "noun",
+   "definition": "The scope of something is how many people or things it relates to.",
+   "example": "Modern history has a wide scope.",
+   "emoji": "🔭",
+   "arabic": "نطاق / مجال",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "sinister",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is sinister, they are evil.",
+   "example": "Bad guys in most movies have sinister laughs.",
+   "emoji": "😈",
+   "arabic": "شرّير / مشؤوم",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "strife",
+   "part_of_speech": "noun",
+   "definition": "Strife is disagreement or fighting between people or groups.",
+   "example": "There was a lot of strife between Jim and Lisa about what TV show to watch.",
+   "emoji": "⚔️",
+   "arabic": "نزاع / خلاف",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "text",
+   "part_of_speech": "noun",
+   "definition": "Text is language used in communicating messages.",
+   "example": "Spoken text has many features which are different from written text.",
+   "emoji": "💬",
+   "arabic": "نصّ / رسالة",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

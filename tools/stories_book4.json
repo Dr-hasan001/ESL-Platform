@@ -2035,5 +2035,102 @@
     "ans": 0
    }
   ]
+ },
+ "22": {
+  "unit": 22,
+  "title": "Greek Magical Papyri",
+  "story_html": "<p>The Greek Magical Papyri is a collection of writing about magic. After it was found in the Egyptian desert, it took experts years to <span class=\"vocab\">interpret</span> it. The <span class=\"vocab\">text</span> was written in at least three different ancient languages. After many years, experts realized the <span class=\"vocab\">document</span> contained a number of spells that varied greatly in <span class=\"vocab\">scope</span>.</p><p>The most common types of magic in the collection dealt with healing illnesses like <span class=\"vocab\">pneumonia</span>. Some spells also gave advice for treating people with mental illnesses, such as those who became <span class=\"vocab\">psychotic</span>. Some spells utilised unusual things, like crocodile <span class=\"vocab\">dung</span>. But <span class=\"vocab\">botany</span> was an important part of the magic. Many healing spells gave instructions on how to use herbs and plants that were believed to be helpful. For example, in order to cure <span class=\"vocab\">arthritis</span>, the book says that the magician should build a beautiful <span class=\"vocab\">altar</span>. Then he should crush different types of herbs and place them on top of it. At <span class=\"vocab\">dusk</span>, he is supposed to say a spell so the gods would be <span class=\"vocab\">gratified</span>.</p><p>Other parts of the collection describe how to <span class=\"vocab\">hone</span> one's <span class=\"vocab\">psychic</span> abilities and how to give <span class=\"vocab\">credible</span> descriptions of the future. Often, the book advised people how to use different objects to tell the future, including tea leaves. Also, one part of the book tells what different dreams might mean. It gives advice for using dreams to tell the future.</p><p>A small part of the book, however, has more <span class=\"vocab\">sinister</span> <span class=\"vocab\">motives</span> than the rest. It is meant to cause <span class=\"vocab\">strife</span> and <span class=\"vocab\">deception</span>. For example, one tells how to give someone warts, while another will make all of the victim's farm animals die. However, if someone's farm animals died as a result of a curse, he could ask a magician to perform magic that makes the <span class=\"vocab\">deceased</span> recover and come back to life.</p>",
+  "questions": [
+   {
+    "q": "True or false: The Greek Magical Papyri was hard to interpret because it was too large in scope.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The book is about botany.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The book gave advice for using crocodile dung to heal.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A spell is spoken at dusk to become more credible.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The book had instructions for honing one's psychic powers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Magic spells",
+     "Treating illnesses",
+     "Ancient religions",
+     "Planting crops"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What should someone do if they want to cure arthritis, according to the book?",
+    "opts": [
+     "Drink tea every morning",
+     "Build an altar, put crushed herbs on it, and say a spell at dusk",
+     "Sleep near farm animals",
+     "Read the book in three languages"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What does the sinister part of the book focus on?",
+    "opts": [
+     "Healing pneumonia",
+     "Causing strife and deception",
+     "Explaining dreams",
+     "Growing herbs"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'deceased' means:",
+    "opts": [
+     "dead",
+     "sick",
+     "angry",
+     "young"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'dusk' is:",
+    "opts": [
+     "the time in the evening when it begins to get dark",
+     "early morning",
+     "midday",
+     "a kind of herb"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

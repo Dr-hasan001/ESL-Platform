@@ -1,0 +1,573 @@
+{
+ "unit": 22,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 22, book pages 134-139",
+ "words": [
+  {
+   "word": "altar",
+   "part_of_speech": "noun",
+   "definition": "An altar is a table used in churches.",
+   "example": "The altar had many lit candles on it.",
+   "emoji": "🕯️",
+   "arabic": "مذبح (طاولة في الكنيسة)",
+   "derivatives": []
+  },
+  {
+   "word": "arthritis",
+   "part_of_speech": "noun",
+   "definition": "Arthritis is an illness causing pain and swelling in a person's joints.",
+   "example": "Agatha couldn't play the piano anymore because of her arthritis.",
+   "emoji": "🦴",
+   "arabic": "التهاب المفاصل",
+   "derivatives": []
+  },
+  {
+   "word": "botany",
+   "part_of_speech": "noun",
+   "definition": "Botany is the study of plants.",
+   "example": "Gardens are the best places for botany.",
+   "emoji": "🌿",
+   "arabic": "علم النبات",
+   "derivatives": [
+    "botanist (n)"
+   ]
+  },
+  {
+   "word": "credible",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is credible, they can be believed or trusted.",
+   "example": "Dick gave a credible reason for being late and didn't get in any trouble.",
+   "emoji": "👍",
+   "arabic": "موثوق / قابل للتصديق",
+   "derivatives": [
+    "credibility (n)"
+   ]
+  },
+  {
+   "word": "deceased",
+   "part_of_speech": "adjective",
+   "definition": "If someone is deceased, they are dead.",
+   "example": "We visited the graves of our deceased grandparents.",
+   "emoji": "🪦",
+   "arabic": "متوفّى",
+   "derivatives": []
+  },
+  {
+   "word": "deception",
+   "part_of_speech": "noun",
+   "definition": "Deception is the act of lying or tricking someone.",
+   "example": "The magic looked very real, but it was only deception.",
+   "emoji": "🎩",
+   "arabic": "خداع",
+   "derivatives": [
+    "deceive (v)"
+   ]
+  },
+  {
+   "word": "document",
+   "part_of_speech": "noun",
+   "definition": "A document is a written text, usually not in the form of a book.",
+   "example": "Please scan this document so we have an electronic copy.",
+   "emoji": "📄",
+   "arabic": "وثيقة / مستند",
+   "derivatives": []
+  },
+  {
+   "word": "dung",
+   "part_of_speech": "noun",
+   "definition": "Dung is solid waste material produced by animals.",
+   "example": "There was cow dung all over the field.",
+   "emoji": "🐄",
+   "arabic": "روث",
+   "derivatives": []
+  },
+  {
+   "word": "dusk",
+   "part_of_speech": "noun",
+   "definition": "Dusk is the time in the evening when it begins to get dark.",
+   "example": "After dusk, Hannah went to catch fireflies in the park.",
+   "emoji": "🌆",
+   "arabic": "الغسق / وقت الغروب",
+   "derivatives": []
+  },
+  {
+   "word": "gratify",
+   "part_of_speech": "verb",
+   "definition": "To gratify someone means to please them.",
+   "example": "Bonnie was gratified after receiving her gift from her parents.",
+   "emoji": "😊",
+   "arabic": "يُرضي / يُسعد",
+   "derivatives": [
+    "gratified (adj)"
+   ]
+  },
+  {
+   "word": "hone",
+   "part_of_speech": "verb",
+   "definition": "To hone something is to improve it and make it very good.",
+   "example": "Lisa honed her chess skills through hours and hours of practice.",
+   "emoji": "♟️",
+   "arabic": "يصقل / يحسّن",
+   "derivatives": [
+    "honed (past)"
+   ]
+  },
+  {
+   "word": "interpret",
+   "part_of_speech": "verb",
+   "definition": "When you interpret something, you find its meaning, often by changing it into a different language.",
+   "example": "It is difficult to interpret while someone is speaking.",
+   "emoji": "🗣️",
+   "arabic": "يفسّر / يترجم",
+   "derivatives": [
+    "interpreter (n)"
+   ]
+  },
+  {
+   "word": "motive",
+   "part_of_speech": "noun",
+   "definition": "Your motive is your reason for doing something.",
+   "example": "We can show he had a motive to commit the crime, but we cannot show he did it.",
+   "emoji": "🎯",
+   "arabic": "دافع",
+   "derivatives": [
+    "motives (pl)"
+   ]
+  },
+  {
+   "word": "pneumonia",
+   "part_of_speech": "noun",
+   "definition": "Pneumonia is a dangerous illness causing the lungs to fill with liquid.",
+   "example": "Elaine got pneumonia after playing outside in the rain without a coat.",
+   "emoji": "🫁",
+   "arabic": "التهاب رئوي",
+   "derivatives": []
+  },
+  {
+   "word": "psychic",
+   "part_of_speech": "adjective",
+   "definition": "When someone is psychic, they know what will happen or what people think.",
+   "example": "I think my grandmother has psychic abilities because she can predict anything.",
+   "emoji": "🔮",
+   "arabic": "روحاني / يتنبّأ",
+   "derivatives": []
+  },
+  {
+   "word": "psychotic",
+   "part_of_speech": "adjective",
+   "definition": "If someone is psychotic, they have a very serious mental illness.",
+   "example": "The psychotic patient believed he saw things that weren't real.",
+   "emoji": "🏥",
+   "arabic": "مُصاب بالذهان",
+   "derivatives": []
+  },
+  {
+   "word": "scope",
+   "part_of_speech": "noun",
+   "definition": "The scope of something is how many people or things it relates to.",
+   "example": "Modern history has a wide scope.",
+   "emoji": "🔭",
+   "arabic": "نطاق / مجال",
+   "derivatives": []
+  },
+  {
+   "word": "sinister",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is sinister, they are evil.",
+   "example": "Bad guys in most movies have sinister laughs.",
+   "emoji": "😈",
+   "arabic": "شرّير / مشؤوم",
+   "derivatives": []
+  },
+  {
+   "word": "strife",
+   "part_of_speech": "noun",
+   "definition": "Strife is disagreement or fighting between people or groups.",
+   "example": "There was a lot of strife between Jim and Lisa about what TV show to watch.",
+   "emoji": "⚔️",
+   "arabic": "نزاع / خلاف",
+   "derivatives": []
+  },
+  {
+   "word": "text",
+   "part_of_speech": "noun",
+   "definition": "Text is language used in communicating messages.",
+   "example": "Spoken text has many features which are different from written text.",
+   "emoji": "💬",
+   "arabic": "نصّ / رسالة",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Greek Magical Papyri",
+  "paragraphs": [
+   "The Greek Magical Papyri is a collection of writing about magic. After it was found in the Egyptian desert, it took experts years to [interpret] it. The [text] was written in at least three different ancient languages. After many years, experts realized the [document] contained a number of spells that varied greatly in [scope].",
+   "The most common types of magic in the collection dealt with healing illnesses like [pneumonia]. Some spells also gave advice for treating people with mental illnesses, such as those who became [psychotic]. Some spells utilised unusual things, like crocodile [dung]. But [botany] was an important part of the magic. Many healing spells gave instructions on how to use herbs and plants that were believed to be helpful. For example, in order to cure [arthritis], the book says that the magician should build a beautiful [altar]. Then he should crush different types of herbs and place them on top of it. At [dusk], he is supposed to say a spell so the gods would be [gratified].",
+   "Other parts of the collection describe how to [hone] one's [psychic] abilities and how to give [credible] descriptions of the future. Often, the book advised people how to use different objects to tell the future, including tea leaves. Also, one part of the book tells what different dreams might mean. It gives advice for using dreams to tell the future.",
+   "A small part of the book, however, has more [sinister] [motives] than the rest. It is meant to cause [strife] and [deception]. For example, one tells how to give someone warts, while another will make all of the victim's farm animals die. However, if someone's farm animals died as a result of a curse, he could ask a magician to perform magic that makes the [deceased] recover and come back to life."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The Greek Magical Papyri was hard to interpret because it was too large in scope.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The book is about botany.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The book gave advice for using crocodile dung to heal.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A spell is spoken at dusk to become more credible.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The book had instructions for honing one's psychic powers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Magic spells",
+     "Treating illnesses",
+     "Ancient religions",
+     "Planting crops"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What should someone do if they want to cure arthritis, according to the book?",
+    "opts": [
+     "Drink tea every morning",
+     "Build an altar, put crushed herbs on it, and say a spell at dusk",
+     "Sleep near farm animals",
+     "Read the book in three languages"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What does the sinister part of the book focus on?",
+    "opts": [
+     "Healing pneumonia",
+     "Causing strife and deception",
+     "Explaining dreams",
+     "Growing herbs"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'deceased' means:",
+    "opts": [
+     "dead",
+     "sick",
+     "angry",
+     "young"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'dusk' is:",
+    "opts": [
+     "the time in the evening when it begins to get dark",
+     "early morning",
+     "midday",
+     "a kind of herb"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "credible",
+     [
+      "unbelievable",
+      "incorrect",
+      "sly",
+      "unprocessed"
+     ],
+     0
+    ],
+    [
+     "deceased",
+     [
+      "healed",
+      "affected",
+      "young",
+      "alive"
+     ],
+     3
+    ],
+    [
+     "document",
+     [
+      "an old tool",
+      "a voice recording",
+      "a vehicle",
+      "a magic spell"
+     ],
+     1
+    ],
+    [
+     "sinister",
+     [
+      "unlucky",
+      "fortunate",
+      "favorable",
+      "bad"
+     ],
+     2
+    ],
+    [
+     "dusk",
+     [
+      "moon",
+      "sunrise",
+      "eclipse",
+      "month"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "credible",
+    "psychotic",
+    "interpret",
+    "altar",
+    "arthritis",
+    "psychic",
+    "dung"
+   ],
+   "items": [
+    [
+     "The journalist checked all her sources to make sure they were <u>believable</u>. → ___",
+     "credible"
+    ],
+    [
+     "The hospital had a separate section for <u>very mentally ill</u> people. → ___",
+     "psychotic"
+    ],
+    [
+     "The child's handwriting was almost impossible to <u>figure out</u>. → ___",
+     "interpret"
+    ],
+    [
+     "The priest stood behind a(n) <u>table used in religious ceremonies</u>. → ___",
+     "altar"
+    ],
+    [
+     "People with <u>an ailment affecting the joints</u> are often unable to do physical activities. → ___",
+     "arthritis"
+    ],
+    [
+     "Some people think I have <u>future seeing</u> powers, but in reality I'm just very observant. → ___",
+     "psychic"
+    ],
+    [
+     "Cows produce so much <u>waste material</u> that some scientists believe they harm the environment. → ___",
+     "dung"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "hone",
+     [
+      "game",
+      "pain",
+      "curse",
+      "improve"
+     ],
+     3
+    ],
+    [
+     "gratify",
+     [
+      "admire",
+      "please",
+      "approve",
+      "layer"
+     ],
+     1
+    ],
+    [
+     "motive",
+     [
+      "reason",
+      "place",
+      "happiness",
+      "resting"
+     ],
+     0
+    ],
+    [
+     "strife",
+     [
+      "hurt",
+      "death",
+      "conflict",
+      "weakness"
+     ],
+     2
+    ],
+    [
+     "sinister",
+     [
+      "evil",
+      "futuristic",
+      "willful",
+      "thoughtless"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "deceased",
+    "interpret",
+    "sinister",
+    "pneumonia",
+    "dusk",
+    "scope",
+    "botany",
+    "text",
+    "strife",
+    "deception"
+   ],
+   "items": [
+    [
+     "The ___ of the medical book is broad.",
+     "scope"
+    ],
+    [
+     "It deals with all illnesses from colds to ___.",
+     "pneumonia"
+    ],
+    [
+     "Instead of speaking to her, Marcia sent a ___.",
+     "text"
+    ],
+    [
+     "She went there every day at ___ to relieve her stress.",
+     "dusk"
+    ],
+    [
+     "The criminal fooled everyone with his ___.",
+     "deception"
+    ],
+    [
+     "If only someone had stopped him from committing his ___ crimes.",
+     "sinister"
+    ],
+    [
+     "Before she died, she had taught him a lot about gardening and ___.",
+     "botany"
+    ],
+    [
+     "Solomon's grandmother was ___.",
+     "deceased"
+    ],
+    [
+     "After the war, there was much ___ about land.",
+     "strife"
+    ],
+    [
+     "It was difficult for the people to ___ the new laws about ownership.",
+     "interpret"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "The Greek Magical Papyri is a collection of writing about magic.": "«البرديّات السحرية اليونانية» مجموعة من الكتابات عن السحر.",
+  "After it was found in the Egyptian desert, it took experts years to interpret it.": "بعد العثور عليها في الصحراء المصرية، احتاج الخبراء سنوات لتفسيرها.",
+  "The text was written in at least three different ancient languages.": "فقد كُتب النصّ بثلاث لغات قديمة مختلفة على الأقل.",
+  "After many years, experts realized the document contained a number of spells that varied greatly in scope.": "وبعد سنوات طويلة، أدرك الخبراء أن الوثيقة تحتوي على عدد من التعاويذ تختلف كثيرًا في نطاقها.",
+  "The most common types of magic in the collection dealt with healing illnesses like pneumonia.": "كانت أكثر أنواع السحر شيوعًا في المجموعة تتعلّق بشفاء أمراض مثل الالتهاب الرئوي.",
+  "Some spells also gave advice for treating people with mental illnesses, such as those who became psychotic.": "وكانت بعض التعاويذ تقدّم نصائح لعلاج المصابين بأمراض نفسية، مثل من أصيبوا بالذهان.",
+  "Some spells utilised unusual things, like crocodile dung.": "واستخدمت بعض التعاويذ أشياء غريبة، مثل روث التماسيح.",
+  "But botany was an important part of the magic.": "لكن علم النبات كان جزءًا مهمًا من هذا السحر.",
+  "Many healing spells gave instructions on how to use herbs and plants that were believed to be helpful.": "فكثير من تعاويذ الشفاء كانت تشرح كيفية استخدام أعشاب ونباتات كان يُعتقد أنها مفيدة.",
+  "For example, in order to cure arthritis, the book says that the magician should build a beautiful altar.": "فمثلًا، لعلاج التهاب المفاصل، يقول الكتاب إن على الساحر أن يبني مذبحًا جميلًا.",
+  "Then he should crush different types of herbs and place them on top of it.": "ثم يسحق أنواعًا مختلفة من الأعشاب ويضعها فوقه.",
+  "At dusk, he is supposed to say a spell so the gods would be gratified.": "وعند الغسق، عليه أن يقرأ تعويذة لكي ترضى الآلهة (بحسب معتقداتهم).",
+  "Other parts of the collection describe how to hone one's psychic abilities and how to give credible descriptions of the future.": "وتصف أجزاء أخرى من المجموعة كيف يصقل المرء قدراته على التنبّؤ، وكيف يقدّم أوصافًا مقنعة للمستقبل.",
+  "Often, the book advised people how to use different objects to tell the future, including tea leaves.": "وكثيرًا ما كان الكتاب ينصح الناس باستخدام أشياء مختلفة للتنبّؤ بالمستقبل، ومنها أوراق الشاي.",
+  "Also, one part of the book tells what different dreams might mean.": "كما يشرح جزء من الكتاب ما قد تعنيه الأحلام المختلفة.",
+  "It gives advice for using dreams to tell the future.": "ويقدّم نصائح لاستخدام الأحلام في التنبّؤ بالمستقبل.",
+  "A small part of the book, however, has more sinister motives than the rest.": "لكن جزءًا صغيرًا من الكتاب له دوافع أكثر شرًّا من بقيّته.",
+  "It is meant to cause strife and deception.": "فالغرض منه إثارة النزاع والخداع.",
+  "For example, one tells how to give someone warts, while another will make all of the victim's farm animals die.": "فمثلًا، تشرح إحدى التعاويذ كيف تُصيب شخصًا بالثآليل، وأخرى تجعل كل حيوانات مزرعة الضحية تموت.",
+  "However, if someone's farm animals died as a result of a curse, he could ask a magician to perform magic that makes the deceased recover and come back to life.": "لكن إذا ماتت حيوانات مزرعة شخص ما بسبب لعنة، كان يستطيع أن يطلب من ساحر أن يقوم بسحر يُعيد الميّت إلى الحياة (بحسب زعمهم).",
+  "True or false: The Greek Magical Papyri was hard to interpret because it was too large in scope.": "صح أم خطأ: كان تفسير البرديّات السحرية اليونانية صعبًا لأن نطاقها واسع جدًا.",
+  "True or false: The book is about botany.": "صح أم خطأ: الكتاب عن علم النبات.",
+  "True or false: The book gave advice for using crocodile dung to heal.": "صح أم خطأ: قدّم الكتاب نصائح لاستخدام روث التماسيح في الشفاء.",
+  "True or false: A spell is spoken at dusk to become more credible.": "صح أم خطأ: تُقرأ التعويذة عند الغسق لتصبح أكثر مصداقية.",
+  "True or false: The book had instructions for honing one's psychic powers.": "صح أم خطأ: احتوى الكتاب على تعليمات لصقل قدرات التنبّؤ.",
+  "What should someone do if they want to cure arthritis, according to the book?": "بحسب الكتاب، ماذا يجب أن يفعل من يريد علاج التهاب المفاصل؟",
+  "What does the sinister part of the book focus on?": "علامَ يركّز الجزء الشرّير من الكتاب؟",
+  "In the story, the word 'deceased' means:": "في القصة، كلمة «deceased» تعني:",
+  "In the story, 'dusk' is:": "في القصة، «dusk» هو:",
+  "credible": "«credible»",
+  "deceased": "«deceased»",
+  "document": "«document»",
+  "sinister": "«sinister»",
+  "dusk": "«dusk»",
+  "hone": "«hone»",
+  "gratify": "«gratify»",
+  "motive": "«motive»",
+  "strife": "«strife»",
+  "The journalist checked all her sources to make sure they were believable. → ...": "راجعت الصحفية كل مصادرها لتتأكّد من أنها قابلة للتصديق. ← ...",
+  "The hospital had a separate section for very mentally ill people. → ...": "كان في المستشفى قسم منفصل للمصابين بأمراض نفسية شديدة. ← ...",
+  "The child's handwriting was almost impossible to figure out. → ...": "كان خطّ الطفل شبه مستحيل الفهم. ← ...",
+  "The priest stood behind a table used in religious ceremonies. → ...": "وقف الكاهن خلف طاولة تُستخدم في الطقوس الدينية. ← ...",
+  "People with an ailment affecting the joints are often unable to do physical activities. → ...": "كثيرًا ما يعجز المصابون بمرض يصيب المفاصل عن ممارسة الأنشطة البدنية. ← ...",
+  "Some people think I have future seeing powers, but in reality I'm just very observant. → ...": "يظنّ بعض الناس أن لديّ قدرة على رؤية المستقبل، لكنني في الحقيقة دقيق الملاحظة فقط. ← ...",
+  "Cows produce so much waste material that some scientists believe they harm the environment. → ...": "تُنتج الأبقار كمية كبيرة جدًا من الفضلات حتى إن بعض العلماء يعتقدون أنها تضرّ بالبيئة. ← ...",
+  "The ... of the medical book is broad.": "... الكتاب الطبي واسع.",
+  "It deals with all illnesses from colds to ....": "فهو يتناول كل الأمراض من الزكام إلى ... .",
+  "Instead of speaking to her, Marcia sent a ....": "بدلًا من أن تكلّمها، أرسلت مارشا ... .",
+  "She went there every day at ... to relieve her stress.": "كانت تذهب إلى هناك كل يوم عند ... لتخفّف توتّرها.",
+  "The criminal fooled everyone with his ....": "خدع المجرم الجميع بـ... .",
+  "If only someone had stopped him from committing his ... crimes.": "ليت أحدًا منعه من ارتكاب جرائمه ... .",
+  "Before she died, she had taught him a lot about gardening and ....": "قبل أن تموت، كانت قد علّمته الكثير عن البستنة و... .",
+  "Solomon's grandmother was ....": "كانت جدّة سليمان ... .",
+  "After the war, there was much ... about land.": "بعد الحرب، كان هناك كثير من ... على الأرض.",
+  "It was difficult for the people to ... the new laws about ownership.": "كان من الصعب على الناس ... القوانين الجديدة المتعلّقة بالملكية."
+ }
+}

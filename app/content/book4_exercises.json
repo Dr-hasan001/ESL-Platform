@@ -7420,5 +7420,442 @@
     ]
    }
   ]
+ },
+ "22": {
+  "unit": 22,
+  "sections": [
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>credible</b>",
+      "options": [
+       "unbelievable",
+       "incorrect",
+       "sly",
+       "unprocessed"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>deceased</b>",
+      "options": [
+       "healed",
+       "affected",
+       "young",
+       "alive"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>document</b>",
+      "options": [
+       "an old tool",
+       "a voice recording",
+       "a vehicle",
+       "a magic spell"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>sinister</b>",
+      "options": [
+       "unlucky",
+       "fortunate",
+       "favorable",
+       "bad"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>dusk</b>",
+      "options": [
+       "moon",
+       "sunrise",
+       "eclipse",
+       "month"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The journalist checked all her sources to make sure they were <u>believable</u>. → ___",
+      "answers": [
+       "credible"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The hospital had a separate section for <u>very mentally ill</u> people. → ___",
+      "answers": [
+       "psychotic"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The child's handwriting was almost impossible to <u>figure out</u>. → ___",
+      "answers": [
+       "interpret"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The priest stood behind a(n) <u>table used in religious ceremonies</u>. → ___",
+      "answers": [
+       "altar"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "People with <u>an ailment affecting the joints</u> are often unable to do physical activities. → ___",
+      "answers": [
+       "arthritis"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Some people think I have <u>future seeing</u> powers, but in reality I'm just very observant. → ___",
+      "answers": [
+       "psychic"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Cows produce so much <u>waste material</u> that some scientists believe they harm the environment. → ___",
+      "answers": [
+       "dung"
+      ],
+      "bank": [
+       "credible",
+       "psychotic",
+       "interpret",
+       "altar",
+       "arthritis",
+       "psychic",
+       "dung"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>hone</b>",
+      "options": [
+       "game",
+       "pain",
+       "curse",
+       "improve"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>gratify</b>",
+      "options": [
+       "admire",
+       "please",
+       "approve",
+       "layer"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>motive</b>",
+      "options": [
+       "reason",
+       "place",
+       "happiness",
+       "resting"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>strife</b>",
+      "options": [
+       "hurt",
+       "death",
+       "conflict",
+       "weakness"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>sinister</b>",
+      "options": [
+       "evil",
+       "futuristic",
+       "willful",
+       "thoughtless"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The ___ of the medical book is broad.",
+      "answers": [
+       "scope"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It deals with all illnesses from colds to ___.",
+      "answers": [
+       "pneumonia"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Instead of speaking to her, Marcia sent a ___.",
+      "answers": [
+       "text"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She went there every day at ___ to relieve her stress.",
+      "answers": [
+       "dusk"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The criminal fooled everyone with his ___.",
+      "answers": [
+       "deception"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If only someone had stopped him from committing his ___ crimes.",
+      "answers": [
+       "sinister"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Before she died, she had taught him a lot about gardening and ___.",
+      "answers": [
+       "botany"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Solomon's grandmother was ___.",
+      "answers": [
+       "deceased"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After the war, there was much ___ about land.",
+      "answers": [
+       "strife"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was difficult for the people to ___ the new laws about ownership.",
+      "answers": [
+       "interpret"
+      ],
+      "bank": [
+       "deceased",
+       "interpret",
+       "sinister",
+       "pneumonia",
+       "dusk",
+       "scope",
+       "botany",
+       "text",
+       "strife",
+       "deception"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
