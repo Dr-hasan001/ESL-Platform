@@ -1938,5 +1938,102 @@
     "ans": 0
    }
   ]
+ },
+ "21": {
+  "unit": 21,
+  "title": "Amazing Komodo Dragons",
+  "story_html": "<p>Once, a British <span class=\"vocab\">gazette</span> had an unusual story. Scientists at a zoo made a <span class=\"vocab\">major</span> discovery about komodo dragons. Komodo dragons are giant lizards that grow up to two and a half meters long. A female lizard at the zoo had babies. However, it had never been around a male lizard in its entire life. After the scientists <span class=\"vocab\">publicized</span> their discovery, many people thought it was not true.</p><p>But it was true. It was discovered that female komodo dragons can have babies without the help of their male <span class=\"vocab\">counterparts</span>. This <span class=\"vocab\">contradicts</span> what scientists know about how most animals have babies.</p><p>In most cases, there are many things that can <span class=\"vocab\">obstruct</span> this type of reproduction. For example, adult males and females carry different genes needed to make an <span class=\"vocab\">embryo</span>. If the genes are <span class=\"vocab\">homogeneous</span>, the babies are weaker and have genetic problems. Over time, the weakened species dies out completely. This makes it necessary for the male to be involved. However, scientists <span class=\"vocab\">verified</span> that when Komodo babies are born, their genes aren't the exact same genes as their mother. Also, they are <span class=\"vocab\">devoid</span> of any genetic problems.</p><p>Scientists <span class=\"vocab\">theorize</span> that Komodo dragons developed the ability because it helps the species avoid extinction. If a volcano erupts, lava can kill all of the komodo dragons on an island. However, as long as an <span class=\"vocab\">individual</span> female avoids death, she can <span class=\"vocab\">prolong</span> the survival of the species. Luckily, Komodo dragons are <span class=\"vocab\">vigorous</span> swimmers. So, the surviving female can <span class=\"vocab\">plunge</span> into the ocean and swim to another island. When she comes <span class=\"vocab\">ashore</span>, she can reproduce by herself. Over time, the genes within the population <span class=\"vocab\">diverge</span>. Then, the small population increases. <span class=\"vocab\">Finally</span>, there is a <span class=\"vocab\">surplus</span> of lizards on one island. Scientists think that this may be how the lizards <span class=\"vocab\">survived</span> and took over all of the islands in that area.</p>",
+  "questions": [
+   {
+    "q": "True or false: People thought that the story publicized in the gazette about the komodo dragons was not true.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Female komodo dragons can have babies without their male counterparts.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Scientists verified that baby komodo dragons have homogeneous genes if they don't have fathers, which leads to genetic problems.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Scientists theorize that the special ability of komodo dragons helps them survive.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A female komodo dragon can increase a small population so that there are surplus lizards on one island.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Komodo dragons' life expectancy",
+     "Komodo dragons' ability to survive",
+     "Komodo dragons' genetic problems",
+     "Komodo dragons' swimming skills"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why is it possible for a komodo dragon to come ashore on a different island?",
+    "opts": [
+     "Because they can fly short distances",
+     "Because they are vigorous swimmers",
+     "Because scientists carry them",
+     "Because the islands are joined"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What will happen to a baby komodo dragon if its genes are homogeneous?",
+    "opts": [
+     "It will be stronger and bigger",
+     "It will be weaker and have genetic problems",
+     "It will swim faster",
+     "Nothing will change"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'devoid' means:",
+    "opts": [
+     "missing; without",
+     "full of",
+     "afraid of",
+     "proud of"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'gazette' is:",
+    "opts": [
+     "a newspaper",
+     "a zoo",
+     "a lizard",
+     "an island"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

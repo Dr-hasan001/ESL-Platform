@@ -4626,5 +4626,229 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "21": [
+  {
+   "word": "ashore",
+   "part_of_speech": "adverb",
+   "definition": "If something goes ashore, it goes from the water to the land.",
+   "example": "After a long day of fishing, Glen pulled his boat ashore, so it wouldn't float away.",
+   "emoji": "🏖️",
+   "arabic": "إلى الشاطئ / على البرّ",
+   "derivatives": [],
+   "position": 1
+  },
+  {
+   "word": "contradict",
+   "part_of_speech": "verb",
+   "definition": "To contradict means to state the opposite of what someone else has said.",
+   "example": "Ken was always fighting with his little sister because she kept contradicting him.",
+   "emoji": "🙅",
+   "arabic": "يناقض / يعارض",
+   "derivatives": [
+    "contradiction (n)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "counterpart",
+   "part_of_speech": "noun",
+   "definition": "A counterpart is something that is very similar to something else in what it does.",
+   "example": "Our manager will meet our rival company's counterpart later today.",
+   "emoji": "🪞",
+   "arabic": "نظير",
+   "derivatives": [
+    "counterparts (pl)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "devoid",
+   "part_of_speech": "adjective",
+   "definition": "When something or someone is devoid of a thing, they are missing it.",
+   "example": "The movie was devoid of any violence, so it was a perfect movie for the family.",
+   "emoji": "🫙",
+   "arabic": "خالٍ من",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "diverge",
+   "part_of_speech": "verb",
+   "definition": "To diverge is to become different or to follow a different direction.",
+   "example": "The road diverged into two paths that led to our houses.",
+   "emoji": "🔀",
+   "arabic": "يتفرّع / يتباعد",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "embryo",
+   "part_of_speech": "noun",
+   "definition": "An embryo is a human or animal that is still growing inside its mother.",
+   "example": "Some doctors say that what a mother eats has a big effect on her embryo.",
+   "emoji": "🥚",
+   "arabic": "جنين",
+   "derivatives": [
+    "embryos (pl)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "finally",
+   "part_of_speech": "adverb",
+   "definition": "When something finally happens, it happens at the end of a series of events.",
+   "example": "We finally reached our destination.",
+   "emoji": "🏁",
+   "arabic": "أخيرًا",
+   "derivatives": [
+    "final (adj)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "gazette",
+   "part_of_speech": "noun",
+   "definition": "A gazette is a newspaper.",
+   "example": "Alice wants to write for a gazette when she's older.",
+   "emoji": "📰",
+   "arabic": "جريدة",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "homogeneous",
+   "part_of_speech": "adjective",
+   "definition": "If something is homogeneous, it is made up of things which are all the same.",
+   "example": "All of the houses on Victor's block were boring and homogeneous.",
+   "emoji": "🏘️",
+   "arabic": "متجانس",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "individual",
+   "part_of_speech": "noun",
+   "definition": "An individual is a single member of a group.",
+   "example": "Each individual is responsible for themselves.",
+   "emoji": "🧍",
+   "arabic": "فرد",
+   "derivatives": [
+    "individual (adj)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "major",
+   "part_of_speech": "adjective",
+   "definition": "A major event is a very important event.",
+   "example": "There had been a major shift in government policy.",
+   "emoji": "❗",
+   "arabic": "كبير / رئيسي",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "obstruct",
+   "part_of_speech": "verb",
+   "definition": "To obstruct something means to get in its way.",
+   "example": "The car broke down on the road and obstructed traffic for hours.",
+   "emoji": "🚧",
+   "arabic": "يعرقل / يسدّ",
+   "derivatives": [
+    "obstruction (n)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "plunge",
+   "part_of_speech": "verb",
+   "definition": "To plunge means to move down into something very quickly.",
+   "example": "The water in the pool was very cold, but the boy plunged in anyway.",
+   "emoji": "🏊",
+   "arabic": "يغطس / يندفع",
+   "derivatives": [
+    "plunged (past)"
+   ],
+   "position": 13
+  },
+  {
+   "word": "prolong",
+   "part_of_speech": "verb",
+   "definition": "To prolong means to make something last for a longer time.",
+   "example": "Sandy walked slowly across the beach, trying to prolong her lunch break.",
+   "emoji": "⏳",
+   "arabic": "يطيل / يمدّد",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "publicize",
+   "part_of_speech": "verb",
+   "definition": "To publicize is to make something get a lot of attention.",
+   "example": "The company publicized the job positions in the newspaper.",
+   "emoji": "📢",
+   "arabic": "يُعلن / يروّج",
+   "derivatives": [
+    "publicized (past)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "surplus",
+   "part_of_speech": "noun",
+   "definition": "A surplus is an extra amount of something.",
+   "example": "The store sold their surplus items on sale.",
+   "emoji": "➕",
+   "arabic": "فائض",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "survive",
+   "part_of_speech": "verb",
+   "definition": "When something survives, it manages to continue to live in spite of difficult circumstances.",
+   "example": "She survived a heart attack.",
+   "emoji": "💪",
+   "arabic": "ينجو / يبقى حيًّا",
+   "derivatives": [
+    "survival (n)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "theorize",
+   "part_of_speech": "verb",
+   "definition": "To theorize means to develop ideas about something.",
+   "example": "They enjoyed theorizing about how things worked.",
+   "emoji": "🤔",
+   "arabic": "يضع نظرية / يفترض",
+   "derivatives": [
+    "theory (n)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "verify",
+   "part_of_speech": "verb",
+   "definition": "To verify means to find out if something is true.",
+   "example": "Julian called the movie theater to verify that the movie started at nine.",
+   "emoji": "✔️",
+   "arabic": "يتحقّق من",
+   "derivatives": [
+    "verified (past)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "vigorous",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is vigorous, they use a lot of energy.",
+   "example": "Henry uses vigorous exercise to keep himself in shape.",
+   "emoji": "🏋️",
+   "arabic": "قوي / نشيط",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

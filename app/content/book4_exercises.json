@@ -7039,5 +7039,386 @@
     ]
    }
   ]
+ },
+ "21": {
+  "unit": 21,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>What animal can survive ashore?</b>",
+      "options": [
+       "A dolphin",
+       "An alligator",
+       "A shark",
+       "A goldfish"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>When something finally occurs, when does it occur?</b>",
+      "options": [
+       "Now",
+       "At the end",
+       "At the beginning",
+       "In the middle"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which of the following is NOT used to obstruct sunlight?</b>",
+      "options": [
+       "Sunglasses",
+       "Curtains",
+       "A telescope",
+       "A baseball cap"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Human <u>undeveloped babies</u> grow inside the mother for up to nine months. → ___",
+      "answers": [
+       "embryos"
+      ],
+      "bank": [
+       "embryos",
+       "publicized",
+       "surplus",
+       "theorized",
+       "verify"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The concert was <u>made well known</u> over the radio. → ___",
+      "answers": [
+       "publicized"
+      ],
+      "bank": [
+       "embryos",
+       "publicized",
+       "surplus",
+       "theorized",
+       "verify"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Ms. Hiller had a <u>spare amount</u> of clothes, so she gave them to charity. → ___",
+      "answers": [
+       "surplus"
+      ],
+      "bank": [
+       "embryos",
+       "publicized",
+       "surplus",
+       "theorized",
+       "verify"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The philosopher <u>developed an idea</u> about what happens to good people. → ___",
+      "answers": [
+       "theorized"
+      ],
+      "bank": [
+       "embryos",
+       "publicized",
+       "surplus",
+       "theorized",
+       "verify"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The principal called Alex's house to <u>make certain</u> he was sick at home. → ___",
+      "answers": [
+       "verify"
+      ],
+      "bank": [
+       "embryos",
+       "publicized",
+       "surplus",
+       "theorized",
+       "verify"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>prolong</b>",
+      "options": [
+       "show",
+       "ensure",
+       "extend",
+       "destine"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>survive</b>",
+      "options": [
+       "continue",
+       "arrange",
+       "imagine",
+       "communicate"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>contradict</b>",
+      "options": [
+       "move away",
+       "disagree",
+       "think about",
+       "describe"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Hundreds of pounds of plastic wash ___ each year.",
+      "answers": [
+       "ashore"
+      ],
+      "bank": [
+       "ashore",
+       "survived"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "No one is sure how the man ___ so long at sea.",
+      "answers": [
+       "survived"
+      ],
+      "bank": [
+       "ashore",
+       "survived"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "What you are saying ___ what I was taught as a child.",
+      "answers": [
+       "contradicts"
+      ],
+      "bank": [
+       "contradicts",
+       "counterpart"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The priest spoke with his Islamic ___ about counseling the community.",
+      "answers": [
+       "counterpart"
+      ],
+      "bank": [
+       "contradicts",
+       "counterpart"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Scientists ___ that humans first appeared in Africa.",
+      "answers": [
+       "theorize"
+      ],
+      "bank": [
+       "theorize",
+       "publicize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We would rather not ___ this incident, but keep it between us.",
+      "answers": [
+       "publicize"
+      ],
+      "bank": [
+       "theorize",
+       "publicize"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The robot can speak, albeit ___ of emotion.",
+      "answers": [
+       "devoid"
+      ],
+      "bank": [
+       "major",
+       "devoid"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The company announced ___ changes to the company's product line.",
+      "answers": [
+       "major"
+      ],
+      "bank": [
+       "major",
+       "devoid"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The doctors studied the ___ to see how life begins for this species.",
+      "answers": [
+       "embryo"
+      ],
+      "bank": [
+       "embryo",
+       "gazette"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The article about the mayor's new recycling program was published in the local ___.",
+      "answers": [
+       "gazette"
+      ],
+      "bank": [
+       "embryo",
+       "gazette"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "While this medicine has been considered successful by many, ___ results may vary.",
+      "answers": [
+       "individual"
+      ],
+      "bank": [
+       "homogeneous",
+       "individual"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Due to being a(n) ___ society, people are nervous around foreigners.",
+      "answers": [
+       "homogeneous"
+      ],
+      "bank": [
+       "homogeneous",
+       "individual"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After ten years of living in an apartment, we are ___ homeowners.",
+      "answers": [
+       "finally"
+      ],
+      "bank": [
+       "obstruct",
+       "finally"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The trees in the front yard ___ our view of the lake.",
+      "answers": [
+       "obstruct"
+      ],
+      "bank": [
+       "obstruct",
+       "finally"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The legal team tried to ___ the process in order to give themselves more time.",
+      "answers": [
+       "prolong"
+      ],
+      "bank": [
+       "prolong",
+       "plunged"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Only a small splash was produced as the man ___ into the water.",
+      "answers": [
+       "plunged"
+      ],
+      "bank": [
+       "prolong",
+       "plunged"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "After weeks of ___ exercise, the man gained almost ten pounds of muscle.",
+      "answers": [
+       "vigorous"
+      ],
+      "bank": [
+       "surplus",
+       "vigorous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We plan to donate any ___ food supplies to the local food kitchen.",
+      "answers": [
+       "surplus"
+      ],
+      "bank": [
+       "surplus",
+       "vigorous"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Due to the sensitivity of the information, we cannot ___ any of the comments you have said.",
+      "answers": [
+       "verify"
+      ],
+      "bank": [
+       "verify",
+       "diverges"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "When the road ___, go left and follow the road for another mile.",
+      "answers": [
+       "diverges"
+      ],
+      "bank": [
+       "verify",
+       "diverges"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

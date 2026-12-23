@@ -1,0 +1,651 @@
+{
+ "unit": 21,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 21, book pages 128-133",
+ "words": [
+  {
+   "word": "ashore",
+   "part_of_speech": "adverb",
+   "definition": "If something goes ashore, it goes from the water to the land.",
+   "example": "After a long day of fishing, Glen pulled his boat ashore, so it wouldn't float away.",
+   "emoji": "🏖️",
+   "arabic": "إلى الشاطئ / على البرّ",
+   "derivatives": []
+  },
+  {
+   "word": "contradict",
+   "part_of_speech": "verb",
+   "definition": "To contradict means to state the opposite of what someone else has said.",
+   "example": "Ken was always fighting with his little sister because she kept contradicting him.",
+   "emoji": "🙅",
+   "arabic": "يناقض / يعارض",
+   "derivatives": [
+    "contradiction (n)"
+   ]
+  },
+  {
+   "word": "counterpart",
+   "part_of_speech": "noun",
+   "definition": "A counterpart is something that is very similar to something else in what it does.",
+   "example": "Our manager will meet our rival company's counterpart later today.",
+   "emoji": "🪞",
+   "arabic": "نظير",
+   "derivatives": [
+    "counterparts (pl)"
+   ]
+  },
+  {
+   "word": "devoid",
+   "part_of_speech": "adjective",
+   "definition": "When something or someone is devoid of a thing, they are missing it.",
+   "example": "The movie was devoid of any violence, so it was a perfect movie for the family.",
+   "emoji": "🫙",
+   "arabic": "خالٍ من",
+   "derivatives": []
+  },
+  {
+   "word": "diverge",
+   "part_of_speech": "verb",
+   "definition": "To diverge is to become different or to follow a different direction.",
+   "example": "The road diverged into two paths that led to our houses.",
+   "emoji": "🔀",
+   "arabic": "يتفرّع / يتباعد",
+   "derivatives": []
+  },
+  {
+   "word": "embryo",
+   "part_of_speech": "noun",
+   "definition": "An embryo is a human or animal that is still growing inside its mother.",
+   "example": "Some doctors say that what a mother eats has a big effect on her embryo.",
+   "emoji": "🥚",
+   "arabic": "جنين",
+   "derivatives": [
+    "embryos (pl)"
+   ]
+  },
+  {
+   "word": "finally",
+   "part_of_speech": "adverb",
+   "definition": "When something finally happens, it happens at the end of a series of events.",
+   "example": "We finally reached our destination.",
+   "emoji": "🏁",
+   "arabic": "أخيرًا",
+   "derivatives": [
+    "final (adj)"
+   ]
+  },
+  {
+   "word": "gazette",
+   "part_of_speech": "noun",
+   "definition": "A gazette is a newspaper.",
+   "example": "Alice wants to write for a gazette when she's older.",
+   "emoji": "📰",
+   "arabic": "جريدة",
+   "derivatives": []
+  },
+  {
+   "word": "homogeneous",
+   "part_of_speech": "adjective",
+   "definition": "If something is homogeneous, it is made up of things which are all the same.",
+   "example": "All of the houses on Victor's block were boring and homogeneous.",
+   "emoji": "🏘️",
+   "arabic": "متجانس",
+   "derivatives": []
+  },
+  {
+   "word": "individual",
+   "part_of_speech": "noun",
+   "definition": "An individual is a single member of a group.",
+   "example": "Each individual is responsible for themselves.",
+   "emoji": "🧍",
+   "arabic": "فرد",
+   "derivatives": [
+    "individual (adj)"
+   ]
+  },
+  {
+   "word": "major",
+   "part_of_speech": "adjective",
+   "definition": "A major event is a very important event.",
+   "example": "There had been a major shift in government policy.",
+   "emoji": "❗",
+   "arabic": "كبير / رئيسي",
+   "derivatives": []
+  },
+  {
+   "word": "obstruct",
+   "part_of_speech": "verb",
+   "definition": "To obstruct something means to get in its way.",
+   "example": "The car broke down on the road and obstructed traffic for hours.",
+   "emoji": "🚧",
+   "arabic": "يعرقل / يسدّ",
+   "derivatives": [
+    "obstruction (n)"
+   ]
+  },
+  {
+   "word": "plunge",
+   "part_of_speech": "verb",
+   "definition": "To plunge means to move down into something very quickly.",
+   "example": "The water in the pool was very cold, but the boy plunged in anyway.",
+   "emoji": "🏊",
+   "arabic": "يغطس / يندفع",
+   "derivatives": [
+    "plunged (past)"
+   ]
+  },
+  {
+   "word": "prolong",
+   "part_of_speech": "verb",
+   "definition": "To prolong means to make something last for a longer time.",
+   "example": "Sandy walked slowly across the beach, trying to prolong her lunch break.",
+   "emoji": "⏳",
+   "arabic": "يطيل / يمدّد",
+   "derivatives": []
+  },
+  {
+   "word": "publicize",
+   "part_of_speech": "verb",
+   "definition": "To publicize is to make something get a lot of attention.",
+   "example": "The company publicized the job positions in the newspaper.",
+   "emoji": "📢",
+   "arabic": "يُعلن / يروّج",
+   "derivatives": [
+    "publicized (past)"
+   ]
+  },
+  {
+   "word": "surplus",
+   "part_of_speech": "noun",
+   "definition": "A surplus is an extra amount of something.",
+   "example": "The store sold their surplus items on sale.",
+   "emoji": "➕",
+   "arabic": "فائض",
+   "derivatives": []
+  },
+  {
+   "word": "survive",
+   "part_of_speech": "verb",
+   "definition": "When something survives, it manages to continue to live in spite of difficult circumstances.",
+   "example": "She survived a heart attack.",
+   "emoji": "💪",
+   "arabic": "ينجو / يبقى حيًّا",
+   "derivatives": [
+    "survival (n)"
+   ]
+  },
+  {
+   "word": "theorize",
+   "part_of_speech": "verb",
+   "definition": "To theorize means to develop ideas about something.",
+   "example": "They enjoyed theorizing about how things worked.",
+   "emoji": "🤔",
+   "arabic": "يضع نظرية / يفترض",
+   "derivatives": [
+    "theory (n)"
+   ]
+  },
+  {
+   "word": "verify",
+   "part_of_speech": "verb",
+   "definition": "To verify means to find out if something is true.",
+   "example": "Julian called the movie theater to verify that the movie started at nine.",
+   "emoji": "✔️",
+   "arabic": "يتحقّق من",
+   "derivatives": [
+    "verified (past)"
+   ]
+  },
+  {
+   "word": "vigorous",
+   "part_of_speech": "adjective",
+   "definition": "If something or someone is vigorous, they use a lot of energy.",
+   "example": "Henry uses vigorous exercise to keep himself in shape.",
+   "emoji": "🏋️",
+   "arabic": "قوي / نشيط",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Amazing Komodo Dragons",
+  "paragraphs": [
+   "Once, a British [gazette] had an unusual story. Scientists at a zoo made a [major] discovery about komodo dragons. Komodo dragons are giant lizards that grow up to two and a half meters long. A female lizard at the zoo had babies. However, it had never been around a male lizard in its entire life. After the scientists [publicized] their discovery, many people thought it was not true.",
+   "But it was true. It was discovered that female komodo dragons can have babies without the help of their male [counterparts]. This [contradicts] what scientists know about how most animals have babies.",
+   "In most cases, there are many things that can [obstruct] this type of reproduction. For example, adult males and females carry different genes needed to make an [embryo]. If the genes are [homogeneous], the babies are weaker and have genetic problems. Over time, the weakened species dies out completely. This makes it necessary for the male to be involved. However, scientists [verified] that when Komodo babies are born, their genes aren't the exact same genes as their mother. Also, they are [devoid] of any genetic problems.",
+   "Scientists [theorize] that Komodo dragons developed the ability because it helps the species avoid extinction. If a volcano erupts, lava can kill all of the komodo dragons on an island. However, as long as an [individual] female avoids death, she can [prolong] the survival of the species. Luckily, Komodo dragons are [vigorous] swimmers. So, the surviving female can [plunge] into the ocean and swim to another island. When she comes [ashore], she can reproduce by herself. Over time, the genes within the population [diverge]. Then, the small population increases. [Finally], there is a [surplus] of lizards on one island. Scientists think that this may be how the lizards [survived] and took over all of the islands in that area."
+  ],
+  "questions": [
+   {
+    "q": "True or false: People thought that the story publicized in the gazette about the komodo dragons was not true.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Female komodo dragons can have babies without their male counterparts.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Scientists verified that baby komodo dragons have homogeneous genes if they don't have fathers, which leads to genetic problems.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Scientists theorize that the special ability of komodo dragons helps them survive.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: A female komodo dragon can increase a small population so that there are surplus lizards on one island.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Komodo dragons' life expectancy",
+     "Komodo dragons' ability to survive",
+     "Komodo dragons' genetic problems",
+     "Komodo dragons' swimming skills"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why is it possible for a komodo dragon to come ashore on a different island?",
+    "opts": [
+     "Because they can fly short distances",
+     "Because they are vigorous swimmers",
+     "Because scientists carry them",
+     "Because the islands are joined"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What will happen to a baby komodo dragon if its genes are homogeneous?",
+    "opts": [
+     "It will be stronger and bigger",
+     "It will be weaker and have genetic problems",
+     "It will swim faster",
+     "Nothing will change"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'devoid' means:",
+    "opts": [
+     "missing; without",
+     "full of",
+     "afraid of",
+     "proud of"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'gazette' is:",
+    "opts": [
+     "a newspaper",
+     "a zoo",
+     "a lizard",
+     "an island"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "What animal can survive ashore?",
+     [
+      "A dolphin",
+      "An alligator",
+      "A shark",
+      "A goldfish"
+     ],
+     1
+    ],
+    [
+     "When something finally occurs, when does it occur?",
+     [
+      "Now",
+      "At the end",
+      "At the beginning",
+      "In the middle"
+     ],
+     1
+    ],
+    [
+     "Which of the following is NOT used to obstruct sunlight?",
+     [
+      "Sunglasses",
+      "Curtains",
+      "A telescope",
+      "A baseball cap"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "embryos",
+    "publicized",
+    "surplus",
+    "theorized",
+    "verify"
+   ],
+   "items": [
+    [
+     "Human <u>undeveloped babies</u> grow inside the mother for up to nine months. → ___",
+     "embryos"
+    ],
+    [
+     "The concert was <u>made well known</u> over the radio. → ___",
+     "publicized"
+    ],
+    [
+     "Ms. Hiller had a <u>spare amount</u> of clothes, so she gave them to charity. → ___",
+     "surplus"
+    ],
+    [
+     "The philosopher <u>developed an idea</u> about what happens to good people. → ___",
+     "theorized"
+    ],
+    [
+     "The principal called Alex's house to <u>make certain</u> he was sick at home. → ___",
+     "verify"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "prolong",
+     [
+      "show",
+      "ensure",
+      "extend",
+      "destine"
+     ],
+     2
+    ],
+    [
+     "survive",
+     [
+      "continue",
+      "arrange",
+      "imagine",
+      "communicate"
+     ],
+     0
+    ],
+    [
+     "contradict",
+     [
+      "move away",
+      "disagree",
+      "think about",
+      "describe"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "Hundreds of pounds of plastic wash ___ each year.",
+     "ashore",
+     [
+      "ashore",
+      "survived"
+     ]
+    ],
+    [
+     "No one is sure how the man ___ so long at sea.",
+     "survived",
+     [
+      "ashore",
+      "survived"
+     ]
+    ],
+    [
+     "What you are saying ___ what I was taught as a child.",
+     "contradicts",
+     [
+      "contradicts",
+      "counterpart"
+     ]
+    ],
+    [
+     "The priest spoke with his Islamic ___ about counseling the community.",
+     "counterpart",
+     [
+      "contradicts",
+      "counterpart"
+     ]
+    ],
+    [
+     "Scientists ___ that humans first appeared in Africa.",
+     "theorize",
+     [
+      "theorize",
+      "publicize"
+     ]
+    ],
+    [
+     "We would rather not ___ this incident, but keep it between us.",
+     "publicize",
+     [
+      "theorize",
+      "publicize"
+     ]
+    ],
+    [
+     "The robot can speak, albeit ___ of emotion.",
+     "devoid",
+     [
+      "major",
+      "devoid"
+     ]
+    ],
+    [
+     "The company announced ___ changes to the company's product line.",
+     "major",
+     [
+      "major",
+      "devoid"
+     ]
+    ],
+    [
+     "The doctors studied the ___ to see how life begins for this species.",
+     "embryo",
+     [
+      "embryo",
+      "gazette"
+     ]
+    ],
+    [
+     "The article about the mayor's new recycling program was published in the local ___.",
+     "gazette",
+     [
+      "embryo",
+      "gazette"
+     ]
+    ],
+    [
+     "While this medicine has been considered successful by many, ___ results may vary.",
+     "individual",
+     [
+      "homogeneous",
+      "individual"
+     ]
+    ],
+    [
+     "Due to being a(n) ___ society, people are nervous around foreigners.",
+     "homogeneous",
+     [
+      "homogeneous",
+      "individual"
+     ]
+    ],
+    [
+     "After ten years of living in an apartment, we are ___ homeowners.",
+     "finally",
+     [
+      "obstruct",
+      "finally"
+     ]
+    ],
+    [
+     "The trees in the front yard ___ our view of the lake.",
+     "obstruct",
+     [
+      "obstruct",
+      "finally"
+     ]
+    ],
+    [
+     "The legal team tried to ___ the process in order to give themselves more time.",
+     "prolong",
+     [
+      "prolong",
+      "plunged"
+     ]
+    ],
+    [
+     "Only a small splash was produced as the man ___ into the water.",
+     "plunged",
+     [
+      "prolong",
+      "plunged"
+     ]
+    ],
+    [
+     "After weeks of ___ exercise, the man gained almost ten pounds of muscle.",
+     "vigorous",
+     [
+      "surplus",
+      "vigorous"
+     ]
+    ],
+    [
+     "We plan to donate any ___ food supplies to the local food kitchen.",
+     "surplus",
+     [
+      "surplus",
+      "vigorous"
+     ]
+    ],
+    [
+     "Due to the sensitivity of the information, we cannot ___ any of the comments you have said.",
+     "verify",
+     [
+      "verify",
+      "diverges"
+     ]
+    ],
+    [
+     "When the road ___, go left and follow the road for another mile.",
+     "diverges",
+     [
+      "verify",
+      "diverges"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Once, a British gazette had an unusual story.": "نشرت جريدة بريطانية ذات مرّة قصة غير عادية.",
+  "Scientists at a zoo made a major discovery about komodo dragons.": "توصّل علماء في حديقة حيوانات إلى اكتشاف كبير عن تنانين كومودو.",
+  "Komodo dragons are giant lizards that grow up to two and a half meters long.": "تنانين كومودو سحالٍ عملاقة يصل طولها إلى مترين ونصف.",
+  "A female lizard at the zoo had babies.": "أنجبت أنثى سحلية في الحديقة صغارًا.",
+  "However, it had never been around a male lizard in its entire life.": "مع أنها لم تقترب من ذكر طوال حياتها.",
+  "After the scientists publicized their discovery, many people thought it was not true.": "وبعد أن أعلن العلماء اكتشافهم، ظنّ كثير من الناس أنه غير صحيح.",
+  "But it was true.": "لكنه كان صحيحًا.",
+  "It was discovered that female komodo dragons can have babies without the help of their male counterparts.": "فقد اكتُشف أن إناث تنانين كومودو تستطيع الإنجاب دون مساعدة نظرائها من الذكور.",
+  "This contradicts what scientists know about how most animals have babies.": "وهذا يناقض ما يعرفه العلماء عن طريقة إنجاب معظم الحيوانات.",
+  "In most cases, there are many things that can obstruct this type of reproduction.": "في معظم الحالات، هناك أشياء كثيرة يمكن أن تعرقل هذا النوع من التكاثر.",
+  "For example, adult males and females carry different genes needed to make an embryo.": "فمثلًا، يحمل الذكور والإناث البالغون جينات مختلفة لازمة لتكوين الجنين.",
+  "If the genes are homogeneous, the babies are weaker and have genetic problems.": "وإذا كانت الجينات متجانسة، يكون الصغار أضعف ولديهم مشكلات وراثية.",
+  "Over time, the weakened species dies out completely.": "ومع الوقت ينقرض النوع الضعيف تمامًا.",
+  "This makes it necessary for the male to be involved.": "وهذا يجعل مشاركة الذكر ضرورية.",
+  "However, scientists verified that when Komodo babies are born, their genes aren't the exact same genes as their mother.": "لكن العلماء تحقّقوا من أن صغار كومودو عندما يولدون لا تكون جيناتهم مطابقة تمامًا لجينات أمّهم.",
+  "Also, they are devoid of any genetic problems.": "كما أنهم خالون من أيّ مشكلات وراثية.",
+  "Scientists theorize that Komodo dragons developed the ability because it helps the species avoid extinction.": "يفترض العلماء أن تنانين كومودو طوّرت هذه القدرة لأنها تساعد النوع على تجنّب الانقراض.",
+  "If a volcano erupts, lava can kill all of the komodo dragons on an island.": "فإذا ثار بركان، يمكن أن تقتل الحمم كل تنانين كومودو على جزيرة ما.",
+  "However, as long as an individual female avoids death, she can prolong the survival of the species.": "لكن ما دامت أنثى واحدة تنجو من الموت، فإنها تستطيع إطالة بقاء النوع.",
+  "Luckily, Komodo dragons are vigorous swimmers.": "ولحسن الحظ، فإن تنانين كومودو سبّاحة قوية.",
+  "So, the surviving female can plunge into the ocean and swim to another island.": "لذلك تستطيع الأنثى الناجية أن تغطس في المحيط وتسبح إلى جزيرة أخرى.",
+  "When she comes ashore, she can reproduce by herself.": "وعندما تصل إلى الشاطئ، تستطيع أن تتكاثر وحدها.",
+  "Over time, the genes within the population diverge.": "ومع الوقت تتباعد الجينات داخل المجموعة وتختلف.",
+  "Then, the small population increases.": "ثم تكبر المجموعة الصغيرة.",
+  "Finally, there is a surplus of lizards on one island.": "وأخيرًا يصبح هناك فائض من السحالي على الجزيرة.",
+  "Scientists think that this may be how the lizards survived and took over all of the islands in that area.": "ويظنّ العلماء أن هذه قد تكون الطريقة التي نجت بها السحالي وانتشرت في كل جزر تلك المنطقة.",
+  "True or false: People thought that the story publicized in the gazette about the komodo dragons was not true.": "صح أم خطأ: ظنّ الناس أن القصة التي نشرتها الجريدة عن تنانين كومودو غير صحيحة.",
+  "True or false: Female komodo dragons can have babies without their male counterparts.": "صح أم خطأ: تستطيع إناث تنانين كومودو الإنجاب دون نظرائها من الذكور.",
+  "True or false: Scientists verified that baby komodo dragons have homogeneous genes if they don't have fathers, which leads to genetic problems.": "صح أم خطأ: تحقّق العلماء من أن صغار كومودو تكون جيناتهم متجانسة إذا لم يكن لهم آباء، مما يؤدّي إلى مشكلات وراثية.",
+  "True or false: Scientists theorize that the special ability of komodo dragons helps them survive.": "صح أم خطأ: يفترض العلماء أن القدرة الخاصة لتنانين كومودو تساعدها على البقاء.",
+  "True or false: A female komodo dragon can increase a small population so that there are surplus lizards on one island.": "صح أم خطأ: تستطيع أنثى كومودو أن تكثّر مجموعة صغيرة حتى يصبح هناك فائض من السحالي على جزيرة واحدة.",
+  "Why is it possible for a komodo dragon to come ashore on a different island?": "لماذا يستطيع تنين كومودو الوصول إلى شاطئ جزيرة أخرى؟",
+  "What will happen to a baby komodo dragon if its genes are homogeneous?": "ماذا سيحدث لصغير كومودو إذا كانت جيناته متجانسة؟",
+  "In the story, the word 'devoid' means:": "في القصة، كلمة «devoid» تعني:",
+  "In the story, a 'gazette' is:": "في القصة، «gazette» هي:",
+  "What animal can survive ashore?": "أيّ حيوان يستطيع العيش على البرّ؟",
+  "When something finally occurs, when does it occur?": "عندما يحدث شيء «finally»، متى يحدث؟",
+  "Which of the following is NOT used to obstruct sunlight?": "أيّ مما يلي لا يُستخدم لحجب ضوء الشمس؟",
+  "Human undeveloped babies grow inside the mother for up to nine months. → ...": "تنمو الأجنّة البشرية غير المكتملة داخل الأم حتى تسعة أشهر. ← ...",
+  "The concert was made well known over the radio. → ...": "أصبح الحفل معروفًا عبر الراديو. ← ...",
+  "Ms. Hiller had a spare amount of clothes, so she gave them to charity. → ...": "كانت لدى السيدة هيلر كمية زائدة من الملابس، فتبرّعت بها للجمعية الخيرية. ← ...",
+  "The philosopher developed an idea about what happens to good people. → ...": "طوّر الفيلسوف فكرة عمّا يحدث للناس الطيّبين. ← ...",
+  "The principal called Alex's house to make certain he was sick at home. → ...": "اتّصل المدير ببيت أليكس ليتأكّد من أنه مريض في البيت. ← ...",
+  "prolong": "«prolong»",
+  "survive": "«survive»",
+  "contradict": "«contradict»",
+  "Hundreds of pounds of plastic wash ... each year.": "تجرف الأمواج مئات الأرطال من البلاستيك ... كل عام.",
+  "No one is sure how the man ... so long at sea.": "لا أحد متأكّد كيف ... الرجل كل تلك المدّة في البحر.",
+  "What you are saying ... what I was taught as a child.": "ما تقوله ... ما تعلّمته وأنا طفل.",
+  "The priest spoke with his Islamic ... about counseling the community.": "تحدّث القسّ مع ... المسلم عن إرشاد المجتمع.",
+  "Scientists ... that humans first appeared in Africa.": "... العلماء أن البشر ظهروا أولًا في أفريقيا.",
+  "We would rather not ... this incident, but keep it between us.": "نفضّل ألّا ... هذه الحادثة، وأن تبقى بيننا.",
+  "The robot can speak, albeit ... of emotion.": "يستطيع الروبوت الكلام، وإن كان ... من المشاعر.",
+  "The company announced ... changes to the company's product line.": "أعلنت الشركة عن تغييرات ... في خطّ منتجاتها.",
+  "The doctors studied the ... to see how life begins for this species.": "درس الأطباء ... ليروا كيف تبدأ الحياة لدى هذا النوع.",
+  "The article about the mayor's new recycling program was published in the local ....": "نُشرت المقالة عن برنامج إعادة التدوير الجديد الذي أطلقه رئيس البلدية في ... المحلية.",
+  "While this medicine has been considered successful by many, ... results may vary.": "مع أن كثيرين يعدّون هذا الدواء ناجحًا، فقد تختلف النتائج من ... إلى آخر.",
+  "Due to being a ... society, people are nervous around foreigners.": "لأنه مجتمع ...، يتوتّر الناس قرب الأجانب.",
+  "After ten years of living in an apartment, we are ... homeowners.": "بعد عشر سنوات من العيش في شقّة، صرنا ... أصحاب بيت.",
+  "The trees in the front yard ... our view of the lake.": "الأشجار في الفناء الأمامي ... رؤيتنا للبحيرة.",
+  "The legal team tried to ... the process in order to give themselves more time.": "حاول الفريق القانوني ... الإجراءات ليمنح نفسه وقتًا أطول.",
+  "Only a small splash was produced as the man ... into the water.": "لم تحدث إلا رشّة صغيرة عندما ... الرجل في الماء.",
+  "After weeks of ... exercise, the man gained almost ten pounds of muscle.": "بعد أسابيع من التمارين ...، اكتسب الرجل نحو عشرة أرطال من العضلات.",
+  "We plan to donate any ... food supplies to the local food kitchen.": "نخطّط للتبرّع بأيّ ... من المواد الغذائية لمطبخ الطعام المحلي.",
+  "Due to the sensitivity of the information, we cannot ... any of the comments you have said.": "بسبب حساسية المعلومات، لا نستطيع ... من أيّ من التعليقات التي قلتها.",
+  "When the road ..., go left and follow the road for another mile.": "عندما ... الطريق، اتّجه يسارًا واتبع الطريق ميلًا آخر."
+ }
+}
