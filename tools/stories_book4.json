@@ -2811,5 +2811,102 @@
     "ans": 0
    }
   ]
+ },
+ "30": {
+  "unit": 30,
+  "title": "Hundred Plays",
+  "story_html": "<p>Over two thousand years ago, Chinese farmers had a problem. Even though they were very <span class=\"vocab\">industrious</span>, the weather became too cold outside to plant rice. So what did they do? Since they had so much free time during the long, cold winters, the <span class=\"vocab\">inventive</span> farmers were very <span class=\"vocab\">resourceful</span> and started performing tricks to entertain themselves. They used their farm tools and anything they could find to make their tricks more spectacular and full of energy. They even twisted their bodies into abnormal shapes and performed awesome jumps. Over time, they became great <span class=\"vocab\">acrobats</span>, and their art form came to be known as \"Hundred Plays.\"</p><p>Hundred Plays involves doing many kinds of tricks. For example, in <span class=\"vocab\">Mandarin</span>-speaking parts of China, performers do the lion dance. They wear costumes and <span class=\"vocab\">mimic</span> the animal's movements. Early performers also did tricks on ropes and <span class=\"vocab\">vines</span> that were high above the ground.</p><p>Even though the acrobats' <span class=\"vocab\">fluid</span> movements may have looked easy, they took a lot of practice and required great <span class=\"vocab\">technical</span> skill.</p><p>Learning Hundred Plays is a <span class=\"vocab\">communal</span> event. A <span class=\"vocab\">veteran</span> of the acrobatic arts usually teaches younger people in the village. They spend a lot of time <span class=\"vocab\">rehearsing</span>. The young performers also learn an old philosophy. The teachings help them <span class=\"vocab\">harmonize</span> the <span class=\"vocab\">sensory</span> aspects of acrobatics with the mental aspects. In other words, it teaches them to use their physical and mental strength together.</p><p>Since the art has its origins with poor farmers, rich people used to <span class=\"vocab\">scorn</span> the acrobats. They thought acrobats were <span class=\"vocab\">villains</span> who just wanted to trick them. But later, their <span class=\"vocab\">misguided</span> opinions changed. Acrobats came to be respected in Chinese society. They were invited to perform in <span class=\"vocab\">metropolitan</span> areas as well as in small villages, and they performed for important people. Arts <span class=\"vocab\">advocacy</span> groups convinced the government to support Chinese acrobatics. As a result, there is now a <span class=\"vocab\">statute</span> that made several villages the center of training future acrobats.</p>",
+  "questions": [
+   {
+    "q": "True or false: The Chinese farmers became great acrobats while planting crops like rice.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The version of the lion dance in Mandarin-speaking areas involves performers mimicking the movements of the lion.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Chinese acrobats gain their fluid motions by rehearsing often.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The art form of Hundred Plays harmonizes the sensory and mental aspects of acrobatics.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Advocacy groups worked to get a statute that would protect acrobats from being scorned.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "A farmer's book",
+     "A performance style",
+     "A famous opera",
+     "A philosophical idea"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What were the misguided judgments about acrobats in the past?",
+    "opts": [
+     "That they were villains who just wanted to trick people",
+     "That they were too rich",
+     "That they were bad farmers",
+     "That they spoke only Mandarin"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What unusual object was used by early acrobats to do tricks high above the ground?",
+    "opts": [
+     "Vines",
+     "Ladders",
+     "Kites",
+     "Tables"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'industrious' means:",
+    "opts": [
+     "hard-working",
+     "lazy",
+     "rich",
+     "cold"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'veteran' of the acrobatic arts is someone who:",
+    "opts": [
+     "has a lot of experience",
+     "is just starting",
+     "dislikes acrobats",
+     "makes laws"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

@@ -10397,5 +10397,462 @@
     ]
    }
   ]
+ },
+ "30": {
+  "unit": 30,
+  "sections": [
+   {
+    "title": "Circle the word that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>veteran</b>",
+      "options": [
+       "wet",
+       "amateur",
+       "young",
+       "vague"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>harmonize</b>",
+      "options": [
+       "exaggerate",
+       "disagree",
+       "lessen",
+       "mark"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>misguided</b>",
+      "options": [
+       "lost",
+       "lengthy",
+       "common",
+       "well-planned"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>villain</b>",
+      "options": [
+       "supporter",
+       "thief",
+       "hero",
+       "loud person"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>scorn</b>",
+      "options": [
+       "respect",
+       "weird",
+       "delicate",
+       "factory-related"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "Stella was amazed by the performance of the ___.",
+      "answers": [
+       "acrobats"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She thought their ___ movements were beautiful.",
+      "answers": [
+       "fluid"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Dave had four siblings, so he was used to ___ living.",
+      "answers": [
+       "communal"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Ants are very ___ creatures and work hard all day.",
+      "answers": [
+       "industrious"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They shared almost everything and were ___ about finding new uses for old things.",
+      "answers": [
+       "resourceful"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It interprets laws and ___ and judges whether they are fair.",
+      "answers": [
+       "statutes"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The students ___ for the play every day after school.",
+      "answers": [
+       "rehearsed"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___ is spoken throughout northern and southwestern China.",
+      "answers": [
+       "Mandarin"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "However, other languages are also popular in ___ areas.",
+      "answers": [
+       "metropolitan"
+      ],
+      "bank": [
+       "industrious",
+       "communal",
+       "rehearsed",
+       "metropolitan",
+       "fluid",
+       "statutes",
+       "acrobats",
+       "Mandarin",
+       "resourceful"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Write the word that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "He was given the job of cutting the grapes off the ___.",
+      "answers": [
+       "vine"
+      ],
+      "bank": [
+       "statute",
+       "vine"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ goes into full effect on January 1st.",
+      "answers": [
+       "statute"
+      ],
+      "bank": [
+       "statute",
+       "vine"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The low and high notes of the song ___ to create a beautiful sound.",
+      "answers": [
+       "harmonized"
+      ],
+      "bank": [
+       "harmonized",
+       "mimic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The dog tried to ___ his master's smile.",
+      "answers": [
+       "mimic"
+      ],
+      "bank": [
+       "harmonized",
+       "mimic"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ term for this kind of headache is a sinus headache.",
+      "answers": [
+       "technical"
+      ],
+      "bank": [
+       "industrious",
+       "technical"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It's rare to see a person who is so ___ at such a young age.",
+      "answers": [
+       "industrious"
+      ],
+      "bank": [
+       "industrious",
+       "technical"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The local government offers a program to hire ___ at area restaurants and stores.",
+      "answers": [
+       "veterans"
+      ],
+      "bank": [
+       "veterans",
+       "villain"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ of the story cast a spell on the hero to make him weaker.",
+      "answers": [
+       "villain"
+      ],
+      "bank": [
+       "veterans",
+       "villain"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Our dormitory offers single rooms with a ___ kitchen and bathroom.",
+      "answers": [
+       "communal"
+      ],
+      "bank": [
+       "communal",
+       "sensory"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The doctor noticed a problem with the infant's ___ system.",
+      "answers": [
+       "sensory"
+      ],
+      "bank": [
+       "communal",
+       "sensory"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ young boy created a telephone out of string and cups.",
+      "answers": [
+       "inventive"
+      ],
+      "bank": [
+       "misguided",
+       "inventive"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "John realized he was ___ when he had tried to join a local gang.",
+      "answers": [
+       "misguided"
+      ],
+      "bank": [
+       "misguided",
+       "inventive"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Rice is a(n) ___ of many Asian and Latino diets.",
+      "answers": [
+       "staple"
+      ],
+      "bank": [
+       "advocacy",
+       "staple"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The CEO's ___ for corporate transparency was praised by many in the community.",
+      "answers": [
+       "advocacy"
+      ],
+      "bank": [
+       "advocacy",
+       "staple"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "This park is the biggest in the ___ area.",
+      "answers": [
+       "metropolitan"
+      ],
+      "bank": [
+       "scorned",
+       "metropolitan"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The woman was ___ by her family for marrying a man they did not like.",
+      "answers": [
+       "scorned"
+      ],
+      "bank": [
+       "scorned",
+       "metropolitan"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The transition between the different acts in the show was ___.",
+      "answers": [
+       "fluid"
+      ],
+      "bank": [
+       "fluid",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If we try to be ___, we might be able to save money by not buying new supplies.",
+      "answers": [
+       "resourceful"
+      ],
+      "bank": [
+       "fluid",
+       "resourceful"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "___ is spoken by more than 1 billion people throughout the world.",
+      "answers": [
+       "Mandarin"
+      ],
+      "bank": [
+       "acrobat",
+       "Mandarin"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ flipped in the air and grabbed onto the swinging bar.",
+      "answers": [
+       "acrobat"
+      ],
+      "bank": [
+       "acrobat",
+       "Mandarin"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

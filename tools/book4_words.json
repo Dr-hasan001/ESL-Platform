@@ -6622,5 +6622,228 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "30": [
+  {
+   "word": "acrobat",
+   "part_of_speech": "noun",
+   "definition": "An acrobat is a person who entertains people by doing amazing physical things.",
+   "example": "There were acrobats at the circus that did impressive and complicated jumps.",
+   "emoji": "🤸",
+   "arabic": "بهلوان",
+   "derivatives": [
+    "acrobats (pl)",
+    "acrobatics (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "advocacy",
+   "part_of_speech": "noun",
+   "definition": "Advocacy is the act of supporting or recommending something.",
+   "example": "Janine's strong advocacy for the event made people want to attend.",
+   "emoji": "📣",
+   "arabic": "دعم / مناصرة",
+   "derivatives": [
+    "advocate (v)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "communal",
+   "part_of_speech": "adjective",
+   "definition": "If something is communal, it involves a group of people.",
+   "example": "On the weekends, Theo and his son picked up trash in the communal park.",
+   "emoji": "🏘️",
+   "arabic": "مشترك / جماعي",
+   "derivatives": [],
+   "position": 3
+  },
+  {
+   "word": "fluid",
+   "part_of_speech": "adjective",
+   "definition": "If something is fluid, it is smooth and moves gracefully.",
+   "example": "Boris was a famous ballet dancer because people admired his fluid movements.",
+   "emoji": "🩰",
+   "arabic": "انسيابي / سلس",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "harmonize",
+   "part_of_speech": "verb",
+   "definition": "To harmonize means to make different things go well together.",
+   "example": "The sweet and sour flavors of the dish harmonized well and tasted great.",
+   "emoji": "🎶",
+   "arabic": "ينسجم / يوائم",
+   "derivatives": [
+    "harmonized (past)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "industrious",
+   "part_of_speech": "adjective",
+   "definition": "If someone is industrious, they work hard.",
+   "example": "Dennis was very industrious, so he never had problems finding a job.",
+   "emoji": "🐜",
+   "arabic": "مجتهد / كادح",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "inventive",
+   "part_of_speech": "adjective",
+   "definition": "When someone is inventive, they are good at creating new things.",
+   "example": "The inventive student built a robot to help her with her chores.",
+   "emoji": "🤖",
+   "arabic": "مبتكر / مبدع",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "Mandarin",
+   "part_of_speech": "noun",
+   "definition": "Mandarin is one of the two main Chinese languages.",
+   "example": "Although John's parents both spoke Mandarin, he could only speak English.",
+   "emoji": "🇨🇳",
+   "arabic": "الماندرين (لغة صينية)",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "metropolitan",
+   "part_of_speech": "adjective",
+   "definition": "If something is metropolitan, it relates to a large city.",
+   "example": "After years of living on a farm, Rufu was finally moving to a metropolitan area.",
+   "emoji": "🏙️",
+   "arabic": "حضري / متعلّق بمدينة كبرى",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "mimic",
+   "part_of_speech": "verb",
+   "definition": "To mimic something means to copy the way it sounds, moves, looks, etc.",
+   "example": "The hunter mimicked a duck's call and shot the two ducks that called back.",
+   "emoji": "🦆",
+   "arabic": "يقلّد / يحاكي",
+   "derivatives": [
+    "mimicked (past)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "misguided",
+   "part_of_speech": "adjective",
+   "definition": "When something is misguided, it is based on bad judgment or wrong beliefs.",
+   "example": "The snake bit Molly during her misguided attempt to catch it.",
+   "emoji": "🐍",
+   "arabic": "مضلَّل / خاطئ التقدير",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "rehearse",
+   "part_of_speech": "verb",
+   "definition": "To rehearse means to practice and prepare for a performance in front of people.",
+   "example": "Vick's band rehearsed all week before their first show.",
+   "emoji": "🎸",
+   "arabic": "يتمرّن (على عرض)",
+   "derivatives": [
+    "rehearsing (v)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "resourceful",
+   "part_of_speech": "adjective",
+   "definition": "A resourceful person is clever at using what resources they have.",
+   "example": "Because he was very resourceful, he could make most of the things he needed rather than buying them.",
+   "emoji": "🛠️",
+   "arabic": "واسع الحيلة",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "scorn",
+   "part_of_speech": "verb",
+   "definition": "To scorn someone means to behave without respect toward them.",
+   "example": "The criminal was scorned by everyone in the community.",
+   "emoji": "🙄",
+   "arabic": "يحتقر / يزدري",
+   "derivatives": [
+    "scorned (past)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "sensory",
+   "part_of_speech": "adjective",
+   "definition": "If something is sensory, it is related to the senses.",
+   "example": "Iris and Eric preferred the sensory thrill of watching movies in the theater.",
+   "emoji": "🍿",
+   "arabic": "حسّي",
+   "derivatives": [],
+   "position": 15
+  },
+  {
+   "word": "statute",
+   "part_of_speech": "noun",
+   "definition": "A statute is a law that is official and has been written down.",
+   "example": "The new statute made it illegal to walk dogs in the park.",
+   "emoji": "📜",
+   "arabic": "قانون مكتوب",
+   "derivatives": [
+    "statutes (pl)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "technical",
+   "part_of_speech": "adjective",
+   "definition": "Technical skill requires good control of technique.",
+   "example": "Her technical skill was perfect.",
+   "emoji": "🎯",
+   "arabic": "تقني / فنّي",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "veteran",
+   "part_of_speech": "noun",
+   "definition": "A veteran is someone who has a lot of experience doing something.",
+   "example": "Hank was the team veteran and had completed more races than anyone else.",
+   "emoji": "🚴",
+   "arabic": "مخضرم / صاحب خبرة",
+   "derivatives": [
+    "veterans (pl)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "villain",
+   "part_of_speech": "noun",
+   "definition": "A villain is an evil person who breaks the law or hurts others.",
+   "example": "The villain made off with half of my family's valuables.",
+   "emoji": "🦹",
+   "arabic": "شرير",
+   "derivatives": [
+    "villains (pl)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "vine",
+   "part_of_speech": "noun",
+   "definition": "A vine is a plant that has long, twisting stems and climbs upward.",
+   "example": "The branches of the trees were covered with vines.",
+   "emoji": "🌿",
+   "arabic": "نبات متسلّق / كرمة",
+   "derivatives": [
+    "vines (pl)"
+   ],
+   "position": 20
+  }
  ]
 }

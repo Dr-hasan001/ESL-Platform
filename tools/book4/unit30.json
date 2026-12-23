@@ -1,0 +1,657 @@
+{
+ "unit": 30,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 30, book pages 182-187. Exercise B item 8 ('They were very ___ and often stayed after dark.') left out with 'inventive' removed from the bank: items 4, 5 and 8 each had two right answers. Book typos fixed: 'giving the job' -> 'given', 'creature' -> 'creatures'.",
+ "words": [
+  {
+   "word": "acrobat",
+   "part_of_speech": "noun",
+   "definition": "An acrobat is a person who entertains people by doing amazing physical things.",
+   "example": "There were acrobats at the circus that did impressive and complicated jumps.",
+   "emoji": "🤸",
+   "arabic": "بهلوان",
+   "derivatives": [
+    "acrobats (pl)",
+    "acrobatics (n)"
+   ]
+  },
+  {
+   "word": "advocacy",
+   "part_of_speech": "noun",
+   "definition": "Advocacy is the act of supporting or recommending something.",
+   "example": "Janine's strong advocacy for the event made people want to attend.",
+   "emoji": "📣",
+   "arabic": "دعم / مناصرة",
+   "derivatives": [
+    "advocate (v)"
+   ]
+  },
+  {
+   "word": "communal",
+   "part_of_speech": "adjective",
+   "definition": "If something is communal, it involves a group of people.",
+   "example": "On the weekends, Theo and his son picked up trash in the communal park.",
+   "emoji": "🏘️",
+   "arabic": "مشترك / جماعي",
+   "derivatives": []
+  },
+  {
+   "word": "fluid",
+   "part_of_speech": "adjective",
+   "definition": "If something is fluid, it is smooth and moves gracefully.",
+   "example": "Boris was a famous ballet dancer because people admired his fluid movements.",
+   "emoji": "🩰",
+   "arabic": "انسيابي / سلس",
+   "derivatives": []
+  },
+  {
+   "word": "harmonize",
+   "part_of_speech": "verb",
+   "definition": "To harmonize means to make different things go well together.",
+   "example": "The sweet and sour flavors of the dish harmonized well and tasted great.",
+   "emoji": "🎶",
+   "arabic": "ينسجم / يوائم",
+   "derivatives": [
+    "harmonized (past)"
+   ]
+  },
+  {
+   "word": "industrious",
+   "part_of_speech": "adjective",
+   "definition": "If someone is industrious, they work hard.",
+   "example": "Dennis was very industrious, so he never had problems finding a job.",
+   "emoji": "🐜",
+   "arabic": "مجتهد / كادح",
+   "derivatives": []
+  },
+  {
+   "word": "inventive",
+   "part_of_speech": "adjective",
+   "definition": "When someone is inventive, they are good at creating new things.",
+   "example": "The inventive student built a robot to help her with her chores.",
+   "emoji": "🤖",
+   "arabic": "مبتكر / مبدع",
+   "derivatives": []
+  },
+  {
+   "word": "Mandarin",
+   "part_of_speech": "noun",
+   "definition": "Mandarin is one of the two main Chinese languages.",
+   "example": "Although John's parents both spoke Mandarin, he could only speak English.",
+   "emoji": "🇨🇳",
+   "arabic": "الماندرين (لغة صينية)",
+   "derivatives": []
+  },
+  {
+   "word": "metropolitan",
+   "part_of_speech": "adjective",
+   "definition": "If something is metropolitan, it relates to a large city.",
+   "example": "After years of living on a farm, Rufu was finally moving to a metropolitan area.",
+   "emoji": "🏙️",
+   "arabic": "حضري / متعلّق بمدينة كبرى",
+   "derivatives": []
+  },
+  {
+   "word": "mimic",
+   "part_of_speech": "verb",
+   "definition": "To mimic something means to copy the way it sounds, moves, looks, etc.",
+   "example": "The hunter mimicked a duck's call and shot the two ducks that called back.",
+   "emoji": "🦆",
+   "arabic": "يقلّد / يحاكي",
+   "derivatives": [
+    "mimicked (past)"
+   ]
+  },
+  {
+   "word": "misguided",
+   "part_of_speech": "adjective",
+   "definition": "When something is misguided, it is based on bad judgment or wrong beliefs.",
+   "example": "The snake bit Molly during her misguided attempt to catch it.",
+   "emoji": "🐍",
+   "arabic": "مضلَّل / خاطئ التقدير",
+   "derivatives": []
+  },
+  {
+   "word": "rehearse",
+   "part_of_speech": "verb",
+   "definition": "To rehearse means to practice and prepare for a performance in front of people.",
+   "example": "Vick's band rehearsed all week before their first show.",
+   "emoji": "🎸",
+   "arabic": "يتمرّن (على عرض)",
+   "derivatives": [
+    "rehearsing (v)"
+   ]
+  },
+  {
+   "word": "resourceful",
+   "part_of_speech": "adjective",
+   "definition": "A resourceful person is clever at using what resources they have.",
+   "example": "Because he was very resourceful, he could make most of the things he needed rather than buying them.",
+   "emoji": "🛠️",
+   "arabic": "واسع الحيلة",
+   "derivatives": []
+  },
+  {
+   "word": "scorn",
+   "part_of_speech": "verb",
+   "definition": "To scorn someone means to behave without respect toward them.",
+   "example": "The criminal was scorned by everyone in the community.",
+   "emoji": "🙄",
+   "arabic": "يحتقر / يزدري",
+   "derivatives": [
+    "scorned (past)"
+   ]
+  },
+  {
+   "word": "sensory",
+   "part_of_speech": "adjective",
+   "definition": "If something is sensory, it is related to the senses.",
+   "example": "Iris and Eric preferred the sensory thrill of watching movies in the theater.",
+   "emoji": "🍿",
+   "arabic": "حسّي",
+   "derivatives": []
+  },
+  {
+   "word": "statute",
+   "part_of_speech": "noun",
+   "definition": "A statute is a law that is official and has been written down.",
+   "example": "The new statute made it illegal to walk dogs in the park.",
+   "emoji": "📜",
+   "arabic": "قانون مكتوب",
+   "derivatives": [
+    "statutes (pl)"
+   ]
+  },
+  {
+   "word": "technical",
+   "part_of_speech": "adjective",
+   "definition": "Technical skill requires good control of technique.",
+   "example": "Her technical skill was perfect.",
+   "emoji": "🎯",
+   "arabic": "تقني / فنّي",
+   "derivatives": []
+  },
+  {
+   "word": "veteran",
+   "part_of_speech": "noun",
+   "definition": "A veteran is someone who has a lot of experience doing something.",
+   "example": "Hank was the team veteran and had completed more races than anyone else.",
+   "emoji": "🚴",
+   "arabic": "مخضرم / صاحب خبرة",
+   "derivatives": [
+    "veterans (pl)"
+   ]
+  },
+  {
+   "word": "villain",
+   "part_of_speech": "noun",
+   "definition": "A villain is an evil person who breaks the law or hurts others.",
+   "example": "The villain made off with half of my family's valuables.",
+   "emoji": "🦹",
+   "arabic": "شرير",
+   "derivatives": [
+    "villains (pl)"
+   ]
+  },
+  {
+   "word": "vine",
+   "part_of_speech": "noun",
+   "definition": "A vine is a plant that has long, twisting stems and climbs upward.",
+   "example": "The branches of the trees were covered with vines.",
+   "emoji": "🌿",
+   "arabic": "نبات متسلّق / كرمة",
+   "derivatives": [
+    "vines (pl)"
+   ]
+  }
+ ],
+ "story": {
+  "title": "Hundred Plays",
+  "paragraphs": [
+   "Over two thousand years ago, Chinese farmers had a problem. Even though they were very [industrious], the weather became too cold outside to plant rice. So what did they do? Since they had so much free time during the long, cold winters, the [inventive] farmers were very [resourceful] and started performing tricks to entertain themselves. They used their farm tools and anything they could find to make their tricks more spectacular and full of energy. They even twisted their bodies into abnormal shapes and performed awesome jumps. Over time, they became great [acrobats], and their art form came to be known as \"Hundred Plays.\"",
+   "Hundred Plays involves doing many kinds of tricks. For example, in [Mandarin]-speaking parts of China, performers do the lion dance. They wear costumes and [mimic] the animal's movements. Early performers also did tricks on ropes and [vines] that were high above the ground.",
+   "Even though the acrobats' [fluid] movements may have looked easy, they took a lot of practice and required great [technical] skill.",
+   "Learning Hundred Plays is a [communal] event. A [veteran] of the acrobatic arts usually teaches younger people in the village. They spend a lot of time [rehearsing]. The young performers also learn an old philosophy. The teachings help them [harmonize] the [sensory] aspects of acrobatics with the mental aspects. In other words, it teaches them to use their physical and mental strength together.",
+   "Since the art has its origins with poor farmers, rich people used to [scorn] the acrobats. They thought acrobats were [villains] who just wanted to trick them. But later, their [misguided] opinions changed. Acrobats came to be respected in Chinese society. They were invited to perform in [metropolitan] areas as well as in small villages, and they performed for important people. Arts [advocacy] groups convinced the government to support Chinese acrobatics. As a result, there is now a [statute] that made several villages the center of training future acrobats."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The Chinese farmers became great acrobats while planting crops like rice.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The version of the lion dance in Mandarin-speaking areas involves performers mimicking the movements of the lion.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Chinese acrobats gain their fluid motions by rehearsing often.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The art form of Hundred Plays harmonizes the sensory and mental aspects of acrobatics.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Advocacy groups worked to get a statute that would protect acrobats from being scorned.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "A farmer's book",
+     "A performance style",
+     "A famous opera",
+     "A philosophical idea"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What were the misguided judgments about acrobats in the past?",
+    "opts": [
+     "That they were villains who just wanted to trick people",
+     "That they were too rich",
+     "That they were bad farmers",
+     "That they spoke only Mandarin"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What unusual object was used by early acrobats to do tricks high above the ground?",
+    "opts": [
+     "Vines",
+     "Ladders",
+     "Kites",
+     "Tables"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, the word 'industrious' means:",
+    "opts": [
+     "hard-working",
+     "lazy",
+     "rich",
+     "cold"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'veteran' of the acrobatic arts is someone who:",
+    "opts": [
+     "has a lot of experience",
+     "is just starting",
+     "dislikes acrobats",
+     "makes laws"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the word that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "veteran",
+     [
+      "wet",
+      "amateur",
+      "young",
+      "vague"
+     ],
+     1
+    ],
+    [
+     "harmonize",
+     [
+      "exaggerate",
+      "disagree",
+      "lessen",
+      "mark"
+     ],
+     1
+    ],
+    [
+     "misguided",
+     [
+      "lost",
+      "lengthy",
+      "common",
+      "well-planned"
+     ],
+     3
+    ],
+    [
+     "villain",
+     [
+      "supporter",
+      "thief",
+      "hero",
+      "loud person"
+     ],
+     2
+    ],
+    [
+     "scorn",
+     [
+      "respect",
+      "weird",
+      "delicate",
+      "factory-related"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "industrious",
+    "communal",
+    "rehearsed",
+    "metropolitan",
+    "fluid",
+    "statutes",
+    "acrobats",
+    "Mandarin",
+    "resourceful"
+   ],
+   "items": [
+    [
+     "Stella was amazed by the performance of the ___.",
+     "acrobats"
+    ],
+    [
+     "She thought their ___ movements were beautiful.",
+     "fluid"
+    ],
+    [
+     "Dave had four siblings, so he was used to ___ living.",
+     "communal"
+    ],
+    [
+     "Ants are very ___ creatures and work hard all day.",
+     "industrious"
+    ],
+    [
+     "They shared almost everything and were ___ about finding new uses for old things.",
+     "resourceful"
+    ],
+    [
+     "It interprets laws and ___ and judges whether they are fair.",
+     "statutes"
+    ],
+    [
+     "The students ___ for the play every day after school.",
+     "rehearsed"
+    ],
+    [
+     "___ is spoken throughout northern and southwestern China.",
+     "Mandarin"
+    ],
+    [
+     "However, other languages are also popular in ___ areas.",
+     "metropolitan"
+    ]
+   ]
+  },
+  {
+   "title": "Write the word that best fits each sentence.",
+   "type": "write",
+   "bank": [],
+   "items": [
+    [
+     "He was given the job of cutting the grapes off the ___.",
+     "vine",
+     [
+      "statute",
+      "vine"
+     ]
+    ],
+    [
+     "The ___ goes into full effect on January 1st.",
+     "statute",
+     [
+      "statute",
+      "vine"
+     ]
+    ],
+    [
+     "The low and high notes of the song ___ to create a beautiful sound.",
+     "harmonized",
+     [
+      "harmonized",
+      "mimic"
+     ]
+    ],
+    [
+     "The dog tried to ___ his master's smile.",
+     "mimic",
+     [
+      "harmonized",
+      "mimic"
+     ]
+    ],
+    [
+     "The ___ term for this kind of headache is a sinus headache.",
+     "technical",
+     [
+      "industrious",
+      "technical"
+     ]
+    ],
+    [
+     "It's rare to see a person who is so ___ at such a young age.",
+     "industrious",
+     [
+      "industrious",
+      "technical"
+     ]
+    ],
+    [
+     "The local government offers a program to hire ___ at area restaurants and stores.",
+     "veterans",
+     [
+      "veterans",
+      "villain"
+     ]
+    ],
+    [
+     "The ___ of the story cast a spell on the hero to make him weaker.",
+     "villain",
+     [
+      "veterans",
+      "villain"
+     ]
+    ],
+    [
+     "Our dormitory offers single rooms with a ___ kitchen and bathroom.",
+     "communal",
+     [
+      "communal",
+      "sensory"
+     ]
+    ],
+    [
+     "The doctor noticed a problem with the infant's ___ system.",
+     "sensory",
+     [
+      "communal",
+      "sensory"
+     ]
+    ],
+    [
+     "The ___ young boy created a telephone out of string and cups.",
+     "inventive",
+     [
+      "misguided",
+      "inventive"
+     ]
+    ],
+    [
+     "John realized he was ___ when he had tried to join a local gang.",
+     "misguided",
+     [
+      "misguided",
+      "inventive"
+     ]
+    ],
+    [
+     "Rice is a(n) ___ of many Asian and Latino diets.",
+     "staple",
+     [
+      "advocacy",
+      "staple"
+     ]
+    ],
+    [
+     "The CEO's ___ for corporate transparency was praised by many in the community.",
+     "advocacy",
+     [
+      "advocacy",
+      "staple"
+     ]
+    ],
+    [
+     "This park is the biggest in the ___ area.",
+     "metropolitan",
+     [
+      "scorned",
+      "metropolitan"
+     ]
+    ],
+    [
+     "The woman was ___ by her family for marrying a man they did not like.",
+     "scorned",
+     [
+      "scorned",
+      "metropolitan"
+     ]
+    ],
+    [
+     "The transition between the different acts in the show was ___.",
+     "fluid",
+     [
+      "fluid",
+      "resourceful"
+     ]
+    ],
+    [
+     "If we try to be ___, we might be able to save money by not buying new supplies.",
+     "resourceful",
+     [
+      "fluid",
+      "resourceful"
+     ]
+    ],
+    [
+     "___ is spoken by more than 1 billion people throughout the world.",
+     "Mandarin",
+     [
+      "acrobat",
+      "Mandarin"
+     ]
+    ],
+    [
+     "The ___ flipped in the air and grabbed onto the swinging bar.",
+     "acrobat",
+     [
+      "acrobat",
+      "Mandarin"
+     ]
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Over two thousand years ago, Chinese farmers had a problem.": "قبل أكثر من ألفي عام، واجه المزارعون الصينيون مشكلة.",
+  "Even though they were very industrious, the weather became too cold outside to plant rice.": "فمع أنهم كانوا مجتهدين جدًا، صار الطقس في الخارج أبرد من أن يُزرع فيه الأرز.",
+  "So what did they do?": "فماذا فعلوا؟",
+  "Since they had so much free time during the long, cold winters, the inventive farmers were very resourceful and started performing tricks to entertain themselves.": "بما أن لديهم وقت فراغ كبير في فصول الشتاء الطويلة الباردة، أظهر المزارعون المبدعون حيلة واسعة وبدؤوا يؤدّون حركات استعراضية للترفيه عن أنفسهم.",
+  "They used their farm tools and anything they could find to make their tricks more spectacular and full of energy.": "واستخدموا أدواتهم الزراعية وكل ما وجدوه ليجعلوا حركاتهم أكثر إبهارًا وحيوية.",
+  "They even twisted their bodies into abnormal shapes and performed awesome jumps.": "بل لووا أجسادهم في أشكال غير مألوفة وأدّوا قفزات مذهلة.",
+  "Over time, they became great acrobats, and their art form came to be known as \"Hundred Plays.\"": "ومع الوقت، صاروا بهلوانات بارعين، وعُرف فنّهم باسم «الألعاب المئة».",
+  "Hundred Plays involves doing many kinds of tricks.": "يشمل فنّ «الألعاب المئة» أنواعًا كثيرة من الحركات.",
+  "For example, in Mandarin-speaking parts of China, performers do the lion dance.": "ففي المناطق الناطقة بالماندرين في الصين مثلًا، يؤدّي العارضون رقصة الأسد.",
+  "They wear costumes and mimic the animal's movements.": "فيرتدون أزياء ويقلّدون حركات الحيوان.",
+  "Early performers also did tricks on ropes and vines that were high above the ground.": "وكان العارضون الأوائل يؤدّون حركات على حبال ونباتات متسلّقة مرتفعة عن الأرض.",
+  "Even though the acrobats' fluid movements may have looked easy, they took a lot of practice and required great technical skill.": "ومع أن حركات البهلوانات الانسيابية ربما بدت سهلة، فقد تطلّبت تمرينًا كثيرًا ومهارة تقنية عالية.",
+  "Learning Hundred Plays is a communal event.": "تعلّم «الألعاب المئة» نشاط جماعي.",
+  "A veteran of the acrobatic arts usually teaches younger people in the village.": "فعادةً يعلّم أحد المخضرمين في الفنون البهلوانية صغار القرية.",
+  "They spend a lot of time rehearsing.": "ويقضون وقتًا طويلًا في التمرين.",
+  "The young performers also learn an old philosophy.": "ويتعلّم العارضون الصغار أيضًا فلسفة قديمة.",
+  "The teachings help them harmonize the sensory aspects of acrobatics with the mental aspects.": "تساعدهم هذه التعاليم على المواءمة بين الجوانب الحسّية للبهلوانيات والجوانب الذهنية.",
+  "In other words, it teaches them to use their physical and mental strength together.": "بعبارة أخرى، تعلّمهم استخدام قوّتهم البدنية والذهنية معًا.",
+  "Since the art has its origins with poor farmers, rich people used to scorn the acrobats.": "وبما أن هذا الفنّ نشأ بين مزارعين فقراء، كان الأغنياء يحتقرون البهلوانات.",
+  "They thought acrobats were villains who just wanted to trick them.": "فقد ظنّوا أن البهلوانات أشرار لا يريدون إلا خداعهم.",
+  "But later, their misguided opinions changed.": "لكن آراءهم الخاطئة تغيّرت لاحقًا.",
+  "Acrobats came to be respected in Chinese society.": "وصار البهلوانات محترمين في المجتمع الصيني.",
+  "They were invited to perform in metropolitan areas as well as in small villages, and they performed for important people.": "ودُعوا للعرض في المدن الكبرى وفي القرى الصغيرة أيضًا، وقدّموا عروضهم لشخصيات مهمّة.",
+  "Arts advocacy groups convinced the government to support Chinese acrobatics.": "وأقنعت جماعات مناصرة الفنون الحكومةَ بدعم البهلوانيات الصينية.",
+  "As a result, there is now a statute that made several villages the center of training future acrobats.": "ونتيجة لذلك، يوجد الآن قانون جعل عدّة قرى مركزًا لتدريب بهلوانات المستقبل.",
+  "True or false: The Chinese farmers became great acrobats while planting crops like rice.": "صح أم خطأ: أصبح المزارعون الصينيون بهلوانات بارعين أثناء زراعة محاصيل كالأرز.",
+  "True or false: The version of the lion dance in Mandarin-speaking areas involves performers mimicking the movements of the lion.": "صح أم خطأ: في رقصة الأسد في المناطق الناطقة بالماندرين يقلّد العارضون حركات الأسد.",
+  "True or false: Chinese acrobats gain their fluid motions by rehearsing often.": "صح أم خطأ: يكتسب البهلوانات الصينيون حركاتهم الانسيابية بكثرة التمرين.",
+  "True or false: The art form of Hundred Plays harmonizes the sensory and mental aspects of acrobatics.": "صح أم خطأ: يوائم فنّ «الألعاب المئة» بين الجوانب الحسّية والذهنية للبهلوانيات.",
+  "True or false: Advocacy groups worked to get a statute that would protect acrobats from being scorned.": "صح أم خطأ: عملت جماعات المناصرة على إصدار قانون يحمي البهلوانات من الاحتقار.",
+  "What were the misguided judgments about acrobats in the past?": "ما الأحكام الخاطئة التي كانت تُطلق على البهلوانات في الماضي؟",
+  "What unusual object was used by early acrobats to do tricks high above the ground?": "ما الشيء غير المألوف الذي استخدمه البهلوانات الأوائل لأداء حركات عالية فوق الأرض؟",
+  "In the story, the word 'industrious' means:": "في القصة، كلمة «industrious» تعني:",
+  "In the story, a 'veteran' of the acrobatic arts is someone who:": "في القصة، «veteran» في الفنون البهلوانية هو شخص:",
+  "veteran": "«veteran»",
+  "harmonize": "«harmonize»",
+  "misguided": "«misguided»",
+  "villain": "«villain»",
+  "scorn": "«scorn»",
+  "Stella was amazed by the performance of the ....": "انبهرت ستيلا بعرض ... .",
+  "She thought their ... movements were beautiful.": "رأت أن حركاتهم ... جميلة.",
+  "Dave had four siblings, so he was used to ... living.": "كان لدى ديف أربعة إخوة، لذا اعتاد العيش ... .",
+  "Ants are very ... creatures and work hard all day.": "النمل مخلوقات ... جدًا وتعمل بجدّ طوال اليوم.",
+  "They shared almost everything and were ... about finding new uses for old things.": "كانوا يتشاركون كل شيء تقريبًا، وكانوا ... في إيجاد استخدامات جديدة للأشياء القديمة.",
+  "It interprets laws and ... and judges whether they are fair.": "تفسّر القوانين و... وتحكم إن كانت عادلة.",
+  "The students ... for the play every day after school.": "... الطلاب على المسرحية كل يوم بعد المدرسة.",
+  "... is spoken throughout northern and southwestern China.": "يُتحدَّث بـ... في أنحاء شمال الصين وجنوبها الغربي.",
+  "However, other languages are also popular in ... areas.": "لكن لغات أخرى منتشرة أيضًا في المناطق ... .",
+  "He was given the job of cutting the grapes off the ....": "كُلّف بمهمّة قطف العنب من ... .",
+  "The ... goes into full effect on January 1st.": "يدخل ... حيّز التنفيذ الكامل في الأول من كانون الثاني.",
+  "The low and high notes of the song ... to create a beautiful sound.": "... النغمات المنخفضة والعالية في الأغنية لتصنع صوتًا جميلًا.",
+  "The dog tried to ... his master's smile.": "حاول الكلب أن ... ابتسامة صاحبه.",
+  "The ... term for this kind of headache is a sinus headache.": "المصطلح ... لهذا النوع من الصداع هو صداع الجيوب الأنفية.",
+  "It's rare to see a person who is so ... at such a young age.": "من النادر أن ترى شخصًا ... إلى هذا الحدّ في سنّ صغيرة كهذه.",
+  "The local government offers a program to hire ... at area restaurants and stores.": "تقدّم الحكومة المحلية برنامجًا لتوظيف ... في مطاعم المنطقة ومتاجرها.",
+  "The ... of the story cast a spell on the hero to make him weaker.": "ألقى ... القصة تعويذة على البطل ليضعفه.",
+  "Our dormitory offers single rooms with a ... kitchen and bathroom.": "يوفّر سكننا الجامعي غرفًا فردية مع مطبخ وحمّام ... .",
+  "The doctor noticed a problem with the infant's ... system.": "لاحظ الطبيب مشكلة في الجهاز ... لدى الرضيع.",
+  "The ... young boy created a telephone out of string and cups.": "صنع الصبي ... هاتفًا من خيط وأكواب.",
+  "John realized he was ... when he had tried to join a local gang.": "أدرك جون أنه كان ... عندما حاول الانضمام إلى عصابة محلية.",
+  "Rice is a ... of many Asian and Latino diets.": "الأرز ... في كثير من الأنظمة الغذائية الآسيوية واللاتينية.",
+  "The CEO's ... for corporate transparency was praised by many in the community.": "أشاد كثيرون في المجتمع بـ... المدير التنفيذي للشفافية في الشركات.",
+  "This park is the biggest in the ... area.": "هذه الحديقة هي الأكبر في المنطقة ... .",
+  "The woman was ... by her family for marrying a man they did not like.": "... عائلة المرأة لأنها تزوّجت رجلًا لم يعجبهم.",
+  "The transition between the different acts in the show was ....": "كان الانتقال بين فقرات العرض المختلفة ... .",
+  "If we try to be ..., we might be able to save money by not buying new supplies.": "إذا حاولنا أن نكون ...، فقد نوفّر المال بعدم شراء مستلزمات جديدة.",
+  "... is spoken by more than 1 billion people throughout the world.": "يتحدّث بـ... أكثر من مليار شخص حول العالم.",
+  "The ... flipped in the air and grabbed onto the swinging bar.": "انقلب ... في الهواء وأمسك بالعارضة المتأرجحة."
+ }
+}
