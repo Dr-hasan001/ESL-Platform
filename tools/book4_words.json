@@ -3515,5 +3515,225 @@
    ],
    "position": 20
   }
+ ],
+ "16": [
+  {
+   "word": "acid",
+   "part_of_speech": "noun",
+   "definition": "An acid is a chemical that can burn or dissolve other substances.",
+   "example": "In chemistry class, we mixed two acids together and watched the reaction.",
+   "emoji": "🧪",
+   "arabic": "حمض",
+   "derivatives": [
+    "acidic (adj)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "administration",
+   "part_of_speech": "noun",
+   "definition": "An administration is the group of people who manage a company or organization.",
+   "example": "She hoped she could be promoted to a job in administration.",
+   "emoji": "🏢",
+   "arabic": "الإدارة",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "administrative",
+   "part_of_speech": "adjective",
+   "definition": "Administrative describes anything related to managing a company or organization.",
+   "example": "I work as an administrative assistant to the owner of the company.",
+   "emoji": "🗂️",
+   "arabic": "إداري",
+   "derivatives": [],
+   "position": 3
+  },
+  {
+   "word": "biotechnology",
+   "part_of_speech": "noun",
+   "definition": "Biotechnology is the use of living parts, such as cells, in industry and technology.",
+   "example": "Researchers at the biotechnology company use bacteria to make medicine.",
+   "emoji": "🧬",
+   "arabic": "التقنية الحيوية",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "cholesterol",
+   "part_of_speech": "noun",
+   "definition": "Cholesterol is a substance in fat, tissues, and blood of all animals.",
+   "example": "When people have too much cholesterol, they are at a high risk for heart problems.",
+   "emoji": "🫀",
+   "arabic": "الكوليسترول",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "coalition",
+   "part_of_speech": "noun",
+   "definition": "A coalition is a group of people or organizations working for a common purpose.",
+   "example": "The companies formed a coalition to make trade less expensive.",
+   "emoji": "🤝",
+   "arabic": "تحالف / ائتلاف",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "deceptive",
+   "part_of_speech": "adjective",
+   "definition": "When something is deceptive, it encourages one to believe something that is false.",
+   "example": "The scary-looking man's appearance is deceptive; he is actually very nice.",
+   "emoji": "🎭",
+   "arabic": "مُخادِع",
+   "derivatives": [
+    "deceive (v)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "diabetes",
+   "part_of_speech": "noun",
+   "definition": "Diabetes is a medical condition in which a person's body cannot control the level of sugar in their blood.",
+   "example": "Overweight people are more likely to suffer from diabetes than slimmer ones.",
+   "emoji": "🩸",
+   "arabic": "مرض السكّري",
+   "derivatives": [
+    "diabetic (adj)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "eliminate",
+   "part_of_speech": "verb",
+   "definition": "To eliminate something that is unwanted means to completely remove it.",
+   "example": "Wearing a seatbelt eliminates some of the dangers of driving a car.",
+   "emoji": "🗑️",
+   "arabic": "يزيل / يقضي على",
+   "derivatives": [
+    "elimination (n)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "erosion",
+   "part_of_speech": "noun",
+   "definition": "Erosion is the destruction of rock or soil due to flowing water or weather.",
+   "example": "Canyons are formed because rivers of fast-moving water caused erosion.",
+   "emoji": "🏜️",
+   "arabic": "تآكل / تعرية",
+   "derivatives": [
+    "erode (v)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "ethics",
+   "part_of_speech": "noun",
+   "definition": "Ethics are moral beliefs or rules about right or wrong.",
+   "example": "The act of stealing certainly doesn't go against some people's ethics.",
+   "emoji": "⚖️",
+   "arabic": "أخلاقيات / مبادئ",
+   "derivatives": [
+    "ethical (adj)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "explicit",
+   "part_of_speech": "adjective",
+   "definition": "If something is explicit, it is very clear, open, and truthful.",
+   "example": "The man gave a very explicit account of the car accident.",
+   "emoji": "🔍",
+   "arabic": "صريح / واضح",
+   "derivatives": [
+    "explicitly (adv)"
+   ],
+   "position": 12
+  },
+  {
+   "word": "framework",
+   "part_of_speech": "noun",
+   "definition": "A framework is a set of rules or ideas that people use to solve problems.",
+   "example": "His ideas fit into the framework of a successful business plan.",
+   "emoji": "🧱",
+   "arabic": "إطار عمل",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "manufacture",
+   "part_of_speech": "verb",
+   "definition": "To manufacture something means to make it in a factory.",
+   "example": "My father's company manufactures steel building materials.",
+   "emoji": "🏭",
+   "arabic": "يصنّع",
+   "derivatives": [
+    "manufacturer (n)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "mechanism",
+   "part_of_speech": "noun",
+   "definition": "A mechanism is a part of a machine that performs a certain function.",
+   "example": "I can't open my car door because the locking mechanism is broken.",
+   "emoji": "⚙️",
+   "arabic": "آلية",
+   "derivatives": [
+    "mechanisms (pl)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "minimize",
+   "part_of_speech": "verb",
+   "definition": "To minimize means to reduce something to the lowest possible level.",
+   "example": "I checked my homework twice to minimize errors I might have made.",
+   "emoji": "📉",
+   "arabic": "يقلّل إلى أدنى حدّ",
+   "derivatives": [],
+   "position": 16
+  },
+  {
+   "word": "nectar",
+   "part_of_speech": "noun",
+   "definition": "Nectar is a sweet liquid produced by flowers that bees and other insects collect.",
+   "example": "Bees use nectar to make their honey.",
+   "emoji": "🐝",
+   "arabic": "رحيق",
+   "derivatives": [],
+   "position": 17
+  },
+  {
+   "word": "notion",
+   "part_of_speech": "noun",
+   "definition": "A notion is an idea or belief about something.",
+   "example": "I had a notion that this route would get us to the beach.",
+   "emoji": "💭",
+   "arabic": "فكرة / تصوّر",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "regime",
+   "part_of_speech": "noun",
+   "definition": "A regime is a system of government or management.",
+   "example": "He was a member of the old regime that had been overthrown in the election.",
+   "emoji": "🏛️",
+   "arabic": "نظام حكم / إدارة",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "straightforward",
+   "part_of_speech": "adjective",
+   "definition": "When something is straightforward, it is good because it is easy to understand.",
+   "example": "The teacher's grading system was straightforward and fair.",
+   "emoji": "✅",
+   "arabic": "واضح / مباشر",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

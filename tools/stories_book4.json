@@ -1453,5 +1453,102 @@
     "ans": 1
    }
   ]
+ },
+ "16": {
+  "unit": 16,
+  "title": "The New Bioco",
+  "story_html": "<p>Jack got a new job at a <span class=\"vocab\">biotechnology</span> company called Bioco. Bioco <span class=\"vocab\">manufactured</span> drugs to treat <span class=\"vocab\">diabetes</span> and high <span class=\"vocab\">cholesterol</span>. Jack's job was to use a tiny <span class=\"vocab\">mechanism</span> to get <span class=\"vocab\">nectar</span> from flowers. The nectar was a main ingredient in the drugs. Jack liked his job, and he thought that Bioco was a caring company. However, Jack soon learned that the company wasn't as kind as he first thought.</p><p>Bioco's motto was \"Make the Earth a Better Place.\" However, this motto was <span class=\"vocab\">deceptive</span>. The company actually did a number of really bad things to the environment. The company produced a lot of smog and harmful <span class=\"vocab\">acid</span>. Bioco poured the acid in a nearby river, which killed the fish. The waste from the factory also caused <span class=\"vocab\">erosion</span> of the river banks.</p><p>After a few weeks at the new job, Jack saw all the bad things Bioco was doing. He had always had strong <span class=\"vocab\">ethics</span>, and he knew he had to do something. One day, while the Bioco workers were eating in the cafeteria, Jack stood up and gave a speech. He said, \"My fellow coworkers, I know you have all seen the evil things our company is doing. I have a <span class=\"vocab\">notion</span> that we can fix them if we form a <span class=\"vocab\">coalition</span>. We can go to the <span class=\"vocab\">administration</span> and tell them we'll quit if they don't <span class=\"vocab\">eliminate</span> the problems. They'll have no choice but to listen to us.\"</p><p>Jack explained what they were to do. His coworkers liked his <span class=\"vocab\">explicit</span> plan. They went to the <span class=\"vocab\">administrative</span> offices and demanded that Bioco stop damaging the environment, or they all would quit. One supervisor said to them, \"Thank you for being <span class=\"vocab\">straightforward</span> about this issue. Since I can't afford to lose all of you workers, I guess we'll just have to fix things.\"</p><p>Jack, his supervisor, and his coworkers spent the next month designing a new <span class=\"vocab\">framework</span> for the company. They cleaned up the acid from the river and <span class=\"vocab\">minimized</span> the amount of air pollution the company released. At last, under this new <span class=\"vocab\">regime</span>, the company's motto was more suitable.</p>",
+  "questions": [
+   {
+    "q": "True or false: Bioco was a biotechnology company that manufactured diabetes and high cholesterol.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Jack used a mechanism to get nectar from flowers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The new framework involved an explicit plan to fix the smog and acid problems.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The waste from the factory caused erosion and made fish die.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: After the company minimized Jack's ethics, the motto became suitable.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Illness treatment",
+     "Company ethics",
+     "Making lunch",
+     "Global warming"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did Jack stand up to do in the cafeteria?",
+    "opts": [
+     "To quit his job",
+     "To give a speech",
+     "To order more food",
+     "To clean the tables"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the coalition of workers threaten to do if the administration didn't eliminate the problems?",
+    "opts": [
+     "Call the police",
+     "Close the factory",
+     "Quit",
+     "Pour acid in the river"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'deceptive' means:",
+    "opts": [
+     "encouraging one to believe something false",
+     "very honest",
+     "easy to understand",
+     "expensive"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'coalition' is:",
+    "opts": [
+     "a kind of drug",
+     "a group working for a common purpose",
+     "a river bank",
+     "a factory machine"
+    ],
+    "ans": 1
+   }
+  ]
  }
 }

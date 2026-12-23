@@ -5137,5 +5137,375 @@
     ]
    }
   ]
+ },
+ "16": {
+  "unit": 16,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>What is something you want to eliminate?</b>",
+      "options": [
+       "A problem",
+       "A present",
+       "A statue",
+       "A victory"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>What would collect nectar?</b>",
+      "options": [
+       "A tree",
+       "A bee",
+       "A cat",
+       "A housefly"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>If you have good ethics, you ___.</b>",
+      "options": [
+       "dislike school",
+       "know right from wrong",
+       "rarely follow the rules",
+       "are extremely smart"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which is most closely related to something administrative?</b>",
+      "options": [
+       "Loss",
+       "Fatigue",
+       "Organization",
+       "Swimming"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>What might cause erosion?</b>",
+      "options": [
+       "A strong wind",
+       "A fast car",
+       "A lonely person",
+       "Loud music"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "I learned about all the different things the factory ___.",
+      "answers": [
+       "manufactures"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They make big machinery as well as tiny parts and ___.",
+      "answers": [
+       "mechanisms"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The students asked the school's ___ to buy a better kind of meat.",
+      "answers": [
+       "administration"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The meat served there is too high in fat and ___.",
+      "answers": [
+       "cholesterol"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "I can't stand companies that are ___.",
+      "answers": [
+       "deceptive"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Customers have to make sure they get ___ information about all details.",
+      "answers": [
+       "explicit"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Citizens formed a(n) ___ because the city's air was making people ill.",
+      "answers": [
+       "coalition"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Under the current ___ there is no hope of introducing this kind of change.",
+      "answers": [
+       "regime"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "To solve our problem, we'll first need a strong ___.",
+      "answers": [
+       "framework"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Our ideas need to be intelligent and ___.",
+      "answers": [
+       "straightforward"
+      ],
+      "bank": [
+       "cholesterol",
+       "regime",
+       "framework",
+       "administration",
+       "explicit",
+       "deceptive",
+       "coalition",
+       "mechanisms",
+       "straightforward",
+       "manufactures"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Choose the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>Once we finish the design, ___.</b>",
+      "options": [
+       "I don't know where she got that notion",
+       "it will take a week to manufacture"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>The old man put up a hummingbird feeder, but ___.</b>",
+      "options": [
+       "the directions are pretty straightforward",
+       "the nectar remained untouched"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>While it looks like a great deal, ___.</b>",
+      "options": [
+       "the pricing is extremely deceptive",
+       "they are facing administrative difficulties"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>The doctor ordered him to cut out eggs, which ___.</b>",
+      "options": [
+       "is a cause for erosion",
+       "helped him lower his cholesterol"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>By buying in bulk, ___.</b>",
+      "options": [
+       "we will be able to minimize our costs",
+       "we demonstrate a good set of ethics"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>erosion</b>",
+      "options": [
+       "eliminate",
+       "construction",
+       "abandonment",
+       "framework"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>explicit</b>",
+      "options": [
+       "detailed",
+       "explanation",
+       "vague",
+       "prominent"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>minimize</b>",
+      "options": [
+       "shorten",
+       "erosion",
+       "loss",
+       "maximize"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>straightforward</b>",
+      "options": [
+       "ambiguous",
+       "lean",
+       "curved",
+       "honest"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>acid</b>",
+      "options": [
+       "sour",
+       "sharp",
+       "paint",
+       "mild"
+      ],
+      "answer": 3
+     }
+    ]
+   }
+  ]
  }
 }

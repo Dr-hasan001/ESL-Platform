@@ -1,0 +1,598 @@
+{
+ "unit": 16,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 16, book pages 98-103",
+ "words": [
+  {
+   "word": "acid",
+   "part_of_speech": "noun",
+   "definition": "An acid is a chemical that can burn or dissolve other substances.",
+   "example": "In chemistry class, we mixed two acids together and watched the reaction.",
+   "emoji": "🧪",
+   "arabic": "حمض",
+   "derivatives": [
+    "acidic (adj)"
+   ]
+  },
+  {
+   "word": "administration",
+   "part_of_speech": "noun",
+   "definition": "An administration is the group of people who manage a company or organization.",
+   "example": "She hoped she could be promoted to a job in administration.",
+   "emoji": "🏢",
+   "arabic": "الإدارة",
+   "derivatives": []
+  },
+  {
+   "word": "administrative",
+   "part_of_speech": "adjective",
+   "definition": "Administrative describes anything related to managing a company or organization.",
+   "example": "I work as an administrative assistant to the owner of the company.",
+   "emoji": "🗂️",
+   "arabic": "إداري",
+   "derivatives": []
+  },
+  {
+   "word": "biotechnology",
+   "part_of_speech": "noun",
+   "definition": "Biotechnology is the use of living parts, such as cells, in industry and technology.",
+   "example": "Researchers at the biotechnology company use bacteria to make medicine.",
+   "emoji": "🧬",
+   "arabic": "التقنية الحيوية",
+   "derivatives": []
+  },
+  {
+   "word": "cholesterol",
+   "part_of_speech": "noun",
+   "definition": "Cholesterol is a substance in fat, tissues, and blood of all animals.",
+   "example": "When people have too much cholesterol, they are at a high risk for heart problems.",
+   "emoji": "🫀",
+   "arabic": "الكوليسترول",
+   "derivatives": []
+  },
+  {
+   "word": "coalition",
+   "part_of_speech": "noun",
+   "definition": "A coalition is a group of people or organizations working for a common purpose.",
+   "example": "The companies formed a coalition to make trade less expensive.",
+   "emoji": "🤝",
+   "arabic": "تحالف / ائتلاف",
+   "derivatives": []
+  },
+  {
+   "word": "deceptive",
+   "part_of_speech": "adjective",
+   "definition": "When something is deceptive, it encourages one to believe something that is false.",
+   "example": "The scary-looking man's appearance is deceptive; he is actually very nice.",
+   "emoji": "🎭",
+   "arabic": "مُخادِع",
+   "derivatives": [
+    "deceive (v)"
+   ]
+  },
+  {
+   "word": "diabetes",
+   "part_of_speech": "noun",
+   "definition": "Diabetes is a medical condition in which a person's body cannot control the level of sugar in their blood.",
+   "example": "Overweight people are more likely to suffer from diabetes than slimmer ones.",
+   "emoji": "🩸",
+   "arabic": "مرض السكّري",
+   "derivatives": [
+    "diabetic (adj)"
+   ]
+  },
+  {
+   "word": "eliminate",
+   "part_of_speech": "verb",
+   "definition": "To eliminate something that is unwanted means to completely remove it.",
+   "example": "Wearing a seatbelt eliminates some of the dangers of driving a car.",
+   "emoji": "🗑️",
+   "arabic": "يزيل / يقضي على",
+   "derivatives": [
+    "elimination (n)"
+   ]
+  },
+  {
+   "word": "erosion",
+   "part_of_speech": "noun",
+   "definition": "Erosion is the destruction of rock or soil due to flowing water or weather.",
+   "example": "Canyons are formed because rivers of fast-moving water caused erosion.",
+   "emoji": "🏜️",
+   "arabic": "تآكل / تعرية",
+   "derivatives": [
+    "erode (v)"
+   ]
+  },
+  {
+   "word": "ethics",
+   "part_of_speech": "noun",
+   "definition": "Ethics are moral beliefs or rules about right or wrong.",
+   "example": "The act of stealing certainly doesn't go against some people's ethics.",
+   "emoji": "⚖️",
+   "arabic": "أخلاقيات / مبادئ",
+   "derivatives": [
+    "ethical (adj)"
+   ]
+  },
+  {
+   "word": "explicit",
+   "part_of_speech": "adjective",
+   "definition": "If something is explicit, it is very clear, open, and truthful.",
+   "example": "The man gave a very explicit account of the car accident.",
+   "emoji": "🔍",
+   "arabic": "صريح / واضح",
+   "derivatives": [
+    "explicitly (adv)"
+   ]
+  },
+  {
+   "word": "framework",
+   "part_of_speech": "noun",
+   "definition": "A framework is a set of rules or ideas that people use to solve problems.",
+   "example": "His ideas fit into the framework of a successful business plan.",
+   "emoji": "🧱",
+   "arabic": "إطار عمل",
+   "derivatives": []
+  },
+  {
+   "word": "manufacture",
+   "part_of_speech": "verb",
+   "definition": "To manufacture something means to make it in a factory.",
+   "example": "My father's company manufactures steel building materials.",
+   "emoji": "🏭",
+   "arabic": "يصنّع",
+   "derivatives": [
+    "manufacturer (n)"
+   ]
+  },
+  {
+   "word": "mechanism",
+   "part_of_speech": "noun",
+   "definition": "A mechanism is a part of a machine that performs a certain function.",
+   "example": "I can't open my car door because the locking mechanism is broken.",
+   "emoji": "⚙️",
+   "arabic": "آلية",
+   "derivatives": [
+    "mechanisms (pl)"
+   ]
+  },
+  {
+   "word": "minimize",
+   "part_of_speech": "verb",
+   "definition": "To minimize means to reduce something to the lowest possible level.",
+   "example": "I checked my homework twice to minimize errors I might have made.",
+   "emoji": "📉",
+   "arabic": "يقلّل إلى أدنى حدّ",
+   "derivatives": []
+  },
+  {
+   "word": "nectar",
+   "part_of_speech": "noun",
+   "definition": "Nectar is a sweet liquid produced by flowers that bees and other insects collect.",
+   "example": "Bees use nectar to make their honey.",
+   "emoji": "🐝",
+   "arabic": "رحيق",
+   "derivatives": []
+  },
+  {
+   "word": "notion",
+   "part_of_speech": "noun",
+   "definition": "A notion is an idea or belief about something.",
+   "example": "I had a notion that this route would get us to the beach.",
+   "emoji": "💭",
+   "arabic": "فكرة / تصوّر",
+   "derivatives": []
+  },
+  {
+   "word": "regime",
+   "part_of_speech": "noun",
+   "definition": "A regime is a system of government or management.",
+   "example": "He was a member of the old regime that had been overthrown in the election.",
+   "emoji": "🏛️",
+   "arabic": "نظام حكم / إدارة",
+   "derivatives": []
+  },
+  {
+   "word": "straightforward",
+   "part_of_speech": "adjective",
+   "definition": "When something is straightforward, it is good because it is easy to understand.",
+   "example": "The teacher's grading system was straightforward and fair.",
+   "emoji": "✅",
+   "arabic": "واضح / مباشر",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "The New Bioco",
+  "paragraphs": [
+   "Jack got a new job at a [biotechnology] company called Bioco. Bioco [manufactured] drugs to treat [diabetes] and high [cholesterol]. Jack's job was to use a tiny [mechanism] to get [nectar] from flowers. The nectar was a main ingredient in the drugs. Jack liked his job, and he thought that Bioco was a caring company. However, Jack soon learned that the company wasn't as kind as he first thought.",
+   "Bioco's motto was \"Make the Earth a Better Place.\" However, this motto was [deceptive]. The company actually did a number of really bad things to the environment. The company produced a lot of smog and harmful [acid]. Bioco poured the acid in a nearby river, which killed the fish. The waste from the factory also caused [erosion] of the river banks.",
+   "After a few weeks at the new job, Jack saw all the bad things Bioco was doing. He had always had strong [ethics], and he knew he had to do something. One day, while the Bioco workers were eating in the cafeteria, Jack stood up and gave a speech. He said, \"My fellow coworkers, I know you have all seen the evil things our company is doing. I have a [notion] that we can fix them if we form a [coalition]. We can go to the [administration] and tell them we'll quit if they don't [eliminate] the problems. They'll have no choice but to listen to us.\"",
+   "Jack explained what they were to do. His coworkers liked his [explicit] plan. They went to the [administrative] offices and demanded that Bioco stop damaging the environment, or they all would quit. One supervisor said to them, \"Thank you for being [straightforward] about this issue. Since I can't afford to lose all of you workers, I guess we'll just have to fix things.\"",
+   "Jack, his supervisor, and his coworkers spent the next month designing a new [framework] for the company. They cleaned up the acid from the river and [minimized] the amount of air pollution the company released. At last, under this new [regime], the company's motto was more suitable."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Bioco was a biotechnology company that manufactured diabetes and high cholesterol.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Jack used a mechanism to get nectar from flowers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The new framework involved an explicit plan to fix the smog and acid problems.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The waste from the factory caused erosion and made fish die.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: After the company minimized Jack's ethics, the motto became suitable.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Illness treatment",
+     "Company ethics",
+     "Making lunch",
+     "Global warming"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did Jack stand up to do in the cafeteria?",
+    "opts": [
+     "To quit his job",
+     "To give a speech",
+     "To order more food",
+     "To clean the tables"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the coalition of workers threaten to do if the administration didn't eliminate the problems?",
+    "opts": [
+     "Call the police",
+     "Close the factory",
+     "Quit",
+     "Pour acid in the river"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In the story, the word 'deceptive' means:",
+    "opts": [
+     "encouraging one to believe something false",
+     "very honest",
+     "easy to understand",
+     "expensive"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'coalition' is:",
+    "opts": [
+     "a kind of drug",
+     "a group working for a common purpose",
+     "a river bank",
+     "a factory machine"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "What is something you want to eliminate?",
+     [
+      "A problem",
+      "A present",
+      "A statue",
+      "A victory"
+     ],
+     0
+    ],
+    [
+     "What would collect nectar?",
+     [
+      "A tree",
+      "A bee",
+      "A cat",
+      "A housefly"
+     ],
+     1
+    ],
+    [
+     "If you have good ethics, you ___.",
+     [
+      "dislike school",
+      "know right from wrong",
+      "rarely follow the rules",
+      "are extremely smart"
+     ],
+     1
+    ],
+    [
+     "Which is most closely related to something administrative?",
+     [
+      "Loss",
+      "Fatigue",
+      "Organization",
+      "Swimming"
+     ],
+     2
+    ],
+    [
+     "What might cause erosion?",
+     [
+      "A strong wind",
+      "A fast car",
+      "A lonely person",
+      "Loud music"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "cholesterol",
+    "regime",
+    "framework",
+    "administration",
+    "explicit",
+    "deceptive",
+    "coalition",
+    "mechanisms",
+    "straightforward",
+    "manufactures"
+   ],
+   "items": [
+    [
+     "I learned about all the different things the factory ___.",
+     "manufactures"
+    ],
+    [
+     "They make big machinery as well as tiny parts and ___.",
+     "mechanisms"
+    ],
+    [
+     "The students asked the school's ___ to buy a better kind of meat.",
+     "administration"
+    ],
+    [
+     "The meat served there is too high in fat and ___.",
+     "cholesterol"
+    ],
+    [
+     "I can't stand companies that are ___.",
+     "deceptive"
+    ],
+    [
+     "Customers have to make sure they get ___ information about all details.",
+     "explicit"
+    ],
+    [
+     "Citizens formed a(n) ___ because the city's air was making people ill.",
+     "coalition"
+    ],
+    [
+     "Under the current ___ there is no hope of introducing this kind of change.",
+     "regime"
+    ],
+    [
+     "To solve our problem, we'll first need a strong ___.",
+     "framework"
+    ],
+    [
+     "Our ideas need to be intelligent and ___.",
+     "straightforward"
+    ]
+   ]
+  },
+  {
+   "title": "Choose the one that best fits the blank.",
+   "type": "choice",
+   "items": [
+    [
+     "Once we finish the design, ___.",
+     [
+      "I don't know where she got that notion",
+      "it will take a week to manufacture"
+     ],
+     1
+    ],
+    [
+     "The old man put up a hummingbird feeder, but ___.",
+     [
+      "the directions are pretty straightforward",
+      "the nectar remained untouched"
+     ],
+     1
+    ],
+    [
+     "While it looks like a great deal, ___.",
+     [
+      "the pricing is extremely deceptive",
+      "they are facing administrative difficulties"
+     ],
+     0
+    ],
+    [
+     "The doctor ordered him to cut out eggs, which ___.",
+     [
+      "is a cause for erosion",
+      "helped him lower his cholesterol"
+     ],
+     1
+    ],
+    [
+     "By buying in bulk, ___.",
+     [
+      "we will be able to minimize our costs",
+      "we demonstrate a good set of ethics"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "erosion",
+     [
+      "eliminate",
+      "construction",
+      "abandonment",
+      "framework"
+     ],
+     1
+    ],
+    [
+     "explicit",
+     [
+      "detailed",
+      "explanation",
+      "vague",
+      "prominent"
+     ],
+     2
+    ],
+    [
+     "minimize",
+     [
+      "shorten",
+      "erosion",
+      "loss",
+      "maximize"
+     ],
+     3
+    ],
+    [
+     "straightforward",
+     [
+      "ambiguous",
+      "lean",
+      "curved",
+      "honest"
+     ],
+     0
+    ],
+    [
+     "acid",
+     [
+      "sour",
+      "sharp",
+      "paint",
+      "mild"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "Jack got a new job at a biotechnology company called Bioco.": "حصل جاك على وظيفة جديدة في شركة تقنية حيوية اسمها بايوكو.",
+  "Bioco manufactured drugs to treat diabetes and high cholesterol.": "كانت بايوكو تصنّع أدوية لعلاج السكّري وارتفاع الكوليسترول.",
+  "Jack's job was to use a tiny mechanism to get nectar from flowers.": "وكان عمل جاك أن يستخدم آلية صغيرة جدًا لاستخراج الرحيق من الأزهار.",
+  "The nectar was a main ingredient in the drugs.": "كان الرحيق مكوّنًا أساسيًا في الأدوية.",
+  "Jack liked his job, and he thought that Bioco was a caring company.": "أحبّ جاك عمله، وظنّ أن بايوكو شركة تهتمّ بالناس.",
+  "However, Jack soon learned that the company wasn't as kind as he first thought.": "لكنه سرعان ما عرف أن الشركة لم تكن طيّبة كما ظنّ في البداية.",
+  "Bioco's motto was \"Make the Earth a Better Place.\"": "كان شعار بايوكو: «اجعل الأرض مكانًا أفضل».",
+  "However, this motto was deceptive.": "لكن هذا الشعار كان مخادعًا.",
+  "The company actually did a number of really bad things to the environment.": "ففي الحقيقة كانت الشركة تفعل أشياء سيئة جدًا بالبيئة.",
+  "The company produced a lot of smog and harmful acid.": "كانت تُنتج كثيرًا من الضباب الدخاني والحمض الضار.",
+  "Bioco poured the acid in a nearby river, which killed the fish.": "وكانت بايوكو تصبّ الحمض في نهر قريب، فقتل الأسماك.",
+  "The waste from the factory also caused erosion of the river banks.": "وتسبّبت نفايات المصنع أيضًا في تآكل ضفّتي النهر.",
+  "After a few weeks at the new job, Jack saw all the bad things Bioco was doing.": "بعد بضعة أسابيع في الوظيفة الجديدة، رأى جاك كل الأشياء السيئة التي تفعلها بايوكو.",
+  "He had always had strong ethics, and he knew he had to do something.": "كانت لديه دائمًا مبادئ أخلاقية قوية، وعرف أن عليه أن يفعل شيئًا.",
+  "One day, while the Bioco workers were eating in the cafeteria, Jack stood up and gave a speech.": "وفي يوم من الأيام، بينما كان عمّال بايوكو يأكلون في المطعم، وقف جاك وألقى كلمة.",
+  "He said, \"My fellow coworkers, I know you have all seen the evil things our company is doing.": "قال: «زملائي في العمل، أعرف أنكم جميعًا رأيتم الأشياء الشرّيرة التي تفعلها شركتنا.",
+  "I have a notion that we can fix them if we form a coalition.": "لديّ فكرة أننا نستطيع إصلاحها إذا شكّلنا تحالفًا.",
+  "We can go to the administration and tell them we'll quit if they don't eliminate the problems.": "نستطيع أن نذهب إلى الإدارة ونخبرهم أننا سنترك العمل إن لم يقضوا على هذه المشكلات.",
+  "They'll have no choice but to listen to us.\"": "لن يكون أمامهم خيار سوى الاستماع إلينا».",
+  "Jack explained what they were to do.": "شرح جاك ما يجب عليهم فعله.",
+  "His coworkers liked his explicit plan.": "أعجبت زملاءه خطّته الواضحة.",
+  "They went to the administrative offices and demanded that Bioco stop damaging the environment, or they all would quit.": "فذهبوا إلى المكاتب الإدارية وطالبوا بأن تتوقّف بايوكو عن الإضرار بالبيئة، وإلا تركوا العمل جميعًا.",
+  "One supervisor said to them, \"Thank you for being straightforward about this issue.": "قال لهم أحد المشرفين: «شكرًا لأنكم كنتم صريحين وواضحين في هذه المسألة.",
+  "Since I can't afford to lose all of you workers, I guess we'll just have to fix things.\"": "وبما أنني لا أستطيع أن أخسركم جميعًا، فأظنّ أن علينا أن نصلح الأمور».",
+  "Jack, his supervisor, and his coworkers spent the next month designing a new framework for the company.": "أمضى جاك ومشرفه وزملاؤه الشهر التالي في تصميم إطار عمل جديد للشركة.",
+  "They cleaned up the acid from the river and minimized the amount of air pollution the company released.": "فنظّفوا النهر من الحمض، وقلّلوا كمية تلوّث الهواء التي تطلقها الشركة إلى أدنى حدّ.",
+  "At last, under this new regime, the company's motto was more suitable.": "وأخيرًا، في ظلّ هذه الإدارة الجديدة، صار شعار الشركة أكثر ملاءمة.",
+  "True or false: Bioco was a biotechnology company that manufactured diabetes and high cholesterol.": "صح أم خطأ: كانت بايوكو شركة تقنية حيوية تصنّع السكّري وارتفاع الكوليسترول.",
+  "True or false: Jack used a mechanism to get nectar from flowers.": "صح أم خطأ: استخدم جاك آلية لاستخراج الرحيق من الأزهار.",
+  "True or false: The new framework involved an explicit plan to fix the smog and acid problems.": "صح أم خطأ: تضمّن إطار العمل الجديد خطّة واضحة لحلّ مشكلتي الضباب الدخاني والحمض.",
+  "True or false: The waste from the factory caused erosion and made fish die.": "صح أم خطأ: تسبّبت نفايات المصنع في التآكل وفي موت الأسماك.",
+  "True or false: After the company minimized Jack's ethics, the motto became suitable.": "صح أم خطأ: بعد أن قلّلت الشركة من مبادئ جاك الأخلاقية، صار الشعار ملائمًا.",
+  "What did Jack stand up to do in the cafeteria?": "لماذا وقف جاك في المطعم؟",
+  "What did the coalition of workers threaten to do if the administration didn't eliminate the problems?": "بماذا هدّد تحالف العمّال إن لم تقضِ الإدارة على المشكلات؟",
+  "In the story, the word 'deceptive' means:": "في القصة، كلمة «deceptive» تعني:",
+  "In the story, a 'coalition' is:": "في القصة، «coalition» هو:",
+  "What is something you want to eliminate?": "ما الشيء الذي تريد أن تتخلّص منه؟",
+  "What would collect nectar?": "ما الذي يجمع الرحيق؟",
+  "If you have good ethics, you ....": "إذا كانت لديك مبادئ أخلاقية جيدة، فأنت ... .",
+  "Which is most closely related to something administrative?": "أيّها الأقرب صلةً بشيء إداري؟",
+  "What might cause erosion?": "ما الذي قد يسبّب التآكل؟",
+  "I learned about all the different things the factory ....": "تعرّفت على كل الأشياء المختلفة التي ... المصنع.",
+  "They make big machinery as well as tiny parts and ....": "إنهم يصنعون آلات كبيرة وكذلك قطعًا صغيرة و... .",
+  "The students asked the school's ... to buy a better kind of meat.": "طلب الطلاب من ... المدرسة شراء نوع أفضل من اللحم.",
+  "The meat served there is too high in fat and ....": "اللحم المقدَّم هناك غنيّ جدًا بالدهون و... .",
+  "I can't stand companies that are ....": "لا أطيق الشركات التي تكون ... .",
+  "Customers have to make sure they get ... information about all details.": "يجب أن يتأكّد الزبائن من حصولهم على معلومات ... عن كل التفاصيل.",
+  "Citizens formed a ... because the city's air was making people ill.": "شكّل المواطنون ... لأن هواء المدينة كان يُمرض الناس.",
+  "Under the current ... there is no hope of introducing this kind of change.": "في ظلّ ... الحالي، لا أمل في إدخال هذا النوع من التغيير.",
+  "To solve our problem, we'll first need a strong ....": "لحلّ مشكلتنا، سنحتاج أولًا إلى ... قوي.",
+  "Our ideas need to be intelligent and ....": "يجب أن تكون أفكارنا ذكية و... .",
+  "Once we finish the design, ....": "بمجرّد أن ننتهي من التصميم، ... .",
+  "I don't know where she got that notion": "لا أعرف من أين جاءت بتلك الفكرة",
+  "it will take a week to manufacture": "سيستغرق تصنيعه أسبوعًا",
+  "The old man put up a hummingbird feeder, but ....": "علّق الرجل العجوز وعاء طعام لطيور الطنّان، لكن ... .",
+  "the directions are pretty straightforward": "التعليمات واضحة جدًا",
+  "the nectar remained untouched": "بقي الرحيق دون أن يُمسّ",
+  "While it looks like a great deal, ....": "مع أنها تبدو صفقة رائعة، ... .",
+  "the pricing is extremely deceptive": "التسعير مخادع جدًا",
+  "they are facing administrative difficulties": "إنهم يواجهون صعوبات إدارية",
+  "The doctor ordered him to cut out eggs, which ....": "أمره الطبيب بالامتناع عن البيض، وهو ما ... .",
+  "is a cause for erosion": "سبب للتآكل",
+  "helped him lower his cholesterol": "ساعده على خفض الكوليسترول لديه",
+  "By buying in bulk, ....": "بالشراء بالجملة، ... .",
+  "we will be able to minimize our costs": "سنتمكّن من تقليل تكاليفنا إلى أدنى حدّ",
+  "we demonstrate a good set of ethics": "نُظهر مجموعة جيدة من المبادئ الأخلاقية",
+  "erosion": "«erosion»",
+  "explicit": "«explicit»",
+  "minimize": "«minimize»",
+  "straightforward": "«straightforward»",
+  "acid": "«acid»",
+  "Choose the one that best fits the blank.": "اختر ما يناسب الفراغ."
+ }
+}
