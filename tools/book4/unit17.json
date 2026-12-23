@@ -1,0 +1,592 @@
+{
+ "unit": 17,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 17, book pages 104-109",
+ "words": [
+  {
+   "word": "bankrupt",
+   "part_of_speech": "adjective",
+   "definition": "If someone is bankrupt, then they are unable to pay their debts.",
+   "example": "The store had few customers and soon went bankrupt.",
+   "emoji": "📉",
+   "arabic": "مُفلِس",
+   "derivatives": [
+    "bankruptcy (n)"
+   ]
+  },
+  {
+   "word": "conform",
+   "part_of_speech": "verb",
+   "definition": "To conform to rules or laws is to obey them.",
+   "example": "The new student had to conform to the school's dress code.",
+   "emoji": "👔",
+   "arabic": "يلتزم / يمتثل",
+   "derivatives": []
+  },
+  {
+   "word": "employ",
+   "part_of_speech": "verb",
+   "definition": "To employ someone means to give work to them.",
+   "example": "The bookstore employed two full-time clerks.",
+   "emoji": "👷",
+   "arabic": "يوظّف",
+   "derivatives": [
+    "employee (n)",
+    "employer (n)"
+   ]
+  },
+  {
+   "word": "expel",
+   "part_of_speech": "verb",
+   "definition": "To expel someone means to force them to leave a place.",
+   "example": "Since he would not follow the rules, the principal had to expel the student.",
+   "emoji": "🚪",
+   "arabic": "يطرد / يفصل",
+   "derivatives": []
+  },
+  {
+   "word": "extension",
+   "part_of_speech": "noun",
+   "definition": "An extension is a part added to something to give it more time or space.",
+   "example": "My parents decided to add an extension to our house for the new baby.",
+   "emoji": "🏠",
+   "arabic": "تمديد / توسعة",
+   "derivatives": [
+    "extend (v)"
+   ]
+  },
+  {
+   "word": "forthcoming",
+   "part_of_speech": "adjective",
+   "definition": "If something is forthcoming, then it is about to happen in the future.",
+   "example": "Some economists predicted that the forthcoming world economy would be severe.",
+   "emoji": "📅",
+   "arabic": "قادم / مقبل",
+   "derivatives": []
+  },
+  {
+   "word": "furnish",
+   "part_of_speech": "verb",
+   "definition": "To furnish means to put furniture in a house or room.",
+   "example": "Most homes are furnished with tables, chairs, and beds.",
+   "emoji": "🛋️",
+   "arabic": "يؤثّث",
+   "derivatives": [
+    "furniture (n)"
+   ]
+  },
+  {
+   "word": "hygiene",
+   "part_of_speech": "noun",
+   "definition": "Hygiene is the conditions or methods needed for health and cleanliness.",
+   "example": "People who brush their teeth at least twice a day are practicing good hygiene.",
+   "emoji": "🪥",
+   "arabic": "النظافة الصحية",
+   "derivatives": []
+  },
+  {
+   "word": "hygienic",
+   "part_of_speech": "adjective",
+   "definition": "If something is hygienic, then it is clean and unlikely to cause disease.",
+   "example": "My sister works very hard to keep her entire home as hygienic as possible.",
+   "emoji": "🧼",
+   "arabic": "صحّي / نظيف",
+   "derivatives": []
+  },
+  {
+   "word": "landlord",
+   "part_of_speech": "noun",
+   "definition": "A landlord is a man who rents property to a person.",
+   "example": "The landlord collected everyone's rent money on the first day of every month.",
+   "emoji": "🔑",
+   "arabic": "المالك / المؤجِّر",
+   "derivatives": []
+  },
+  {
+   "word": "lease",
+   "part_of_speech": "verb",
+   "definition": "To lease means to rent property, usually an apartment or land.",
+   "example": "When the family first leased the apartment, the rent was very low.",
+   "emoji": "📄",
+   "arabic": "يستأجر / يؤجّر",
+   "derivatives": [
+    "lease (n)"
+   ]
+  },
+  {
+   "word": "mandatory",
+   "part_of_speech": "adjective",
+   "definition": "If something is mandatory, then it is required by law.",
+   "example": "It's mandatory that everyone be at least 16 to drive a car in the US.",
+   "emoji": "⚠️",
+   "arabic": "إلزامي",
+   "derivatives": []
+  },
+  {
+   "word": "mend",
+   "part_of_speech": "verb",
+   "definition": "To mend something means to fix it when it is broken or damaged.",
+   "example": "Mother mended the rip in my pants with a piece of cloth.",
+   "emoji": "🧵",
+   "arabic": "يُصلح / يرقّع",
+   "derivatives": []
+  },
+  {
+   "word": "mortgage",
+   "part_of_speech": "noun",
+   "definition": "A mortgage is a loan for property, especially a home or a business.",
+   "example": "When they bought their new home, the married couple had to sign a mortgage.",
+   "emoji": "🏦",
+   "arabic": "قرض عقاري / رهن",
+   "derivatives": []
+  },
+  {
+   "word": "personnel",
+   "part_of_speech": "noun",
+   "definition": "Personnel are employees in a business.",
+   "example": "When business increased, we had to hire more personnel.",
+   "emoji": "🧑‍💼",
+   "arabic": "الموظّفون / الكادر",
+   "derivatives": []
+  },
+  {
+   "word": "plumbing",
+   "part_of_speech": "noun",
+   "definition": "Plumbing is the system of pipes used in a home to supply water.",
+   "example": "When the plumbing stopped working, no one was allowed to use the toilets.",
+   "emoji": "🔧",
+   "arabic": "السباكة / شبكة الأنابيب",
+   "derivatives": [
+    "plumber (n)"
+   ]
+  },
+  {
+   "word": "quote",
+   "part_of_speech": "noun",
+   "definition": "A quote is what someone has said, including saying how much a piece of work will cost.",
+   "example": "His writing was full of quotes from Shakespeare.",
+   "emoji": "💬",
+   "arabic": "اقتباس / عرض سعر",
+   "derivatives": [
+    "quote (v)"
+   ]
+  },
+  {
+   "word": "tenant",
+   "part_of_speech": "noun",
+   "definition": "A tenant is a person who rents property from a landlord.",
+   "example": "The new tenants moved into the house across the street.",
+   "emoji": "🧳",
+   "arabic": "مستأجِر",
+   "derivatives": [
+    "tenants (pl)"
+   ]
+  },
+  {
+   "word": "utility",
+   "part_of_speech": "noun",
+   "definition": "A utility is a business that supplies services such as water or electricity.",
+   "example": "If you don't pay the utilities, you may have your electricity turned off.",
+   "emoji": "💡",
+   "arabic": "مرفق عام (ماء/كهرباء)",
+   "derivatives": [
+    "utilities (pl)"
+   ]
+  },
+  {
+   "word": "whereby",
+   "part_of_speech": "adverb",
+   "definition": "Whereby means by which or through which.",
+   "example": "The mayor had a new bridge built whereby the citizens could cross the river.",
+   "emoji": "🌉",
+   "arabic": "الذي بواسطته / بحيث",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "The Resourceful Landlord",
+  "paragraphs": [
+   "A kind [landlord] was afraid that he would lose his apartment building. He needed to make some [mandatory] repairs to the old building or his [tenants] would have to leave by the end of the month. Without tenants to [lease] the rooms, the landlord would be unable to pay his [mortgage]. He'd be [bankrupt], and the bank would take his building. He got [quotes] for the repairs, but he didn't have the money [whereby] he could [employ] the [personnel] needed to make them. It would seem like he did not want to [conform] to the city's codes before the [forthcoming] inspection. He had requested an [extension], but it was denied by the city.",
+   "He held a meeting with his tenants and explained the unfortunate situation. \"If the building does not meet the appropriate standards for safety and [hygiene],\" he said, \"the city will [expel] everyone.\"",
+   "The tenants were all sad for the kind old man.",
+   "\"Maybe we can help,\" said the hairdresser who lived on the first floor. The other tenants agreed.",
+   "One tenant had worked for the city's [utilities]. He knew a lot about [plumbing], so that's how he helped. Another tenant was a carpenter; he [mended] the holes in the floor and walls. Others cleaned the building from top to bottom so that it was more [hygienic]. They even [furnished] some of the apartments with new beds, dressers, and chairs. When they were done, all of the people went into their apartments, and the landlord went home to rest.",
+   "When the deadline of the inspection arrived, the apartment building was hygienic and safe. The landlord couldn't believe it. His old building now looked like one of the nicest buildings in town. The building passed its inspection, and the landlord and the tenants had a big party.",
+   "\"Thank you all so much,\" the landlord said during the party. \"I could never have done it by myself. But by working together, we now all have a beautiful place to live.\""
+  ],
+  "questions": [
+   {
+    "q": "True or false: If the tenants didn't pay the mortgage, the landlord could not pay his lease and would be bankrupt.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The landlord did not have money whereby he could employ personnel.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The city would expel everyone if the building did not pass the inspection for safety and hygiene.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The hairdresser mended the holes in the floors and walls.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: After everyone helped to fix it, the building looked like one of the nicest buildings in town.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Becoming a landlord",
+     "Selling a building",
+     "Finding new tenants",
+     "Working together"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "In addition to dressers, what did the tenants furnish some of the apartments with?",
+    "opts": [
+     "Tables and lamps",
+     "Beds and chairs",
+     "Carpets and curtains",
+     "Desks and sofas"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "If the landlord did not conform to the city's mandatory hygienic standards, what would happen to the tenants?",
+    "opts": [
+     "They would pay more rent",
+     "The city would expel them",
+     "They would get new furniture",
+     "The bank would hire them"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'mandatory' means:",
+    "opts": [
+     "required by law",
+     "very cheap",
+     "not important",
+     "beautiful"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'tenant' is:",
+    "opts": [
+     "a person who rents property from a landlord",
+     "a bank worker",
+     "a city inspector",
+     "a carpenter's tool"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the answer that best fits the question.",
+   "type": "choice",
+   "items": [
+    [
+     "Which of the following means the closest to \"mend\"?",
+     [
+      "Repair",
+      "Highlight",
+      "Exchange",
+      "Plant"
+     ],
+     0
+    ],
+    [
+     "Which of the following would NOT be considered part of an office's personnel?",
+     [
+      "Cleaning staff",
+      "Technicians",
+      "Executives",
+      "Referees"
+     ],
+     3
+    ],
+    [
+     "Plumbing involves work on the ___ in a house or building.",
+     [
+      "electrical wiring",
+      "plants and bushes",
+      "water pipes",
+      "interior design"
+     ],
+     2
+    ],
+    [
+     "A quote is what someone has already ___.",
+     [
+      "designed",
+      "said",
+      "built",
+      "discovered"
+     ],
+     1
+    ],
+    [
+     "Which is NOT considered a utility?",
+     [
+      "Room service",
+      "Electrical service",
+      "Water service",
+      "Gas service"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "conform",
+    "utility",
+    "mortgage",
+    "lease",
+    "extension",
+    "employ",
+    "personnel",
+    "landlord",
+    "hygiene",
+    "furnish"
+   ],
+   "items": [
+    [
+     "If you have any problem with your apartment, please contact the ___.",
+     "landlord"
+    ],
+    [
+     "We are unable to ___ anyone who does not have a residency visa.",
+     "employ"
+    ],
+    [
+     "The woman noticed something was wrong when the man failed to keep up with his ___ and smelled.",
+     "hygiene"
+    ],
+    [
+     "The ___ company came to the house to check the electric meter.",
+     "utility"
+    ],
+    [
+     "Please speak with the ___ department about looking up someone's records.",
+     "personnel"
+    ],
+    [
+     "Students feel uncomfortable when they fail to ___ to their classmates' styles.",
+     "conform"
+    ],
+    [
+     "You must ___ the office with your own furniture.",
+     "furnish"
+    ],
+    [
+     "The agreement states how long the ___ is and when you must move out.",
+     "lease"
+    ],
+    [
+     "The student asked for a(n) ___ for the project.",
+     "extension"
+    ],
+    [
+     "Taking out a(n) ___ requires the person to have good credit.",
+     "mortgage"
+    ]
+   ]
+  },
+  {
+   "title": "Choose the one that best fits the blank.",
+   "type": "choice",
+   "items": [
+    [
+     "Since I can't afford the house, ___.",
+     [
+      "I'm planning on applying for a mortgage",
+      "I don't know how I will furnish the place"
+     ],
+     0
+    ],
+    [
+     "Since sales have been slumping since March, ___.",
+     [
+      "the company went bankrupt earlier this year",
+      "we need our products to be more trendy"
+     ],
+     1
+    ],
+    [
+     "When we knocked on the door, ___.",
+     [
+      "the lease will be sent through the mail",
+      "the tenant opened and asked what we needed"
+     ],
+     1
+    ],
+    [
+     "The park is set to open this week, ___.",
+     [
+      "whereby everyone is free to use it",
+      "though the landlord said he wasn't free until the evening"
+     ],
+     0
+    ],
+    [
+     "The number of diseases has decreased drastically ___.",
+     [
+      "thanks to recent improvements in hygiene",
+      "in an attempt to mend the relationship between the two countries"
+     ],
+     0
+    ],
+    [
+     "I will be taking a science course this semester, ___.",
+     [
+      "as this is a mandatory class",
+      "as the professor wasn't very forthcoming"
+     ],
+     0
+    ],
+    [
+     "The student began studying harder ___.",
+     [
+      "after being employed at the convenience store",
+      "when they threatened to expel him"
+     ],
+     1
+    ],
+    [
+     "Please call a piping specialist, ___.",
+     [
+      "as we will need all new plumbing for the store",
+      "as we are struggling to pay the utilities"
+     ],
+     0
+    ],
+    [
+     "Since the student has no time to complete the assignment, ___.",
+     [
+      "he asked for an extension",
+      "he reported the incident to personnel"
+     ],
+     0
+    ],
+    [
+     "The manager asked for the product to be redone ___.",
+     [
+      "as it didn't conform to the company's standards",
+      "since the man did it in a more hygienic manner"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "A kind landlord was afraid that he would lose his apartment building.": "كان هناك مالك طيّب يخاف أن يخسر عمارة الشقق التي يملكها.",
+  "He needed to make some mandatory repairs to the old building or his tenants would have to leave by the end of the month.": "كان عليه أن يقوم ببعض الإصلاحات الإلزامية في المبنى القديم، وإلا اضطرّ مستأجروه إلى المغادرة بنهاية الشهر.",
+  "Without tenants to lease the rooms, the landlord would be unable to pay his mortgage.": "ومن دون مستأجرين يستأجرون الغرف، لن يستطيع المالك تسديد قرضه العقاري.",
+  "He'd be bankrupt, and the bank would take his building.": "فسيُفلس، ويأخذ البنك مبناه.",
+  "He got quotes for the repairs, but he didn't have the money whereby he could employ the personnel needed to make them.": "حصل على عروض أسعار للإصلاحات، لكنه لم يكن يملك المال الذي يستطيع به توظيف العمّال اللازمين للقيام بها.",
+  "It would seem like he did not want to conform to the city's codes before the forthcoming inspection.": "وسيبدو كأنه لا يريد الالتزام بأنظمة المدينة قبل التفتيش القادم.",
+  "He had requested an extension, but it was denied by the city.": "كان قد طلب تمديد المهلة، لكن المدينة رفضت.",
+  "He held a meeting with his tenants and explained the unfortunate situation.": "عقد اجتماعًا مع مستأجريه وشرح لهم الوضع المؤسف.",
+  "\"If the building does not meet the appropriate standards for safety and hygiene,\" he said, \"the city will expel everyone.\"": "قال: «إذا لم يستوفِ المبنى معايير السلامة والنظافة المناسبة، فستطرد المدينة الجميع».",
+  "The tenants were all sad for the kind old man.": "حزن المستأجرون جميعًا على الرجل العجوز الطيّب.",
+  "\"Maybe we can help,\" said the hairdresser who lived on the first floor.": "قال الحلّاق الذي يسكن في الطابق الأول: «ربما نستطيع المساعدة».",
+  "The other tenants agreed.": "ووافقه بقية المستأجرين.",
+  "One tenant had worked for the city's utilities.": "كان أحد المستأجرين قد عمل في مرافق المدينة العامة.",
+  "He knew a lot about plumbing, so that's how he helped.": "كان يعرف الكثير عن السباكة، فساعد بهذه الطريقة.",
+  "Another tenant was a carpenter; he mended the holes in the floor and walls.": "وكان مستأجر آخر نجّارًا، فأصلح الثقوب في الأرضية والجدران.",
+  "Others cleaned the building from top to bottom so that it was more hygienic.": "ونظّف آخرون المبنى من أعلاه إلى أسفله ليصبح أنظف وأكثر صحّة.",
+  "They even furnished some of the apartments with new beds, dressers, and chairs.": "بل أثّثوا بعض الشقق بأسرّة وخزائن وكراسٍ جديدة.",
+  "When they were done, all of the people went into their apartments, and the landlord went home to rest.": "وعندما انتهوا، دخل الجميع شققهم، وذهب المالك إلى بيته ليرتاح.",
+  "When the deadline of the inspection arrived, the apartment building was hygienic and safe.": "وعندما حلّ موعد التفتيش، كان المبنى نظيفًا وآمنًا.",
+  "The landlord couldn't believe it.": "لم يصدّق المالك ذلك.",
+  "His old building now looked like one of the nicest buildings in town.": "صار مبناه القديم يبدو كأحد أجمل المباني في المدينة.",
+  "The building passed its inspection, and the landlord and the tenants had a big party.": "نجح المبنى في التفتيش، وأقام المالك والمستأجرون حفلة كبيرة.",
+  "\"Thank you all so much,\" the landlord said during the party.": "قال المالك خلال الحفلة: «شكرًا جزيلًا لكم جميعًا».",
+  "\"I could never have done it by myself.": "«ما كنت لأستطيع فعل ذلك وحدي أبدًا.",
+  "But by working together, we now all have a beautiful place to live.\"": "لكن بالعمل معًا، صار لدينا جميعًا الآن مكان جميل نعيش فيه».",
+  "True or false: If the tenants didn't pay the mortgage, the landlord could not pay his lease and would be bankrupt.": "صح أم خطأ: إذا لم يدفع المستأجرون القرض العقاري، فلن يستطيع المالك دفع إيجاره وسيُفلس.",
+  "True or false: The landlord did not have money whereby he could employ personnel.": "صح أم خطأ: لم يكن لدى المالك المال الذي يستطيع به توظيف العمّال.",
+  "True or false: The city would expel everyone if the building did not pass the inspection for safety and hygiene.": "صح أم خطأ: ستطرد المدينة الجميع إذا لم ينجح المبنى في تفتيش السلامة والنظافة.",
+  "True or false: The hairdresser mended the holes in the floors and walls.": "صح أم خطأ: أصلح الحلّاق الثقوب في الأرضيات والجدران.",
+  "True or false: After everyone helped to fix it, the building looked like one of the nicest buildings in town.": "صح أم خطأ: بعد أن ساعد الجميع في إصلاحه، صار المبنى يبدو كأحد أجمل المباني في المدينة.",
+  "In addition to dressers, what did the tenants furnish some of the apartments with?": "إضافةً إلى الخزائن، بماذا أثّث المستأجرون بعض الشقق؟",
+  "If the landlord did not conform to the city's mandatory hygienic standards, what would happen to the tenants?": "إذا لم يلتزم المالك بمعايير النظافة الإلزامية في المدينة، فماذا سيحدث للمستأجرين؟",
+  "In the story, the word 'mandatory' means:": "في القصة، كلمة «mandatory» تعني:",
+  "In the story, a 'tenant' is:": "في القصة، «tenant» هو:",
+  "Which of the following means the closest to \"mend\"?": "أيّ مما يلي هو الأقرب في المعنى إلى «mend»؟",
+  "Which of the following would NOT be considered part of an office's personnel?": "أيّ مما يلي لا يُعَدّ من موظّفي المكتب؟",
+  "Plumbing involves work on the ... in a house or building.": "تشمل السباكة العمل على ... في البيت أو المبنى.",
+  "A quote is what someone has already ....": "الاقتباس هو ما ... شخص ما من قبل.",
+  "Which is NOT considered a utility?": "أيّها لا يُعَدّ من المرافق العامة؟",
+  "If you have any problem with your apartment, please contact the ....": "إذا واجهتك أيّ مشكلة في شقّتك، فتواصل من فضلك مع ... .",
+  "We are unable to ... anyone who does not have a residency visa.": "لا نستطيع ... أيّ شخص ليست لديه تأشيرة إقامة.",
+  "The woman noticed something was wrong when the man failed to keep up with his ... and smelled.": "لاحظت المرأة أن هناك خطبًا ما عندما أهمل الرجل ... وصارت رائحته كريهة.",
+  "The ... company came to the house to check the electric meter.": "جاءت شركة ... إلى البيت لتفحص عدّاد الكهرباء.",
+  "Please speak with the ... department about looking up someone's records.": "من فضلك تحدّث مع قسم ... بشأن البحث في سجلّات شخص ما.",
+  "Students feel uncomfortable when they fail to ... to their classmates' styles.": "يشعر الطلاب بعدم الارتياح عندما يفشلون في ... بأساليب زملائهم.",
+  "You must ... the office with your own furniture.": "يجب أن ... المكتب بأثاثك الخاص.",
+  "The agreement states how long the ... is and when you must move out.": "ينصّ الاتفاق على مدّة ... وعلى موعد مغادرتك.",
+  "The student asked for a ... for the project.": "طلب الطالب ... للمشروع.",
+  "Taking out a ... requires the person to have good credit.": "يتطلّب أخذ ... أن يكون لدى الشخص سجلّ ائتماني جيد.",
+  "Since I can't afford the house, ....": "بما أنني لا أستطيع تحمّل ثمن البيت، ... .",
+  "I'm planning on applying for a mortgage": "أخطّط لتقديم طلب قرض عقاري",
+  "I don't know how I will furnish the place": "لا أعرف كيف سأؤثّث المكان",
+  "Since sales have been slumping since March, ....": "بما أن المبيعات في هبوط منذ آذار، ... .",
+  "the company went bankrupt earlier this year": "أفلست الشركة في وقت سابق من هذا العام",
+  "we need our products to be more trendy": "نحتاج إلى أن تكون منتجاتنا أكثر مواكبة للموضة",
+  "When we knocked on the door, ....": "عندما طرقنا الباب، ... .",
+  "the lease will be sent through the mail": "سيُرسَل عقد الإيجار بالبريد",
+  "the tenant opened and asked what we needed": "فتح المستأجر وسألنا ماذا نريد",
+  "The park is set to open this week, ....": "من المقرّر أن تُفتتح الحديقة هذا الأسبوع، ... .",
+  "whereby everyone is free to use it": "بحيث يستطيع الجميع استخدامها بحرّية",
+  "though the landlord said he wasn't free until the evening": "مع أن المالك قال إنه ليس متفرّغًا حتى المساء",
+  "The number of diseases has decreased drastically ....": "انخفض عدد الأمراض بشكل كبير ... .",
+  "thanks to recent improvements in hygiene": "بفضل التحسينات الأخيرة في النظافة الصحية",
+  "in an attempt to mend the relationship between the two countries": "في محاولة لإصلاح العلاقة بين البلدين",
+  "I will be taking a science course this semester, ....": "سأدرس مادة علوم هذا الفصل، ... .",
+  "as this is a mandatory class": "لأنها مادة إلزامية",
+  "as the professor wasn't very forthcoming": "لأن الأستاذ لم يكن متعاونًا كثيرًا",
+  "The student began studying harder ....": "بدأ الطالب يدرس بجدّ أكبر ... .",
+  "after being employed at the convenience store": "بعد أن توظّف في متجر صغير",
+  "when they threatened to expel him": "عندما هدّدوا بفصله",
+  "Please call a piping specialist, ....": "من فضلك اتّصل بمختصّ في الأنابيب، ... .",
+  "as we will need all new plumbing for the store": "لأننا سنحتاج إلى شبكة أنابيب جديدة بالكامل للمتجر",
+  "as we are struggling to pay the utilities": "لأننا نعاني في دفع فواتير الخدمات",
+  "Since the student has no time to complete the assignment, ....": "بما أن الطالب لا يملك وقتًا لإكمال الواجب، ... .",
+  "he asked for an extension": "طلب تمديد المهلة",
+  "he reported the incident to personnel": "أبلغ قسم شؤون الموظّفين بالحادثة",
+  "The manager asked for the product to be redone ....": "طلب المدير إعادة صنع المنتج ... .",
+  "as it didn't conform to the company's standards": "لأنه لم يلتزم بمعايير الشركة",
+  "since the man did it in a more hygienic manner": "لأن الرجل صنعه بطريقة أنظف"
+ }
+}

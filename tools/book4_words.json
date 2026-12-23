@@ -3735,5 +3735,226 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "17": [
+  {
+   "word": "bankrupt",
+   "part_of_speech": "adjective",
+   "definition": "If someone is bankrupt, then they are unable to pay their debts.",
+   "example": "The store had few customers and soon went bankrupt.",
+   "emoji": "📉",
+   "arabic": "مُفلِس",
+   "derivatives": [
+    "bankruptcy (n)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "conform",
+   "part_of_speech": "verb",
+   "definition": "To conform to rules or laws is to obey them.",
+   "example": "The new student had to conform to the school's dress code.",
+   "emoji": "👔",
+   "arabic": "يلتزم / يمتثل",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "employ",
+   "part_of_speech": "verb",
+   "definition": "To employ someone means to give work to them.",
+   "example": "The bookstore employed two full-time clerks.",
+   "emoji": "👷",
+   "arabic": "يوظّف",
+   "derivatives": [
+    "employee (n)",
+    "employer (n)"
+   ],
+   "position": 3
+  },
+  {
+   "word": "expel",
+   "part_of_speech": "verb",
+   "definition": "To expel someone means to force them to leave a place.",
+   "example": "Since he would not follow the rules, the principal had to expel the student.",
+   "emoji": "🚪",
+   "arabic": "يطرد / يفصل",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "extension",
+   "part_of_speech": "noun",
+   "definition": "An extension is a part added to something to give it more time or space.",
+   "example": "My parents decided to add an extension to our house for the new baby.",
+   "emoji": "🏠",
+   "arabic": "تمديد / توسعة",
+   "derivatives": [
+    "extend (v)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "forthcoming",
+   "part_of_speech": "adjective",
+   "definition": "If something is forthcoming, then it is about to happen in the future.",
+   "example": "Some economists predicted that the forthcoming world economy would be severe.",
+   "emoji": "📅",
+   "arabic": "قادم / مقبل",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "furnish",
+   "part_of_speech": "verb",
+   "definition": "To furnish means to put furniture in a house or room.",
+   "example": "Most homes are furnished with tables, chairs, and beds.",
+   "emoji": "🛋️",
+   "arabic": "يؤثّث",
+   "derivatives": [
+    "furniture (n)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "hygiene",
+   "part_of_speech": "noun",
+   "definition": "Hygiene is the conditions or methods needed for health and cleanliness.",
+   "example": "People who brush their teeth at least twice a day are practicing good hygiene.",
+   "emoji": "🪥",
+   "arabic": "النظافة الصحية",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "hygienic",
+   "part_of_speech": "adjective",
+   "definition": "If something is hygienic, then it is clean and unlikely to cause disease.",
+   "example": "My sister works very hard to keep her entire home as hygienic as possible.",
+   "emoji": "🧼",
+   "arabic": "صحّي / نظيف",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "landlord",
+   "part_of_speech": "noun",
+   "definition": "A landlord is a man who rents property to a person.",
+   "example": "The landlord collected everyone's rent money on the first day of every month.",
+   "emoji": "🔑",
+   "arabic": "المالك / المؤجِّر",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "lease",
+   "part_of_speech": "verb",
+   "definition": "To lease means to rent property, usually an apartment or land.",
+   "example": "When the family first leased the apartment, the rent was very low.",
+   "emoji": "📄",
+   "arabic": "يستأجر / يؤجّر",
+   "derivatives": [
+    "lease (n)"
+   ],
+   "position": 11
+  },
+  {
+   "word": "mandatory",
+   "part_of_speech": "adjective",
+   "definition": "If something is mandatory, then it is required by law.",
+   "example": "It's mandatory that everyone be at least 16 to drive a car in the US.",
+   "emoji": "⚠️",
+   "arabic": "إلزامي",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "mend",
+   "part_of_speech": "verb",
+   "definition": "To mend something means to fix it when it is broken or damaged.",
+   "example": "Mother mended the rip in my pants with a piece of cloth.",
+   "emoji": "🧵",
+   "arabic": "يُصلح / يرقّع",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "mortgage",
+   "part_of_speech": "noun",
+   "definition": "A mortgage is a loan for property, especially a home or a business.",
+   "example": "When they bought their new home, the married couple had to sign a mortgage.",
+   "emoji": "🏦",
+   "arabic": "قرض عقاري / رهن",
+   "derivatives": [],
+   "position": 14
+  },
+  {
+   "word": "personnel",
+   "part_of_speech": "noun",
+   "definition": "Personnel are employees in a business.",
+   "example": "When business increased, we had to hire more personnel.",
+   "emoji": "🧑‍💼",
+   "arabic": "الموظّفون / الكادر",
+   "derivatives": [],
+   "position": 15
+  },
+  {
+   "word": "plumbing",
+   "part_of_speech": "noun",
+   "definition": "Plumbing is the system of pipes used in a home to supply water.",
+   "example": "When the plumbing stopped working, no one was allowed to use the toilets.",
+   "emoji": "🔧",
+   "arabic": "السباكة / شبكة الأنابيب",
+   "derivatives": [
+    "plumber (n)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "quote",
+   "part_of_speech": "noun",
+   "definition": "A quote is what someone has said, including saying how much a piece of work will cost.",
+   "example": "His writing was full of quotes from Shakespeare.",
+   "emoji": "💬",
+   "arabic": "اقتباس / عرض سعر",
+   "derivatives": [
+    "quote (v)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "tenant",
+   "part_of_speech": "noun",
+   "definition": "A tenant is a person who rents property from a landlord.",
+   "example": "The new tenants moved into the house across the street.",
+   "emoji": "🧳",
+   "arabic": "مستأجِر",
+   "derivatives": [
+    "tenants (pl)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "utility",
+   "part_of_speech": "noun",
+   "definition": "A utility is a business that supplies services such as water or electricity.",
+   "example": "If you don't pay the utilities, you may have your electricity turned off.",
+   "emoji": "💡",
+   "arabic": "مرفق عام (ماء/كهرباء)",
+   "derivatives": [
+    "utilities (pl)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "whereby",
+   "part_of_speech": "adverb",
+   "definition": "Whereby means by which or through which.",
+   "example": "The mayor had a new bridge built whereby the citizens could cross the river.",
+   "emoji": "🌉",
+   "arabic": "الذي بواسطته / بحيث",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

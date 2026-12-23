@@ -1550,5 +1550,102 @@
     "ans": 1
    }
   ]
+ },
+ "17": {
+  "unit": 17,
+  "title": "The Resourceful Landlord",
+  "story_html": "<p>A kind <span class=\"vocab\">landlord</span> was afraid that he would lose his apartment building. He needed to make some <span class=\"vocab\">mandatory</span> repairs to the old building or his <span class=\"vocab\">tenants</span> would have to leave by the end of the month. Without tenants to <span class=\"vocab\">lease</span> the rooms, the landlord would be unable to pay his <span class=\"vocab\">mortgage</span>. He'd be <span class=\"vocab\">bankrupt</span>, and the bank would take his building. He got <span class=\"vocab\">quotes</span> for the repairs, but he didn't have the money <span class=\"vocab\">whereby</span> he could <span class=\"vocab\">employ</span> the <span class=\"vocab\">personnel</span> needed to make them. It would seem like he did not want to <span class=\"vocab\">conform</span> to the city's codes before the <span class=\"vocab\">forthcoming</span> inspection. He had requested an <span class=\"vocab\">extension</span>, but it was denied by the city.</p><p>He held a meeting with his tenants and explained the unfortunate situation. \"If the building does not meet the appropriate standards for safety and <span class=\"vocab\">hygiene</span>,\" he said, \"the city will <span class=\"vocab\">expel</span> everyone.\"</p><p>The tenants were all sad for the kind old man.</p><p>\"Maybe we can help,\" said the hairdresser who lived on the first floor. The other tenants agreed.</p><p>One tenant had worked for the city's <span class=\"vocab\">utilities</span>. He knew a lot about <span class=\"vocab\">plumbing</span>, so that's how he helped. Another tenant was a carpenter; he <span class=\"vocab\">mended</span> the holes in the floor and walls. Others cleaned the building from top to bottom so that it was more <span class=\"vocab\">hygienic</span>. They even <span class=\"vocab\">furnished</span> some of the apartments with new beds, dressers, and chairs. When they were done, all of the people went into their apartments, and the landlord went home to rest.</p><p>When the deadline of the inspection arrived, the apartment building was hygienic and safe. The landlord couldn't believe it. His old building now looked like one of the nicest buildings in town. The building passed its inspection, and the landlord and the tenants had a big party.</p><p>\"Thank you all so much,\" the landlord said during the party. \"I could never have done it by myself. But by working together, we now all have a beautiful place to live.\"</p>",
+  "questions": [
+   {
+    "q": "True or false: If the tenants didn't pay the mortgage, the landlord could not pay his lease and would be bankrupt.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The landlord did not have money whereby he could employ personnel.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The city would expel everyone if the building did not pass the inspection for safety and hygiene.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The hairdresser mended the holes in the floors and walls.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: After everyone helped to fix it, the building looked like one of the nicest buildings in town.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Becoming a landlord",
+     "Selling a building",
+     "Finding new tenants",
+     "Working together"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "In addition to dressers, what did the tenants furnish some of the apartments with?",
+    "opts": [
+     "Tables and lamps",
+     "Beds and chairs",
+     "Carpets and curtains",
+     "Desks and sofas"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "If the landlord did not conform to the city's mandatory hygienic standards, what would happen to the tenants?",
+    "opts": [
+     "They would pay more rent",
+     "The city would expel them",
+     "They would get new furniture",
+     "The bank would hire them"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'mandatory' means:",
+    "opts": [
+     "required by law",
+     "very cheap",
+     "not important",
+     "beautiful"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'tenant' is:",
+    "opts": [
+     "a person who rents property from a landlord",
+     "a bank worker",
+     "a city inspector",
+     "a carpenter's tool"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

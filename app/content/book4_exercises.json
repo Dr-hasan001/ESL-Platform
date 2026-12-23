@@ -5507,5 +5507,360 @@
     ]
    }
   ]
+ },
+ "17": {
+  "unit": 17,
+  "sections": [
+   {
+    "title": "Circle the answer that best fits the question.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>Which of the following means the closest to \"mend\"?</b>",
+      "options": [
+       "Repair",
+       "Highlight",
+       "Exchange",
+       "Plant"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which of the following would NOT be considered part of an office's personnel?</b>",
+      "options": [
+       "Cleaning staff",
+       "Technicians",
+       "Executives",
+       "Referees"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>Plumbing involves work on the ___ in a house or building.</b>",
+      "options": [
+       "electrical wiring",
+       "plants and bushes",
+       "water pipes",
+       "interior design"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>A quote is what someone has already ___.</b>",
+      "options": [
+       "designed",
+       "said",
+       "built",
+       "discovered"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Which is NOT considered a utility?</b>",
+      "options": [
+       "Room service",
+       "Electrical service",
+       "Water service",
+       "Gas service"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "If you have any problem with your apartment, please contact the ___.",
+      "answers": [
+       "landlord"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "We are unable to ___ anyone who does not have a residency visa.",
+      "answers": [
+       "employ"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The woman noticed something was wrong when the man failed to keep up with his ___ and smelled.",
+      "answers": [
+       "hygiene"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The ___ company came to the house to check the electric meter.",
+      "answers": [
+       "utility"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Please speak with the ___ department about looking up someone's records.",
+      "answers": [
+       "personnel"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Students feel uncomfortable when they fail to ___ to their classmates' styles.",
+      "answers": [
+       "conform"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "You must ___ the office with your own furniture.",
+      "answers": [
+       "furnish"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The agreement states how long the ___ is and when you must move out.",
+      "answers": [
+       "lease"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The student asked for a(n) ___ for the project.",
+      "answers": [
+       "extension"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Taking out a(n) ___ requires the person to have good credit.",
+      "answers": [
+       "mortgage"
+      ],
+      "bank": [
+       "conform",
+       "utility",
+       "mortgage",
+       "lease",
+       "extension",
+       "employ",
+       "personnel",
+       "landlord",
+       "hygiene",
+       "furnish"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Choose the one that best fits the blank.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>Since I can't afford the house, ___.</b>",
+      "options": [
+       "I'm planning on applying for a mortgage",
+       "I don't know how I will furnish the place"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Since sales have been slumping since March, ___.</b>",
+      "options": [
+       "the company went bankrupt earlier this year",
+       "we need our products to be more trendy"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>When we knocked on the door, ___.</b>",
+      "options": [
+       "the lease will be sent through the mail",
+       "the tenant opened and asked what we needed"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>The park is set to open this week, ___.</b>",
+      "options": [
+       "whereby everyone is free to use it",
+       "though the landlord said he wasn't free until the evening"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>The number of diseases has decreased drastically ___.</b>",
+      "options": [
+       "thanks to recent improvements in hygiene",
+       "in an attempt to mend the relationship between the two countries"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>I will be taking a science course this semester, ___.</b>",
+      "options": [
+       "as this is a mandatory class",
+       "as the professor wasn't very forthcoming"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>The student began studying harder ___.</b>",
+      "options": [
+       "after being employed at the convenience store",
+       "when they threatened to expel him"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>Please call a piping specialist, ___.</b>",
+      "options": [
+       "as we will need all new plumbing for the store",
+       "as we are struggling to pay the utilities"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>Since the student has no time to complete the assignment, ___.</b>",
+      "options": [
+       "he asked for an extension",
+       "he reported the incident to personnel"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>The manager asked for the product to be redone ___.</b>",
+      "options": [
+       "as it didn't conform to the company's standards",
+       "since the man did it in a more hygienic manner"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
  }
 }
