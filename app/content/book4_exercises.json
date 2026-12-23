@@ -7857,5 +7857,315 @@
     ]
    }
   ]
+ },
+ "23": {
+  "unit": 23,
+  "sections": [
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>microbe</b>",
+      "options": [
+       "germ",
+       "type",
+       "liquid",
+       "difficulty"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>pursuit</b>",
+      "options": [
+       "living",
+       "sleeping",
+       "chasing",
+       "moving"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>artery</b>",
+      "options": [
+       "arthritis",
+       "area",
+       "medication",
+       "tube"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>pest</b>",
+      "options": [
+       "bug",
+       "food",
+       "toy",
+       "victim"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>induce</b>",
+      "options": [
+       "take out",
+       "cause",
+       "stop",
+       "chase"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>invalid</b>",
+      "options": [
+       "hurt",
+       "unproven",
+       "critical",
+       "untrue"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>rupture</b>",
+      "options": [
+       "burst",
+       "reach",
+       "sting",
+       "bother"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>ensure</b>",
+      "options": [
+       "plant",
+       "cook",
+       "make sure",
+       "hide away"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>stun</b>",
+      "options": [
+       "shock",
+       "injure",
+       "threaten",
+       "attack"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>susceptible</b>",
+      "options": [
+       "helpful",
+       "at risk",
+       "informative",
+       "suffering"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The old house was full of <u>small things that cause harm</u>. → ___",
+      "answers": [
+       "pests"
+      ],
+      "bank": [
+       "pests",
+       "magnify",
+       "savage",
+       "induce",
+       "arteries"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "My brother-in-law always tries to <u>enlarge</u> small problems so that they seem much greater than they really are. → ___",
+      "answers": [
+       "magnify"
+      ],
+      "bank": [
+       "pests",
+       "magnify",
+       "savage",
+       "induce",
+       "arteries"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Mr. Robinson owned a <u>violent</u> dog that terrified all the children in the neighborhood. → ___",
+      "answers": [
+       "savage"
+      ],
+      "bank": [
+       "pests",
+       "magnify",
+       "savage",
+       "induce",
+       "arteries"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "If you eat spicy food at night, it will <u>lead to</u> heartburn. → ___",
+      "answers": [
+       "induce"
+      ],
+      "bank": [
+       "pests",
+       "magnify",
+       "savage",
+       "induce",
+       "arteries"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "His <u>tubes that carry blood</u> are clogged. → ___",
+      "answers": [
+       "arteries"
+      ],
+      "bank": [
+       "pests",
+       "magnify",
+       "savage",
+       "induce",
+       "arteries"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is opposite in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>minor</b>",
+      "options": [
+       "major",
+       "small",
+       "tiny",
+       "slight"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>elusive</b>",
+      "options": [
+       "available",
+       "under",
+       "venomous",
+       "shy"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>paralysis</b>",
+      "options": [
+       "illness",
+       "mobility",
+       "problems",
+       "doctor"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>mainstream</b>",
+      "options": [
+       "uncommon",
+       "untested",
+       "scientific",
+       "wild"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>negligible</b>",
+      "options": [
+       "cared for",
+       "reasonable",
+       "important",
+       "unexpected"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>magnify</b>",
+      "options": [
+       "release",
+       "check",
+       "save",
+       "shrink"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>prevail</b>",
+      "options": [
+       "conquer",
+       "fail",
+       "take",
+       "feel"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>deterioration</b>",
+      "options": [
+       "improvement",
+       "back-up",
+       "function",
+       "loss"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>savage</b>",
+      "options": [
+       "hungry",
+       "cruel",
+       "gentle",
+       "unwilling"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>inseparable</b>",
+      "options": [
+       "protective",
+       "dividable",
+       "kind",
+       "resigned"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ]
  }
 }

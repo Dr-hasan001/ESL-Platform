@@ -2132,5 +2132,102 @@
     "ans": 0
    }
   ]
+ },
+ "23": {
+  "unit": 23,
+  "title": "Dangerous Bites",
+  "story_html": "<p>There are many animals with dangerous bites in the world, but which one is the worst? People assume snakes are the most dangerous. Some would say that the <span class=\"vocab\">elusive</span> short-tailed mamushi has the worst bite. The snake only goes into homes in <span class=\"vocab\">pursuit</span> of <span class=\"vocab\">pests</span> such as mice. Otherwise, it stays in the fields, where it's dangerous to people who search for food there. Usually, it is reluctant to attack humans, but if someone <span class=\"vocab\">stuns</span> it by accidentally stepping on it, it bites to protect itself. At first, the effects of the bite may seem <span class=\"vocab\">minor</span> and <span class=\"vocab\">negligible</span> because it doesn't cause a lot of bleeding. However, after a few moments, the venom <span class=\"vocab\">induces</span> <span class=\"vocab\">paralysis</span> in the area where the individual was bitten. Furthermore, the venom can also interfere with breathing. If the person doesn't go to the doctor, they are <span class=\"vocab\">susceptible</span> to kidney <span class=\"vocab\">deterioration</span>.</p><p>Others would argue that tigers have the worst bite. Mother tigers are <span class=\"vocab\">inseparable</span> from their babies and seem to be the gentlest creatures when they are around their young. However, if the babies are threatened, the mother tiger's <span class=\"vocab\">savage</span> nature <span class=\"vocab\">prevails</span> to <span class=\"vocab\">ensure</span> their safety. With strong jaws and the ability to move quickly, the tiger can kill someone with one bite. That's because it always tries to bite an important <span class=\"vocab\">artery</span> when it attacks. If the artery is <span class=\"vocab\">ruptured</span>, the victim will bleed to death.</p><p>In the <span class=\"vocab\">mainstream</span>, animal bites are seen as the most dangerous. But some scientists think this idea is <span class=\"vocab\">invalid</span>. In fact, the most dangerous bite might be the human bite. When scientists <span class=\"vocab\">magnified</span> the contents in human saliva, they found about three hundred different <span class=\"vocab\">microbes</span> in it. A human bite can be dangerous if the bacteria enters the body through a cut, which can make people very sick. Furthermore, most people don't realize how serious a human bite can be, so they don't go to the doctor right away. This gives the wound a chance to get infected and cause more problems.</p>",
+  "questions": [
+   {
+    "q": "True or false: The elusive mamushi attacks humans if it is bothered by pests in houses.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The consequences of a mamushi bite are negligible.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Mother tigers are inseparable from their babies.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: When tigers attack, they try to rupture an important artery.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Scientists think that the mainstream idea that human bites are the most dangerous is invalid.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Snake bites",
+     "Tiger parenting skills",
+     "Most fatal attacks",
+     "Infected wounds"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What are the effects of a mamushi bite?",
+    "opts": [
+     "A lot of bleeding and nothing else",
+     "Paralysis, breathing problems, and kidney damage",
+     "Only a small itch",
+     "Fever and a headache"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "When does a tiger's savage nature prevail?",
+    "opts": [
+     "When it is hungry",
+     "When its babies are threatened",
+     "When it is sleeping",
+     "When it sees a snake"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'elusive' means:",
+    "opts": [
+     "hard to find",
+     "very large",
+     "friendly",
+     "slow"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'microbes' are:",
+    "opts": [
+     "very small living things that often make people sick",
+     "snake teeth",
+     "kinds of tigers",
+     "doctors' tools"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

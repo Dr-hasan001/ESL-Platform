@@ -1,0 +1,612 @@
+{
+ "unit": 23,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 23, book pages 140-145",
+ "words": [
+  {
+   "word": "artery",
+   "part_of_speech": "noun",
+   "definition": "An artery is a tube that takes blood from the heart to the rest of the body.",
+   "example": "Eating healthily keeps your arteries clean so blood can flow with ease.",
+   "emoji": "❤️",
+   "arabic": "شريان",
+   "derivatives": [
+    "arteries (pl)"
+   ]
+  },
+  {
+   "word": "deterioration",
+   "part_of_speech": "noun",
+   "definition": "Deterioration is the act of becoming worse.",
+   "example": "The lack of care led to the deterioration of the house.",
+   "emoji": "🏚️",
+   "arabic": "تدهور",
+   "derivatives": [
+    "deteriorate (v)"
+   ]
+  },
+  {
+   "word": "elusive",
+   "part_of_speech": "adjective",
+   "definition": "If things or people are elusive, they are hard to find.",
+   "example": "The elusive fish only came out at night.",
+   "emoji": "🐟",
+   "arabic": "مراوغ / صعب الإيجاد",
+   "derivatives": []
+  },
+  {
+   "word": "ensure",
+   "part_of_speech": "verb",
+   "definition": "When you ensure something, you make sure it happens.",
+   "example": "Saving now will ensure we have enough money for our retirement.",
+   "emoji": "🔒",
+   "arabic": "يضمن",
+   "derivatives": []
+  },
+  {
+   "word": "induce",
+   "part_of_speech": "verb",
+   "definition": "To induce something means to make it happen.",
+   "example": "Running without good shoes may induce leg pain.",
+   "emoji": "🏃",
+   "arabic": "يسبّب / يُحدث",
+   "derivatives": [
+    "induces (v)"
+   ]
+  },
+  {
+   "word": "inseparable",
+   "part_of_speech": "adjective",
+   "definition": "If two things are inseparable, they can't be separated.",
+   "example": "Denise and Diana have been inseparable since they first met.",
+   "emoji": "👭",
+   "arabic": "لا ينفصلان",
+   "derivatives": []
+  },
+  {
+   "word": "invalid",
+   "part_of_speech": "adjective",
+   "definition": "If something is invalid, it is not correct.",
+   "example": "The way to winning debates is to avoid invalid arguments.",
+   "emoji": "⛔",
+   "arabic": "غير صحيح / باطل",
+   "derivatives": []
+  },
+  {
+   "word": "magnify",
+   "part_of_speech": "verb",
+   "definition": "To magnify something means to make it look bigger than it really is.",
+   "example": "Astronomers use telescopes to magnify faraway stars.",
+   "emoji": "🔭",
+   "arabic": "يكبّر",
+   "derivatives": [
+    "magnified (past)"
+   ]
+  },
+  {
+   "word": "mainstream",
+   "part_of_speech": "noun",
+   "definition": "The mainstream is what is considered normal and accepted by most people.",
+   "example": "Before punk rock music became part of the mainstream, only a few people liked it.",
+   "emoji": "🌊",
+   "arabic": "التيار السائد",
+   "derivatives": []
+  },
+  {
+   "word": "microbe",
+   "part_of_speech": "noun",
+   "definition": "A microbe is a very small living thing that often makes people sick.",
+   "example": "The first step in curing a disease is finding the microbe that causes it.",
+   "emoji": "🦠",
+   "arabic": "ميكروب / جرثومة",
+   "derivatives": [
+    "microbes (pl)"
+   ]
+  },
+  {
+   "word": "minor",
+   "part_of_speech": "adjective",
+   "definition": "A minor problem is a very small and unimportant problem.",
+   "example": "This is a minor problem.",
+   "emoji": "🤏",
+   "arabic": "بسيط / ثانوي",
+   "derivatives": []
+  },
+  {
+   "word": "negligible",
+   "part_of_speech": "adjective",
+   "definition": "If something is negligible, it is extremely small and not important.",
+   "example": "The amount she owed was negligible. It was less than ten cents.",
+   "emoji": "🪙",
+   "arabic": "ضئيل / لا يُذكر",
+   "derivatives": []
+  },
+  {
+   "word": "paralysis",
+   "part_of_speech": "noun",
+   "definition": "Paralysis is the loss of the ability to move all or part of your body.",
+   "example": "His paralysis meant that he had to use a wheelchair to get around.",
+   "emoji": "♿",
+   "arabic": "شلل",
+   "derivatives": []
+  },
+  {
+   "word": "pest",
+   "part_of_speech": "noun",
+   "definition": "A pest is an animal or insect that hurts plants or food.",
+   "example": "Many farmers put up scarecrows to keep pests off their corn.",
+   "emoji": "🐀",
+   "arabic": "آفة / حشرة ضارّة",
+   "derivatives": [
+    "pests (pl)"
+   ]
+  },
+  {
+   "word": "prevail",
+   "part_of_speech": "verb",
+   "definition": "To prevail means to be accepted or very common.",
+   "example": "Unfortunately, injustice still prevails in the country's court system.",
+   "emoji": "🏆",
+   "arabic": "يسود / ينتصر",
+   "derivatives": [
+    "prevails (v)"
+   ]
+  },
+  {
+   "word": "pursuit",
+   "part_of_speech": "noun",
+   "definition": "When you are in pursuit of something, you are chasing it.",
+   "example": "The pursuit of happiness is a basic human right.",
+   "emoji": "🏃‍♂️",
+   "arabic": "سعي / مطاردة",
+   "derivatives": [
+    "pursue (v)"
+   ]
+  },
+  {
+   "word": "rupture",
+   "part_of_speech": "verb",
+   "definition": "To rupture means to tear or burst open.",
+   "example": "Sarah put too much water into the balloon, and it ruptured.",
+   "emoji": "🎈",
+   "arabic": "يتمزّق / ينفجر",
+   "derivatives": [
+    "ruptured (past)"
+   ]
+  },
+  {
+   "word": "savage",
+   "part_of_speech": "adjective",
+   "definition": "If things or people are savage, they are very violent or cruel.",
+   "example": "Wild animals are very savage when defending their babies.",
+   "emoji": "🐅",
+   "arabic": "شرس / متوحّش",
+   "derivatives": []
+  },
+  {
+   "word": "stun",
+   "part_of_speech": "verb",
+   "definition": "To stun someone means to make them unable to speak due to surprise or shock.",
+   "example": "Tim fell off the swing and was too stunned to cry.",
+   "emoji": "😵",
+   "arabic": "يصعق / يُذهل",
+   "derivatives": [
+    "stunned (adj)"
+   ]
+  },
+  {
+   "word": "susceptible",
+   "part_of_speech": "adjective",
+   "definition": "If one is susceptible to something like a disease, they are easily harmed by it.",
+   "example": "Not eating enough vegetables makes you more susceptible to getting sick.",
+   "emoji": "🤧",
+   "arabic": "عُرضة / سريع التأثّر",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Dangerous Bites",
+  "paragraphs": [
+   "There are many animals with dangerous bites in the world, but which one is the worst? People assume snakes are the most dangerous. Some would say that the [elusive] short-tailed mamushi has the worst bite. The snake only goes into homes in [pursuit] of [pests] such as mice. Otherwise, it stays in the fields, where it's dangerous to people who search for food there. Usually, it is reluctant to attack humans, but if someone [stuns] it by accidentally stepping on it, it bites to protect itself. At first, the effects of the bite may seem [minor] and [negligible] because it doesn't cause a lot of bleeding. However, after a few moments, the venom [induces] [paralysis] in the area where the individual was bitten. Furthermore, the venom can also interfere with breathing. If the person doesn't go to the doctor, they are [susceptible] to kidney [deterioration].",
+   "Others would argue that tigers have the worst bite. Mother tigers are [inseparable] from their babies and seem to be the gentlest creatures when they are around their young. However, if the babies are threatened, the mother tiger's [savage] nature [prevails] to [ensure] their safety. With strong jaws and the ability to move quickly, the tiger can kill someone with one bite. That's because it always tries to bite an important [artery] when it attacks. If the artery is [ruptured], the victim will bleed to death.",
+   "In the [mainstream], animal bites are seen as the most dangerous. But some scientists think this idea is [invalid]. In fact, the most dangerous bite might be the human bite. When scientists [magnified] the contents in human saliva, they found about three hundred different [microbes] in it. A human bite can be dangerous if the bacteria enters the body through a cut, which can make people very sick. Furthermore, most people don't realize how serious a human bite can be, so they don't go to the doctor right away. This gives the wound a chance to get infected and cause more problems."
+  ],
+  "questions": [
+   {
+    "q": "True or false: The elusive mamushi attacks humans if it is bothered by pests in houses.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The consequences of a mamushi bite are negligible.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Mother tigers are inseparable from their babies.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: When tigers attack, they try to rupture an important artery.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Scientists think that the mainstream idea that human bites are the most dangerous is invalid.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "Snake bites",
+     "Tiger parenting skills",
+     "Most fatal attacks",
+     "Infected wounds"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What are the effects of a mamushi bite?",
+    "opts": [
+     "A lot of bleeding and nothing else",
+     "Paralysis, breathing problems, and kidney damage",
+     "Only a small itch",
+     "Fever and a headache"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "When does a tiger's savage nature prevail?",
+    "opts": [
+     "When it is hungry",
+     "When its babies are threatened",
+     "When it is sleeping",
+     "When it sees a snake"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'elusive' means:",
+    "opts": [
+     "hard to find",
+     "very large",
+     "friendly",
+     "slow"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, 'microbes' are:",
+    "opts": [
+     "very small living things that often make people sick",
+     "snake teeth",
+     "kinds of tigers",
+     "doctors' tools"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "microbe",
+     [
+      "germ",
+      "type",
+      "liquid",
+      "difficulty"
+     ],
+     0
+    ],
+    [
+     "pursuit",
+     [
+      "living",
+      "sleeping",
+      "chasing",
+      "moving"
+     ],
+     2
+    ],
+    [
+     "artery",
+     [
+      "arthritis",
+      "area",
+      "medication",
+      "tube"
+     ],
+     3
+    ],
+    [
+     "pest",
+     [
+      "bug",
+      "food",
+      "toy",
+      "victim"
+     ],
+     0
+    ],
+    [
+     "induce",
+     [
+      "take out",
+      "cause",
+      "stop",
+      "chase"
+     ],
+     1
+    ],
+    [
+     "invalid",
+     [
+      "hurt",
+      "unproven",
+      "critical",
+      "untrue"
+     ],
+     3
+    ],
+    [
+     "rupture",
+     [
+      "burst",
+      "reach",
+      "sting",
+      "bother"
+     ],
+     0
+    ],
+    [
+     "ensure",
+     [
+      "plant",
+      "cook",
+      "make sure",
+      "hide away"
+     ],
+     2
+    ],
+    [
+     "stun",
+     [
+      "shock",
+      "injure",
+      "threaten",
+      "attack"
+     ],
+     0
+    ],
+    [
+     "susceptible",
+     [
+      "helpful",
+      "at risk",
+      "informative",
+      "suffering"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "pests",
+    "magnify",
+    "savage",
+    "induce",
+    "arteries"
+   ],
+   "items": [
+    [
+     "The old house was full of <u>small things that cause harm</u>. → ___",
+     "pests"
+    ],
+    [
+     "My brother-in-law always tries to <u>enlarge</u> small problems so that they seem much greater than they really are. → ___",
+     "magnify"
+    ],
+    [
+     "Mr. Robinson owned a <u>violent</u> dog that terrified all the children in the neighborhood. → ___",
+     "savage"
+    ],
+    [
+     "If you eat spicy food at night, it will <u>lead to</u> heartburn. → ___",
+     "induce"
+    ],
+    [
+     "His <u>tubes that carry blood</u> are clogged. → ___",
+     "arteries"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is opposite in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "minor",
+     [
+      "major",
+      "small",
+      "tiny",
+      "slight"
+     ],
+     0
+    ],
+    [
+     "elusive",
+     [
+      "available",
+      "under",
+      "venomous",
+      "shy"
+     ],
+     0
+    ],
+    [
+     "paralysis",
+     [
+      "illness",
+      "mobility",
+      "problems",
+      "doctor"
+     ],
+     1
+    ],
+    [
+     "mainstream",
+     [
+      "uncommon",
+      "untested",
+      "scientific",
+      "wild"
+     ],
+     0
+    ],
+    [
+     "negligible",
+     [
+      "cared for",
+      "reasonable",
+      "important",
+      "unexpected"
+     ],
+     2
+    ],
+    [
+     "magnify",
+     [
+      "release",
+      "check",
+      "save",
+      "shrink"
+     ],
+     3
+    ],
+    [
+     "prevail",
+     [
+      "conquer",
+      "fail",
+      "take",
+      "feel"
+     ],
+     1
+    ],
+    [
+     "deterioration",
+     [
+      "improvement",
+      "back-up",
+      "function",
+      "loss"
+     ],
+     0
+    ],
+    [
+     "savage",
+     [
+      "hungry",
+      "cruel",
+      "gentle",
+      "unwilling"
+     ],
+     2
+    ],
+    [
+     "inseparable",
+     [
+      "protective",
+      "dividable",
+      "kind",
+      "resigned"
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "There are many animals with dangerous bites in the world, but which one is the worst?": "في العالم حيوانات كثيرة لها عضّات خطيرة، لكن أيّها الأسوأ؟",
+  "People assume snakes are the most dangerous.": "يفترض الناس أن الأفاعي هي الأخطر.",
+  "Some would say that the elusive short-tailed mamushi has the worst bite.": "قد يقول بعضهم إن أفعى «ماموشي» قصيرة الذيل، الصعب العثور عليها، لها أسوأ عضّة.",
+  "The snake only goes into homes in pursuit of pests such as mice.": "لا تدخل هذه الأفعى البيوت إلا لمطاردة الآفات مثل الفئران.",
+  "Otherwise, it stays in the fields, where it's dangerous to people who search for food there.": "وفي غير ذلك تبقى في الحقول، حيث تكون خطرة على من يبحثون هناك عن الطعام.",
+  "Usually, it is reluctant to attack humans, but if someone stuns it by accidentally stepping on it, it bites to protect itself.": "في العادة لا تميل إلى مهاجمة البشر، لكن إذا صعقها أحد بالدوس عليها دون قصد، فإنها تعضّ لتحمي نفسها.",
+  "At first, the effects of the bite may seem minor and negligible because it doesn't cause a lot of bleeding.": "في البداية قد تبدو آثار العضّة بسيطة ولا تُذكر لأنها لا تسبّب نزيفًا كثيرًا.",
+  "However, after a few moments, the venom induces paralysis in the area where the individual was bitten.": "لكن بعد لحظات، يسبّب السمّ شللًا في المنطقة التي عُضّ فيها الشخص.",
+  "Furthermore, the venom can also interfere with breathing.": "وفوق ذلك، قد يؤثّر السمّ أيضًا في التنفّس.",
+  "If the person doesn't go to the doctor, they are susceptible to kidney deterioration.": "وإذا لم يذهب الشخص إلى الطبيب، يصبح عُرضة لتدهور الكلى.",
+  "Others would argue that tigers have the worst bite.": "وقد يرى آخرون أن للنمور أسوأ عضّة.",
+  "Mother tigers are inseparable from their babies and seem to be the gentlest creatures when they are around their young.": "فأمّهات النمور لا تنفصل عن صغارها، وتبدو أرقّ المخلوقات وهي بين صغارها.",
+  "However, if the babies are threatened, the mother tiger's savage nature prevails to ensure their safety.": "لكن إذا تعرّض الصغار للخطر، تطغى طبيعة الأم الشرسة لتضمن سلامتهم.",
+  "With strong jaws and the ability to move quickly, the tiger can kill someone with one bite.": "وبفكّين قويّين وقدرة على الحركة السريعة، يستطيع النمر أن يقتل شخصًا بعضّة واحدة.",
+  "That's because it always tries to bite an important artery when it attacks.": "لأنه يحاول دائمًا أن يعضّ شريانًا مهمًا عندما يهاجم.",
+  "If the artery is ruptured, the victim will bleed to death.": "وإذا تمزّق الشريان، تنزف الضحية حتى الموت.",
+  "In the mainstream, animal bites are seen as the most dangerous.": "في الرأي السائد، تُعَدّ عضّات الحيوانات هي الأخطر.",
+  "But some scientists think this idea is invalid.": "لكن بعض العلماء يرون أن هذه الفكرة غير صحيحة.",
+  "In fact, the most dangerous bite might be the human bite.": "بل ربما تكون عضّة الإنسان هي الأخطر.",
+  "When scientists magnified the contents in human saliva, they found about three hundred different microbes in it.": "فعندما كبّر العلماء محتويات لعاب الإنسان، وجدوا فيه نحو ثلاثمئة نوع مختلف من الميكروبات.",
+  "A human bite can be dangerous if the bacteria enters the body through a cut, which can make people very sick.": "وقد تكون عضّة الإنسان خطرة إذا دخلت البكتيريا الجسم عبر جرح، مما قد يُمرض الناس كثيرًا.",
+  "Furthermore, most people don't realize how serious a human bite can be, so they don't go to the doctor right away.": "وفوق ذلك، لا يدرك معظم الناس مدى خطورة عضّة الإنسان، فلا يذهبون إلى الطبيب فورًا.",
+  "This gives the wound a chance to get infected and cause more problems.": "وهذا يعطي الجرح فرصة للالتهاب وإحداث مشكلات أكثر.",
+  "True or false: The elusive mamushi attacks humans if it is bothered by pests in houses.": "صح أم خطأ: تهاجم أفعى ماموشي البشر إذا أزعجتها الآفات في البيوت.",
+  "True or false: The consequences of a mamushi bite are negligible.": "صح أم خطأ: عواقب عضّة ماموشي لا تُذكر.",
+  "True or false: Mother tigers are inseparable from their babies.": "صح أم خطأ: أمّهات النمور لا تنفصل عن صغارها.",
+  "True or false: When tigers attack, they try to rupture an important artery.": "صح أم خطأ: عندما تهاجم النمور، تحاول أن تمزّق شريانًا مهمًا.",
+  "True or false: Scientists think that the mainstream idea that human bites are the most dangerous is invalid.": "صح أم خطأ: يرى العلماء أن الفكرة السائدة بأن عضّة الإنسان هي الأخطر غير صحيحة.",
+  "What are the effects of a mamushi bite?": "ما آثار عضّة أفعى ماموشي؟",
+  "When does a tiger's savage nature prevail?": "متى تطغى طبيعة النمر الشرسة؟",
+  "In the story, the word 'elusive' means:": "في القصة، كلمة «elusive» تعني:",
+  "In the story, 'microbes' are:": "في القصة، «microbes» هي:",
+  "microbe": "«microbe»",
+  "pursuit": "«pursuit»",
+  "artery": "«artery»",
+  "pest": "«pest»",
+  "induce": "«induce»",
+  "invalid": "«invalid»",
+  "rupture": "«rupture»",
+  "ensure": "«ensure»",
+  "stun": "«stun»",
+  "susceptible": "«susceptible»",
+  "minor": "«minor»",
+  "elusive": "«elusive»",
+  "paralysis": "«paralysis»",
+  "mainstream": "«mainstream»",
+  "negligible": "«negligible»",
+  "magnify": "«magnify»",
+  "prevail": "«prevail»",
+  "deterioration": "«deterioration»",
+  "savage": "«savage»",
+  "inseparable": "«inseparable»",
+  "The old house was full of small things that cause harm. → ...": "كان البيت القديم مليئًا بكائنات صغيرة تسبّب الضرر. ← ...",
+  "My brother-in-law always tries to enlarge small problems so that they seem much greater than they really are. → ...": "يحاول زوج أختي دائمًا أن يضخّم المشكلات الصغيرة لتبدو أكبر بكثير مما هي عليه. ← ...",
+  "Mr. Robinson owned a violent dog that terrified all the children in the neighborhood. → ...": "كان السيد روبنسون يملك كلبًا عنيفًا يُرعب كل أطفال الحيّ. ← ...",
+  "If you eat spicy food at night, it will lead to heartburn. → ...": "إذا أكلت طعامًا حارًّا في الليل، فسيؤدّي ذلك إلى حرقة المعدة. ← ...",
+  "His tubes that carry blood are clogged. → ...": "الأنابيب التي تحمل الدم في جسمه مسدودة. ← ..."
+ }
+}

@@ -5066,5 +5066,227 @@
    "derivatives": [],
    "position": 20
   }
+ ],
+ "23": [
+  {
+   "word": "artery",
+   "part_of_speech": "noun",
+   "definition": "An artery is a tube that takes blood from the heart to the rest of the body.",
+   "example": "Eating healthily keeps your arteries clean so blood can flow with ease.",
+   "emoji": "❤️",
+   "arabic": "شريان",
+   "derivatives": [
+    "arteries (pl)"
+   ],
+   "position": 1
+  },
+  {
+   "word": "deterioration",
+   "part_of_speech": "noun",
+   "definition": "Deterioration is the act of becoming worse.",
+   "example": "The lack of care led to the deterioration of the house.",
+   "emoji": "🏚️",
+   "arabic": "تدهور",
+   "derivatives": [
+    "deteriorate (v)"
+   ],
+   "position": 2
+  },
+  {
+   "word": "elusive",
+   "part_of_speech": "adjective",
+   "definition": "If things or people are elusive, they are hard to find.",
+   "example": "The elusive fish only came out at night.",
+   "emoji": "🐟",
+   "arabic": "مراوغ / صعب الإيجاد",
+   "derivatives": [],
+   "position": 3
+  },
+  {
+   "word": "ensure",
+   "part_of_speech": "verb",
+   "definition": "When you ensure something, you make sure it happens.",
+   "example": "Saving now will ensure we have enough money for our retirement.",
+   "emoji": "🔒",
+   "arabic": "يضمن",
+   "derivatives": [],
+   "position": 4
+  },
+  {
+   "word": "induce",
+   "part_of_speech": "verb",
+   "definition": "To induce something means to make it happen.",
+   "example": "Running without good shoes may induce leg pain.",
+   "emoji": "🏃",
+   "arabic": "يسبّب / يُحدث",
+   "derivatives": [
+    "induces (v)"
+   ],
+   "position": 5
+  },
+  {
+   "word": "inseparable",
+   "part_of_speech": "adjective",
+   "definition": "If two things are inseparable, they can't be separated.",
+   "example": "Denise and Diana have been inseparable since they first met.",
+   "emoji": "👭",
+   "arabic": "لا ينفصلان",
+   "derivatives": [],
+   "position": 6
+  },
+  {
+   "word": "invalid",
+   "part_of_speech": "adjective",
+   "definition": "If something is invalid, it is not correct.",
+   "example": "The way to winning debates is to avoid invalid arguments.",
+   "emoji": "⛔",
+   "arabic": "غير صحيح / باطل",
+   "derivatives": [],
+   "position": 7
+  },
+  {
+   "word": "magnify",
+   "part_of_speech": "verb",
+   "definition": "To magnify something means to make it look bigger than it really is.",
+   "example": "Astronomers use telescopes to magnify faraway stars.",
+   "emoji": "🔭",
+   "arabic": "يكبّر",
+   "derivatives": [
+    "magnified (past)"
+   ],
+   "position": 8
+  },
+  {
+   "word": "mainstream",
+   "part_of_speech": "noun",
+   "definition": "The mainstream is what is considered normal and accepted by most people.",
+   "example": "Before punk rock music became part of the mainstream, only a few people liked it.",
+   "emoji": "🌊",
+   "arabic": "التيار السائد",
+   "derivatives": [],
+   "position": 9
+  },
+  {
+   "word": "microbe",
+   "part_of_speech": "noun",
+   "definition": "A microbe is a very small living thing that often makes people sick.",
+   "example": "The first step in curing a disease is finding the microbe that causes it.",
+   "emoji": "🦠",
+   "arabic": "ميكروب / جرثومة",
+   "derivatives": [
+    "microbes (pl)"
+   ],
+   "position": 10
+  },
+  {
+   "word": "minor",
+   "part_of_speech": "adjective",
+   "definition": "A minor problem is a very small and unimportant problem.",
+   "example": "This is a minor problem.",
+   "emoji": "🤏",
+   "arabic": "بسيط / ثانوي",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "negligible",
+   "part_of_speech": "adjective",
+   "definition": "If something is negligible, it is extremely small and not important.",
+   "example": "The amount she owed was negligible. It was less than ten cents.",
+   "emoji": "🪙",
+   "arabic": "ضئيل / لا يُذكر",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "paralysis",
+   "part_of_speech": "noun",
+   "definition": "Paralysis is the loss of the ability to move all or part of your body.",
+   "example": "His paralysis meant that he had to use a wheelchair to get around.",
+   "emoji": "♿",
+   "arabic": "شلل",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "pest",
+   "part_of_speech": "noun",
+   "definition": "A pest is an animal or insect that hurts plants or food.",
+   "example": "Many farmers put up scarecrows to keep pests off their corn.",
+   "emoji": "🐀",
+   "arabic": "آفة / حشرة ضارّة",
+   "derivatives": [
+    "pests (pl)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "prevail",
+   "part_of_speech": "verb",
+   "definition": "To prevail means to be accepted or very common.",
+   "example": "Unfortunately, injustice still prevails in the country's court system.",
+   "emoji": "🏆",
+   "arabic": "يسود / ينتصر",
+   "derivatives": [
+    "prevails (v)"
+   ],
+   "position": 15
+  },
+  {
+   "word": "pursuit",
+   "part_of_speech": "noun",
+   "definition": "When you are in pursuit of something, you are chasing it.",
+   "example": "The pursuit of happiness is a basic human right.",
+   "emoji": "🏃‍♂️",
+   "arabic": "سعي / مطاردة",
+   "derivatives": [
+    "pursue (v)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "rupture",
+   "part_of_speech": "verb",
+   "definition": "To rupture means to tear or burst open.",
+   "example": "Sarah put too much water into the balloon, and it ruptured.",
+   "emoji": "🎈",
+   "arabic": "يتمزّق / ينفجر",
+   "derivatives": [
+    "ruptured (past)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "savage",
+   "part_of_speech": "adjective",
+   "definition": "If things or people are savage, they are very violent or cruel.",
+   "example": "Wild animals are very savage when defending their babies.",
+   "emoji": "🐅",
+   "arabic": "شرس / متوحّش",
+   "derivatives": [],
+   "position": 18
+  },
+  {
+   "word": "stun",
+   "part_of_speech": "verb",
+   "definition": "To stun someone means to make them unable to speak due to surprise or shock.",
+   "example": "Tim fell off the swing and was too stunned to cry.",
+   "emoji": "😵",
+   "arabic": "يصعق / يُذهل",
+   "derivatives": [
+    "stunned (adj)"
+   ],
+   "position": 19
+  },
+  {
+   "word": "susceptible",
+   "part_of_speech": "adjective",
+   "definition": "If one is susceptible to something like a disease, they are easily harmed by it.",
+   "example": "Not eating enough vegetables makes you more susceptible to getting sick.",
+   "emoji": "🤧",
+   "arabic": "عُرضة / سريع التأثّر",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }
