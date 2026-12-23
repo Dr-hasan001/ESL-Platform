@@ -5960,5 +5960,223 @@
    ],
    "position": 20
   }
+ ],
+ "27": [
+  {
+   "word": "airway",
+   "part_of_speech": "noun",
+   "definition": "An airway is the passage by which air reaches a person's lungs.",
+   "example": "Since he was sick, mucus would occasionally get stuck in his airway.",
+   "emoji": "🫁",
+   "arabic": "مجرى الهواء",
+   "derivatives": [],
+   "position": 1
+  },
+  {
+   "word": "Almighty",
+   "part_of_speech": "noun",
+   "definition": "The Almighty is a name for a god in a religion.",
+   "example": "Before eating, they thanked the Almighty for their food.",
+   "emoji": "🤲",
+   "arabic": "القدير (الله)",
+   "derivatives": [],
+   "position": 2
+  },
+  {
+   "word": "advent",
+   "part_of_speech": "noun",
+   "definition": "An advent is the arrival or beginning of an important person, thing, or event.",
+   "example": "During the advent of radio, very few programs actually played music.",
+   "emoji": "📻",
+   "arabic": "ظهور / قدوم",
+   "derivatives": [],
+   "position": 3
+  },
+  {
+   "word": "cycle",
+   "part_of_speech": "noun",
+   "definition": "A cycle is a series of events that go in a circle from the end back to the beginning again.",
+   "example": "They were caught in a cycle of poverty, lack of education, and unemployment.",
+   "emoji": "🔁",
+   "arabic": "دورة / حلقة",
+   "derivatives": [
+    "cycles (pl)"
+   ],
+   "position": 4
+  },
+  {
+   "word": "definitive",
+   "part_of_speech": "adjective",
+   "definition": "If something is definitive, then it is the most official.",
+   "example": "This library has the definitive collection of books on ancient Egypt.",
+   "emoji": "📚",
+   "arabic": "نهائي / الأكثر اعتمادًا",
+   "derivatives": [],
+   "position": 5
+  },
+  {
+   "word": "equate",
+   "part_of_speech": "verb",
+   "definition": "To equate one thing with another is to compare them and consider them very similar.",
+   "example": "She equated the man's messy appearance with a lack of responsibility.",
+   "emoji": "🟰",
+   "arabic": "يساوي بين / يربط",
+   "derivatives": [
+    "equated (past)"
+   ],
+   "position": 6
+  },
+  {
+   "word": "found",
+   "part_of_speech": "verb",
+   "definition": "To found something on an idea or principle is to base it on that idea.",
+   "example": "This is founded on the belief that all people are created equal.",
+   "emoji": "🏛️",
+   "arabic": "يؤسّس / يبني على",
+   "derivatives": [
+    "founded (past)"
+   ],
+   "position": 7
+  },
+  {
+   "word": "ideology",
+   "part_of_speech": "noun",
+   "definition": "An ideology is a system of belief.",
+   "example": "Within the teachers' ideology, there was a belief in the value of parent participation.",
+   "emoji": "💭",
+   "arabic": "أيديولوجيا / منظومة أفكار",
+   "derivatives": [],
+   "position": 8
+  },
+  {
+   "word": "inhale",
+   "part_of_speech": "verb",
+   "definition": "To inhale means to take air or a smell into the lungs.",
+   "example": "The camper inhaled the cool and fresh mountain air and felt relaxed.",
+   "emoji": "🌬️",
+   "arabic": "يستنشق",
+   "derivatives": [
+    "inhaling (v)"
+   ],
+   "position": 9
+  },
+  {
+   "word": "invoke",
+   "part_of_speech": "verb",
+   "definition": "To invoke something is to mention it to support an argument or ask for help.",
+   "example": "Before going into battle, the soldier invoked the name of his god for protection.",
+   "emoji": "🙏",
+   "arabic": "يستنجد / يدعو",
+   "derivatives": [],
+   "position": 10
+  },
+  {
+   "word": "lunar",
+   "part_of_speech": "adjective",
+   "definition": "If something is lunar, then it is related to the moon.",
+   "example": "During a lunar eclipse, Earth's shadow darkens the moon's surface.",
+   "emoji": "🌙",
+   "arabic": "قمري",
+   "derivatives": [],
+   "position": 11
+  },
+  {
+   "word": "novelty",
+   "part_of_speech": "noun",
+   "definition": "A novelty is something that is new, original, or strange.",
+   "example": "Ice cream was a novelty for him since he rarely had any.",
+   "emoji": "🍦",
+   "arabic": "شيء جديد / جِدّة",
+   "derivatives": [],
+   "position": 12
+  },
+  {
+   "word": "outmoded",
+   "part_of_speech": "adjective",
+   "definition": "If something is outmoded, then it is no longer in fashion or use.",
+   "example": "Black and white television sets are outmoded.",
+   "emoji": "📺",
+   "arabic": "قديم / عفا عليه الزمن",
+   "derivatives": [],
+   "position": 13
+  },
+  {
+   "word": "personalize",
+   "part_of_speech": "verb",
+   "definition": "To personalize something means to design it to meet a person's unique needs.",
+   "example": "He personalized the woman's exercises to give her a better workout.",
+   "emoji": "🎯",
+   "arabic": "يُخصّص (حسب الشخص)",
+   "derivatives": [
+    "personalized (adj)"
+   ],
+   "position": 14
+  },
+  {
+   "word": "psychiatric",
+   "part_of_speech": "adjective",
+   "definition": "If something is psychiatric, then it is related to mental illness or its treatment.",
+   "example": "The doctor said the patient might have a psychiatric problem.",
+   "emoji": "🧠",
+   "arabic": "نفسي (طب نفسي)",
+   "derivatives": [],
+   "position": 15
+  },
+  {
+   "word": "psychiatry",
+   "part_of_speech": "noun",
+   "definition": "Psychiatry is the study and treatment of mental illness.",
+   "example": "Studying psychiatry has taught me a lot about mental illness.",
+   "emoji": "🩺",
+   "arabic": "الطب النفسي",
+   "derivatives": [
+    "psychiatrist (n)"
+   ],
+   "position": 16
+  },
+  {
+   "word": "reflex",
+   "part_of_speech": "noun",
+   "definition": "A reflex is an unconscious action in which a body part responds to an event.",
+   "example": "There was a reflex when the doctor hit his knee with a rubber hammer.",
+   "emoji": "🦵",
+   "arabic": "ردّ فعل لا إرادي",
+   "derivatives": [
+    "reflexes (pl)"
+   ],
+   "position": 17
+  },
+  {
+   "word": "seizure",
+   "part_of_speech": "noun",
+   "definition": "A seizure is a sudden condition in which the body loses control and shakes.",
+   "example": "Bright flashing lights can cause seizures in children.",
+   "emoji": "⚡",
+   "arabic": "نوبة تشنّج",
+   "derivatives": [
+    "seizures (pl)"
+   ],
+   "position": 18
+  },
+  {
+   "word": "session",
+   "part_of_speech": "noun",
+   "definition": "A session is a meeting at a regular time in order to discuss and solve an issue.",
+   "example": "Every three months, the managers met in a session to discuss regional sales.",
+   "emoji": "🗓️",
+   "arabic": "جلسة",
+   "derivatives": [],
+   "position": 19
+  },
+  {
+   "word": "utensil",
+   "part_of_speech": "noun",
+   "definition": "A utensil is a common tool or container.",
+   "example": "It seemed that a fork was the wrong utensil for trying to eat the soup.",
+   "emoji": "🥄",
+   "arabic": "أداة / إناء",
+   "derivatives": [],
+   "position": 20
+  }
  ]
 }

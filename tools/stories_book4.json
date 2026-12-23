@@ -2520,5 +2520,102 @@
     "ans": 0
    }
   ]
+ },
+ "27": {
+  "unit": 27,
+  "title": "Seizures Then and Now",
+  "story_html": "<p>If a person who lived 200 years ago was treated for a <span class=\"vocab\">seizure</span> today, they would be surprised by the treatment's <span class=\"vocab\">novelty</span>. That's because doctors in the 1800s were influenced more by very old medical beliefs than by science.</p><p>Rather than thinking the brain caused seizures, people in the 1800s still thought they were the result of strange forces. This belief was <span class=\"vocab\">founded</span> on an <span class=\"vocab\">ideology</span> that <span class=\"vocab\">equated</span> seizures with the work of evil spirits. Others felt that the seizures had a cosmic or <span class=\"vocab\">lunar</span> cause. They believed that the <span class=\"vocab\">cycles</span> of the moon and planets could make someone have a seizure.</p><p>During a <span class=\"vocab\">session</span> to treat a patient who had seizures, doctors would force the patient to <span class=\"vocab\">invoke</span> the grace of the <span class=\"vocab\">Almighty</span>. They thought if the patient did this, then the patient would rid themselves of the evil spirits causing the seizures.</p><p>The <span class=\"vocab\">advent</span> of modern <span class=\"vocab\">psychiatry</span> occurred during the 1800s. At that time, people who suffered from seizures were placed in <span class=\"vocab\">psychiatric</span> hospitals. They were treated like they were insane. However, none of the <span class=\"vocab\">outmoded</span> treatments worked.</p><p>It wasn't until the late 1850s that the causes of seizures were understood. We know today that these causes involve the brain. Misfired signals from the brain cause a jerking <span class=\"vocab\">reflex</span> in the body. These usually occur when someone is very tired.</p><p>Once the causes of seizures were known, <span class=\"vocab\">definitive</span> treatments were developed. Today, treatments range from taking pills to having surgery. Treatment is <span class=\"vocab\">personalized</span> according to the type of seizure the patient has.</p><p>Even today, some people are unsure about seizures. Their most common mistake is thinking that a person having a seizure will swallow their tongue. They often shove some <span class=\"vocab\">utensil</span> in the person's mouth. However, this doesn't help. The utensil often blocks the <span class=\"vocab\">airway</span> and prevents the person from <span class=\"vocab\">inhaling</span>. Yet, most of the public no longer fear people who have seizures. Instead, they can now help and comfort a person if they have a seizure.</p>",
+  "questions": [
+   {
+    "q": "True or false: Doctors who treated patients for seizures in the 1800s were influenced by old medical beliefs.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Doctors still used outmoded treatments even after definitive treatments were developed.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The cause of seizures used to be equated to the work of the Almighty.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Today, care for people with seizures is better because treatment sessions are more personalized.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The cause of seizures involves misfired signals in the brain that cause a jerking reflex in the body.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "History of seizure treatment",
+     "Alternative seizure treatment methods",
+     "Funding seizure research",
+     "Psychiatric treatments"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Why would someone from the past be surprised by the novelty of today's seizure treatments?",
+    "opts": [
+     "Because doctors then were influenced more by old beliefs than by science",
+     "Because seizures did not exist then",
+     "Because pills were cheaper then",
+     "Because there were no hospitals then"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "During the advent of modern psychiatry, how were people treated in psychiatric hospitals?",
+    "opts": [
+     "Like heroes",
+     "Like they were insane",
+     "Like guests in a hotel",
+     "Like doctors"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'outmoded' means:",
+    "opts": [
+     "no longer in fashion or use",
+     "brand new",
+     "very expensive",
+     "popular"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'utensil' is:",
+    "opts": [
+     "a common tool or container",
+     "a kind of pill",
+     "a hospital",
+     "a doctor"
+    ],
+    "ans": 0
+   }
+  ]
  }
 }

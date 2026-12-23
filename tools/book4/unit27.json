@@ -1,0 +1,627 @@
+{
+ "unit": 27,
+ "source": "4000 Essential English Words 4 (2nd ed.), Unit 27, book pages 164-169",
+ "words": [
+  {
+   "word": "airway",
+   "part_of_speech": "noun",
+   "definition": "An airway is the passage by which air reaches a person's lungs.",
+   "example": "Since he was sick, mucus would occasionally get stuck in his airway.",
+   "emoji": "🫁",
+   "arabic": "مجرى الهواء",
+   "derivatives": []
+  },
+  {
+   "word": "Almighty",
+   "part_of_speech": "noun",
+   "definition": "The Almighty is a name for a god in a religion.",
+   "example": "Before eating, they thanked the Almighty for their food.",
+   "emoji": "🤲",
+   "arabic": "القدير (الله)",
+   "derivatives": []
+  },
+  {
+   "word": "advent",
+   "part_of_speech": "noun",
+   "definition": "An advent is the arrival or beginning of an important person, thing, or event.",
+   "example": "During the advent of radio, very few programs actually played music.",
+   "emoji": "📻",
+   "arabic": "ظهور / قدوم",
+   "derivatives": []
+  },
+  {
+   "word": "cycle",
+   "part_of_speech": "noun",
+   "definition": "A cycle is a series of events that go in a circle from the end back to the beginning again.",
+   "example": "They were caught in a cycle of poverty, lack of education, and unemployment.",
+   "emoji": "🔁",
+   "arabic": "دورة / حلقة",
+   "derivatives": [
+    "cycles (pl)"
+   ]
+  },
+  {
+   "word": "definitive",
+   "part_of_speech": "adjective",
+   "definition": "If something is definitive, then it is the most official.",
+   "example": "This library has the definitive collection of books on ancient Egypt.",
+   "emoji": "📚",
+   "arabic": "نهائي / الأكثر اعتمادًا",
+   "derivatives": []
+  },
+  {
+   "word": "equate",
+   "part_of_speech": "verb",
+   "definition": "To equate one thing with another is to compare them and consider them very similar.",
+   "example": "She equated the man's messy appearance with a lack of responsibility.",
+   "emoji": "🟰",
+   "arabic": "يساوي بين / يربط",
+   "derivatives": [
+    "equated (past)"
+   ]
+  },
+  {
+   "word": "found",
+   "part_of_speech": "verb",
+   "definition": "To found something on an idea or principle is to base it on that idea.",
+   "example": "This is founded on the belief that all people are created equal.",
+   "emoji": "🏛️",
+   "arabic": "يؤسّس / يبني على",
+   "derivatives": [
+    "founded (past)"
+   ]
+  },
+  {
+   "word": "ideology",
+   "part_of_speech": "noun",
+   "definition": "An ideology is a system of belief.",
+   "example": "Within the teachers' ideology, there was a belief in the value of parent participation.",
+   "emoji": "💭",
+   "arabic": "أيديولوجيا / منظومة أفكار",
+   "derivatives": []
+  },
+  {
+   "word": "inhale",
+   "part_of_speech": "verb",
+   "definition": "To inhale means to take air or a smell into the lungs.",
+   "example": "The camper inhaled the cool and fresh mountain air and felt relaxed.",
+   "emoji": "🌬️",
+   "arabic": "يستنشق",
+   "derivatives": [
+    "inhaling (v)"
+   ]
+  },
+  {
+   "word": "invoke",
+   "part_of_speech": "verb",
+   "definition": "To invoke something is to mention it to support an argument or ask for help.",
+   "example": "Before going into battle, the soldier invoked the name of his god for protection.",
+   "emoji": "🙏",
+   "arabic": "يستنجد / يدعو",
+   "derivatives": []
+  },
+  {
+   "word": "lunar",
+   "part_of_speech": "adjective",
+   "definition": "If something is lunar, then it is related to the moon.",
+   "example": "During a lunar eclipse, Earth's shadow darkens the moon's surface.",
+   "emoji": "🌙",
+   "arabic": "قمري",
+   "derivatives": []
+  },
+  {
+   "word": "novelty",
+   "part_of_speech": "noun",
+   "definition": "A novelty is something that is new, original, or strange.",
+   "example": "Ice cream was a novelty for him since he rarely had any.",
+   "emoji": "🍦",
+   "arabic": "شيء جديد / جِدّة",
+   "derivatives": []
+  },
+  {
+   "word": "outmoded",
+   "part_of_speech": "adjective",
+   "definition": "If something is outmoded, then it is no longer in fashion or use.",
+   "example": "Black and white television sets are outmoded.",
+   "emoji": "📺",
+   "arabic": "قديم / عفا عليه الزمن",
+   "derivatives": []
+  },
+  {
+   "word": "personalize",
+   "part_of_speech": "verb",
+   "definition": "To personalize something means to design it to meet a person's unique needs.",
+   "example": "He personalized the woman's exercises to give her a better workout.",
+   "emoji": "🎯",
+   "arabic": "يُخصّص (حسب الشخص)",
+   "derivatives": [
+    "personalized (adj)"
+   ]
+  },
+  {
+   "word": "psychiatric",
+   "part_of_speech": "adjective",
+   "definition": "If something is psychiatric, then it is related to mental illness or its treatment.",
+   "example": "The doctor said the patient might have a psychiatric problem.",
+   "emoji": "🧠",
+   "arabic": "نفسي (طب نفسي)",
+   "derivatives": []
+  },
+  {
+   "word": "psychiatry",
+   "part_of_speech": "noun",
+   "definition": "Psychiatry is the study and treatment of mental illness.",
+   "example": "Studying psychiatry has taught me a lot about mental illness.",
+   "emoji": "🩺",
+   "arabic": "الطب النفسي",
+   "derivatives": [
+    "psychiatrist (n)"
+   ]
+  },
+  {
+   "word": "reflex",
+   "part_of_speech": "noun",
+   "definition": "A reflex is an unconscious action in which a body part responds to an event.",
+   "example": "There was a reflex when the doctor hit his knee with a rubber hammer.",
+   "emoji": "🦵",
+   "arabic": "ردّ فعل لا إرادي",
+   "derivatives": [
+    "reflexes (pl)"
+   ]
+  },
+  {
+   "word": "seizure",
+   "part_of_speech": "noun",
+   "definition": "A seizure is a sudden condition in which the body loses control and shakes.",
+   "example": "Bright flashing lights can cause seizures in children.",
+   "emoji": "⚡",
+   "arabic": "نوبة تشنّج",
+   "derivatives": [
+    "seizures (pl)"
+   ]
+  },
+  {
+   "word": "session",
+   "part_of_speech": "noun",
+   "definition": "A session is a meeting at a regular time in order to discuss and solve an issue.",
+   "example": "Every three months, the managers met in a session to discuss regional sales.",
+   "emoji": "🗓️",
+   "arabic": "جلسة",
+   "derivatives": []
+  },
+  {
+   "word": "utensil",
+   "part_of_speech": "noun",
+   "definition": "A utensil is a common tool or container.",
+   "example": "It seemed that a fork was the wrong utensil for trying to eat the soup.",
+   "emoji": "🥄",
+   "arabic": "أداة / إناء",
+   "derivatives": []
+  }
+ ],
+ "story": {
+  "title": "Seizures Then and Now",
+  "paragraphs": [
+   "If a person who lived 200 years ago was treated for a [seizure] today, they would be surprised by the treatment's [novelty]. That's because doctors in the 1800s were influenced more by very old medical beliefs than by science.",
+   "Rather than thinking the brain caused seizures, people in the 1800s still thought they were the result of strange forces. This belief was [founded] on an [ideology] that [equated] seizures with the work of evil spirits. Others felt that the seizures had a cosmic or [lunar] cause. They believed that the [cycles] of the moon and planets could make someone have a seizure.",
+   "During a [session] to treat a patient who had seizures, doctors would force the patient to [invoke] the grace of the [Almighty]. They thought if the patient did this, then the patient would rid themselves of the evil spirits causing the seizures.",
+   "The [advent] of modern [psychiatry] occurred during the 1800s. At that time, people who suffered from seizures were placed in [psychiatric] hospitals. They were treated like they were insane. However, none of the [outmoded] treatments worked.",
+   "It wasn't until the late 1850s that the causes of seizures were understood. We know today that these causes involve the brain. Misfired signals from the brain cause a jerking [reflex] in the body. These usually occur when someone is very tired.",
+   "Once the causes of seizures were known, [definitive] treatments were developed. Today, treatments range from taking pills to having surgery. Treatment is [personalized] according to the type of seizure the patient has.",
+   "Even today, some people are unsure about seizures. Their most common mistake is thinking that a person having a seizure will swallow their tongue. They often shove some [utensil] in the person's mouth. However, this doesn't help. The utensil often blocks the [airway] and prevents the person from [inhaling]. Yet, most of the public no longer fear people who have seizures. Instead, they can now help and comfort a person if they have a seizure."
+  ],
+  "questions": [
+   {
+    "q": "True or false: Doctors who treated patients for seizures in the 1800s were influenced by old medical beliefs.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: Doctors still used outmoded treatments even after definitive treatments were developed.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: The cause of seizures used to be equated to the work of the Almighty.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "True or false: Today, care for people with seizures is better because treatment sessions are more personalized.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "True or false: The cause of seizures involves misfired signals in the brain that cause a jerking reflex in the body.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "What is the passage about?",
+    "opts": [
+     "History of seizure treatment",
+     "Alternative seizure treatment methods",
+     "Funding seizure research",
+     "Psychiatric treatments"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Why would someone from the past be surprised by the novelty of today's seizure treatments?",
+    "opts": [
+     "Because doctors then were influenced more by old beliefs than by science",
+     "Because seizures did not exist then",
+     "Because pills were cheaper then",
+     "Because there were no hospitals then"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "During the advent of modern psychiatry, how were people treated in psychiatric hospitals?",
+    "opts": [
+     "Like heroes",
+     "Like they were insane",
+     "Like guests in a hotel",
+     "Like doctors"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In the story, the word 'outmoded' means:",
+    "opts": [
+     "no longer in fashion or use",
+     "brand new",
+     "very expensive",
+     "popular"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "In the story, a 'utensil' is:",
+    "opts": [
+     "a common tool or container",
+     "a kind of pill",
+     "a hospital",
+     "a doctor"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "lunar",
+     [
+      "sun",
+      "moon",
+      "stars",
+      "earth"
+     ],
+     1
+    ],
+    [
+     "reflex",
+     [
+      "response",
+      "delay",
+      "broken",
+      "squeeze"
+     ],
+     0
+    ],
+    [
+     "found",
+     [
+      "sell",
+      "destroy",
+      "describe",
+      "be based on"
+     ],
+     3
+    ],
+    [
+     "utensil",
+     [
+      "horn",
+      "badge",
+      "spoon",
+      "glove"
+     ],
+     2
+    ],
+    [
+     "outmoded",
+     [
+      "old-fashioned",
+      "new",
+      "outdoors",
+      "innovative"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Write the word from the word bank that best fits each sentence.",
+   "type": "write",
+   "bank": [
+    "novelty",
+    "ideology",
+    "definitive",
+    "personalized",
+    "utensil",
+    "founded",
+    "reflexes",
+    "seizure",
+    "psychiatry",
+    "lunar"
+   ],
+   "items": [
+    [
+     "The doctors thought that too much sugar caused the ___.",
+     "seizure"
+    ],
+    [
+     "However, their findings weren't ___.",
+     "definitive"
+    ],
+    [
+     "A star shining as brightly as the moon was quite a(n) ___.",
+     "novelty"
+    ],
+    [
+     "In fact, the ___ glow was actually not as bright.",
+     "lunar"
+    ],
+    [
+     "Those beliefs come from a different ___.",
+     "ideology"
+    ],
+    [
+     "A dipper is a(n) ___ shaped like a spoon used for getting water.",
+     "utensil"
+    ],
+    [
+     "There are many methods used in ___ to help cure mental illnesses.",
+     "psychiatry"
+    ],
+    [
+     "They are all ___ to the specific needs of the patient.",
+     "personalized"
+    ],
+    [
+     "The body's ___ are too quick to be controlled by the brain.",
+     "reflexes"
+    ],
+    [
+     "The University of New Zealand was ___ in 1870.",
+     "founded"
+    ]
+   ]
+  },
+  {
+   "title": "Circle the one that is similar in meaning to the given word.",
+   "type": "choice",
+   "items": [
+    [
+     "inhale",
+     [
+      "breathe",
+      "exit",
+      "sell",
+      "borrow"
+     ],
+     0
+    ],
+    [
+     "psychiatric",
+     [
+      "passionate",
+      "cozy",
+      "mental",
+      "similar"
+     ],
+     2
+    ],
+    [
+     "advent",
+     [
+      "start",
+      "moment",
+      "candle",
+      "pipe"
+     ],
+     0
+    ],
+    [
+     "equate",
+     [
+      "prepare",
+      "drip",
+      "sleep",
+      "relate"
+     ],
+     3
+    ],
+    [
+     "session",
+     [
+      "ocean",
+      "sweater",
+      "rubbish",
+      "meeting"
+     ],
+     3
+    ],
+    [
+     "invoke",
+     [
+      "allow",
+      "resist",
+      "request",
+      "divide"
+     ],
+     2
+    ],
+    [
+     "Almighty",
+     [
+      "fire",
+      "capital",
+      "God",
+      "tower"
+     ],
+     2
+    ],
+    [
+     "cycle",
+     [
+      "circle",
+      "poverty",
+      "wooden",
+      "strict"
+     ],
+     0
+    ],
+    [
+     "airway",
+     [
+      "cloud",
+      "throat",
+      "road",
+      "plane"
+     ],
+     1
+    ],
+    [
+     "outmoded",
+     [
+      "wild",
+      "whole",
+      "dumb",
+      "old"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Write a word that is similar in meaning to the underlined part.",
+   "type": "write",
+   "bank": [
+    "personalized",
+    "session",
+    "lunar",
+    "Almighty",
+    "equated"
+   ],
+   "items": [
+    [
+     "The coach <u>designed to their unique needs</u> a program for each of the athletes. → ___",
+     "personalized"
+    ],
+    [
+     "Jack's parents had a weekly <u>meeting</u> with his teacher to discuss Jack's schoolwork. → ___",
+     "session"
+    ],
+    [
+     "It was a clear night, and the yard was filled with soft <u>related to the moon</u> light. → ___",
+     "lunar"
+    ],
+    [
+     "The priest asked the <u>God</u> to bless everyone in the church. → ___",
+     "Almighty"
+    ],
+    [
+     "She <u>compared</u> the pain in her back to being stabbed with a knife. → ___",
+     "equated"
+    ]
+   ]
+  }
+ ],
+ "arabic": {
+  "If a person who lived 200 years ago was treated for a seizure today, they would be surprised by the treatment's novelty.": "لو عولج اليوم من نوبة تشنّج شخص عاش قبل مئتي عام، لفاجأته جِدّة العلاج.",
+  "That's because doctors in the 1800s were influenced more by very old medical beliefs than by science.": "ذلك لأن أطباء القرن التاسع عشر كانوا يتأثّرون بمعتقدات طبية قديمة جدًا أكثر من تأثّرهم بالعلم.",
+  "Rather than thinking the brain caused seizures, people in the 1800s still thought they were the result of strange forces.": "فبدلًا من أن يظنّوا أن الدماغ هو سبب النوبات، كان الناس في القرن التاسع عشر لا يزالون يعتقدون أنها نتيجة قوى غريبة.",
+  "This belief was founded on an ideology that equated seizures with the work of evil spirits.": "وكان هذا الاعتقاد مبنيًا على منظومة أفكار تربط النوبات بعمل الأرواح الشريرة.",
+  "Others felt that the seizures had a cosmic or lunar cause.": "ورأى آخرون أن للنوبات سببًا كونيًا أو قمريًا.",
+  "They believed that the cycles of the moon and planets could make someone have a seizure.": "فقد اعتقدوا أن دورات القمر والكواكب قد تسبّب لشخص ما نوبة.",
+  "During a session to treat a patient who had seizures, doctors would force the patient to invoke the grace of the Almighty.": "وفي جلسة علاج مريض مصاب بالنوبات، كان الأطباء يُجبرون المريض على أن يدعو الله ويطلب لطفه.",
+  "They thought if the patient did this, then the patient would rid themselves of the evil spirits causing the seizures.": "فقد ظنّوا أن المريض إذا فعل ذلك تخلّص من الأرواح الشريرة المسبّبة للنوبات.",
+  "The advent of modern psychiatry occurred during the 1800s.": "ظهر الطب النفسي الحديث في القرن التاسع عشر.",
+  "At that time, people who suffered from seizures were placed in psychiatric hospitals.": "وفي ذلك الوقت، كان المصابون بالنوبات يوضعون في مستشفيات الأمراض النفسية.",
+  "They were treated like they were insane.": "وكانوا يُعامَلون كأنهم مجانين.",
+  "However, none of the outmoded treatments worked.": "لكن لم ينجح أيّ من تلك العلاجات القديمة.",
+  "It wasn't until the late 1850s that the causes of seizures were understood.": "ولم تُفهم أسباب النوبات إلا في أواخر خمسينيات القرن التاسع عشر.",
+  "We know today that these causes involve the brain.": "ونعرف اليوم أن هذه الأسباب تتعلّق بالدماغ.",
+  "Misfired signals from the brain cause a jerking reflex in the body.": "فالإشارات الخاطئة الصادرة من الدماغ تسبّب ردّ فعل لا إراديًا ارتجاجيًا في الجسم.",
+  "These usually occur when someone is very tired.": "وتحدث هذه عادةً عندما يكون الشخص متعبًا جدًا.",
+  "Once the causes of seizures were known, definitive treatments were developed.": "وبعد أن عُرفت أسباب النوبات، طُوّرت علاجات معتمدة.",
+  "Today, treatments range from taking pills to having surgery.": "واليوم تتراوح العلاجات بين تناول الحبوب وإجراء الجراحة.",
+  "Treatment is personalized according to the type of seizure the patient has.": "ويُخصَّص العلاج بحسب نوع النوبة لدى المريض.",
+  "Even today, some people are unsure about seizures.": "وحتى اليوم، لا يزال بعض الناس غير متأكّدين من أمر النوبات.",
+  "Their most common mistake is thinking that a person having a seizure will swallow their tongue.": "وأكثر أخطائهم شيوعًا الظنّ بأن من تصيبه النوبة سيبلع لسانه.",
+  "They often shove some utensil in the person's mouth.": "فكثيرًا ما يدسّون أداة ما في فم الشخص.",
+  "However, this doesn't help.": "لكن هذا لا يفيد.",
+  "The utensil often blocks the airway and prevents the person from inhaling.": "فالأداة كثيرًا ما تسدّ مجرى الهواء وتمنع الشخص من التنفّس.",
+  "Yet, most of the public no longer fear people who have seizures.": "ومع ذلك، لم يعد معظم الناس يخافون من المصابين بالنوبات.",
+  "Instead, they can now help and comfort a person if they have a seizure.": "بل صاروا يستطيعون مساعدة الشخص وتهدئته إذا أصابته نوبة.",
+  "True or false: Doctors who treated patients for seizures in the 1800s were influenced by old medical beliefs.": "صح أم خطأ: تأثّر الأطباء الذين عالجوا النوبات في القرن التاسع عشر بمعتقدات طبية قديمة.",
+  "True or false: Doctors still used outmoded treatments even after definitive treatments were developed.": "صح أم خطأ: ظلّ الأطباء يستخدمون العلاجات القديمة حتى بعد تطوير العلاجات المعتمدة.",
+  "True or false: The cause of seizures used to be equated to the work of the Almighty.": "صح أم خطأ: كان سبب النوبات يُنسب في الماضي إلى فعل الله.",
+  "True or false: Today, care for people with seizures is better because treatment sessions are more personalized.": "صح أم خطأ: رعاية المصابين بالنوبات اليوم أفضل لأن جلسات العلاج أكثر تخصيصًا.",
+  "True or false: The cause of seizures involves misfired signals in the brain that cause a jerking reflex in the body.": "صح أم خطأ: يتعلّق سبب النوبات بإشارات خاطئة في الدماغ تسبّب ردّ فعل ارتجاجيًا في الجسم.",
+  "Why would someone from the past be surprised by the novelty of today's seizure treatments?": "لماذا ستفاجئ جِدّة علاجات النوبات اليوم شخصًا من الماضي؟",
+  "During the advent of modern psychiatry, how were people treated in psychiatric hospitals?": "عند ظهور الطب النفسي الحديث، كيف كان الناس يُعامَلون في مستشفيات الأمراض النفسية؟",
+  "In the story, the word 'outmoded' means:": "في القصة، كلمة «outmoded» تعني:",
+  "In the story, a 'utensil' is:": "في القصة، «utensil» هي:",
+  "lunar": "«lunar»",
+  "reflex": "«reflex»",
+  "found": "«found»",
+  "utensil": "«utensil»",
+  "outmoded": "«outmoded»",
+  "inhale": "«inhale»",
+  "psychiatric": "«psychiatric»",
+  "advent": "«advent»",
+  "equate": "«equate»",
+  "session": "«session»",
+  "invoke": "«invoke»",
+  "Almighty": "«Almighty»",
+  "cycle": "«cycle»",
+  "airway": "«airway»",
+  "The doctors thought that too much sugar caused the ....": "ظنّ الأطباء أن كثرة السكّر سبّبت ... .",
+  "However, their findings weren't ....": "لكن نتائجهم لم تكن ... .",
+  "A star shining as brightly as the moon was quite a ....": "كان نجم يلمع بلمعان القمر ... حقًا.",
+  "In fact, the ... glow was actually not as bright.": "في الحقيقة، لم يكن الضوء ... بذلك اللمعان.",
+  "Those beliefs come from a different ....": "تأتي تلك المعتقدات من ... مختلفة.",
+  "A dipper is a ... shaped like a spoon used for getting water.": "المغرفة ... على شكل ملعقة تُستخدم لأخذ الماء.",
+  "There are many methods used in ... to help cure mental illnesses.": "هناك طرق كثيرة تُستخدم في ... للمساعدة في علاج الأمراض النفسية.",
+  "They are all ... to the specific needs of the patient.": "وكلّها ... وفق احتياجات المريض الخاصة.",
+  "The body's ... are too quick to be controlled by the brain.": "... الجسم أسرع من أن يتحكّم بها الدماغ.",
+  "The University of New Zealand was ... in 1870.": "... جامعة نيوزيلندا عام 1870.",
+  "The coach designed to their unique needs a program for each of the athletes. → ...": "صمّم المدرّب برنامجًا لكل رياضي بحسب احتياجاته الخاصة. ← ...",
+  "Jack's parents had a weekly meeting with his teacher to discuss Jack's schoolwork. → ...": "كان لوالدي جاك اجتماع أسبوعي مع معلّمه لمناقشة دروسه. ← ...",
+  "It was a clear night, and the yard was filled with soft related to the moon light. → ...": "كانت ليلة صافية، وامتلأ الفناء بضوء القمر الناعم. ← ...",
+  "The priest asked the God to bless everyone in the church. → ...": "طلب الكاهن من الله أن يبارك كل من في الكنيسة. ← ...",
+  "She compared the pain in her back to being stabbed with a knife. → ...": "شبّهت ألم ظهرها بطعنة سكّين. ← ..."
+ }
+}

@@ -9228,5 +9228,455 @@
     ]
    }
   ]
+ },
+ "27": {
+  "unit": 27,
+  "sections": [
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>lunar</b>",
+      "options": [
+       "sun",
+       "moon",
+       "stars",
+       "earth"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>reflex</b>",
+      "options": [
+       "response",
+       "delay",
+       "broken",
+       "squeeze"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>found</b>",
+      "options": [
+       "sell",
+       "destroy",
+       "describe",
+       "be based on"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>utensil</b>",
+      "options": [
+       "horn",
+       "badge",
+       "spoon",
+       "glove"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>outmoded</b>",
+      "options": [
+       "old-fashioned",
+       "new",
+       "outdoors",
+       "innovative"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "title": "Write the word from the word bank that best fits each sentence.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The doctors thought that too much sugar caused the ___.",
+      "answers": [
+       "seizure"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "However, their findings weren't ___.",
+      "answers": [
+       "definitive"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A star shining as brightly as the moon was quite a(n) ___.",
+      "answers": [
+       "novelty"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "In fact, the ___ glow was actually not as bright.",
+      "answers": [
+       "lunar"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Those beliefs come from a different ___.",
+      "answers": [
+       "ideology"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "A dipper is a(n) ___ shaped like a spoon used for getting water.",
+      "answers": [
+       "utensil"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "There are many methods used in ___ to help cure mental illnesses.",
+      "answers": [
+       "psychiatry"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "They are all ___ to the specific needs of the patient.",
+      "answers": [
+       "personalized"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The body's ___ are too quick to be controlled by the brain.",
+      "answers": [
+       "reflexes"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The University of New Zealand was ___ in 1870.",
+      "answers": [
+       "founded"
+      ],
+      "bank": [
+       "novelty",
+       "ideology",
+       "definitive",
+       "personalized",
+       "utensil",
+       "founded",
+       "reflexes",
+       "seizure",
+       "psychiatry",
+       "lunar"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Circle the one that is similar in meaning to the given word.",
+    "items": [
+     {
+      "type": "choice",
+      "text": "<b>inhale</b>",
+      "options": [
+       "breathe",
+       "exit",
+       "sell",
+       "borrow"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>psychiatric</b>",
+      "options": [
+       "passionate",
+       "cozy",
+       "mental",
+       "similar"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>advent</b>",
+      "options": [
+       "start",
+       "moment",
+       "candle",
+       "pipe"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>equate</b>",
+      "options": [
+       "prepare",
+       "drip",
+       "sleep",
+       "relate"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>session</b>",
+      "options": [
+       "ocean",
+       "sweater",
+       "rubbish",
+       "meeting"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choice",
+      "text": "<b>invoke</b>",
+      "options": [
+       "allow",
+       "resist",
+       "request",
+       "divide"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>Almighty</b>",
+      "options": [
+       "fire",
+       "capital",
+       "God",
+       "tower"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choice",
+      "text": "<b>cycle</b>",
+      "options": [
+       "circle",
+       "poverty",
+       "wooden",
+       "strict"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choice",
+      "text": "<b>airway</b>",
+      "options": [
+       "cloud",
+       "throat",
+       "road",
+       "plane"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choice",
+      "text": "<b>outmoded</b>",
+      "options": [
+       "wild",
+       "whole",
+       "dumb",
+       "old"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "title": "Write a word that is similar in meaning to the underlined part.",
+    "items": [
+     {
+      "type": "write",
+      "text": "The coach <u>designed to their unique needs</u> a program for each of the athletes. → ___",
+      "answers": [
+       "personalized"
+      ],
+      "bank": [
+       "personalized",
+       "session",
+       "lunar",
+       "Almighty",
+       "equated"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "Jack's parents had a weekly <u>meeting</u> with his teacher to discuss Jack's schoolwork. → ___",
+      "answers": [
+       "session"
+      ],
+      "bank": [
+       "personalized",
+       "session",
+       "lunar",
+       "Almighty",
+       "equated"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "It was a clear night, and the yard was filled with soft <u>related to the moon</u> light. → ___",
+      "answers": [
+       "lunar"
+      ],
+      "bank": [
+       "personalized",
+       "session",
+       "lunar",
+       "Almighty",
+       "equated"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "The priest asked the <u>God</u> to bless everyone in the church. → ___",
+      "answers": [
+       "Almighty"
+      ],
+      "bank": [
+       "personalized",
+       "session",
+       "lunar",
+       "Almighty",
+       "equated"
+      ]
+     },
+     {
+      "type": "write",
+      "text": "She <u>compared</u> the pain in her back to being stabbed with a knife. → ___",
+      "answers": [
+       "equated"
+      ],
+      "bank": [
+       "personalized",
+       "session",
+       "lunar",
+       "Almighty",
+       "equated"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
