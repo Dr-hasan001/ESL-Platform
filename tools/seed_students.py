@@ -62,6 +62,7 @@ BOOK_STUDENTS = [
     ("ali_yaqoob", "$2b$12$hCW3vREvCIoPChK5uIXnluzs.28.wRYVw52qpme5l.YBTrn4.v4Ci", "Ali Yaqoob", "B1", "3"),
     ("hussein_mohammed", "$2b$12$oklYyse7b7jnn41CaSKoMeFJrbcbtPg9bCwepje5q/8014zH8rwWG", "Hussein Mohammed", "B1", "3"),
     ("muhtadi_ahmed", "$2b$12$QhmJE057kyTMUBn1q5dp2u68GrQ/m4ti1B2piTgZeGsla9bhiOXMu", "Muhtadi Ahmed Ghalib", "A1", "1,2,3,4"),
+    ("mustafa_ali", "$2b$12$wpOKf9QA/6XJogMzBiSRT.vw2F46EaPXxSsUwrymYod/eIRBGQLb2", "Mustafa Ali", "A1", "1"),
 ]
 
 print("Creating student accounts…")
