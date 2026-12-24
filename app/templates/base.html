@@ -40,13 +40,10 @@
 
   {% block scripts %}{% endblock %}
 
-  <script>
-    // Log out automatically on page refresh (F5 / Ctrl+R)
-    const _nav = performance.getEntriesByType("navigation")[0];
-    if (_nav && _nav.type === "reload") {
-      window.location.replace("/logout");
-    }
-  </script>
+  {# 2026-12-24: the old "log out on page refresh" script was removed (Hassan's OK).
+     Phones reload pages on their own (pull-down, coming back from another app,
+     the free server waking up), so students were thrown back to the login page.
+     Logging out is now only by the "Log out" button. #}
 
 </body>
 </html>
