@@ -22,7 +22,6 @@
     border: 2px solid rgba(26,18,9,.15); background: transparent; color: var(--text);
     border-radius: 50px; padding: .45em 1.1em; cursor: pointer;
   }
-  .reset-btn:hover { border-color: var(--text); }
 
   .ex-section {
     background: #FFFDF8; border-radius: 22px; padding: 2rem 2.2rem; margin-bottom: 2rem;
@@ -46,7 +45,6 @@
     font-family: 'Nunito', sans-serif; font-size: 1.05rem; font-weight: 700; color: var(--cb);
     background: #fff; border: 2px solid rgba(30,92,114,.2); border-radius: 50px; padding: .25em .9em; cursor: pointer;
   }
-  .chip:hover { border-color: var(--cb); }
 
   .item { padding: 1rem 0; border-top: 1px solid rgba(26,18,9,.07); }
   .item:first-of-type { border-top: none; }
@@ -73,12 +71,25 @@
     font-family: 'Nunito', sans-serif; font-size: 1.08rem; font-weight: 600; line-height: 1.45; text-align: left;
     padding: .7em 1em; border-radius: 12px; border: 2px solid rgba(26,18,9,.1); background: var(--bg); color: var(--text); cursor: pointer;
   }
-  .opt:hover:not(:disabled) { border-color: var(--cb); background: rgba(30,92,114,.05); }
   .opt:disabled { cursor: default; }
-  .opt.sel { border-color: var(--cb); background: rgba(30,92,114,.1); }
   .opt.correct { background: rgba(42,107,61,.1); border-color: var(--cd); color: var(--cd); font-weight: 800; }
   .opt.wrong   { background: rgba(200,72,48,.08); border-color: var(--ca); color: var(--ca); }
 
+  @media (hover: hover) {
+    .reset-btn:hover { border-color: var(--text); }
+    .chip:hover { border-color: var(--cb); }
+    .opt:hover:not(:disabled) { border-color: var(--cb); background: rgba(30,92,114,.05); }
+  }
+  /* phones: no tap delay, no grey flash, instant press feedback */
+  .opt, .chip, .check-btn, .reset-btn, .blank { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  .opt:active:not(:disabled), .chip:active, .check-btn:active:not(:disabled) { transform: scale(.97); }
+  .chip { min-height: 44px; transition: opacity .2s; }
+  .chip.used { opacity: .35; }
+  .blank.active { border-bottom-color: var(--cb); background: rgba(30,92,114,.12); box-shadow: 0 0 0 2px rgba(30,92,114,.25); }
+  .opt.sel { background: var(--cb); border-color: var(--cb); color: #fff; }
+  .opt.sel::after { content: ' ✓'; font-weight: 800; }
+  .pick-note { font-size: .9rem; font-weight: 800; color: var(--cb); margin: -.6rem 0 .6rem 3rem; }
+  .pick-note .ar { font-weight: 700; margin-left: .5rem; }
   .check-row { display: flex; justify-content: flex-end; margin-top: 1.2rem; }
   .check-btn {
     font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1rem; border: none; cursor: pointer;
@@ -96,6 +107,8 @@
     .opts, .opts.four { grid-template-columns: 1fr 1fr; margin-left: 0; }
     .hint, .reveal { margin-left: 0; }
     .blank { width: 7.5em; }
+    .bank { gap: .55rem; }
+    .pick-note { margin-left: 0; }
   }
   .item-row .sentence { flex: 1; }
   .item-row .tr-btn { align-self: center; }
@@ -179,15 +192,47 @@ function el(tag, cls, html) {
 
 let lastInput = null;
 
+function setActive(input) {
+  document.querySelectorAll('.blank.active').forEach(b => b.classList.remove('active'));
+  lastInput = input;
+  if (input) input.classList.add('active');
+}
+// the bank's blanks: every write item after the bank until the next bank
+function bankBlanks(box) {
+  const out = [];
+  let n = box.nextElementSibling;
+  while (n && !n.classList.contains('bank') && !n.classList.contains('check-row')) {
+    const b = n.querySelector && n.querySelector('.blank');
+    if (b) out.push(b);
+    n = n.nextElementSibling;
+  }
+  return out;
+}
+function refreshUsed(box) {
+  const vals = bankBlanks(box).map(b => norm(b.value));
+  box.querySelectorAll('.chip').forEach(c => c.classList.toggle('used', vals.includes(norm(c.textContent))));
+}
+
 function buildBank(words) {
   const box = el('div', 'bank');
-  box.appendChild(el('div', 'bank-label', 'Word bank'));
+  box.appendChild(el('div', 'bank-label', 'Word bank · tap a word'));
   words.forEach(w => {
     const c = el('button', 'chip');
     c.type = 'button';
     c.textContent = w;
+    // keep the keyboard as it is (no page jump under the finger)
+    c.addEventListener('pointerdown', e => e.preventDefault());
+    c.addEventListener('mousedown', e => e.preventDefault());
     c.addEventListener('click', () => {
-      if (lastInput && !lastInput.disabled) { lastInput.value = w; lastInput.focus(); }
+      const blanks = bankBlanks(box).filter(b => !b.disabled);
+      let target = blanks.includes(lastInput) ? lastInput : null;
+      if (!target) target = blanks.find(b => !b.value.trim());
+      if (!target) return;
+      target.value = w;
+      refreshUsed(box);
+      const next = blanks.slice(blanks.indexOf(target) + 1).concat(blanks).find(b => !b.value.trim());
+      setActive(next || null);
+      if (document.activeElement === target && next) next.focus({ preventScroll: true });
     });
     box.appendChild(c);
   });
@@ -213,7 +258,13 @@ function buildWrite(item, n, checks) {
   input.autocomplete = 'off';
   input.spellcheck = false;
   input.setAttribute('autocapitalize', 'off');
-  input.addEventListener('focus', () => { lastInput = input; });
+  input.addEventListener('focus', () => setActive(input));
+  input.addEventListener('click', () => setActive(input));
+  input.addEventListener('input', () => {
+    let n = wrap.previousElementSibling;
+    while (n && !n.classList.contains('bank')) n = n.previousElementSibling;
+    if (n) refreshUsed(n);
+  });
   if (item.text.includes('___')) {
     const [before, ...rest] = item.text.split('___');
     sent.appendChild(el('span', '', before));
@@ -234,6 +285,7 @@ function buildWrite(item, n, checks) {
   const check = () => {
     if (input.disabled || !input.value.trim()) return false;
     input.disabled = true;
+    input.classList.remove('active');
     answered++;
     if (answers.includes(norm(input.value))) {
       input.classList.add('ok');
@@ -338,6 +390,7 @@ function render() {
         lastBank = key;
         box.appendChild(buildWrite(item, i + 1, checks));
       } else if (item.type === 'pick2') {
+        if (!box.querySelector('.pick-note')) box.appendChild(el('div', 'pick-note', 'Tap 2 words in each row.<span class="ar" dir="rtl">اختر كلمتين في كل سطر</span>'));
         box.appendChild(buildPick2(item, i + 1));
       } else {
         box.appendChild(buildChoice(item, i + 1));
