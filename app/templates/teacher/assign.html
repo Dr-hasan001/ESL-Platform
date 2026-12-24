@@ -608,7 +608,7 @@ async function submitAssignment() {
   if (res.ok) {
     const toast = document.getElementById('toast');
     toast.classList.add('show');
-    setTimeout(() => { toast.classList.remove('show'); window.location.href = '/teacher'; }, 1800);
+    setTimeout(() => { toast.classList.remove('show'); window.location.href = '/teacher/homework'; }, 1800);
   } else {
     const err = await res.json().catch(() => ({}));
     alert('Error: ' + (err.detail || 'Could not create assignment.'));

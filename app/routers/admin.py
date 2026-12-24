@@ -35,7 +35,7 @@ def _random_password(length: int = 8) -> str:
 
 # ── HTML pages ────────────────────────────────────────────────────────────────
 
-@router.get("/teacher")
+@router.get("/teacher/homework")
 async def teacher_dashboard(request: Request, db: Session = Depends(get_db), user: User = Depends(current_teacher)):
     students = db.query(User).filter(User.role == "student", User.is_active == True).order_by(User.display_name).all()
     active_assignments = (

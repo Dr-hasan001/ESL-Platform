@@ -1,0 +1,348 @@
+{% extends "base.html" %}
+{% block title %}Class — Teacher{% endblock %}
+
+{% block extra_css %}
+<style>
+  /* Teacher home. Colour means a book; amber means "needs you". Everything else stays quiet. */
+  body { background: #F4F5F3; }
+  .th { --ink:#1D1C19; --muted:#5E5A51; --line:#E2DFD7; --paper:#FFFFFF; --board:#233130; --chalk:#F3F1EA;
+        --b1:#C84830; --b2:#1E5C72; --b3:#4A3580; --b4:#2A6B3D; --b5:#7A5C14; --b6:#4F5D66;
+        --warn:#A35A00; --warn-bg:#FBF0DC;
+        max-width: 1180px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; color: var(--ink); font-family: 'Nunito', sans-serif; }
+  .th *:focus-visible { outline: 3px solid #2F6FEB; outline-offset: 2px; border-radius: 6px; }
+  .th h1, .th h2, .th h3 { margin: 0; }
+  .th-tabs { display: flex; gap: .4rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+  .th-tab { text-decoration: none; font-weight: 800; font-size: .95rem; color: var(--ink); padding: .65rem 1.1rem; border-radius: 10px; border: 1px solid var(--line); background: var(--paper); min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+  .th-tab[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+  /* The board: the one bold place on the page */
+  .board { background: var(--board); color: var(--chalk); border-radius: 22px; padding: 1.75rem 1.75rem 1.5rem; }
+  .board-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem 2rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
+  .board h1 { font-family: 'Playfair Display', serif; font-weight: 900; font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.01em; }
+  .board-sub { color: #C9CFCB; font-size: 1rem; margin-top: .2rem; }
+  .continue { display: none; text-decoration: none; color: var(--board); background: #F2C14E; font-weight: 800; border-radius: 12px; padding: .8rem 1.2rem; min-height: 48px; box-sizing: border-box; align-items: center; gap: .5rem; }
+  .continue.on { display: inline-flex; }
+  .shelf { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .cover { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-height: 200px; padding: 1rem 1.1rem; border-radius: 14px; color: #fff; text-decoration: none; overflow: hidden; transition: transform .15s ease; }
+  .cover:hover { transform: translateY(-3px); }
+  .cover .num { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 6.5rem; line-height: 1; align-self: flex-end; margin: -.5rem -.1rem -.6rem 0; }
+  .cover .lvl { font-weight: 800; font-size: .95rem; }
+  .cover .meta { font-size: .9rem; opacity: .9; }
+  .later { margin-top: .9rem; color: #AEB7B2; font-size: .92rem; }
+  .jump { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid rgba(243,241,234,.15); display: flex; gap: .6rem; flex-wrap: wrap; align-items: flex-end; }
+  .jump label { display: flex; flex-direction: column; gap: .3rem; font-size: .85rem; font-weight: 700; color: #C9CFCB; }
+  .jump select { font: 700 1rem 'Nunito', sans-serif; min-height: 48px; padding: 0 .8rem; border-radius: 10px; border: 0; background: var(--chalk); color: var(--ink); min-width: 140px; }
+  .seg { display: inline-flex; background: rgba(243,241,234,.1); border-radius: 12px; padding: 4px; gap: 4px; }
+  .seg button { font: 800 .95rem 'Nunito', sans-serif; border: 0; border-radius: 9px; padding: 0 .9rem; min-height: 40px; background: transparent; color: var(--chalk); cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--chalk); color: var(--board); }
+  .go { font: 800 1rem 'Nunito', sans-serif; border: 0; border-radius: 12px; min-height: 48px; padding: 0 1.4rem; background: #F2C14E; color: #1D1C19; cursor: pointer; }
+
+  /* Students */
+  .st-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 2.25rem 0 1rem; }
+  .st-head h2 { font-size: 1.6rem; font-weight: 800; }
+  .st-head .count { color: var(--muted); font-weight: 700; font-size: 1rem; margin-left: .35rem; }
+  .st-tools { display: flex; gap: .6rem; flex-wrap: wrap; }
+  .search { font: 600 1rem 'Nunito', sans-serif; min-height: 44px; padding: 0 .9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); width: 220px; }
+  .tb { text-transform: none; letter-spacing: normal; font: 800 .95rem 'Nunito', sans-serif; border-radius: 10px; min-height: 44px; padding: 0 1.1rem; cursor: pointer; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
+  .tb.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .tb.small { min-height: 36px; padding: 0 .75rem; font-size: .85rem; }
+  .note-warn { background: var(--warn-bg); color: var(--warn); font-weight: 700; border-radius: 10px; padding: .55rem .8rem; font-size: .9rem; }
+
+  .add { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 1.25rem; margin-bottom: 1.25rem; }
+  .add[hidden] { display: none; }
+  .add-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+  .field { display: flex; flex-direction: column; gap: .3rem; font-size: .88rem; font-weight: 800; color: var(--muted); }
+  .field input { font: 600 1.05rem 'Nunito', sans-serif; color: var(--ink); min-height: 48px; padding: 0 .8rem; border: 1px solid #CFCBC1; border-radius: 10px; background: #FBFBFA; }
+  .code input, .code { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+  .add-row { display: flex; gap: 1rem 1.5rem; align-items: flex-end; flex-wrap: wrap; margin-top: 1rem; }
+  .bookset { display: flex; gap: .4rem; flex-wrap: wrap; }
+  .bk { box-sizing: border-box; font: 900 1rem 'Nunito', sans-serif; width: 46px; height: 46px; border-radius: 10px; border: 2px solid #CFCBC1; background: #fff; color: #8B867B; cursor: pointer; }
+  .bk[aria-pressed="true"] { border-color: transparent; color: #fff; }
+  .bk[data-b="1"][aria-pressed="true"] { background: var(--b1); } .bk[data-b="2"][aria-pressed="true"] { background: var(--b2); }
+  .bk[data-b="3"][aria-pressed="true"] { background: var(--b3); } .bk[data-b="4"][aria-pressed="true"] { background: var(--b4); }
+  .bk[data-b="5"][aria-pressed="true"] { background: var(--b5); } .bk[data-b="6"][aria-pressed="true"] { background: var(--b6); }
+  .bk:disabled { opacity: .35; cursor: not-allowed; }
+  .result { margin-top: 1rem; border-radius: 12px; background: #EEF5F0; padding: 1rem; display: none; }
+  .result.on { display: block; }
+  .err { color: #B3261E; font-weight: 700; margin-top: .6rem; min-height: 1.2em; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.1rem 1rem; display: flex; flex-direction: column; gap: .8rem; }
+  .card.paused { opacity: .6; }
+  .card.needs { border-color: #E9C58E; box-shadow: inset 4px 0 0 var(--warn); }
+  .card h3 { font-size: 1.12rem; font-weight: 800; line-height: 1.3; }
+  .login { display: grid; grid-template-columns: auto 1fr auto; gap: .35rem .6rem; align-items: center; background: #F6F6F3; border-radius: 10px; padding: .6rem .7rem; }
+  .login dt { color: var(--muted); font-size: .85rem; font-weight: 700; }
+  .login dd { margin: 0; font-size: 1.02rem; font-weight: 700; overflow-wrap: anywhere; }
+  .copy { font: 800 .82rem 'Nunito', sans-serif; border: 0; background: transparent; color: var(--b2); cursor: pointer; min-height: 36px; padding: 0 .3rem; }
+  .pw-missing { display: flex; gap: .4rem; }
+  .pw-missing input { font: 600 .95rem ui-monospace, Consolas, monospace; min-height: 36px; width: 100%; min-width: 0; padding: 0 .5rem; border: 1px solid #CFCBC1; border-radius: 8px; }
+  .facts { font-size: .9rem; color: var(--muted); display: flex; flex-direction: column; gap: .15rem; }
+  .card-actions { display: flex; gap: .25rem .5rem; flex-wrap: wrap; align-items: center; margin-top: auto; padding-top: .2rem; }
+  .card-actions .copy-msg { flex: 1 1 100%; }
+  .quiet { font: 700 .88rem 'Nunito', sans-serif; border: 0; background: transparent; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; min-height: 40px; padding: 0 .35rem; cursor: pointer; }
+  .quiet:hover { color: var(--ink); }
+  .empty { background: var(--paper); border: 1px dashed #CFCBC1; border-radius: 14px; padding: 2rem; text-align: center; color: var(--muted); }
+  .toast { position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%); background: var(--ink); color: #fff; font-weight: 700; padding: .75rem 1.1rem; border-radius: 10px; opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 50; }
+  .toast.on { opacity: 1; }
+
+  @media (max-width: 900px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 620px) {
+    .th { padding: 1rem .75rem 4rem; }
+    .th-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-left: -.75rem; margin-right: -.75rem; padding: 0 .75rem 2px; }
+    .th-tab { flex: 0 0 auto; padding: .6rem .9rem; }
+    .bookset { gap: .3rem; } .bk { width: 44px; height: 44px; }
+    .board { padding: 1.25rem 1rem; border-radius: 16px; }
+    .cards, .add-grid { grid-template-columns: 1fr; }
+    .cover { min-height: 140px; } .cover .num { font-size: 4.5rem; }
+    .search { width: 100%; } .st-tools { width: 100%; }
+    .jump label, .jump select { width: 100%; } .go { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .cover { transition: none; } .cover:hover { transform: none; } .toast { transition: none; } }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="th">
+  <nav class="th-tabs" aria-label="Teacher pages">
+    <a class="th-tab" href="/teacher" aria-current="page">Class</a>
+    <a class="th-tab" href="/teacher/homework">Homework</a>
+    <a class="th-tab" href="/teacher/assign">New homework</a>
+    <a class="th-tab" href="/teacher/exam/create">Exams</a>
+  </nav>
+
+  <section class="board" aria-labelledby="boardTitle">
+    <div class="board-top">
+      <div>
+        <h1 id="boardTitle">Open a book</h1>
+        <p class="board-sub">Tap a book, or go straight to a unit below.</p>
+      </div>
+      <a class="continue" id="continueBtn" href="#">Continue where you stopped</a>
+    </div>
+    <div class="shelf">
+      {% for b in books if b.ready %}
+      <a class="cover" href="/books/{{ b.number }}" style="background: var(--b{{ b.number }})">
+        <span><span class="lvl">{{ b.level }}</span><br><span class="meta">{{ b.units|length }} units</span></span>
+        <span class="num" aria-label="Book {{ b.number }}">{{ b.number }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% set later = books | rejectattr('ready') | list %}
+    {% if later %}<p class="later">Not added yet: {% for b in later %}Book {{ b.number }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
+
+    <form class="jump" id="jump" onsubmit="return false">
+      <label>Book<select id="jBook">{% for b in books if b.ready %}<option value="{{ b.number }}">Book {{ b.number }}</option>{% endfor %}</select></label>
+      <label>Unit<select id="jUnit"></select></label>
+      <div class="seg" role="group" aria-label="Page to open">
+        <button type="button" data-p="study" aria-pressed="true">Cards</button>
+        <button type="button" data-p="story" aria-pressed="false">Story</button>
+        <button type="button" data-p="exercises" aria-pressed="false">Exercises</button>
+        <button type="button" data-p="quiz" aria-pressed="false">Quiz</button>
+      </div>
+      <button type="submit" class="go" id="jGo">Open unit</button>
+    </form>
+  </section>
+
+  <div class="st-head">
+    <h2>Students<span class="count">{{ students|length }}</span></h2>
+    <div class="st-tools">
+      <input class="search" id="search" type="search" placeholder="Find a student" aria-label="Find a student">
+      <button class="tb primary" id="addToggle" type="button" aria-expanded="false" aria-controls="addPanel">Add a student</button>
+    </div>
+  </div>
+  {% if attention_count %}<p class="note-warn" style="margin:-.25rem 0 1rem">{{ attention_count }} student{{ 's' if attention_count != 1 }} need{{ '' if attention_count != 1 else 's' }} you — shown first.</p>{% endif %}
+
+  <section class="add" id="addPanel" aria-label="Add a student" hidden>
+    <div class="add-grid">
+      <label class="field">First name<input id="fFirst" autocomplete="off" autocapitalize="words"></label>
+      <label class="field">Second name<input id="fSecond" autocomplete="off" autocapitalize="words"></label>
+      <label class="field">Third name<input id="fThird" autocomplete="off" autocapitalize="words"></label>
+    </div>
+    <div class="add-row">
+      <div class="field">Books they can open
+        <div class="bookset" id="fBooks" role="group" aria-label="Books they can open">
+          {% for b in books %}<button type="button" class="bk" data-b="{{ b.number }}" aria-pressed="false" {% if not b.ready %}disabled title="Not added yet"{% endif %} aria-label="Book {{ b.number }}">{{ b.number }}</button>{% endfor %}
+        </div>
+      </div>
+      <label class="field code">Username<input id="fUser" autocomplete="off" spellcheck="false" autocapitalize="off"></label>
+      <label class="field code">Password<input id="fPass" autocomplete="off" spellcheck="false" autocapitalize="off"></label>
+      <button class="tb primary" id="fCreate" type="button" style="min-height:48px">Create account</button>
+    </div>
+    <p class="err" id="fErr" role="alert"></p>
+    <div class="result" id="fResult" aria-live="polite"></div>
+  </section>
+
+  <div class="cards" id="cards">
+    {% for s in students %}
+    <article class="card{% if not s.active %} paused{% elif s.attention %} needs{% endif %}" data-id="{{ s.id }}" data-name="{{ s.name|lower }} {{ s.username }}">
+      <h3>{{ s.name }}</h3>
+      {% for a in s.attention %}<p class="note-warn" style="margin:0">{{ a }}</p>{% endfor %}
+      <dl class="login">
+        <dt>Username</dt><dd class="code">{{ s.username }}</dd><button class="copy" type="button" data-copy="{{ s.username }}">Copy</button>
+        <dt>Password</dt>
+        {% if s.password %}
+        <dd class="code pw">{{ s.password }}</dd><button class="copy" type="button" data-copy="{{ s.password }}">Copy</button>
+        {% else %}
+        <dd class="pw-missing"><input type="text" placeholder="type their password" aria-label="Current password of {{ s.name }}" autocomplete="off" spellcheck="false" autocapitalize="off"></dd><button class="copy save-pw" type="button">Save</button>
+        {% endif %}
+      </dl>
+      <div class="bookset" role="group" aria-label="Books {{ s.name }} can open">
+        {% for b in books %}<button type="button" class="bk" data-b="{{ b.number }}" aria-pressed="{{ 'true' if b.ready and (s.all_books or b.number in s.books) else 'false' }}" {% if not b.ready %}disabled title="Not added yet"{% endif %} aria-label="Book {{ b.number }}">{{ b.number }}</button>{% endfor %}
+      </div>
+      <div class="facts">
+        <span>{% if s.last_seen %}Last on the site: {{ s.last_seen }}{% else %}Last on the site: not recorded yet{% endif %}</span>
+        <span>{{ s.cards }} word cards studied in {{ s.units }} unit{{ 's' if s.units != 1 }}</span>
+        {% if s.all_books %}<span>Old account: every book is open until you change the ticks</span>{% endif %}
+        {% if not s.active %}<span><b>Paused</b>: this account cannot log in</span>{% endif %}
+      </div>
+      <div class="card-actions">
+        <button class="tb copy-msg" type="button">Copy login message</button>
+        <button class="quiet new-pw" type="button">New password</button>
+        <button class="quiet pause" type="button">{{ 'Pause account' if s.active else 'Turn account on' }}</button>
+      </div>
+    </article>
+    {% else %}
+    <div class="empty">No students yet. Use “Add a student” to make the first account.</div>
+    {% endfor %}
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const BOOKS = {{ books | tojson }};
+const SITE = location.host;
+const toastEl = document.getElementById('toast');
+let toastT;
+function toast(msg) { toastEl.textContent = msg; toastEl.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('on'), 2200); }
+async function api(url, method, body) {
+  const r = await fetch(url, { method, headers: { 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.detail || 'Something went wrong. Try again.');
+  return data;
+}
+async function copy(text, what) {
+  try { await navigator.clipboard.writeText(text); toast(what + ' copied'); }
+  catch (e) { prompt('Copy this:', text); }
+}
+function loginMessage(name, user, pass) {
+  return `${name}\nESL Platform: https://${SITE}\nUsername: ${user}\nPassword: ${pass}\n\nاسم المستخدم: ${user}\nكلمة السر: ${pass}`;
+}
+
+// ── Open a unit ──
+const jBook = document.getElementById('jBook'), jUnit = document.getElementById('jUnit');
+let page = 'study';
+function fillUnits() {
+  const b = BOOKS.find(x => String(x.number) === jBook.value);
+  jUnit.innerHTML = (b ? b.units : []).map(u => `<option value="${u.id}">Unit ${u.n}${u.title && u.title.toLowerCase() !== 'unit ' + u.n ? ' – ' + u.title.replace(/</g, '&lt;') : ''}</option>`).join('');
+}
+if (jBook) { jBook.addEventListener('change', fillUnits); fillUnits(); }
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  page = b.dataset.p;
+}));
+document.getElementById('jGo').addEventListener('click', () => { if (jUnit.value) location.href = `/units/${jUnit.value}/${page}`; });
+
+// Continue where you stopped (remembered on this device)
+try {
+  const last = JSON.parse(localStorage.getItem('teacher-last-unit') || 'null');
+  if (last && last.path) {
+    const id = Number((last.path.match(/\/units\/(\d+)/) || [])[1]);
+    let label = '';
+    BOOKS.forEach(b => b.units.forEach(u => { if (u.id === id) label = `Book ${b.number}, Unit ${u.n}`; }));
+    if (label) { const c = document.getElementById('continueBtn'); c.href = last.path; c.textContent = 'Continue: ' + label; c.classList.add('on'); }
+  }
+} catch (e) {}
+
+// ── Add a student ──
+const panel = document.getElementById('addPanel'), addToggle = document.getElementById('addToggle');
+const fFirst = document.getElementById('fFirst'), fSecond = document.getElementById('fSecond'), fThird = document.getElementById('fThird');
+const fUser = document.getElementById('fUser'), fPass = document.getElementById('fPass'), fErr = document.getElementById('fErr'), fResult = document.getElementById('fResult');
+let userEdited = false, passEdited = false;
+const rand4 = () => String(1000 + Math.floor(Math.random() * 9000));
+let passDigits = rand4();
+const clean = s => (s || '').toLowerCase().replace(/[^a-z]/g, '');
+function preview() {
+  const f = clean(fFirst.value), s = clean(fSecond.value);
+  if (!userEdited) fUser.value = f && s ? `${f}_${s}` : '';
+  if (!passEdited) fPass.value = f ? f.slice(0, 10) + passDigits : '';
+  const arabic = /[\u0600-\u06FF]/.test(fFirst.value + fSecond.value + fThird.value);
+  fErr.textContent = arabic ? 'Type the names in English letters, for example Mustafa.' : '';
+}
+[fFirst, fSecond, fThird].forEach(i => i.addEventListener('input', preview));
+fUser.addEventListener('input', () => userEdited = true);
+fPass.addEventListener('input', () => passEdited = true);
+function openAdd(open) {
+  panel.hidden = !open; addToggle.setAttribute('aria-expanded', String(open));
+  addToggle.textContent = open ? 'Close' : 'Add a student';
+  if (open) fFirst.focus();
+}
+addToggle.addEventListener('click', () => openAdd(panel.hidden));
+{% if not students %}openAdd(true);{% endif %}
+
+document.querySelectorAll('.bk').forEach(b => b.addEventListener('click', () => {
+  if (b.disabled) return;
+  b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
+  const card = b.closest('.card');
+  if (card) saveBooks(card);
+}));
+const chosen = box => [...box.querySelectorAll('.bk[aria-pressed="true"]')].map(b => Number(b.dataset.b));
+
+document.getElementById('fCreate').addEventListener('click', async () => {
+  fErr.textContent = '';
+  const books = chosen(document.getElementById('fBooks'));
+  if (!fFirst.value.trim() || !fSecond.value.trim()) { fErr.textContent = 'Type the first and second name.'; return; }
+  if (!books.length) { fErr.textContent = 'Choose at least one book.'; return; }
+  const btn = document.getElementById('fCreate'); btn.disabled = true; btn.textContent = 'Creating…';
+  try {
+    const r = await api('/api/teacher/students', 'POST', { first: fFirst.value, second: fSecond.value, third: fThird.value, books,
+      username: userEdited ? fUser.value : null, password: passEdited ? fPass.value : null });
+    const msg = loginMessage(r.name, r.username, r.password);
+    fResult.innerHTML = `<b>Account created for ${r.name.replace(/</g, '&lt;')}</b><br>Username <span class="code">${r.username}</span>, password <span class="code">${r.password}</span>, Book${r.books.length > 1 ? 's' : ''} ${r.books.join(', ')}.<div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem"><button class="tb primary" type="button" id="rCopy">Copy login message</button><button class="tb" type="button" id="rDone">Done</button></div>`;
+    fResult.classList.add('on');
+    document.getElementById('rCopy').addEventListener('click', () => copy(msg, 'Login message'));
+    document.getElementById('rDone').addEventListener('click', () => location.reload());
+    toast('Account created');
+  } catch (e) { fErr.textContent = e.message; }
+  btn.disabled = false; btn.textContent = 'Create account';
+});
+
+// ── Student cards ──
+async function saveBooks(card) {
+  const books = chosen(card.querySelector('.bookset'));
+  try { await api(`/api/teacher/students/${card.dataset.id}/books`, 'PATCH', { books }); toast(books.length ? `Books saved: ${books.join(', ')}` : 'All books closed for this student'); }
+  catch (e) { toast(e.message); }
+}
+document.getElementById('cards').addEventListener('click', async e => {
+  const card = e.target.closest('.card'); if (!card) return;
+  const name = card.querySelector('h3').textContent;
+  const user = card.querySelector('.login dd').textContent.trim();
+  const pwEl = card.querySelector('.pw');
+  if (e.target.matches('.copy[data-copy]')) copy(e.target.dataset.copy, e.target.previousElementSibling.previousElementSibling.textContent);
+  if (e.target.matches('.copy-msg')) {
+    if (!pwEl) { toast('Save or make a password first'); return; }
+    copy(loginMessage(name, user, pwEl.textContent.trim()), 'Login message');
+  }
+  if (e.target.matches('.save-pw')) {
+    const inp = card.querySelector('.pw-missing input');
+    if (!inp.value.trim()) { inp.focus(); return; }
+    try { await api(`/api/teacher/students/${card.dataset.id}/save-password`, 'POST', { password: inp.value }); toast('Password saved'); location.reload(); }
+    catch (err) { toast(err.message); }
+  }
+  if (e.target.matches('.new-pw')) {
+    if (!confirm(`Make a new password for ${name}? Their old password will stop working.`)) return;
+    try { const r = await api(`/api/teacher/students/${card.dataset.id}/new-password`, 'POST'); toast('New password: ' + r.password); setTimeout(() => location.reload(), 1200); }
+    catch (err) { toast(err.message); }
+  }
+  if (e.target.matches('.pause')) {
+    try { const r = await api(`/api/teacher/students/${card.dataset.id}/active`, 'POST'); toast(r.active ? 'Account turned on' : 'Account paused'); setTimeout(() => location.reload(), 800); }
+    catch (err) { toast(err.message); }
+  }
+});
+document.getElementById('search').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.card').forEach(c => { c.hidden = q && !c.dataset.name.includes(q); });
+});
+</script>
+{% endblock %}

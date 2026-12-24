@@ -98,7 +98,8 @@ for username, pw_hash, display_name, level, books in BOOK_STUDENTS:
             "cefr_level": level,
         },
     )
-    user.allowed_books = books
+    if created:
+        user.allowed_books = books   # afterwards the teacher dashboard decides the books
     results.append((username, "", display_name, ("CREATED" if created else "exists") + f"  books {books}"))
 
 db.commit()

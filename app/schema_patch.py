@@ -12,3 +12,5 @@ def ensure_columns(engine) -> None:
     with engine.begin() as conn:
         if "allowed_books" not in cols:
             conn.execute(text("ALTER TABLE users ADD COLUMN allowed_books VARCHAR(40)"))
+        if "last_seen" not in cols:
+            conn.execute(text("ALTER TABLE users ADD COLUMN last_seen TIMESTAMP WITH TIME ZONE" if engine.dialect.name == "postgresql" else "ALTER TABLE users ADD COLUMN last_seen TIMESTAMP"))

@@ -21,6 +21,8 @@ class User(Base):
     # created before 2026-12-23 keep the full library). Teachers always see everything.
     allowed_books: Mapped[str | None] = mapped_column(String(40), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    # last time this account used the site (updated at most every 10 minutes)
+    last_seen: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
 
     # Relationships

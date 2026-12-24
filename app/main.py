@@ -7,7 +7,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from sqlalchemy import text
 
 from app.database import Base, engine
-from app.routers import auth, books, homework, media, submissions, admin, pdfs, words
+from app.routers import auth, books, homework, media, submissions, admin, pdfs, words, teacher_home
 
 # Create all tables (dev convenience — in prod use Alembic)
 Base.metadata.create_all(bind=engine)
@@ -32,6 +32,7 @@ app.include_router(books.router)
 app.include_router(homework.router)
 app.include_router(media.router)
 app.include_router(submissions.router)
+app.include_router(teacher_home.router)
 app.include_router(admin.router)
 app.include_router(pdfs.router)
 app.include_router(words.router)

@@ -1,4 +1,5 @@
 """Shared FastAPI dependencies — auth guards used across all routers."""
+from datetime import datetime, timezone
 from fastapi import Cookie, Depends, HTTPException, status
 from jose import JWTError
 from sqlalchemy.orm import Session
@@ -19,7 +20,22 @@ def _resolve_user(token: str | None, db: Session) -> User:
     user = get_user_by_id(db, user_id)
     if not user:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="User not found")
+    _touch(user, db)
     return user
+
+
+def _touch(user: User, db: Session) -> None:
+    """Record when the account last used the site, for the teacher (at most every 10 min)."""
+    now = datetime.now(timezone.utc)
+    last = user.last_seen
+    if last is not None and last.tzinfo is None:
+        last = last.replace(tzinfo=timezone.utc)
+    if last is None or (now - last).total_seconds() > 600:
+        try:
+            user.last_seen = now
+            db.commit()
+        except Exception:
+            db.rollback()
 
 
 def current_user(

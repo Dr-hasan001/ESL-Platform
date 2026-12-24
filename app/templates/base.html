@@ -40,6 +40,17 @@
 
   {% block scripts %}{% endblock %}
 
+  {% if user and user.role == 'teacher' %}
+  <script>
+    // Teacher only: remember the last unit page opened, for "Continue" on the teacher home.
+    (function () {
+      var m = location.pathname.match(/^\/units\/(\d+)\/(study|story|exercises|quiz)/);
+      if (!m) return;
+      try { localStorage.setItem('teacher-last-unit', JSON.stringify({ path: location.pathname, title: document.title })); } catch (e) {}
+    })();
+  </script>
+  {% endif %}
+
   {# 2026-12-24: the old "log out on page refresh" script was removed (Hassan's OK).
      Phones reload pages on their own (pull-down, coming back from another app,
      the free server waking up), so students were thrown back to the login page.
