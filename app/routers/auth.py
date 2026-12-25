@@ -34,7 +34,9 @@ async def logout(response: Response):
 # ── API ──────────────────────────────────────────────────────────────────────
 
 @router.post("/api/auth/login")
-async def api_login(form: LoginForm, response: Response, db: Session = Depends(get_db)):
+def api_login(form: LoginForm, response: Response, db: Session = Depends(get_db)):
+    # Plain `def` (not async): FastAPI runs it in a worker thread. The password check
+    # takes ~2 s on the free server; as async it froze every other student meanwhile.
     # Phones capitalise the first letter and add spaces; all usernames are lower case.
     user = authenticate_user(db, form.username.strip().lower(), form.password)
     if not user:
